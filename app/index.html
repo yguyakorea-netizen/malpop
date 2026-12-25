@@ -649,8 +649,9 @@ body.phon-off .pat-phon{display:none !important}
 'use strict';
 /* ─────────────────────────────────────────────────────────────
    말팝 MalPop — 메인 (v1.1)
-   · 음성: MalPopTTS 브리지 — Android WebView는 @capacitor-community/text-to-speech,
-            웹 미리보기는 Web Speech API(speechSynthesis) 폴백. 엔진이 없으면 즉시 안내 토스트.
+   · 음성: MalPopTTS 브리지 — 무료 체험 카드는 내장 MP3(tts.js) → Android WebView는
+            @capacitor-community/text-to-speech → 웹 미리보기는 Web Speech API(speechSynthesis)
+            (음성 목록 로딩을 잠깐 기다림) 폴백. 엔진이 없으면 가짜 대기 없이 즉시 안내 토스트.
    · 교정: 내장 분기 스크립트(상황별 4턴 × 선택지 3개)
    · 상태: localStorage(malpop_state_v2) — 오늘 남은 무료 횟수·연속일(하루 첫 완료에 1일)
    · 결제: 페이월 모달(정식 출시 버전에서 Google Play 결제 예정)
