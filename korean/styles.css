@@ -252,8 +252,9 @@ body.modal-open { overflow: hidden; }
 /* ───────── Footer / toast / confetti ───────── */
 .foot { text-align: center; font-size: 10px; font-weight: 600; color: var(--ink-3); padding: 18px 8px 0; letter-spacing: .01em; }
 
-/* ───────── AdMob banner slot (native app only; browser preview shows a dashed placeholder) ───────── */
-.adbar { position: fixed; left: 0; right: 0; bottom: calc(6px + env(safe-area-inset-bottom)); z-index: 19; display: flex; justify-content: center; pointer-events: none; padding: 0 14px; }
+/* ───────── AdMob banner slot (native app only; hidden on the pure web preview) ───────── */
+.adbar { position: fixed; left: 0; right: 0; bottom: calc(6px + env(safe-area-inset-bottom)); z-index: 19; display: none; justify-content: center; pointer-events: none; padding: 0 14px; }
+body.native-app .adbar { display: flex; }
 .adbar-in { pointer-events: auto; width: 100%; max-width: 402px; height: 30px; display: flex; align-items: center; justify-content: center; gap: 6px; border: 1px dashed var(--line); border-radius: 11px; background: var(--bg-2); font-size: 10.5px; color: var(--ink-3); font-weight: 700; letter-spacing: .01em; white-space: nowrap; overflow: hidden; }
 .adbar b { font-size: 9px; background: var(--card); color: var(--ink-3); border-radius: 4px; padding: 1px 4px; letter-spacing: .04em; }
 body.admob-on .adbar { display: none; }

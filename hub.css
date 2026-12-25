@@ -168,6 +168,46 @@ img { display: block; max-width: 100%; }
 .play-slow.is-playing { background: var(--coral-line); box-shadow: 0 0 0 4px rgba(255,107,87,.18); }
 @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
 
+/* ───────── Viral K-drama slang & K-cinema reactions ───────── */
+.slang-sec { padding: 22px 0 8px; }
+.cinema-sec { padding-top: 8px; }
+.slang { background: var(--card); border: 1px solid var(--line); border-radius: 32px; padding: 30px 34px 34px; box-shadow: var(--shadow-lift); position: relative; overflow: hidden; }
+.slang::before { content: ""; position: absolute; right: -90px; top: -110px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, #FFE9E2 0%, rgba(255,233,226,0) 70%); pointer-events: none; }
+.slang.cinema::before { background: radial-gradient(circle, #E5EFFB 0%, rgba(229,239,251,0) 70%); }
+.slang-head { position: relative; z-index: 1; max-width: 760px; }
+.slang-head h2 { margin-top: 6px; font-size: clamp(24px, 3.2vw, 36px); line-height: 1.15; letter-spacing: -.03em; font-weight: 800; }
+.slang-sub { margin-top: 10px; font-size: 14.5px; color: var(--ink-2); line-height: 1.6; }
+.slang-grid { position: relative; z-index: 1; margin-top: 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.cinema-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.slang-card { --sb: #FFE8E2; --si: #D9482F; --sd: #FF6B57; display: flex; flex-direction: column; min-width: 0; padding: 16px 18px 18px; border-radius: 22px; background: var(--bg); border: 1.5px solid var(--line); transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease; }
+.slang-card:hover { transform: translateY(-2px); border-color: var(--sd); box-shadow: var(--shadow); }
+.slang-card.s-coral { --sb: #FFE8E2; --si: #D9482F; --sd: #FF6B57; }
+.slang-card.s-sand { --sb: #FFF1D4; --si: #94570B; --sd: #E5A13A; }
+.slang-card.s-sky { --sb: #E5EFFB; --si: #1F5FA8; --sd: #4C8DD9; }
+.slang-card.s-mint { --sb: #E4F3EC; --si: #0F7A57; --sd: #2EAF86; }
+.slang-card.s-violet { --sb: #EFE7FB; --si: #6137A6; --sd: #9B6AD6; }
+.slang-card.s-pink { --sb: #FFE4EF; --si: #B2266A; --sd: #F062A4; }
+.slang-card.s-ink { --sb: #E9EDF7; --si: #15243F; --sd: #4E5B73; }
+.sl-top { display: flex; align-items: center; gap: 8px; }
+.sl-emoji { width: 34px; height: 34px; border-radius: 12px; background: var(--sb); display: inline-grid; place-items: center; font-size: 18px; line-height: 1; flex: none; }
+.sl-tag { font-size: 10.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--si); background: var(--sb); padding: 5px 9px; border-radius: 999px; line-height: 1.2; overflow-wrap: anywhere; }
+.sl-wave { margin-left: auto; display: inline-flex; align-items: flex-end; gap: 3px; height: 20px; opacity: 0; transition: opacity .2s; }
+.sl-wave i { width: 3px; height: 5px; border-radius: 2px; background: var(--sd); }
+.slang-card.is-speaking .sl-wave { opacity: 1; }
+.slang-card.is-speaking .sl-wave i { animation: eq .8s ease-in-out infinite; }
+.slang-card.is-speaking .sl-wave i:nth-child(1) { animation-delay: -.6s; }
+.slang-card.is-speaking .sl-wave i:nth-child(2) { animation-delay: -.3s; }
+.slang-card.is-speaking .sl-wave i:nth-child(3) { animation-delay: -.75s; }
+.slang-card.is-speaking .sl-wave i:nth-child(4) { animation-delay: -.45s; }
+.slang-card.is-speaking .sl-wave i:nth-child(5) { animation-delay: -.15s; }
+.slang-card.is-speaking { border-color: var(--sd); box-shadow: 0 10px 24px -16px var(--sd); }
+.sl-hangul { margin-top: 14px; font-size: clamp(23px, 2.5vw, 29px); font-weight: 800; line-height: 1.22; letter-spacing: -.02em; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere; }
+.cinema-card .sl-hangul { font-size: clamp(20px, 2.1vw, 25px); line-height: 1.34; }
+.sl-phon { margin-top: 6px; font-size: 15px; font-weight: 800; color: var(--si); line-height: 1.4; overflow-wrap: anywhere; }
+.sl-meaning { margin-top: 6px; font-size: 13.5px; font-weight: 600; color: var(--ink-2); line-height: 1.5; }
+.sl-controls { margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.sl-play { padding: 9px 14px; font-size: 12.5px; }
+
 /* ───────── Apps ───────── */
 .apps-sec { padding: 52px 0 6px; }
 .app-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
@@ -242,6 +282,8 @@ img { display: block; max-width: 100%; }
   .teaser-grid { grid-template-columns: 1fr; gap: 20px; }
   .teaser-controls { display: block; }
   .tts-note { margin-top: 14px; padding-top: 0; }
+  .slang-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cinema-grid { grid-template-columns: 1fr; }
   .app-grid { grid-template-columns: 1fr; }
   .status-grid { grid-template-columns: 1fr; }
 }
@@ -279,6 +321,14 @@ img { display: block; max-width: 100%; }
   .sc-phon { font-size: 16.5px; }
   .sc-meaning { font-size: 15px; }
   .play-btn { padding: 11px 15px; font-size: 13px; }
+  .slang { border-radius: 26px; padding: 20px 16px 18px; }
+  .slang-sub { font-size: 13.5px; }
+  .slang-grid, .cinema-grid { grid-template-columns: 1fr; gap: 10px; }
+  .slang-card { padding: 14px 15px 16px; }
+  .sl-hangul { font-size: 27px; }
+  .cinema-card .sl-hangul { font-size: 22px; }
+  .sl-phon { font-size: 14px; }
+  .sl-play { padding: 10px 14px; font-size: 12.5px; }
   .app-card { padding: 22px 18px 18px; border-radius: 24px; }
   .ac-title h3 { font-size: 22px; }
   .status-card { padding: 18px; border-radius: 20px; }

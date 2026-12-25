@@ -1050,6 +1050,7 @@
   }
 
   init();
+  if (isNativeApp()) document.body.classList.add('native-app');
   window.__malpopKr = {
     getLang: function () { return lang; },
     setLang: setLang,

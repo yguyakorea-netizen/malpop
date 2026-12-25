@@ -31,6 +31,34 @@
       playing: 'Playing…',
       tapAgain: 'Tap again to play audio',
       ttsUnsupported: "This browser can't play audio — read the phonetic out loud!",
+      sPlay1x: '1.0x',
+      sPlaySlow: '0.75x',
+      slangKicker: 'K-DRAMA VIRAL SLANG · TAP TO HEAR',
+      slangTitle: 'Viral K-Drama & Slang Reactions',
+      slangSub: 'The 6 reactions that blow up every K-drama and Reel. Tap a card and hear real Korean — 1.0x or 0.75x slow.',
+      sg1Tag: 'OMG · Shock',
+      sg1Meaning: 'OMG, for real?!',
+      sg2Tag: 'All-purpose',
+      sg2Meaning: 'Awesome / No way / Jackpot!',
+      sg3Tag: 'Insane',
+      sg3Meaning: 'Insane / Unbelievable (good OR wild!)',
+      sg4Tag: 'Gen-Z meme',
+      sg4Meaning: 'Annoyingly hilarious (Gen-Z meme slang!)',
+      sg5Tag: 'For real',
+      sg5Meaning: "It's the real deal / Legit!",
+      sg6Tag: 'Plot twist',
+      sg6Meaning: 'Actually, I love that! (Plot twist energy)',
+      cinemaKicker: 'K-CINEMA VIBES · ORIGINAL LINES',
+      cinemaTitle: 'K-Cinema Vibes — Movie-Line Energy',
+      cinemaSub: 'Four original lines with big K-drama energy (not from any real movie). Tap and deliver them with your best main-character voice.',
+      cn1Tag: 'Cinema Line #1',
+      cn1Meaning: "Don't go. I still have something to say.",
+      cn2Tag: 'Cinema Line #2',
+      cn2Meaning: "Listen carefully to what I'm about to say.",
+      cn3Tag: 'Cinema Line #3',
+      cn3Meaning: "You're the best plot twist of my life.",
+      cn4Tag: 'Cinema Line #4',
+      cn4Meaning: "If we meet again, I won't let you go.",
       appsKicker: 'TWO APPS · ONE HOME',
       appsTitle: 'Pick the MalPop that fits you',
       appsSub: 'Both are in Google Play review right now — the full web demos are open to everyone today.',
@@ -89,6 +117,34 @@
       playing: '再生中…',
       tapAgain: 'もう一度タップして音声を再生',
       ttsUnsupported: 'このブラウザは音声再生に対応していません — 発音を見ながら声に出してみましょう！',
+      sPlay1x: '1.0x',
+      sPlaySlow: '0.75x',
+      slangKicker: 'Kドラマでバズる韓国語リアクション · 押して聴く',
+      slangTitle: 'Kドラマでバズるスラング・リアクション',
+      slangSub: 'Kドラマやリールで毎回見かけるリアクション6選。カードを押して、本物の韓国語を1.0x／0.75xスローで聴いてみよう。',
+      sg1Tag: 'えっ · 衝撃',
+      sg1Meaning: 'えっ、マジ？！',
+      sg2Tag: '万能リアクション',
+      sg2Meaning: 'すごい！／マジで！／大当たり！',
+      sg3Tag: 'ヤバい',
+      sg3Meaning: 'やばい…／信じられない（いい意味でも悪い意味でも）',
+      sg4Tag: 'Z世代ミーム',
+      sg4Meaning: 'ムカつくのに笑える（Z世代のミームスラング）',
+      sg5Tag: 'ガチ',
+      sg5Meaning: '本物だ！ガチだ！',
+      sg6Tag: '逆転',
+      sg6Meaning: 'むしろ最高！（逆転のノリ）',
+      cinemaKicker: 'Kシネマの空気 · オリジナルセリフ',
+      cinemaTitle: 'Kシネマ・バイブス — 映画級の名セリフ風',
+      cinemaSub: 'Kドラマの空気をまとったオリジナル4セリフ（実際の映画の引用ではありません）。カードを押して、主役っぽく言ってみよう。',
+      cn1Tag: '映画級セリフ #1',
+      cn1Meaning: '行かないで。まだ言いたいことがあるの。',
+      cn2Tag: '映画級セリフ #2',
+      cn2Meaning: '今から私が言うことを、よく聞いて。',
+      cn3Tag: '映画級セリフ #3',
+      cn3Meaning: 'あなたは私の人生最高のどんでん返し。',
+      cn4Tag: '映画級セリフ #4',
+      cn4Meaning: 'また会えたら、その時はもう離さない。',
       appsKicker: '2つのアプリ · ひとつの入り口',
       appsTitle: 'あなたに合う MalPop を',
       appsSub: 'どちらも現在 Google Play の審査中 — フルの Web デモは今日から誰でも体験できます。',
@@ -147,6 +203,34 @@
       playing: '播放中…',
       tapAgain: '再點一次即可播放語音',
       ttsUnsupported: '此瀏覽器不支援語音播放 — 看著拼音大聲唸出來吧！',
+      sPlay1x: '1.0x',
+      sPlaySlow: '0.75x',
+      slangKicker: '韓劇爆紅反應詞 · 點一下聽',
+      slangTitle: '韓劇爆紅反應詞 & 流行語',
+      slangSub: '每部韓劇和 Reels 都會出現的 6 句反應。點卡片，用 1.0x 或 0.75x 慢速聽真實韓語。',
+      sg1Tag: 'OMG · 驚訝',
+      sg1Meaning: '天啊，真的假的？！',
+      sg2Tag: '萬用',
+      sg2Meaning: '太厲害了！／不會吧！／太神了！',
+      sg3Tag: '太扯',
+      sg3Meaning: '瘋了…／太扯了（好事壞事都能用）',
+      sg4Tag: 'Z世代迷因',
+      sg4Meaning: '氣死但又好笑（Z世代迷因流行語）',
+      sg5Tag: '真貨',
+      sg5Meaning: '是真的！真貨！',
+      sg6Tag: '反轉',
+      sg6Meaning: '反而更好！（劇情反轉的能量）',
+      cinemaKicker: '韓電影氛圍 · 原創台詞',
+      cinemaTitle: 'K-Cinema Vibes — 電影名台詞的感覺',
+      cinemaSub: '四句充滿韓劇感的原創台詞（不是真實電影台詞）。點一下，用主角的語氣說出來。',
+      cn1Tag: '電影級台詞 #1',
+      cn1Meaning: '別走，我還有話要說。',
+      cn2Tag: '電影級台詞 #2',
+      cn2Meaning: '從現在起，仔細聽我接下來的話。',
+      cn3Tag: '電影級台詞 #3',
+      cn3Meaning: '你是我人生中最棒的反轉。',
+      cn4Tag: '電影級台詞 #4',
+      cn4Meaning: '下次再見面，這次我不會放開了。',
       appsKicker: '兩個 App · 同一個入口',
       appsTitle: '選擇適合你的 MalPop',
       appsSub: '兩款都正在 Google Play 審核中 — 完整網頁版今天就能免費體驗。',
@@ -205,6 +289,34 @@
       playing: '재생 중…',
       tapAgain: '한 번 더 누르면 소리가 나요',
       ttsUnsupported: '이 브라우저는 음성 재생을 지원하지 않아요 — 발음을 소리 내어 읽어 보세요!',
+      sPlay1x: '1.0x',
+      sPlaySlow: '0.75x',
+      slangKicker: 'K드라마·밈 리액션 · 눌러서 듣기',
+      slangTitle: 'K드라마·신조어 리액션 6종',
+      slangSub: 'K드라마와 릴스에서 매번 보이는 리액션 6종. 카드를 눌러 1.0x 또는 0.75x로 들어 보세요.',
+      sg1Tag: '황당 · 충격',
+      sg1Meaning: '황당할 때 튀어나오는 감탄사 — “어머, 진짜?”의 가벼운 버전',
+      sg2Tag: '만능 감탄사',
+      sg2Meaning: '뭐든 잘되거나 황당할 때 다 쓰는 만능 감탄사',
+      sg3Tag: '극찬 · 소름',
+      sg3Meaning: '좋은 것도 황당한 것도 전부 “미쳤다”로 — 요즘 가장 뜨거운 리액션',
+      sg4Tag: 'Z세대 밈',
+      sg4Meaning: '“킹” + “열받네” — 열받는데 웃긴 상황에 쓰는 Z세대 밈',
+      sg5Tag: '진짜 보증',
+      sg5Meaning: '“찐(진짜)” + “이다” — 가짜가 아닌 진짜임을 강조할 때',
+      sg6Tag: '반전 에너지',
+      sg6Meaning: '뜻밖의 전개를 쿨하게 받아치는 반전 에너지',
+      cinemaKicker: 'K-시네마 바이브 · 오리지널 대사',
+      cinemaTitle: 'K-시네마 바이브 — 영화 명대사 느낌',
+      cinemaSub: '실제 영화 대사가 아닌, K드라마 감성의 오리지널 4문장. 카드를 눌러 주인공처럼 말해 보세요.',
+      cn1Tag: '영화급 대사 #1',
+      cn1Meaning: '떠나려는 사람을 붙잡는 대표 대사 — 살짝 애절하게',
+      cn2Tag: '영화급 대사 #2',
+      cn2Meaning: '중요한 고백 전, 분위기를 잡는 한 마디 — 또박또박',
+      cn3Tag: '영화급 대사 #3',
+      cn3Meaning: '상대를 인생 최고의 반전으로 부르는 고백 — 눈을 보며',
+      cn4Tag: '영화급 대사 #4',
+      cn4Meaning: '재회를 약속하는 여운 있는 마무리 — 천천히',
       appsKicker: '두 가지 앱 · 한 곳에서',
       appsTitle: '나에게 맞는 말팝 고르기',
       appsSub: '두 앱 모두 지금 Google Play 심사 중 — 전체 웹 데모는 오늘부터 누구나 무료로 써볼 수 있어요.',
@@ -399,7 +511,10 @@
 
   function setSpeaking(on, btn) {
     var card = $('#soundCard');
-    if (card) card.classList.toggle('is-speaking', on);
+    if (card) card.classList.toggle('is-speaking', !!(on && btn && card.contains(btn)));
+    $$('.slang-card').forEach(function (sc) {
+      sc.classList.toggle('is-speaking', !!(on && btn && sc.contains(btn)));
+    });
     $$('.play-btn').forEach(function (b) {
       var isActive = on && b === btn;
       b.classList.toggle('is-playing', isActive);
@@ -460,8 +575,11 @@
   }
 
   function playClip(rate, btn) {
+    playAudio(clipUrl(phraseIdx, regionId), PHRASES[phraseIdx].items[regionId].ko, rate, btn);
+  }
+
+  function playAudio(src, text, rate, btn) {
     stopPlayback();
-    var text = PHRASES[phraseIdx].items[regionId].ko;
     var a = getAudio();
     if (!a) { speakWebSpeech(text, rate, btn); return; }
 
@@ -470,7 +588,7 @@
     audioRate = rate;
 
     try { a.pause(); } catch (e) { /* ignore */ }
-    a.src = clipUrl(phraseIdx, regionId);
+    a.src = src;
     a.defaultPlaybackRate = rate;
     a.playbackRate = rate;
     try {
@@ -551,6 +669,21 @@
     }
   }
 
+  /* ───────── Slang & K-cinema cards: phonetic line per language ───────── */
+  function renderSlangPhon() {
+    $$('.slang-card').forEach(function (card) {
+      var phon = card.querySelector('.sl-phon');
+      if (!phon) return;
+      var easy = card.getAttribute('data-easy') || '';
+      var kana = card.getAttribute('data-kana') || '';
+      var zhPhon = card.getAttribute('data-zh') || '';
+      if (lang === 'ja') phon.textContent = kana;
+      else if (lang === 'zh') phon.textContent = zhPhon;
+      else if (lang === 'ko') phon.textContent = '외국인 발음: ' + easy;
+      else phon.textContent = easy;
+    });
+  }
+
   /* ───────── Language switching ───────── */
   function applyLang(next) {
     if (LANGS.indexOf(next) === -1) next = 'en';
@@ -577,6 +710,7 @@
     });
 
     renderTeaser();
+    renderSlangPhon();
     if (speaking && activeBtn) setSpeaking(true, activeBtn);
     try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
   }
@@ -611,6 +745,14 @@
     });
     $('#playSlow').addEventListener('click', function () {
       playClip(0.75, this);
+    });
+    $$('.sl-play').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var card = b.closest ? b.closest('.slang-card') : null;
+        if (!card) return;
+        var rate = parseFloat(b.getAttribute('data-rate')) || 1.0;
+        playAudio(AUDIO_BASE + card.getAttribute('data-clip'), card.getAttribute('data-ko'), rate, b);
+      });
     });
 
     // Warm up voices list (some browsers populate it asynchronously).
