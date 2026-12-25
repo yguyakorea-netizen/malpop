@@ -9,8 +9,8 @@ window.MALPOP_DATA.en = {
   id: "en", flag: "🇺🇸", name: "영어", tts: "en-US",
   intro: "일상 인사부터 카페·쇼핑·여행·비즈니스, 웃긴 드립과 설렘 멘트까지 — 10가지 상황별 바로 쓰는 영어 한마디 1,000개",
   tutors: [
-    { id: "emily", name: "에밀리", img: "assets/malpop-tutor-emily.png", tag: "다정한 회화 담당", greet: "Hi, I'm Emily — pick a situation and say it with me!" },
-    { id: "sam", name: "샘", img: "assets/malpop-tutor-sam.png", tag: "위트 있는 표현 담당", greet: "Hey, I'm Sam — keep it short and say it like you mean it." },
+    { id: "emily", name: "에밀리", img: "assets/malpop-tutor-emily.webp", tag: "다정한 회화 담당", greet: "Hi, I'm Emily — pick a situation and say it with me!" },
+    { id: "sam", name: "샘", img: "assets/malpop-tutor-sam.webp", tag: "위트 있는 표현 담당", greet: "Hey, I'm Sam — keep it short and say it like you mean it." },
   ],
   lines: [
     { tag: "스몰톡", free: true, text: "Love your energy — where are you visiting from?", ko: "에너지가 정말 좋으시네요 — 어디서 오셨어요?", tip: "처음 만난 사람에게 외모 칭찬 대신 ‘에너지’를 칭찬하면 부담이 없고, 대화도 자연스럽게 이어져요." },

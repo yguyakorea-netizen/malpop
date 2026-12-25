@@ -5,16 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FBF5EA">
-<meta name="description" content="말팝(MalPop) — AI 튜터 에밀리와 하루 딱 1분, 상황별 영어회화. 영어·중국어·일본어 10가지 상황 센스 멘트 3,000개 포함.">
-<title>말팝 — 하루 1분 영·중·일</title>
+<meta name="description" content="말팝(MalPop) — 1분 회화 파트너 에밀리와 하루 딱 1분, 상황별 회화. 영·중·일·스페인·베트남·태국·프랑스어 7개 언어 10가지 상황 센스 멘트 3,760개(설렘·플러팅 멘트 700개 포함) + 핵심 패턴 420개.">
+<title>말팝 — 하루 1분, 7개 언어 회화</title>
 <link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/png" href="assets/malpop-logo-v2.png">
+<link rel="icon" type="image/webp" href="assets/malpop-logo-v2.webp">
 <style>
 *{box-sizing:border-box}
 :root{
   --bg:#FBF5EA; --bg-2:#F6EEDF; --card:#FFFFFF;
-  --ink:#15243F; --ink-2:#4E5B73; --ink-3:#8A93A6;
-  --coral:#FF6B57; --coral-d:#E8503C; --coral-soft:#FFE8E2; --coral-line:#FFD2C8;
+  --ink:#15243F; --ink-2:#4E5B73; --ink-3:#646C7E;
+  /* WCAG AA 대비(2026-12-25 감사 P1): ink-3 4.85:1(bg)·5.27:1(card), coral-d 4.90:1(bg)·5.32:1(card),
+     coral-cta 위 흰 글씨 4.99:1, green 위 흰 글씨 5.33:1 */
+  --coral:#FF6B57; --coral-d:#C23B26; --coral-cta:#C93E29; --green:#0F7A57; --coral-soft:#FFE8E2; --coral-line:#FFD2C8;
   --mint:#E4F3EC; --mint-ink:#0F7A57;
   --sky:#E5EFFB; --sky-ink:#1F5FA8;
   --sand:#FFF1D4; --sand-ink:#94570B; --sand-line:#F2D79E;
@@ -44,6 +46,8 @@ ul{list-style:none}
 .brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;letter-spacing:-.02em}
 .brand .logo-img{width:34px;height:34px;border-radius:10px;display:block;flex:none;box-shadow:0 4px 10px -5px rgba(255,107,87,.7)}
 .brand .en{font-size:11px;font-weight:700;color:var(--ink-3);letter-spacing:.04em;margin-left:-2px;padding-top:4px}
+.brand .logo-img{background:#fff}
+img{max-width:100%}
 .pro-pill{display:inline-flex;align-items:center;gap:5px;background:var(--ink);color:#FFF4E8;font-weight:700;font-size:12.5px;padding:8px 12px;border-radius:999px;white-space:nowrap}
 .pro-pill i{font-style:normal;color:#FFB4A5}
 
@@ -94,7 +98,7 @@ ul{list-style:none}
 .sc-wide .ico{margin-bottom:0;flex:none;width:46px;height:46px;font-size:24px;background:var(--coral-soft)}
 .sc-wide .wide-txt{flex:1;min-width:0;display:flex;flex-direction:column}
 .sc-wide .m{margin-top:6px}
-.sc-wide .badge{font-size:10px;font-weight:800;color:#fff;background:var(--coral);padding:1px 7px;border-radius:999px;margin-left:2px}
+.sc-wide .badge{font-size:10.5px;font-weight:800;color:#fff;background:var(--coral-cta);padding:1px 7px;border-radius:999px;margin-left:2px}
 .sc-wide .go{flex:none;font-size:22px;color:var(--ink-3);font-weight:700}
 
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;pointer-events:none}
@@ -102,6 +106,14 @@ ul{list-style:none}
 .nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10.5px;font-weight:700;color:var(--ink-3)}
 .nav button .ni{font-size:18px;line-height:1}
 .nav button.on{color:var(--coral-d)}
+
+/* ───────── AdMob 배너 여백 (네이티브 배너가 실제로 표시됐을 때만 body.admob-on) ─────────
+   v1.1: 배너가 없을 때 보이던 'AD 배너 자리' 점선 자리표시자는 제거했습니다. */
+body.admob-on .nav{bottom:52px}
+body.admob-on .home{padding-bottom:calc(var(--nav-h) + 52px + 26px + env(safe-area-inset-bottom))}
+body.admob-on .composer{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+body.admob-on .pack-scroll{padding-bottom:78px}
+body.admob-on .toast{bottom:148px}
 
 /* ───────── CHAT ───────── */
 .chat{display:flex;flex-direction:column;height:100dvh;max-width:480px;margin:0 auto;background:var(--bg)}
@@ -150,7 +162,7 @@ ul{list-style:none}
 .fix{align-self:flex-end;width:88%;max-width:340px;background:#FFF7E3;border:1px solid var(--sand-line);border-radius:18px;padding:11px 13px 12px;box-shadow:0 8px 18px -16px rgba(148,87,11,.6);animation:rise .28s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .fix-top{display:flex;align-items:center;gap:6px;margin-bottom:7px}
-.fix-badge{font-size:10.5px;font-weight:800;color:#fff;background:var(--coral);padding:2px 7px;border-radius:999px}
+.fix-badge{font-size:10.5px;font-weight:800;color:#fff;background:var(--coral-cta);padding:2px 7px;border-radius:999px}
 .fix-top b{font-size:12px;font-weight:800;color:var(--sand-ink)}
 .fix-orig{font-size:12.5px;color:var(--ink-3);text-decoration:line-through;text-decoration-color:rgba(138,147,166,.6)}
 .fix-better{display:flex;align-items:flex-start;gap:6px;margin-top:3px;font-size:14.5px;font-weight:800;color:var(--ink);line-height:1.38}
@@ -166,7 +178,7 @@ ul{list-style:none}
 .done .btns{display:flex;gap:8px;margin-top:12px}
 .done .btns button{flex:1;height:42px;border-radius:14px;font-weight:800;font-size:13.5px}
 .done .ghost{background:var(--bg-2);color:var(--ink)}
-.done .solid{background:var(--coral);color:#fff}
+.done .solid{background:var(--coral-cta);color:#fff}
 
 .composer{flex:none;padding:8px 12px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(251,245,234,0) 0%,var(--bg) 18%)}
 .chips-head{font-size:11px;font-weight:700;color:var(--ink-3);margin:0 4px 6px}
@@ -201,14 +213,14 @@ ul{list-style:none}
 .feat li small{display:block;font-weight:500;color:var(--ink-3);font-size:11.5px;margin-top:1px}
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
 .plan{position:relative;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 13px}
-.plan.sel{border-color:var(--coral);background:#FFFAF5;box-shadow:0 8px 18px -14px rgba(255,107,87,.7)}
+.plan.sel{border-color:var(--coral-cta);background:#FFFAF5;box-shadow:0 8px 18px -14px rgba(255,107,87,.7)}
 .plan .pl{font-size:12px;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:4px}
-.plan .pl i{font-style:normal;font-size:10px;font-weight:800;background:var(--coral);color:#fff;padding:1px 6px;border-radius:999px}
+.plan .pl i{font-style:normal;font-size:10.5px;font-weight:800;background:var(--coral-cta);color:#fff;padding:1px 6px;border-radius:999px}
 .plan .pr{display:block;font-size:19px;font-weight:900;letter-spacing:-.02em;margin-top:3px}
 .plan .pr em{font-style:normal;font-size:11.5px;font-weight:600;color:var(--ink-3);margin-left:1px}
 .plan .note{display:block;font-size:11px;color:var(--ink-3);margin-top:2px}
-.plan.sel::after{content:"✓";position:absolute;right:10px;top:10px;width:18px;height:18px;border-radius:50%;background:var(--coral);color:#fff;font-size:11px;font-weight:900;display:grid;place-items:center}
-.cta{width:100%;height:52px;margin-top:14px;border-radius:18px;background:var(--coral);color:#fff;font-weight:800;font-size:15.5px;box-shadow:0 12px 22px -14px rgba(232,80,60,.9)}
+.plan.sel::after{content:"✓";position:absolute;right:10px;top:10px;width:18px;height:18px;border-radius:50%;background:var(--coral-cta);color:#fff;font-size:11px;font-weight:900;display:grid;place-items:center}
+.cta{width:100%;height:52px;margin-top:14px;border-radius:18px;background:var(--coral-cta);color:#fff;font-weight:800;font-size:15.5px;box-shadow:0 12px 22px -14px rgba(180,50,30,.9)}
 .fine{text-align:center;font-size:11px;color:var(--ink-3);margin-top:8px}
 .later{width:100%;height:42px;margin-top:6px;font-weight:700;font-size:13px;color:var(--ink-2)}
 
@@ -247,14 +259,17 @@ ul{list-style:none}
 .pack-intro-desc{font-size:11.5px;color:var(--ink-3);font-weight:600;line-height:1.4;margin:0}
 .line-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:13px 14px 12px;box-shadow:var(--shadow);position:relative}
 .lc-top{display:flex;align-items:center;gap:6px;margin-bottom:7px;flex-wrap:wrap;row-gap:4px}
-.lc-mood{font-size:10px;font-weight:800;padding:2px 7px;border-radius:999px;white-space:nowrap;background:var(--sky);color:var(--sky-ink)}
+.lc-mood{font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px;white-space:nowrap;background:var(--sky);color:var(--sky-ink)}
 .lc-mood.m2{background:var(--sand);color:var(--sand-ink)}
 .lc-mood.m3{background:var(--coral-soft);color:var(--coral-d)}
 .lc-mood.m4{background:var(--mint);color:var(--mint-ink)}
 .lc-num{font-size:11px;font-weight:800;color:var(--ink-3)}
 .lc-tag{font-size:10.5px;font-weight:800;color:var(--ink-2);background:var(--bg-2);padding:2px 7px;border-radius:999px}
-.lc-free{font-size:10px;font-weight:800;color:var(--mint-ink);background:var(--mint);padding:2px 7px;border-radius:999px}
-.lc-pro{font-size:10px;font-weight:800;color:#fff;background:var(--coral);padding:2px 7px;border-radius:999px;margin-left:auto}
+.lc-free{font-size:11px;font-weight:800;color:var(--mint-ink);background:var(--mint);padding:2px 7px;border-radius:999px}
+.lc-pro{font-size:11px;font-weight:800;color:#fff;background:var(--coral-cta);padding:2px 7px;border-radius:999px;margin-left:auto}
+.save-btn{flex:none;width:28px;height:28px;margin-left:auto;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:15px;line-height:1;color:var(--sand-ink)}
+.lc-pro + .save-btn{margin-left:2px}
+.save-btn.on{background:var(--sand);border-color:var(--sand-line);color:var(--sand-ink)}
 .lc-en{font-size:16px;font-weight:800;line-height:1.35;letter-spacing:-.01em}
 .lc-zh{font-size:20px;font-weight:800;line-height:1.35}
 .lc-pin{font-size:12.5px;color:var(--coral-d);font-weight:700;margin-top:2px}
@@ -267,23 +282,25 @@ ul{list-style:none}
 .lc-actions{display:flex;gap:7px;margin-top:10px}
 .act{flex:1;height:38px;border-radius:12px;font-size:12.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:5px}
 .act.listen{background:var(--ink);color:#FFF4E8}
-.act.listen.playing{background:var(--coral)}
+.act.listen.playing{background:var(--coral-cta)}
 .act.repeat{background:var(--coral-soft);color:var(--coral-d);border:1px solid var(--coral-line)}
-.act.repeat.on{background:#19A974;border-color:#19A974;color:#fff}
+.act.repeat.on{background:var(--green);border-color:var(--green);color:#fff}
 .act.slow{flex:none;padding:0 10px;background:var(--card);border:1px solid var(--line);color:var(--ink-2);font-size:11.5px;letter-spacing:-.01em}
 .act.slow.on{background:var(--sky);border-color:#BBD5F2;color:var(--sky-ink)}
 .lc-result{margin-top:8px;font-size:12px;font-weight:700;color:var(--mint-ink);background:var(--mint);border-radius:10px;padding:7px 10px;line-height:1.4}
 .lc-result.bad{color:var(--sand-ink);background:var(--sand)}
-.line-card.locked .lc-en,.line-card.locked .lc-zh,.line-card.locked .lc-jp,.line-card.locked .lc-pin,.line-card.locked .lc-reading,.line-card.locked .lc-romaji,.line-card.locked .lc-ko,.line-card.locked .lc-tip{filter:blur(5.5px);opacity:.5;user-select:none}
+.line-card.locked .lc-en,.line-card.locked .lc-zh,.line-card.locked .lc-jp,.line-card.locked .lc-pin,.line-card.locked .lc-reading,.line-card.locked .lc-romaji,.line-card.locked .lc-phon,.line-card.locked .lc-ko,.line-card.locked .lc-tip{filter:blur(5.5px);opacity:.5;user-select:none}
 .line-card.locked .lc-actions{display:none}
 .lock-veil{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;background:#FFF7E3;border:1px dashed var(--sand-line);border-radius:12px;padding:9px 11px}
 .lock-veil p{font-size:12px;font-weight:700;color:var(--sand-ink)}
-.lock-veil button{background:var(--coral);color:#fff;font-weight:800;font-size:12px;padding:7px 11px;border-radius:999px;white-space:nowrap}
+.lock-veil button{background:var(--coral-cta);color:#fff;font-weight:800;font-size:12px;padding:7px 11px;border-radius:999px;white-space:nowrap}
+.more-btn{width:100%;height:46px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:800;font-size:13px;color:var(--ink-2);box-shadow:var(--shadow)}
+.more-btn:active{transform:scale(.99);background:var(--bg-2)}
 .pack-cta{background:linear-gradient(160deg,var(--ink) 0%,#24385E 100%);border-radius:22px;padding:16px;color:#FFF7EC;text-align:center;margin-top:2px}
 .pack-cta .cta-mascot{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center 45%;display:block;margin:0 auto 6px;background:#FDF2EC;border:2px solid rgba(255,255,255,.65)}
 .pack-cta h3{font-size:15.5px;font-weight:800}
 .pack-cta p{font-size:12px;color:#C9D2E4;margin-top:3px}
-.pack-cta button{margin-top:11px;width:100%;height:44px;border-radius:14px;background:var(--coral);color:#fff;font-weight:800;font-size:14px}
+.pack-cta button{margin-top:11px;width:100%;height:44px;border-radius:14px;background:var(--coral-cta);color:#fff;font-weight:800;font-size:14px}
 
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(8px);z-index:80;background:rgba(21,36,63,.94);color:#FFF7EC;font-size:12.5px;font-weight:600;padding:10px 15px;border-radius:999px;opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%)}
@@ -292,6 +309,11 @@ ul{list-style:none}
 .sc-wide.pat-wide{background:linear-gradient(120deg,#EDF4FD 0%,#FFFFFF 55%)}
 .sc-wide.pat-wide .ico{background:var(--sky);color:var(--sky-ink)}
 .sc-wide .badge.sky{background:var(--sky-ink)}
+/* 💘 세계 작업·플러팅 멘트 바로가기 (v1.2.1) */
+.sc-wide.flirt-wide{background:linear-gradient(120deg,#FFEAF2 0%,#FFFFFF 55%)}
+.sc-wide.flirt-wide .ico{background:#FFD9E7}
+.sc-wide.flirt-wide .badge{background:#D6336C}
+.sc-wide.flirt-wide .m{flex-wrap:wrap;row-gap:2px}
 .modetabs{display:flex;gap:4px;margin:0 14px 9px;padding:4px;background:var(--bg-2);border:1px solid var(--line);border-radius:999px;flex:none}
 .mode-tab{flex:1;height:34px;border-radius:999px;font-size:12.5px;font-weight:800;color:var(--ink-2);display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap}
 .mode-tab.on{background:var(--card);color:var(--ink);box-shadow:0 4px 10px -8px rgba(21,36,63,.5)}
@@ -324,9 +346,10 @@ body.phon-off .pat-phon{display:none !important}
 .rep-step{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:7px 4px;font-size:10.5px;font-weight:800;color:var(--ink-3);text-align:center;line-height:1.2}
 .rep-step b{width:22px;height:22px;border-radius:50%;background:var(--bg-2);display:grid;place-items:center;font-size:11.5px;color:var(--ink-3)}
 .rep-step.on{border-color:var(--coral);background:#FFFAF5;color:var(--coral-d)}
-.rep-step.on b{background:var(--coral);color:#fff}
+.rep-step.on{border-color:var(--coral-cta)}
+.rep-step.on b{background:var(--coral-cta);color:#fff}
 .rep-step.done{border-color:#B9E2D2;background:var(--mint);color:var(--mint-ink)}
-.rep-step.done b{background:#19A974;color:#fff}
+.rep-step.done b{background:var(--green);color:#fff}
 .rep-card{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:13px 14px;box-shadow:var(--shadow)}
 .rep-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:7px}
 .rep-pattern{font-size:21px;font-weight:800;line-height:1.3;letter-spacing:-.01em}
@@ -334,8 +357,8 @@ body.phon-off .pat-phon{display:none !important}
 .rep-say{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--ink-2);background:var(--bg-2);border-radius:12px;padding:9px 12px;line-height:1.45}
 .rep-say.rec{background:var(--mint);color:var(--mint-ink)}
 .rep-say.bad{background:var(--sand);color:var(--sand-ink)}
-.rep-main-btn.playing{background:var(--coral-d)}
-.rep-main-btn.on{background:#19A974}
+.rep-main-btn.playing{background:var(--coral-cta)}
+.rep-main-btn.on{background:var(--green)}
 .rep-next-btn{border-radius:14px;background:var(--card);border:1px solid var(--line);margin-top:8px;height:44px}
 .rep-done{margin-top:10px;text-align:center;background:var(--mint);border-radius:16px;padding:12px}
 .rep-done .rep-done-em{font-size:26px}
@@ -345,11 +368,25 @@ body.phon-off .pat-phon{display:none !important}
 .confetti i{position:absolute;top:-14px;width:8px;height:12px;border-radius:2px;animation:confettiFall 1.3s ease-in forwards}
 @keyframes confettiFall{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(440px) rotate(540deg);opacity:0}}
 
-/* ───────── Web preview banner (GitHub Pages hub) ───────── */
+/* ───────── 🔖 저장한 표현 (v1.1) ───────── */
+.nav button{position:relative}
+.nav-badge{position:absolute;top:5px;left:calc(50% + 4px);min-width:16px;height:16px;padding:0 4px;border-radius:999px;background:var(--coral-cta);color:#fff;font-size:10.5px;font-weight:800;display:grid;place-items:center;line-height:1}
+.saved{max-width:480px;margin:0 auto;min-height:100dvh;background:var(--bg);padding:6px 16px calc(30px + env(safe-area-inset-bottom))}
+.saved-list{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.saved-empty{margin-top:14px;background:var(--card);border:1px dashed var(--line);border-radius:20px;padding:26px 16px;text-align:center;color:var(--ink-2);font-size:13px;line-height:1.55}
+.saved-empty b{display:block;font-size:15px;color:var(--ink);margin-bottom:4px}
+.saved-card .saved-main{font-size:16.5px;font-weight:800;line-height:1.35;letter-spacing:-.01em}
+.saved-card .saved-sub{font-size:12.5px;color:var(--coral-d);font-weight:700;margin-top:2px}
+.saved-card .act.remove{flex:none;padding:0 14px;background:var(--bg-2);color:var(--ink-2)}
+
+/* ───────── Web preview banner + footer (GitHub Pages hub /app/) ───────── */
 .webpreview-bar{display:flex;align-items:center;gap:8px;background:var(--ink);color:#FFF4E8;padding:8px 14px;font-size:11.5px;font-weight:700;line-height:1.3}
 .webpreview-bar .wp-back{color:#FFB4A5;text-decoration:none;font-weight:800;white-space:nowrap;flex:none}
 .webpreview-bar .wp-back:hover{text-decoration:underline}
 .webpreview-bar .wp-txt{margin-left:auto;text-align:right;min-width:0}
+.webpreview-foot{margin:14px 2px 0;text-align:center;font-size:11.5px;line-height:1.65;color:var(--ink-3)}
+.webpreview-foot a{color:var(--ink-2);font-weight:700;text-decoration:none}
+.webpreview-foot a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -364,26 +401,26 @@ body.phon-off .pat-phon{display:none !important}
   <!-- ════════ HOME ════════ -->
   <section id="viewHome" class="home" aria-label="홈">
     <header class="top">
-      <div class="brand"><img class="logo-img" src="assets/malpop-logo-v2.png" alt="말팝 로고">말팝<span class="en">MalPop</span></div>
+      <div class="brand"><img class="logo-img" src="assets/malpop-logo-v2.webp" alt="말팝 로고" width="34" height="34">말팝<span class="en">MalPop</span></div>
       <button class="pro-pill" id="homeProBtn">Pro <i>·</i> 월 9,900원</button>
     </header>
 
     <div class="hero">
-      <div class="avatar-big"><img src="assets/malpop-tutor-emily.png" alt="AI 튜터 에밀리"><span class="live"></span></div>
+      <div class="avatar-big"><img src="assets/malpop-tutor-emily.webp" alt="1분 회화 파트너 에밀리" width="92" height="92"><span class="live"></span></div>
       <div class="hero-txt">
-        <span class="streak">🔥 <span id="streakTxt">3일 연속</span></span>
+        <span class="streak">🔥 <span id="streakTxt">0일 연속</span></span>
         <h1>오늘 딱 1분만 말해요!</h1>
-        <p>AI 튜터 <b>에밀리</b>와 하루 1분 영어회화</p>
+        <p>1분 회화 파트너 <b>에밀리</b>와 하루 1분 영어회화</p>
       </div>
     </div>
 
     <div class="meter">
-      <div class="meter-top"><span>오늘 무료</span><b><em id="remainTxt">2 / 3회</em> 남음</b></div>
-      <div class="segs" id="segs" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
-      <small>무료 회차는 매일 자정에 새로 채워져요</small>
+      <div class="meter-top"><span>오늘 무료</span><b><em id="remainTxt">0 / 3회</em> 사용</b></div>
+      <div class="segs" id="segs" aria-hidden="true"><i></i><i></i><i></i></div>
+      <small>하루 3회 무료 · 매일 자정에 새로 채워져요</small>
     </div>
 
-    <div class="sec-head"><h2>오늘 말할 상황</h2><span>Pro에서 50종 열려요</span></div>
+    <div class="sec-head"><h2>오늘 말할 상황</h2><span>4가지 상황 · 매일 1분</span></div>
     <div class="grid" id="scenarioGrid">
       <button class="sc tint-1" data-id="cafe">
         <span class="ico">☕</span>
@@ -413,33 +450,46 @@ body.phon-off .pat-phon{display:none !important}
         <span class="ico">🔥</span>
         <span class="wide-txt">
           <span class="t">해외 스몰톡·작업멘트 <span class="badge">무료 체험</span></span>
-          <span class="d">영어 · 중국어 · 일본어 센스 한마디 — 🇺🇸🇨🇳🇯🇵</span>
-          <span class="m"><span id="smalltalkCount">3,000개 멘트</span><span class="dot"></span><span>듣고 따라 말하기</span></span>
+          <span class="d">영·중·일·스페인·베트남·태국·프랑스어 — 🇺🇸🇨🇳🇯🇵🇪🇸🇻🇳🇹🇭🇫🇷</span>
+          <span class="m"><span id="smalltalkCount">3,760개 멘트</span><span class="dot"></span><span>듣고 따라 말하기</span></span>
         </span>
         <span class="go">›</span>
       </button>
-      <button class="sc sc-wide pat-wide" data-id="patterns" aria-label="핵심 패턴 300개 열기">
+      <button class="sc sc-wide flirt-wide" data-id="flirt" aria-label="세계 작업·플러팅 멘트 700개 열기">
+        <span class="ico">💘</span>
+        <span class="wide-txt">
+          <span class="t">세계 작업·플러팅 멘트 <span class="badge">700개</span></span>
+          <span class="d">7개 언어 설렘·칭찬·DM 한마디 — 🇺🇸🇨🇳🇯🇵🇪🇸🇻🇳🇹🇭🇫🇷</span>
+          <span class="m"><span id="flirtCount">700개 멘트</span><span class="dot"></span><span>7개 언어 × 100개</span></span>
+        </span>
+        <span class="go">›</span>
+      </button>
+      <button class="sc sc-wide pat-wide" data-id="patterns" aria-label="핵심 패턴 420개 열기">
         <span class="ico">🎯</span>
         <span class="wide-txt">
-          <span class="t">핵심 패턴 300개 <span class="badge sky">3회 반복</span></span>
-          <span class="d">하나만 외우면 열 문장이 나와요 — 🇺🇸🇨🇳🇯🇵</span>
-          <span class="m"><span id="patternCount">300개 패턴</span><span class="dot"></span><span>1.0x → 0.75x → 따라 말하기</span></span>
+          <span class="t">핵심 패턴 420개 <span class="badge sky">3회 반복</span></span>
+          <span class="d">하나만 외우면 열 문장이 나와요 — 🇺🇸🇨🇳🇯🇵🇪🇸🇻🇳🇹🇭🇫🇷</span>
+          <span class="m"><span id="patternCount">420개 패턴</span><span class="dot"></span><span>1.0x → 0.75x → 따라 말하기</span></span>
         </span>
         <span class="go">›</span>
       </button>
     </div>
 
     <div class="tip">
-      <img class="tip-mascot" src="assets/malpop-mascot.png" alt="말팝 마스코트">
+      <img class="tip-mascot" src="assets/malpop-mascot.webp" alt="말팝 마스코트" width="32" height="32">
       <span class="tag">오늘의 한 줄</span>
       <p><b>“Could I get an iced latte, please?”</b> — 주문할 땐 <b>Could I get ~</b></p>
     </div>
+
+    <p class="webpreview-foot">
+      <a href="privacy.html">개인정보처리방침</a> · <a href="mailto:onviatrading365@gmail.com">onviatrading365@gmail.com</a>
+    </p>
 
     <nav class="nav" aria-label="하단 메뉴">
       <div class="nav-in">
         <button class="on" data-tab="today"><span class="ni">🏠</span>오늘</button>
         <button data-tab="scenes"><span class="ni">🗂️</span>상황</button>
-        <button data-tab="notes"><span class="ni">📝</span>노트</button>
+        <button data-tab="saved"><span class="ni">🔖</span>저장<span class="nav-badge" id="navSavedCount" hidden></span></button>
         <button data-tab="pro"><span class="ni">👑</span>Pro</button>
       </div>
     </nav>
@@ -449,12 +499,12 @@ body.phon-off .pat-phon{display:none !important}
   <section id="viewChat" class="chat" hidden aria-label="회화 연습">
     <header class="chat-top">
       <button class="icon-btn" id="backBtn" aria-label="뒤로">←</button>
-      <div class="chat-title"><b id="chatTitle">☕ 카페 주문</b><span>에밀리 · AI 튜터</span></div>
+      <div class="chat-title"><b id="chatTitle">☕ 카페 주문</b><span>에밀리 · 1분 회화 파트너</span></div>
       <div class="timer">⏱ <span id="timerTxt">01:00</span></div>
     </header>
 
     <div class="stage">
-      <div class="ring" id="ring"><img src="assets/malpop-tutor-emily.png" alt="AI 튜터 에밀리"></div>
+      <div class="ring" id="ring"><img src="assets/malpop-tutor-emily.webp" alt="1분 회화 파트너 에밀리" width="84" height="84"></div>
       <div class="stage-label" id="stageLabel"><span class="eq"><i></i><i></i><i></i></span><span id="stageTxt">에밀리와 1분 대화</span></div>
     </div>
 
@@ -465,7 +515,7 @@ body.phon-off .pat-phon{display:none !important}
       <div class="chips" id="chips"></div>
       <div class="input-row">
         <button class="mic" id="micBtn" aria-label="음성으로 말하기">🎤</button>
-        <input id="textInput" type="text" inputmode="text" autocomplete="off" placeholder="영어로 입력하거나 🎤로 말해요">
+        <input id="textInput" type="text" inputmode="text" enterkeyhint="send" autocomplete="off" placeholder="영어로 입력하거나 🎤로 말해요">
         <button class="send" id="sendBtn" aria-label="보내기">↑</button>
       </div>
     </div>
@@ -475,12 +525,12 @@ body.phon-off .pat-phon{display:none !important}
   <section id="viewPack" class="pack" hidden aria-label="해외 스몰톡·작업멘트">
     <header class="pack-top">
       <button class="icon-btn" id="packBackBtn" aria-label="뒤로">←</button>
-      <div class="chat-title"><b>🔥 해외 스몰톡·작업멘트</b><span id="packSubtitle">MalPop · 영·중·일 센스 한마디 3,000개</span></div>
-      <span class="free-chip" id="packFreeChip">무료 9개</span>
+      <div class="chat-title"><b>🔥 해외 스몰톡·작업멘트</b><span id="packSubtitle">MalPop · 7개 언어 센스 한마디 3,760개</span></div>
+      <span class="free-chip" id="packFreeChip">무료 21개</span>
     </header>
     <div class="modetabs" id="packModeTabs" role="tablist" aria-label="학습 모드">
-      <button type="button" class="mode-tab on" data-mode="pack" role="tab" aria-selected="true">🔥 상황 3,000</button>
-      <button type="button" class="mode-tab" data-mode="patterns" role="tab" aria-selected="false">🎯 핵심 패턴 300</button>
+      <button type="button" class="mode-tab on" data-mode="pack" role="tab" aria-selected="true">🔥 상황 3,760</button>
+      <button type="button" class="mode-tab" data-mode="patterns" role="tab" aria-selected="false">🎯 핵심 패턴 420</button>
     </div>
     <div class="ctabs" id="ctabs" role="tablist" aria-label="언어 선택"></div>
     <div class="ttabs" id="tutorTabs" role="tablist" aria-label="튜터 선택"></div>
@@ -488,16 +538,16 @@ body.phon-off .pat-phon{display:none !important}
     <div class="pack-scroll" id="packScroll"></div>
   </section>
 
-  <!-- ════════ PATTERNS 300 ════════ -->
-  <section id="viewPatterns" class="pack" hidden aria-label="핵심 패턴 300">
+  <!-- ════════ PATTERNS 420 ════════ -->
+  <section id="viewPatterns" class="pack" hidden aria-label="핵심 패턴 420">
     <header class="pack-top">
       <button class="icon-btn" id="patBackBtn" aria-label="뒤로">←</button>
-      <div class="chat-title"><b>🎯 핵심 패턴 300</b><span id="patSubtitle">MalPop · 핵심 패턴 300개, 3회 반복</span></div>
-      <span class="free-chip" id="patFreeChip">무료 9개</span>
+      <div class="chat-title"><b>🎯 핵심 패턴 420</b><span id="patSubtitle">MalPop · 핵심 패턴 420개, 3회 반복</span></div>
+      <span class="free-chip" id="patFreeChip">무료 21개</span>
     </header>
     <div class="modetabs" id="patModeTabs" role="tablist" aria-label="학습 모드">
-      <button type="button" class="mode-tab" data-mode="pack" role="tab" aria-selected="false">🔥 상황 3,000</button>
-      <button type="button" class="mode-tab on" data-mode="patterns" role="tab" aria-selected="true">🎯 핵심 패턴 300</button>
+      <button type="button" class="mode-tab" data-mode="pack" role="tab" aria-selected="false">🔥 상황 3,760</button>
+      <button type="button" class="mode-tab on" data-mode="patterns" role="tab" aria-selected="true">🎯 핵심 패턴 420</button>
     </div>
     <div class="ctabs" id="patLangTabs" role="tablist" aria-label="언어 선택"></div>
     <div class="mtabs" id="patCatTabs" role="tablist" aria-label="주제 필터"></div>
@@ -506,6 +556,15 @@ body.phon-off .pat-phon{display:none !important}
       <span class="pat-tools-note">한글로 읽는 쉬운 발음 켜기/끄기</span>
     </div>
     <div class="pack-scroll" id="patScroll"></div>
+  </section>
+
+  <!-- ════════ 🔖 저장한 표현 (v1.1 — 노트 탭 대체) ════════ -->
+  <section id="viewSaved" class="saved" hidden aria-label="저장한 표현">
+    <header class="chat-top">
+      <button class="icon-btn" id="savedBackBtn" aria-label="뒤로">←</button>
+      <div class="chat-title"><b>🔖 저장한 표현</b><span id="savedSub">카드의 ☆를 누르면 여기에 모여요</span></div>
+    </header>
+    <div class="saved-list" id="savedList"></div>
   </section>
 </div>
 
@@ -516,17 +575,18 @@ body.phon-off .pat-phon{display:none !important}
     <div class="sheet-wrap">
       <button class="close" id="pwClose" aria-label="닫기">✕</button>
       <div class="pw-brand">
-        <span class="pw-wordmark-plate"><img class="pw-wordmark" src="assets/malpop-wordmark-trim.png" alt="MalPop"></span>
-        <img class="pw-mascot" src="assets/malpop-mascot.png" alt="말팝 마스코트">
+        <span class="pw-wordmark-plate"><img class="pw-wordmark" src="assets/malpop-wordmark-trim.webp" alt="MalPop" width="90" height="27"></span>
+        <img class="pw-mascot" src="assets/malpop-mascot.webp" alt="말팝 마스코트" width="52" height="52">
       </div>
       <span class="pro-tag">★ MALPOP PRO</span>
-      <h2 id="pwTitle">오늘 1분이, 매일 50가지 상황이 돼요</h2>
-      <p class="sub" id="pwSub">무제한 대화 + 상황 50종 + 발음/표현 노트</p>
+      <h2 id="pwTitle">오늘 1분이, 매일의 회화 습관이 돼요</h2>
+      <p class="sub" id="pwSub">무제한 대화 · 7개 언어 3,760문장 · 핵심 패턴 420개 · 광고 제거</p>
       <ul class="feat">
         <li><span class="ck">✓</span><span>무제한 대화<small>하루 3회 제한 없이, 하고 싶을 때마다</small></span></li>
-        <li><span class="ck">✓</span><span>상황 50종<small>여행 · 비즈니스 · 일상 · 전화까지 전체 열람</small></span></li>
-        <li><span class="ck">🔥</span><span><span id="packFeatTitle">해외 스몰톡·상황멘트 3,000개</span><small id="packFeatSub">영어 · 중국어 · 일본어 센스 멘트 전부 + 병음·히라가나·팁·따라 말하기</small></span></li>
-        <li><span class="ck">✓</span><span>발음/표현 노트<small>내가 고친 문장을 자동으로 모아서 복습</small></span></li>
+        <li><span class="ck">🔥</span><span><span id="packFeatTitle">7개 언어 3,760문장 전체</span><small id="packFeatSub">영·중·일 3,000 + 스페인·베트남·태국·프랑스어 760문장(설렘·플러팅 100개씩 포함) 전부 + 쉬운 한글 발음·팁·따라 말하기</small></span></li>
+        <li><span class="ck">🎯</span><span>핵심 패턴 420개 전체<small>영·중·일 300 + 스페인·베트남·태국·프랑스어 120 핵심 패턴 전부 열람</small></span></li>
+        <li><span class="ck">🔁</span><span>3회 반복 학습 무제한<small>1.0x → 0.75x → 따라 말하기, 모든 패턴에서</small></span></li>
+        <li><span class="ck">✓</span><span>광고 제거<small>배너 광고 없이 1분에 집중해요</small></span></li>
       </ul>
       <div class="plans" role="radiogroup" aria-label="요금제 선택">
         <button class="plan" data-plan="monthly" role="radio" aria-checked="false">
@@ -541,7 +601,7 @@ body.phon-off .pat-phon{display:none !important}
         </button>
       </div>
       <button class="cta" id="pwCta">7일 무료로 시작하기</button>
-      <p class="fine" id="pwFine">7일 후 선택한 요금제로 자동 결제 · 언제든 해지 · Google Play 결제</p>
+      <p class="fine" id="pwFine">정식 출시 버전에서 Google Play 결제로 열려요</p>
       <button class="later" id="pwLater">나중에 할게요</button>
     </div>
   </div>
@@ -584,13 +644,16 @@ body.phon-off .pat-phon{display:none !important}
 
 <div class="toast" id="toast" role="status"></div>
 
+<script src="tts.js"></script>
 <script>
 'use strict';
 /* ─────────────────────────────────────────────────────────────
-   말팝 MalPop — MVP 프로토타입 (정적 시안)
-   · 음성: Web Speech API (SpeechRecognition en-US / speechSynthesis en-US)
+   말팝 MalPop — 메인 (v1.1)
+   · 음성: MalPopTTS 브리지 — Android WebView는 @capacitor-community/text-to-speech,
+            웹 미리보기는 Web Speech API(speechSynthesis) 폴백. 엔진이 없으면 즉시 안내 토스트.
    · 교정: 내장 분기 스크립트(상황별 4턴 × 선택지 3개)
-   · 결제: 모달만 시연 (실제 결제 연결 없음)
+   · 상태: localStorage(malpop_state_v2) — 오늘 남은 무료 횟수·연속일(하루 첫 완료에 1일)
+   · 결제: 페이월 모달(정식 출시 버전에서 Google Play 결제 예정)
    ───────────────────────────────────────────────────────────── */
 const SCENARIOS = {
   cafe: {
@@ -645,7 +708,7 @@ const SCENARIOS = {
         ]},
       { tutor: "Where will you be staying?", kr: "어디에 머무를 건가요?",
         choices: [
-          { say: "Hilton hotel in downtown.", better: "I’m staying at the Hilton in downtown.", why: "호텔 이름 앞엔 ‘at’, 동네 이름 앞엔 ‘in’을 써요.", reply: "Everything looks good. Welcome to the United States — enjoy your trip!", next: -1 },
+          { say: "Riverside hotel in downtown.", better: "I’m staying at the Riverside Hotel in downtown.", why: "호텔 이름 앞엔 ‘at’, 동네 이름 앞엔 ‘in’을 써요.", reply: "Everything looks good. Welcome to the United States — enjoy your trip!", next: -1 },
           { say: "At my friend’s house.", better: "I’m staying at my friend’s house.", why: "‘at’으로 장소를 말하면 완벽해요.", reply: "Sounds good. Welcome to the United States — enjoy your trip!", next: -1 },
           { say: "Hotel.", better: "I’m staying at a hotel downtown.", why: "어느 호텔인지, 어디쯤인지 붙여 말하면 좋아요.", reply: "Alright. Welcome to the United States — enjoy your trip!", next: -1 }
         ]}
@@ -712,11 +775,14 @@ const SCENARIOS = {
 };
 
 const DAILY_FREE = 3;
-const STORE_KEY = 'malpop_state_v1';
-const DAY_MS = 60000;
+const STORE_KEY = 'malpop_state_v2';
 const state = {
-  remaining: 2,         // 시안 기본값: 오늘 1회 사용한 상태 (2 / 3회 남음)
-  streak: 3,
+  remaining: DAILY_FREE,   // 새 설치: 아직 쓴 적 없음 → 0 / 3회
+  streak: 0,               // 새 설치: 0일 연속 (하루 첫 완료에만 +1)
+  lastDone: null,          // 마지막으로 1분을 완료한 날 YYYY-MM-DD
+  date: null,              // 마지막 저장 날짜
+  sessionCharged: false,   // 이번 세션 회차 차감 여부(첫 답변 때 1회 차감)
+  sessionSeq: 0,
   scenarioId: null,
   node: 0,
   corrections: 0,
@@ -725,8 +791,7 @@ const state = {
   secondsLeft: 60,
   busy: false,
   ended: false,
-  endedShown: false,
-  lastChoice: null
+  endedShown: false
 };
 
 const $ = (s) => document.querySelector(s);
@@ -739,32 +804,54 @@ const el = {
   paywall: $('#paywall'), toast: $('#toast')
 };
 
-/* ── 저장/로드 ── */
-function todayKey() {
-  const d = new Date();
+/* ── 날짜/저장 ── */
+function keyOf(d) {
   return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 }
+function todayKey() { return keyOf(new Date()); }
+function yesterdayKey() { const d = new Date(); d.setDate(d.getDate() - 1); return keyOf(d); }
+
 function loadState() {
-  try {
-    const raw = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
-    if (raw && raw.date === todayKey()) {
-      if (typeof raw.remaining === 'number') state.remaining = Math.max(0, Math.min(DAILY_FREE, raw.remaining));
-      if (typeof raw.streak === 'number') state.streak = raw.streak;
-    }
-  } catch (e) { /* 무시 */ }
+  let raw = null;
+  try { raw = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); } catch (e) { raw = null; }
+  if (!raw || typeof raw !== 'object') { state.date = todayKey(); return; }
+  if (typeof raw.streak === 'number') state.streak = Math.max(0, Math.floor(raw.streak));
+  if (typeof raw.lastDone === 'string') state.lastDone = raw.lastDone;
+  if (state.lastDone && state.lastDone !== todayKey() && state.lastDone !== yesterdayKey()) state.streak = 0;
+  if (raw.date === todayKey()) {
+    if (typeof raw.remaining === 'number') state.remaining = Math.max(0, Math.min(DAILY_FREE, Math.floor(raw.remaining)));
+  } else {
+    // 날짜가 바뀜 → 무료 3회 충전 (어제 완료했으면 연속 유지, 아니면 위에서 0으로 정리)
+    state.remaining = DAILY_FREE;
+  }
+  state.date = todayKey();
 }
 function saveState() {
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ date: todayKey(), remaining: state.remaining, streak: state.streak })); } catch (e) {}
+  try {
+    localStorage.setItem(STORE_KEY, JSON.stringify({
+      date: todayKey(), remaining: state.remaining, streak: state.streak, lastDone: state.lastDone
+    }));
+  } catch (e) {}
+}
+function ensureToday() {
+  const t = todayKey();
+  if (state.date === t) return;
+  state.date = t;
+  state.remaining = DAILY_FREE;
+  if (state.lastDone && state.lastDone !== t && state.lastDone !== yesterdayKey()) state.streak = 0;
+  saveState();
 }
 
 /* ── 홈 렌더 ── */
 function renderHome() {
-  el.remainTxt.textContent = state.remaining + ' / ' + DAILY_FREE + '회';
+  ensureToday();
+  const used = Math.max(0, Math.min(DAILY_FREE, DAILY_FREE - state.remaining));
+  el.remainTxt.textContent = used + ' / ' + DAILY_FREE + '회';
   el.streakTxt.textContent = state.streak + '일 연속';
   el.segs.innerHTML = '';
   for (let i = 0; i < DAILY_FREE; i++) {
     const s = document.createElement('i');
-    if (i < state.remaining) s.className = 'on';
+    if (i < used) s.className = 'on';
     el.segs.appendChild(s);
   }
 }
@@ -775,18 +862,29 @@ function toast(msg) {
   el.toast.textContent = msg;
   el.toast.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2400);
+  toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2600);
 }
 
 /* ── 화면 전환 ── */
+function hideAllViews() {
+  el.viewChat.hidden = true;
+  el.viewHome.hidden = true;
+  ['viewPack', 'viewPatterns', 'viewSaved'].forEach((id) => {
+    const n = document.getElementById(id); if (n) n.hidden = true;
+  });
+}
 function showHome() {
   stopTimer(); stopSpeech(); stopListening();
-  el.viewChat.hidden = true;
+  if (typeof stopPackRec === 'function') { try { stopPackRec(); } catch (e) {} }
+  const rep = document.getElementById('repeatModal');
+  if (rep && !rep.hidden && window.__malpopPatterns) { try { window.__malpopPatterns.closeRepeat(); } catch (e) {} }
+  hideAllViews();
   el.viewHome.hidden = false;
-  const vp = document.getElementById('viewPack'); if (vp) vp.hidden = true;
-  const vpt = document.getElementById('viewPatterns'); if (vpt) vpt.hidden = true;
+  state.sessionSeq++;
+  state.ended = false; state.busy = false; state.endedShown = false;
   el.ring.classList.remove('speaking', 'listening');
   renderHome();
+  try { window.scrollTo(0, 0); } catch (e) {}
 }
 
 /* ── 타이머 ── */
@@ -806,54 +904,46 @@ function startTimer() {
 }
 function stopTimer() { if (state.timerId) { clearInterval(state.timerId); state.timerId = null; } }
 
-/* ── 음성 (TTS) ── */
-const synth = ('speechSynthesis' in window) ? window.speechSynthesis : null;
-let speechGuard = null;
+/* ── 음성 (TTS) — MalPopTTS 브리지(tts.js) 사용 ──
+   Android WebView → @capacitor-community/text-to-speech (네이티브, 1.0x/0.75x)
+   브라우저 미리보기 → speechSynthesis 폴백. 엔진이 없으면 가짜 대기 없이 즉시 안내. */
+let speakSeq = 0;
 function stopSpeech() {
-  if (synth) { try { synth.cancel(); } catch (e) {} }
-  clearTimeout(speechGuard);
+  speakSeq++;
+  if (window.MalPopTTS) { try { window.MalPopTTS.stop(); } catch (e) {} }
   el.ring.classList.remove('speaking');
 }
 function setStage(text) { el.stageTxt.textContent = text; }
 function speak(text, onDone, lang) {
-  stopSpeech();
-  const ms = Math.max(1400, Math.min(9000, text.length * 70));
+  const seq = ++speakSeq;
+  const target = lang || 'en-US';
   el.ring.classList.add('speaking');
   setStage('에밀리가 말하는 중…');
-  const done = () => {
-    clearTimeout(speechGuard);
+  const done = (res) => {
+    if (seq !== speakSeq) return;
     el.ring.classList.remove('speaking');
     if (!el.ring.classList.contains('listening')) setStage('에밀리 · 답변을 기다리는 중');
-    if (onDone) onDone();
+    if (res && !res.ok && !res.interrupted && window.MalPopTTS) window.MalPopTTS.notifyFailure(res);
+    if (onDone) onDone(res || { ok: false });
   };
-  if (!synth) { speechGuard = setTimeout(done, ms); return; }
-  try {
-    const target = lang || 'en-US';
-    const u = new SpeechSynthesisUtterance(text.replace(/[☕✈️🏨💼]/g, ''));
-    u.lang = target; u.rate = 0.95; u.pitch = 1.05;
-    const voices = synth.getVoices ? synth.getVoices() : [];
-    let v = null;
-    if (/^zh/i.test(target)) v = voices.find(x => /zh[-_]CN/i.test(x.lang)) || voices.find(x => /^zh/i.test(x.lang));
-    else v = voices.find(x => /en[-_]US/i.test(x.lang) && /female|Samantha|Jenny|Google US English|Zira|Aria/i.test(x.name)) || voices.find(x => /en[-_]US/i.test(x.lang)) || voices.find(x => /^en/i.test(x.lang));
-    if (v) u.voice = v;
-    u.onend = done; u.onerror = done;
-    speechGuard = setTimeout(done, ms + 2500);
-    synth.speak(u);
-  } catch (e) { done(); }
+  if (!window.MalPopTTS) { setTimeout(() => done({ ok: false, reason: 'no-engine', engine: 'none' }), 0); return; }
+  const clean = String(text || '').replace(/[\u{1F000}-\u{1FAFF}\u{2190}-\u{27BF}\u{FE0F}]/gu, ' ').replace(/\s+/g, ' ').trim();
+  window.MalPopTTS.speak({ text: clean, lang: target, rate: 0.95, pitch: 1.05 }).then(done);
 }
 
-/* ── 음성 인식 (STT) ── */
+/* ── 음성 인식 (STT) — 웹 미리보기 전용(Android WebView는 미지원 → 칩·입력·"말했어요! 다음") ── */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
-let recognizer = null, listening = false;
+let recognizer = null, listening = false, listenGuard = null;
 function stopListening() {
   listening = false;
+  clearTimeout(listenGuard); listenGuard = null;
   el.ring.classList.remove('listening');
   $('#micBtn').classList.remove('on');
   if (recognizer) { try { recognizer.abort(); } catch (e) {} recognizer = null; }
   if (!el.ring.classList.contains('speaking')) setStage('에밀리 · 답변을 기다리는 중');
 }
 function startListening() {
-  if (!SR) { toast('이 브라우저는 음성 인식을 지원하지 않아요. 샘플 답변을 눌러보세요!'); return; }
+  if (!SR) { toast('이 기기에서는 음성 인식을 쓸 수 없어요. 샘플 답변을 눌러보세요!'); return; }
   stopSpeech();
   recognizer = new SR();
   recognizer.lang = 'en-US';
@@ -863,6 +953,10 @@ function startListening() {
   el.ring.classList.add('listening');
   $('#micBtn').classList.add('on');
   setStage('듣고 있어요… 영어로 말해보세요');
+  clearTimeout(listenGuard);
+  listenGuard = setTimeout(() => {
+    if (listening) { stopListening(); toast('잘 안 들렸어요. 다시 말하거나 샘플 답변을 눌러보세요.'); }
+  }, 9000);
   recognizer.onresult = (ev) => {
     const t = ev.results && ev.results[0] && ev.results[0][0] ? ev.results[0][0].transcript : '';
     stopListening();
@@ -884,7 +978,7 @@ function scrollBottom() {
 function addTutorBubble(text, kr) {
   const row = document.createElement('div');
   row.className = 'row tutor';
-  const img = document.createElement('img'); img.className = 'mini'; img.src = 'assets/malpop-tutor-emily.png'; img.alt = '';
+  const img = document.createElement('img'); img.className = 'mini'; img.src = 'assets/malpop-tutor-emily.webp'; img.alt = ''; img.width = 26; img.height = 26;
   const b = document.createElement('div'); b.className = 'bubble';
   b.textContent = text;
   if (kr) { const t = document.createElement('span'); t.className = 'tr'; t.setAttribute('translate','no'); t.textContent = kr; b.appendChild(t); }
@@ -895,7 +989,7 @@ function addTutorBubble(text, kr) {
 function addTyping() {
   const row = document.createElement('div');
   row.className = 'row tutor';
-  const img = document.createElement('img'); img.className = 'mini'; img.src = 'assets/malpop-tutor-emily.png'; img.alt = '';
+  const img = document.createElement('img'); img.className = 'mini'; img.src = 'assets/malpop-tutor-emily.webp'; img.alt = ''; img.width = 26; img.height = 26;
   const b = document.createElement('div'); b.className = 'bubble';
   b.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>';
   row.appendChild(img); row.appendChild(b);
@@ -923,7 +1017,6 @@ function addFixCard(orig, better, why) {
   card.querySelector('.fix-why span').textContent = why;
   card.querySelector('.say-btn').addEventListener('click', () => { speak(better); });
   el.scroll.appendChild(card); scrollBottom();
-  // 카드 등장 시 살짝 반짝
   if (!same) state.corrections++;
   return card;
 }
@@ -946,64 +1039,79 @@ function clearChips() { el.chips.innerHTML = ''; el.chipsHead.hidden = true; }
 
 /* ── 세션 시작 ── */
 function openScenario(id) {
+  ensureToday();
   if (state.remaining <= 0) { openPaywall('limit'); return; }
-  state.remaining--; saveState();
   startSession(id);
 }
 function startSession(id) {
   const sc = SCENARIOS[id];
+  if (!sc) return;
+  state.sessionSeq++;
   state.scenarioId = id; state.node = 0; state.corrections = 0; state.turns = 0;
-  state.busy = false; state.ended = false;
-  el.viewHome.hidden = true; el.viewChat.hidden = false;
+  state.busy = false; state.ended = false; state.endedShown = false; state.sessionCharged = false;
+  hideAllViews();
+  el.viewChat.hidden = false;
   el.chatTitle.textContent = sc.emoji + ' ' + sc.title;
   el.scroll.innerHTML = '';
   el.input.value = '';
   el.ring.classList.remove('speaking', 'listening');
+  setStage('에밀리와 1분 대화');
   startTimer();
   showNode(0, true);
+}
+/* 무료 회차는 대화의 첫 답변을 실제로 할 때 1회 차감(열었다 닫기만 하면 차감 없음) */
+function chargeSession() {
+  if (state.sessionCharged) return true;
+  ensureToday();
+  if (state.remaining <= 0) return false;
+  state.remaining = Math.max(0, state.remaining - 1);
+  state.sessionCharged = true;
+  saveState();
+  return true;
 }
 function showNode(idx, first) {
   const sc = SCENARIOS[state.scenarioId];
   const node = sc.nodes[idx];
+  const session = state.sessionSeq;
   state.node = idx;
   state.busy = true;
   clearChips();
   setStage('에밀리가 말하는 중…');
   const typing = addTyping();
   setTimeout(() => {
+    if (session !== state.sessionSeq) return;
     typing.remove();
     addTutorBubble(node.tutor, first ? node.kr : null);
     renderChips(node);
     state.busy = false;
     state.lastNode = node;
-    speak(node.tutor, () => {});
+    speak(node.tutor, () => {}, 'en-US');
   }, first ? 650 : 700);
 }
 
 /* ── 선택지 처리 ── */
 function handleChoice(choice, spokenText) {
   if (state.busy || state.ended) return;
+  if (!chargeSession()) { openPaywall('limit'); return; }
+  const session = state.sessionSeq;
   state.busy = true;
   state.turns++;
   clearChips();
   stopSpeech();
   addMeBubble(spokenText);
   setTimeout(() => {
+    if (session !== state.sessionSeq || state.endedShown) return;
     addFixCard(spokenText, choice.better, choice.why);
   }, 260);
   setTimeout(() => {
-    const sc = SCENARIOS[state.scenarioId];
-    const node = sc.nodes[state.node];
-    // 튜터의 다음 답변 = 현재 노드 선택지의 reply
+    if (session !== state.sessionSeq || state.endedShown) return;
     addTutorBubble(choice.reply, null);
     if (choice.next === -1) {
       state.ended = true;
       state.busy = false;
-      speak(choice.reply, () => finishSession(false, true));
-      // 대화가 끝났으니 완료 카드 (말이 끝날 즈음)
-      setTimeout(() => { if (state.ended) finishSession(false, false); }, 1200);
+      speak(choice.reply, () => { if (session === state.sessionSeq && !state.endedShown) finishSession(false); });
     } else {
-      const nextNode = sc.nodes[choice.next];
+      const nextNode = SCENARIOS[state.scenarioId].nodes[choice.next];
       state.node = choice.next;
       renderChips(nextNode);
       state.busy = false;
@@ -1032,6 +1140,7 @@ function handleSend(text) {
   if (!t || state.busy || state.ended) return;
   const sc = SCENARIOS[state.scenarioId];
   const node = sc.nodes[state.node];
+  const session = state.sessionSeq;
   const hit = matchChoice(node, t);
   if (hit) {
     handleChoice(hit, t);
@@ -1040,6 +1149,7 @@ function handleSend(text) {
     el.input.value = '';
     addMeBubble(t);
     setTimeout(() => {
+      if (session !== state.sessionSeq || state.endedShown) return;
       addTutorBubble("Let's try that another way — pick a suggestion below 👇", "조금 다르게 말해볼까요? 아래 추천 문장을 골라보세요.");
       renderChips(node);
     }, 380);
@@ -1047,35 +1157,52 @@ function handleSend(text) {
 }
 
 /* ── 세션 완료 ── */
-function finishSession(timeUp, silent) {
-  if (state.ended && state.endedShown) return;
-  state.ended = true;
-  state.timerId && stopTimer();
-  if (silent) return;
+function finishSession(timeUp) {
   if (state.endedShown) return;
-  state.endedShown = true;
+  state.ended = true;
+  state.busy = false;
+  stopTimer();
+  if (timeUp) stopSpeech();
   clearChips();
-  state.streak = state.streak + 1; saveState();
+  state.endedShown = true;
+  ensureToday();
+  // 연속일은 '그날 첫 완료'에만 +1 — 대화를 실제로 한 완료(또는 시간 종료)만 인정
+  const counted = state.turns > 0 || !timeUp;
+  if (counted && state.lastDone !== todayKey()) {
+    state.streak += 1;
+    state.lastDone = todayKey();
+    saveState();
+  }
   const done = document.createElement('div');
   done.className = 'done';
+  const sub = state.corrections > 0
+    ? '표현 <b>' + state.corrections + '개</b>를 더 자연스럽게 고쳤어요'
+    : (state.turns > 0 ? '오늘도 1분을 말로 채웠어요' : '오늘 1분을 시작했어요');
   done.innerHTML =
     '<div class="em">🎉</div>' +
     '<h3>' + (timeUp ? '1분이 다 됐어요!' : '오늘의 1분, 완료했어요!') + '</h3>' +
-    '<p>표현 <b>' + state.corrections + '개</b>를 더 자연스럽게 고쳤어요 · 🔥 ' + state.streak + '일 연속</p>' +
+    '<p>' + sub + ' · 🔥 ' + state.streak + '일 연속</p>' +
     '<div class="btns"><button class="ghost" id="doneHome">홈으로</button><button class="solid" id="doneAgain">다시 연습</button></div>';
   el.scroll.appendChild(done);
   scrollBottom();
   done.querySelector('#doneHome').addEventListener('click', () => { state.endedShown = false; showHome(); });
   done.querySelector('#doneAgain').addEventListener('click', () => {
     state.endedShown = false;
+    ensureToday();
     if (state.remaining <= 0) { openPaywall('limit'); return; }
-    state.remaining--; saveState();
     startSession(state.scenarioId);
   });
 }
 
 /* ── 페이월 ── */
 let pwReason = null;
+function updatePwFine() {
+  const sel = document.querySelector('.plan.sel');
+  const annual = !sel || sel.dataset.plan === 'yearly';
+  $('#pwFine').textContent = annual
+    ? '정식 출시 시 7일 후 ₩79,000/년 자동 결제 · 언제든 해지 · Google Play 결제'
+    : '정식 출시 시 7일 후 ₩9,900/월 자동 결제 · 언제든 해지 · Google Play 결제';
+}
 function openPaywall(reason) {
   pwReason = reason || null;
   const sub = $('#pwSub');
@@ -1085,20 +1212,22 @@ function openPaywall(reason) {
     $('#pwCta').textContent = 'Pro로 무제한 시작하기';
   } else if (pwReason === 'pack') {
     const list = (window.__malpop && window.__malpop.SMALLTALK) || [];
-    const total = list.reduce((n, c) => n + c.lines.length, 0) || 3000;
+    const total = list.reduce((n, c) => n + c.lines.length, 0) || 3760;
     $('#pwTitle').textContent = '스몰톡 멘트 ' + total.toLocaleString('ko-KR') + '개, 전부 열어볼까요?';
-    sub.textContent = '영어 · 중국어 · 일본어 센스 멘트 + 상황 50종 + 무제한 대화 + 발음/표현 노트';
+    sub.textContent = '7개 언어 스몰톡·상황멘트 3,760문장 + 핵심 패턴 420개 + 무제한 대화';
     $('#pwCta').textContent = '7일 무료로 시작하기';
   } else if (pwReason === 'pattern') {
-    $('#pwTitle').textContent = '핵심 패턴 300개, 전부 열어볼까요?';
-    sub.textContent = '영어·중국어·일본어 핵심 패턴 300개 + 3회 반복 학습 + 상황 3,000개 + 무제한 대화';
+    $('#pwTitle').textContent = '핵심 패턴 420개, 전부 열어볼까요?';
+    sub.textContent = '영·중·일 300 + 스페인·베트남·태국·프랑스어 120 핵심 패턴 420개 + 3회 반복 학습 무제한 + 3,760문장 전체';
     $('#pwCta').textContent = '7일 무료로 시작하기';
   } else {
-    $('#pwTitle').textContent = '오늘 1분이, 매일 50가지 상황이 돼요';
-    sub.textContent = '무제한 대화 + 상황 50종 + 발음/표현 노트';
+    $('#pwTitle').textContent = '오늘 1분이, 매일의 회화 습관이 돼요';
+    sub.textContent = '무제한 대화 · 7개 언어 3,760문장 · 핵심 패턴 420개 · 광고 제거';
     $('#pwCta').textContent = '7일 무료로 시작하기';
   }
+  updatePwFine();
   el.paywall.hidden = false;
+  try { $('#pwClose').focus({ preventScroll: true }); } catch (e) {}
 }
 function closePaywall() { el.paywall.hidden = true; }
 
@@ -1106,12 +1235,13 @@ function closePaywall() { el.paywall.hidden = true; }
 $('#scenarioGrid').addEventListener('click', (e) => {
   const card = e.target.closest('.sc');
   if (!card) return;
-  if (card.dataset.id === 'smalltalk') { openPack(); return; }
+  if (card.dataset.id === 'flirt') { if (typeof openFlirtPack === 'function') openFlirtPack(); return; }
+  if (card.dataset.id === 'smalltalk') { if (typeof openPack === 'function') openPack(); return; }
   if (card.dataset.id === 'patterns') { if (window.__malpopPatterns) window.__malpopPatterns.openPatterns(); return; }
   openScenario(card.dataset.id);
 });
 $('#homeProBtn').addEventListener('click', () => openPaywall('pro'));
-$('#backBtn').addEventListener('click', showHome);
+$('#backBtn').addEventListener('click', () => { state.endedShown = false; showHome(); });
 $('#micBtn').addEventListener('click', () => { if (listening) stopListening(); else startListening(); });
 $('#sendBtn').addEventListener('click', () => handleSend(el.input.value));
 el.input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); handleSend(el.input.value); } });
@@ -1123,36 +1253,110 @@ document.querySelectorAll('.plan').forEach((p) => {
   p.addEventListener('click', () => {
     document.querySelectorAll('.plan').forEach(x => { x.classList.remove('sel'); x.setAttribute('aria-checked', 'false'); });
     p.classList.add('sel'); p.setAttribute('aria-checked', 'true');
-    const annual = p.dataset.plan === 'yearly';
-    $('#pwFine').textContent = annual
-      ? '7일 후 ₩79,000/년 자동 결제 · 언제든 해지 · Google Play 결제'
-      : '7일 후 ₩9,900/월 자동 결제 · 언제든 해지 · Google Play 결제';
+    updatePwFine();
   });
 });
 $('#pwCta').addEventListener('click', () => {
-  toast('시안 데모예요 — 실제 결제는 연결되어 있지 않아요');
+  toast('정식 출시 버전에서 결제가 열려요');
 });
 document.querySelectorAll('.nav button').forEach((b) => {
   b.addEventListener('click', () => {
     const tab = b.dataset.tab;
-    if (tab === 'pro') openPaywall('pro');
-    else if (tab !== 'today') toast('MVP 시안에선 ‘오늘’ 화면만 열려 있어요');
+    if (tab === 'today') { showHome(); try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} }
+    else if (tab === 'scenes') { if (typeof openPack === 'function') openPack(); }
+    else if (tab === 'saved') { if (typeof openSaved === 'function') openSaved(); }
+    else if (tab === 'pro') openPaywall('pro');
   });
 });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!el.paywall.hidden) closePaywall(); } });
 
+/* ══════════════ Android 하드웨어 뒤로가기 (@capacitor/app) ══════════════
+   1) 열린 모달(반복 학습 · 페이월) 닫기 → 2) 채팅·팩·패턴·저장 화면이면 홈으로 →
+   3) 홈이면 앱을 바로 종료하지 않고 백그라운드로 최소화(minimizeApp). */
+function wireBackButton() {
+  const C = window.Capacitor;
+  const App = C && C.Plugins && C.Plugins.App;
+  if (!App || typeof App.addListener !== 'function') return;
+  try {
+    Promise.resolve(App.addListener('backButton', () => {
+      const rep = document.getElementById('repeatModal');
+      if (rep && !rep.hidden && window.__malpopPatterns) { window.__malpopPatterns.closeRepeat(); return; }
+      if (!el.paywall.hidden) { closePaywall(); return; }
+      if (!el.viewChat.hidden) { state.endedShown = false; showHome(); return; }
+      const ids = ['viewSaved', 'viewPatterns', 'viewPack'];
+      for (let i = 0; i < ids.length; i++) {
+        const n = document.getElementById(ids[i]);
+        if (n && !n.hidden) { showHome(); return; }
+      }
+      try {
+        if (typeof App.minimizeApp === 'function') Promise.resolve(App.minimizeApp()).catch(() => {});
+        else if (typeof App.exitApp === 'function') Promise.resolve(App.exitApp()).catch(() => {});
+      } catch (e) {}
+    })).catch((e) => console.warn('[App] backButton listener failed', e));
+  } catch (e) { console.warn('[App] backButton listener failed', e); }
+}
+
+/* ══════════════ AdMob 배너 (네이티브 앱 전용) ══════════════ */
+// AdMob 배너: 말팝(kr.onvia.malpop) 전용 실제 배너 단위 ID.
+// 2026-12-25 AdMob에서 앱 '말팝 (MalPop)'과 배너 단위 '말팝 배너'를 발급했습니다.
+const ADMOB_BANNER_ID = 'ca-app-pub-9415453869852267/4482501911';
+const ADMOB_TESTING = false;
+// AdMob 앱 ID는 AndroidManifest에 들어가며, 빌드 워크플로 입력 admob_app_id로 지정합니다.
+// 말팝 전용 앱 ID: ca-app-pub-9415453869852267~5853267210 (비우면 Google 테스트 앱 ID).
+function isNativeApp() {
+  const C = window.Capacitor;
+  return !!(C && typeof C.isNativePlatform === 'function' && C.isNativePlatform());
+}
+let admobTried = false;
+function initAdMob() {
+  if (admobTried) return;
+  const C = window.Capacitor;
+  if (!isNativeApp() || !C.Plugins || !C.Plugins.AdMob) return;
+  if (!/^ca-app-pub-\d{16}\/\d{10}$/.test(ADMOB_BANNER_ID)) return;
+  admobTried = true;
+  try {
+    const AdMob = C.Plugins.AdMob;
+    Promise.resolve(AdMob.initialize({})).then(() => {
+      return AdMob.showBanner({
+        adId: ADMOB_BANNER_ID,
+        adSize: 'BANNER',
+        position: 'BOTTOM_CENTER',
+        margin: 0,
+        isTesting: ADMOB_TESTING
+      });
+    }).then(() => {
+      document.body.classList.add('admob-on');
+    }).catch((err) => { console.warn('[AdMob]', err); });
+  } catch (e) { console.warn('[AdMob] init skipped', e); }
+}
+
 /* ── 시작 ── */
 loadState();
 renderHome();
-window.__malpop = { state, openScenario, startSession, handleChoice, openPaywall, closePaywall, showHome };
+window.__malpop = {
+  state, DAILY_FREE, toast, openScenario, startSession, chargeSession, handleChoice, handleSend,
+  finishSession, openPaywall, closePaywall, showHome, renderHome, initAdMob, ADMOB_BANNER_ID,
+  todayKey, yesterdayKey
+};
+initAdMob();
+wireBackButton();
 </script>
 
 <script src="data-en.js"></script>
 <script src="data-zh.js"></script>
 <script src="data-ja.js"></script>
+<script src="data-es.js"></script>
+<script src="data-vi.js"></script>
+<script src="data-th.js"></script>
+<script src="data-fr.js"></script>
 <script src="patterns-en.js"></script>
 <script src="patterns-zh.js"></script>
 <script src="patterns-ja.js"></script>
+<script src="patterns-es.js"></script>
+<script src="patterns-vi.js"></script>
+<script src="patterns-th.js"></script>
+<script src="patterns-fr.js"></script>
+<script src="saved.js"></script>
 <script src="smalltalk.js"></script>
 <script src="patterns-ui.js"></script>
 </body>

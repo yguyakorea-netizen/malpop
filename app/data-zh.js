@@ -9,8 +9,8 @@ window.MALPOP_DATA.zh = {
   id: "zh", flag: "🇨🇳", name: "중국어", tts: "zh-CN",
   intro: "한자·병음으로 건네는 공손한 센스 — 10가지 상황별 중국어 한마디 1,000개",
   tutors: [
-    { id: "lin", name: "린", img: "assets/malpop-tutor-lin.png", tag: "부드러운 표현 담당", greet: "你好，我是琳。我们一起说地道的中文吧！" },
-    { id: "hao", name: "하오", img: "assets/malpop-tutor-hao.png", tag: "직진 센스 담당", greet: "嗨，我是浩。大胆开口就对了！" },
+    { id: "lin", name: "린", img: "assets/malpop-tutor-lin.webp", tag: "부드러운 표현 담당", greet: "你好，我是琳。我们一起说地道的中文吧！" },
+    { id: "hao", name: "하오", img: "assets/malpop-tutor-hao.webp", tag: "직진 센스 담당", greet: "嗨，我是浩。大胆开口就对了！" },
   ],
   lines: [
     { tag: "스몰톡", free: true, text: "你好，很高兴认识你！", pinyin: "Nǐ hǎo, hěn gāoxìng rènshi nǐ!", ko: "안녕하세요, 만나서 정말 반가워요!", tip: "첫 인사는 무조건 ‘你好’. 여기에 ‘很高兴认识你’를 붙이면 점수 두 배예요." },

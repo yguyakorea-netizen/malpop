@@ -9,8 +9,8 @@ window.MALPOP_DATA.ja = {
   id: "ja", flag: "🇯🇵", name: "일본어", tts: "ja-JP",
   intro: "히라가나 읽기까지 — 10가지 상황별 일본어 한마디 1,000개",
   tutors: [
-    { id: "yuki", name: "유키", img: "assets/malpop-tutor-yuki.png", tag: "섬세한 표현 담당", greet: "こんにちは、ユキです。一緒に練習しましょう！" },
-    { id: "ren", name: "렌", img: "assets/malpop-tutor-ren.png", tag: "쿨한 한마디 담당", greet: "こんにちは、レンです。気楽にいきましょう。" },
+    { id: "yuki", name: "유키", img: "assets/malpop-tutor-yuki.webp", tag: "섬세한 표현 담당", greet: "こんにちは、ユキです。一緒に練習しましょう！" },
+    { id: "ren", name: "렌", img: "assets/malpop-tutor-ren.webp", tag: "쿨한 한마디 담당", greet: "こんにちは、レンです。気楽にいきましょう。" },
   ],
   lines: [
     { tag: "스몰톡", free: true, text: "はじめまして！韓国から来ました。", reading: "はじめまして！かんこくから きました。", romaji: "Hajimemashite! Kankoku kara kimashita.", ko: "처음 뵙겠습니다! 한국에서 왔어요.", tip: "‘はじめまして’는 첫 만남의 인사. ‘〜から来ました(〜에서 왔어요)’를 붙이면 대화가 바로 시작돼요." },

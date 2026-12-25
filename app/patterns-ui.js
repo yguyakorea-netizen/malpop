@@ -1,18 +1,25 @@
 /* ═════════════════════════════════════════════════════════════
-   말팝 MalPop — 🎯 핵심 패턴 300개 · 🔁 3회 반복 학습 · 🔤 쉬운 한글 발음 토글
-   · 데이터: patterns-en.js / patterns-zh.js / patterns-ja.js (window.MALPOP_PATTERNS)
-   · 언어별 100개 × 3개 언어 = 300개 (10개 카테고리 × 10개)
-   · 언어별 앞 3개 무료 체험 / 나머지 97개 Pro 잠금 → 탭하면 기존 페이월
+   말팝 MalPop — 🎯 핵심 패턴 420개 · 🔁 3회 반복 학습 · 🔤 쉬운 한글 발음 토글 · v1.2.1
+   · 데이터: patterns-{en,zh,ja,es,vi,th,fr}.js (window.MALPOP_PATTERNS)
+   · 영어·중국어·일본어 각 100개 + 스페인어·베트남어·태국어·프랑스어 각 30개 = 420개 (10개 주제)
+   · 언어별 앞 3개 무료 체험 / 나머지 Pro 잠금 → 탭하면 기존 페이월
    · 3회 반복: ① 1.0x 듣기 → ② 0.75x 느리게 → ③ 따라 말하기 (SpeechRecognition, 미지원·실패 시 “말했어요! 다음”)
    · 발음 표기 토글: phonetic_ko(쉬운 한글 발음)를 카드·모달에서 즉시 ON/OFF
-   · 로드 순서: data-*.js → patterns-*.js → smalltalk.js → 이 파일
+   · 듣기 = MalPopTTS 브리지 (Android 네이티브 TTS 1.0x/0.75x · 웹 speechSynthesis 폴백)
+   · v1.1: 카드 30장씩 '더 보기' 분할 렌더, ☆ 저장(찜) 버튼, 가짜 무음 대기 제거
+   · v1.2: 신규 4개 언어(es·vi·th·fr) 패턴 30개씩 추가, 7개 언어 탭
+   · 로드 순서: data-*.js → patterns-*.js → saved.js → smalltalk.js → 이 파일
    ═════════════════════════════════════════════════════════════ */
 'use strict';
 
 const PATTERN_LANGS = [
   { id: 'en', flag: '🇺🇸', name: '영어', tts: 'en-US' },
   { id: 'zh', flag: '🇨🇳', name: '중국어', tts: 'zh-CN' },
-  { id: 'ja', flag: '🇯🇵', name: '일본어', tts: 'ja-JP' }
+  { id: 'ja', flag: '🇯🇵', name: '일본어', tts: 'ja-JP' },
+  { id: 'es', flag: '🇪🇸', name: '스페인어', tts: 'es-ES' },
+  { id: 'vi', flag: '🇻🇳', name: '베트남어', tts: 'vi-VN' },
+  { id: 'th', flag: '🇹🇭', name: '태국어', tts: 'th-TH' },
+  { id: 'fr', flag: '🇫🇷', name: '프랑스어', tts: 'fr-FR' }
 ];
 const PATTERN_CATS = [
   { name: '일상·부탁', emoji: '👋' },
@@ -31,11 +38,16 @@ PATTERN_CATS.forEach(c => { PAT_CAT_EMOJI[c.name] = c.emoji; });
 const PAT_FREE_N = 3;
 const PAT_STEPS = ['1.0x 듣기', '0.75x 느리게', '따라 말하기!'];
 const PAT_PHON_KEY = 'malpop_phon_v1';
+const PAT_PAGE = 30;
 
 let patLangIdx = 0;
 let patCat = '전체';
 let patPhonOn = true;
 try { patPhonOn = localStorage.getItem(PAT_PHON_KEY) !== '0'; } catch (e) { patPhonOn = true; }
+
+let patFiltered = [];
+let patRendered = 0;
+let patCurLang = null;
 
 const patView = document.getElementById('viewPatterns');
 const repModal = document.getElementById('repeatModal');
@@ -88,6 +100,109 @@ function patExInner(ex, L, k) {
   if (ex.phonetic_ko) h += '<p class="pat-ex-phon pat-phon" translate="no">🔊 ' + escHtml(ex.phonetic_ko) + '</p>';
   if (ex.ko) h += '<p class="pat-ex-ko" translate="no">' + escHtml(ex.ko) + '</p>';
   return h;
+}
+
+/* ── 카드 1장 ── */
+function buildPatternCard(L, it, i) {
+  const locked = !patIsFree(i);
+  const card = document.createElement('article');
+  card.className = 'line-card pat-card' + (locked ? ' locked' : '');
+  card.dataset.i = String(i);
+  card.dataset.cat = it.category;
+
+  const head = document.createElement('div');
+  head.className = 'lc-top';
+  head.innerHTML = '<span class="lc-num">' + String(i + 1).padStart(2, '0') + '</span>' +
+    '<span class="lc-tag">' + L.flag + ' ' + escHtml(L.name) + '</span>' +
+    '<span class="lc-mood m1">' + (PAT_CAT_EMOJI[it.category] || '') + ' ' + escHtml(it.category) + '</span>' +
+    (locked ? '<span class="lc-pro">🔒 Pro</span>' : '<span class="lc-free">무료 체험</span>');
+  if (!locked && typeof makeSaveButton === 'function') {
+    head.appendChild(makeSaveButton({
+      key: 'pat:' + L.id + ':' + i,
+      type: 'pattern', lang: L.id, flag: L.flag, langName: L.name, i: i,
+      text: it.pattern, sub: it.phonetic_ko ? '🔊 ' + it.phonetic_ko : '', ko: it.meaning, tts: L.tts
+    }));
+  }
+  card.appendChild(head);
+
+  const main = document.createElement('p');
+  main.className = 'pat-main';
+  main.setAttribute('lang', L.tts);
+  main.textContent = it.pattern;
+  card.appendChild(main);
+
+  if (it.phonetic_ko) {
+    const ph = document.createElement('p');
+    ph.className = 'pat-phon'; ph.setAttribute('translate', 'no');
+    ph.textContent = '🔊 ' + it.phonetic_ko;
+    card.appendChild(ph);
+  }
+  const ko = document.createElement('p');
+  ko.className = 'pat-ko'; ko.setAttribute('translate', 'no');
+  ko.textContent = '“' + it.meaning + '”';
+  card.appendChild(ko);
+
+  const exs = document.createElement('div');
+  exs.className = 'pat-exs';
+  exs.innerHTML = (it.examples || []).map((ex, k) =>
+    '<div class="pat-ex">' + patExInner(ex, L, k) + '</div>'
+  ).join('');
+  card.appendChild(exs);
+
+  if (locked) {
+    const veil = document.createElement('div');
+    veil.className = 'lock-veil';
+    veil.innerHTML = '<p>🔒 이 패턴은 Pro에서 열려요</p><button type="button" class="unlock-btn">Pro 보기</button>';
+    card.appendChild(veil);
+    card.addEventListener('click', () => openPaywall('pattern'));
+  } else {
+    const acts = document.createElement('div');
+    acts.className = 'lc-actions pat-actions';
+    const bListen = document.createElement('button');
+    bListen.type = 'button';
+    bListen.className = 'act listen pat-listen';
+    bListen.textContent = '🔊 듣기';
+    bListen.addEventListener('click', (e) => {
+      e.stopPropagation();
+      patSpeakCard(it, L, bListen);
+    });
+    const bRep = document.createElement('button');
+    bRep.type = 'button';
+    bRep.className = 'act repeat pat-open';
+    bRep.textContent = '🔁 3회 반복 학습';
+    bRep.addEventListener('click', (e) => { e.stopPropagation(); openRepeat(patLangIdx, i); });
+    acts.appendChild(bListen);
+    acts.appendChild(bRep);
+    card.appendChild(acts);
+  }
+  return card;
+}
+
+/* 다음 30장을 붙이고, 남았으면 '더 보기' 버튼을 유지한다 (CTA 앞에) */
+function appendPatCards() {
+  const sc = document.getElementById('patScroll');
+  const L = patCurLang;
+  if (!sc || !L) return;
+  const cta = sc.querySelector('.pack-cta');
+  const oldMore = sc.querySelector('.more-btn');
+  if (oldMore) oldMore.remove();
+  const items = patList(L.id);
+  const end = Math.min(patFiltered.length, patRendered + PAT_PAGE);
+  const frag = document.createDocumentFragment();
+  for (let k = patRendered; k < end; k++) {
+    const i = patFiltered[k];
+    frag.appendChild(buildPatternCard(L, items[i], i));
+  }
+  sc.insertBefore(frag, cta);
+  patRendered = end;
+  if (patRendered < patFiltered.length) {
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'more-btn';
+    more.textContent = '더 보기 · ' + fmtCount(patFiltered.length - patRendered) + '개 남음';
+    more.addEventListener('click', appendPatCards);
+    sc.insertBefore(more, cta);
+  }
 }
 
 /* ── 패턴 300 뷰 렌더 ── */
@@ -143,7 +258,11 @@ function renderPatterns() {
   sc.innerHTML = '';
   sc.scrollTop = 0;
 
-  const shown = items.filter(it => patCat === '전체' || it.category === patCat);
+  patCurLang = L;
+  patFiltered = [];
+  items.forEach((it, i) => { if (patCat === '전체' || it.category === patCat) patFiltered.push(i); });
+  patRendered = 0;
+
   const freeCount = items.filter((_, i) => patIsFree(i)).length;
 
   const intro = document.createElement('div');
@@ -152,108 +271,56 @@ function renderPatterns() {
     '<div class="pack-intro-top">' +
       '<span class="pat-intro-ico">🎯</span>' +
       '<div class="pack-intro-txt">' +
-        '<b>핵심 말하기 패턴 300개</b>' +
-        '<span class="tutor-tag">하나만 외우면 열 문장이 술술 — 10개 주제 × 10개 × 3개 언어</span>' +
+        '<b>핵심 말하기 패턴 ' + items.length + '개 · ' + L.flag + ' ' + escHtml(L.name) + '</b>' +
+        '<span class="tutor-tag">하나만 외우면 열 문장이 술술 — 영·중·일 100개씩 + 스페인·베트남·태국·프랑스어 30개씩</span>' +
       '</div>' +
       '<span class="pack-intro-cnt">' + (patCat === '전체'
         ? items.length + '개 중 ' + freeCount + '개 무료'
-        : (PAT_CAT_EMOJI[patCat] || '') + ' ' + escHtml(patCat) + ' ' + shown.length + '개') + '</span>' +
+        : (PAT_CAT_EMOJI[patCat] || '') + ' ' + escHtml(patCat) + ' ' + patFiltered.length + '개') + '</span>' +
     '</div>' +
     '<p class="pack-intro-desc">🔊 1.0x 듣기 → 🐢 0.75x 느리게 → 🎤 따라 말하기. 3번 반복하면 입에 붙어요!</p>';
   sc.appendChild(intro);
 
-  items.forEach((it, i) => {
-    if (patCat !== '전체' && it.category !== patCat) return;
-    const locked = !patIsFree(i);
-    const card = document.createElement('article');
-    card.className = 'line-card pat-card' + (locked ? ' locked' : '');
-    card.dataset.i = String(i);
-    card.dataset.cat = it.category;
-
-    const head = document.createElement('div');
-    head.className = 'lc-top';
-    head.innerHTML = '<span class="lc-num">' + String(i + 1).padStart(2, '0') + '</span>' +
-      '<span class="lc-tag">' + L.flag + ' ' + escHtml(L.name) + '</span>' +
-      '<span class="lc-mood m1">' + (PAT_CAT_EMOJI[it.category] || '') + ' ' + escHtml(it.category) + '</span>' +
-      (locked ? '<span class="lc-pro">🔒 Pro</span>' : '<span class="lc-free">무료 체험</span>');
-    card.appendChild(head);
-
-    const main = document.createElement('p');
-    main.className = 'pat-main';
-    main.setAttribute('lang', L.tts);
-    main.textContent = it.pattern;
-    card.appendChild(main);
-
-    if (it.phonetic_ko) {
-      const ph = document.createElement('p');
-      ph.className = 'pat-phon'; ph.setAttribute('translate', 'no');
-      ph.textContent = '🔊 ' + it.phonetic_ko;
-      card.appendChild(ph);
-    }
-    const ko = document.createElement('p');
-    ko.className = 'pat-ko'; ko.setAttribute('translate', 'no');
-    ko.textContent = '“' + it.meaning + '”';
-    card.appendChild(ko);
-
-    const exs = document.createElement('div');
-    exs.className = 'pat-exs';
-    exs.innerHTML = (it.examples || []).map((ex, k) =>
-      '<div class="pat-ex">' + patExInner(ex, L, k) + '</div>'
-    ).join('');
-    card.appendChild(exs);
-
-    if (locked) {
-      const veil = document.createElement('div');
-      veil.className = 'lock-veil';
-      veil.innerHTML = '<p>🔒 이 패턴은 Pro에서 열려요</p><button type="button" class="unlock-btn">Pro 보기</button>';
-      card.appendChild(veil);
-      card.addEventListener('click', () => openPaywall('pattern'));
-    } else {
-      const acts = document.createElement('div');
-      acts.className = 'lc-actions pat-actions';
-      const bListen = document.createElement('button');
-      bListen.type = 'button';
-      bListen.className = 'act listen pat-listen';
-      bListen.textContent = '🔊 듣기';
-      bListen.addEventListener('click', (e) => {
-        e.stopPropagation();
-        patSpeakCard(it, L, bListen);
-      });
-      const bRep = document.createElement('button');
-      bRep.type = 'button';
-      bRep.className = 'act repeat pat-open';
-      bRep.textContent = '🔁 3회 반복 학습';
-      bRep.addEventListener('click', (e) => { e.stopPropagation(); openRepeat(patLangIdx, i); });
-      acts.appendChild(bListen);
-      acts.appendChild(bRep);
-      card.appendChild(acts);
-    }
-    sc.appendChild(card);
-  });
-
   const t = patTotals();
+  const stTotal = ((window.__malpop && window.__malpop.SMALLTALK) || []).reduce((n, c) => n + (c.lines ? c.lines.length : 0), 0);
   const cta = document.createElement('div');
   cta.className = 'pack-cta';
   cta.innerHTML =
-    '<img class="cta-mascot" src="assets/malpop-mascot.png" alt="말팝 마스코트">' +
+    '<img class="cta-mascot" src="assets/malpop-mascot.webp" alt="말팝 마스코트" width="52" height="52">' +
     '<h3>핵심 패턴 ' + t.items + '개, 전부 열어볼까요?</h3>' +
-    '<p>' + t.langs + '개 언어 × 10개 주제 · 언어별 3개씩 무료 체험 ' + t.free + '개<br>Pro는 3회 반복 학습과 상황 3,000개까지 전부 공개</p>' +
+    '<p>' + t.langs + '개 언어 × 10개 주제 · 언어별 3개씩 무료 체험 ' + t.free + '개<br>Pro는 핵심 패턴 ' + t.items + '개와 3회 반복 학습 무제한, 스몰톡 ' + (stTotal ? fmtCount(stTotal) + '문장' : '3,760문장') + '까지</p>' +
     '<button type="button" id="patCtaBtn">Pro 월 ₩9,900으로 열기</button>';
   sc.appendChild(cta);
   cta.querySelector('#patCtaBtn').addEventListener('click', () => openPaywall('pattern'));
+
+  appendPatCards();
 }
 
 /* 카드의 🔊 듣기 — 예문 두 개를 1.0x로 읽어 준다 */
 let patCardSeq = 0;
+let patPlaying = null; // { btn, seq }
+function resetPatListenBtn(btn) {
+  if (!btn) return;
+  btn.classList.remove('playing');
+  btn.textContent = '🔊 듣기';
+}
 function patSpeakCard(it, L, btn) {
   const seq = ++patCardSeq;
-  if (synth) { try { synth.cancel(); } catch (e) {} }
+  if (patPlaying && patPlaying.btn !== btn) resetPatListenBtn(patPlaying.btn);
+  patPlaying = { btn: btn, seq: seq };
   btn.classList.add('playing'); btn.textContent = '🔊 재생 중…';
   const q = (it.examples || []).map(ex => ex.text);
-  const next = (k) => {
-    if (seq !== patCardSeq) return;
-    if (k >= q.length) { btn.classList.remove('playing'); btn.textContent = '🔊 듣기'; return; }
-    speakPack(q[k], L.tts, () => next(k + 1), 1.0);
+  const finish = () => {
+    if (patPlaying && patPlaying.seq === seq) { patPlaying = null; resetPatListenBtn(btn); }
+  };
+  const next = (k, res) => {
+    if (seq !== patCardSeq) {
+      if (!patPlaying || patPlaying.btn !== btn) resetPatListenBtn(btn);
+      return;
+    }
+    if (res && (!res.ok || res.interrupted)) { finish(); return; }
+    if (k >= q.length) { finish(); return; }
+    speakPack(q[k], L.tts, (r) => next(k + 1, r), 1.0);
   };
   next(0);
 }
@@ -261,23 +328,29 @@ function patSpeakCard(it, L, btn) {
 /* ── 화면 열기/닫기 ── */
 function openPatterns() {
   stopTimer(); stopSpeech(); stopListening(); stopPackRec();
-  if (synth) { try { synth.cancel(); } catch (e) {} }
+  if (window.MalPopTTS) { try { window.MalPopTTS.stop(); } catch (e) {} }
   patCardSeq++;
   el.viewHome.hidden = true; el.viewChat.hidden = true;
   const vpk = document.getElementById('viewPack'); if (vpk) vpk.hidden = true;
+  const vs = document.getElementById('viewSaved'); if (vs) vs.hidden = true;
   patView.hidden = false;
   patLangIdx = 0; patCat = '전체';
   renderPatterns();
   try { window.scrollTo(0, 0); } catch (e) {}
 }
-function hidePatterns() { patView.hidden = true; }
+function hidePatterns() {
+  patView.hidden = true;
+  patCardSeq++;
+  patPlaying = null;
+  if (window.MalPopTTS) { try { window.MalPopTTS.stop(); } catch (e) {} }
+}
 
 /* ═════════════════════════════════════════════════════════════
    🔁 3회 반복 학습 모달
    ═════════════════════════════════════════════════════════════ */
 let repCtx = null;       // { langIdx, i, step(1..3), done }
 let repPlaySeq = 0;
-let repRec = null;
+let repRec = null, repRecGuard = null;
 let repConfettiTimer = null;
 
 function repLang() { return PATTERN_LANGS[repCtx.langIdx]; }
@@ -290,7 +363,8 @@ function repExHtml(ex, L, k) {
 function openRepeat(langIdx, i) {
   stopPackRec();
   patCardSeq++;
-  if (synth) { try { synth.cancel(); } catch (e) {} }
+  patPlaying = null;
+  if (window.MalPopTTS) { try { window.MalPopTTS.stop(); } catch (e) {} }
   repCtx = { langIdx: langIdx, i: i, step: 1, done: false };
   const L = repLang();
   const it = repItem();
@@ -327,6 +401,7 @@ function clearRepConfetti() {
 }
 
 function stopRepeatRec() {
+  clearTimeout(repRecGuard); repRecGuard = null;
   if (repRec) { try { repRec.abort(); } catch (e) {} repRec = null; }
   const btn = document.getElementById('repMainBtn');
   if (btn && repCtx && repCtx.step === 3 && !repCtx.done) {
@@ -381,7 +456,7 @@ function renderRepeatStep(autoPlay) {
     say.className = 'rep-say rec';
     say.hidden = false;
     say.innerHTML = '3회차 · <b>“' + escHtml(ex1) + '”</b> 라고 따라 말해보세요' +
-      (SR ? '' : ' <br>이 브라우저는 음성 인식이 안 돼요 — 직접 말하고 <b>“말했어요! 다음”</b>을 눌러요.');
+      (SR ? '' : ' <br>이 기기에서는 음성 인식이 안 돼요 — 직접 말하고 <b>“말했어요! 다음”</b>을 눌러요.');
   }
 
   if (autoPlay && st < 3) playRepeatAudio(st === 2 ? 0.75 : 1.0);
@@ -394,18 +469,21 @@ function playRepeatAudio(rate) {
   const it = repItem();
   const btn = document.getElementById('repMainBtn');
   const seq = ++repPlaySeq;
-  if (synth) { try { synth.cancel(); } catch (e) {} }
   btn.classList.add('playing');
   btn.textContent = rate < 1 ? '🐢 0.75x로 듣는 중…' : '🔊 1.0x로 듣는 중…';
+  const abort = () => {
+    btn.classList.remove('playing');
+    btn.textContent = rate < 1 ? '🐢 다시 듣기 (0.75x)' : '🔊 다시 듣기 (1.0x)';
+  };
   const q = (it.examples || []).map(ex => ex.text);
   const next = (k) => {
     if (seq !== repPlaySeq || !repCtx || repCtx.done) return;
-    if (k >= q.length) {
-      btn.classList.remove('playing');
-      btn.textContent = rate < 1 ? '🐢 다시 듣기 (0.75x)' : '🔊 다시 듣기 (1.0x)';
-      return;
-    }
-    speakPack(q[k], L.tts, () => next(k + 1), rate);
+    if (k >= q.length) { abort(); return; }
+    speakPack(q[k], L.tts, (res) => {
+      if (seq !== repPlaySeq || !repCtx || repCtx.done) return;
+      if (res && (!res.ok || res.interrupted)) { abort(); return; }
+      next(k + 1);
+    }, rate);
   };
   next(0);
 }
@@ -418,12 +496,12 @@ function startRepeatListen() {
   const say = document.getElementById('repSay');
   const btn = document.getElementById('repMainBtn');
   repPlaySeq++;
-  if (synth) { try { synth.cancel(); } catch (e) {} }
+  if (window.MalPopTTS) { try { window.MalPopTTS.stop(); } catch (e) {} }
   if (repRec) { try { repRec.abort(); } catch (e) {} repRec = null; }
 
   if (!SR) {
     say.className = 'rep-say rec';
-    say.innerHTML = '🎤 이 브라우저는 음성 인식이 안 돼요 — 직접 말하고 <b>“말했어요! 다음”</b>을 눌러요.';
+    say.innerHTML = '🎤 이 기기에서는 음성 인식이 안 돼요 — 직접 말하고 <b>“말했어요! 다음”</b>을 눌러요.';
     toast('음성 인식이 안 돼요 — “말했어요! 다음”을 누르면 돼요');
     return;
   }
@@ -435,6 +513,10 @@ function startRepeatListen() {
   btn.textContent = '● 듣는 중…';
   say.className = 'rep-say rec';
   say.innerHTML = '● 듣고 있어요… <b>“' + escHtml(it.examples[0].text) + '”</b> 라고 말해보세요';
+  clearTimeout(repRecGuard);
+  repRecGuard = setTimeout(() => {
+    if (repRec) { stopRepeatRec(); toast('잘 안 들렸어요. 다시 말하거나 “말했어요! 다음”을 눌러요.'); }
+  }, 9000);
   repRec.onresult = (ev) => {
     const said = ev.results && ev.results[0] && ev.results[0][0] ? ev.results[0][0].transcript : '';
     const skipNext = repCtx && repCtx.done;
@@ -485,7 +567,7 @@ function completeRepeat() {
   repCtx.done = true;
   repPlaySeq++;
   stopRepeatRec();
-  if (synth) { try { synth.cancel(); } catch (e) {} }
+  if (window.MalPopTTS) { try { window.MalPopTTS.stop(); } catch (e) {} }
   document.querySelectorAll('#repSteps .rep-step').forEach((el) => {
     el.classList.remove('on');
     el.classList.add('done');
@@ -499,7 +581,9 @@ function completeRepeat() {
 function closeRepeat() {
   repPlaySeq++;
   stopRepeatRec();
-  if (synth) { try { synth.cancel(); } catch (e) {} }
+  if (window.MalPopTTS) { try { window.MalPopTTS.stop(); } catch (e) {} }
+  const btn = document.getElementById('repMainBtn');
+  if (btn) { btn.classList.remove('playing', 'on'); }
   clearRepConfetti();
   repModal.hidden = true;
   repCtx = null;
@@ -551,7 +635,7 @@ refreshPatternLabels();
 window.__malpopPatterns = {
   PATTERN_LANGS, PATTERN_CATS, PAT_FREE_N,
   patList, patTotals, refreshPatternLabels,
-  openPatterns, hidePatterns, renderPatterns,
+  openPatterns, hidePatterns, renderPatterns, appendPatCards,
   openRepeat, closeRepeat, completeRepeat,
   applyPatPhon,
   isPhonOn: () => patPhonOn,
