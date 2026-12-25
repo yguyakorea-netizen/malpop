@@ -44,13 +44,13 @@ img { display: block; max-width: 100%; }
   background: rgba(251,245,234,.86); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2);
   border-bottom: 1px solid rgba(239,229,211,.85);
 }
-.head-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 64px; }
+.head-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; height: auto; padding-top: 8px; padding-bottom: 8px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; min-width: 0; }
 .brand-logo { width: 36px; height: 36px; border-radius: 11px; box-shadow: 0 6px 14px -7px rgba(255,107,87,.8); flex: none; }
 .brand-name { font-size: 21px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
 .brand-name .pop { color: var(--coral); }
 .brand-kr { font-size: 10px; font-weight: 800; letter-spacing: .06em; background: var(--ink); color: #FFF4E8; padding: 3px 7px; border-radius: 6px; line-height: 1.1; margin-top: 2px; white-space: nowrap; }
-.lang-switch { display: flex; background: #EFE6D5; border-radius: 13px; padding: 3px; gap: 1px; flex: none; }
+.lang-switch { display: flex; flex-wrap: wrap; justify-content: flex-end; background: #EFE6D5; border-radius: 13px; padding: 3px; gap: 1px; flex: none; min-width: 0; max-width: 100%; }
 .lang-btn { padding: 6px 10px; border-radius: 10px; font-size: 12px; font-weight: 800; color: var(--ink-2); line-height: 1.15; white-space: nowrap; transition: background .15s, color .15s, box-shadow .15s; }
 .lang-btn:hover { color: var(--ink); }
 .lang-btn.is-active { background: #fff; color: var(--ink); box-shadow: 0 4px 10px -5px rgba(21,36,63,.4); }
@@ -331,16 +331,20 @@ body.spot-open { overflow: hidden; }
   .app-grid { grid-template-columns: 1fr; }
   .status-grid { grid-template-columns: 1fr; }
 }
+@media (min-width: 601px) and (max-width: 700px) {
+  .lang-btn { padding: 6px 6px; font-size: 11.5px; }
+}
+
 @media (max-width: 600px) {
   .wrap { padding: 0 16px; }
-  html { scroll-padding-top: 104px; }
+  html { scroll-padding-top: 136px; }
   .head-in { height: auto; min-height: 56px; padding: 7px 16px 8px; gap: 7px; flex-wrap: wrap; }
   .brand { gap: 7px; }
   .brand-logo { width: 32px; height: 32px; border-radius: 10px; }
   .brand-name { font-size: 19px; }
   .brand-kr { display: none; }
-  .lang-switch { flex: 1 1 100%; justify-content: stretch; padding: 3px; border-radius: 12px; gap: 2px; }
-  .lang-btn { flex: 1 1 0; padding: 6px 2px; font-size: 11.5px; border-radius: 9px; text-align: center; }
+  .lang-switch { flex: 1 1 100%; justify-content: center; padding: 3px; border-radius: 12px; gap: 2px; }
+  .lang-btn { flex: 1 1 calc((100% - 12px) / 6); min-width: 0; padding: 6px 2px; font-size: 11.5px; border-radius: 9px; text-align: center; }
   .hero h1 { font-size: 33px; letter-spacing: -.035em; }
   .hero-sub { font-size: 15px; }
   .cta-row { flex-direction: column; }

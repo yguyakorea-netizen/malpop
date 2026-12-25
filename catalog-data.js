@@ -28,7 +28,11 @@ window.MALPOP_CATALOG = {
     "es": "OMG · Shock",
     "id": "OMG · Kaget",
     "vi": "OMG · Sốc",
-    "ko": "황당 · 충격"
+    "ko": "황당 · 충격",
+    "th": "โอ้ย · ช็อก",
+    "pt": "OMG · Choque",
+    "fr": "OMG · Choc",
+    "de": "OMG · Schock"
    },
    "meaning": {
     "en": "OMG, for real?!",
@@ -37,7 +41,11 @@ window.MALPOP_CATALOG = {
     "es": "¡¿OMG, en serio?!",
     "id": "OMG, serius?!",
     "vi": "Trời ơi, thật á?!",
-    "ko": "황당할 때 튀어나오는 감탄사 — “어머, 진짜?”의 가벼운 버전"
+    "ko": "황당할 때 튀어나오는 감탄사 — “어머, 진짜?”의 가벼운 버전",
+    "th": "โอ้ย จริงดิ?!",
+    "pt": "Caramba, sério?!",
+    "fr": "Oh là là, pour de vrai ?!",
+    "de": "Oha, echt jetzt?!"
    }
   },
   {
@@ -57,7 +65,11 @@ window.MALPOP_CATALOG = {
     "es": "Comodín",
     "id": "Serbaguna",
     "vi": "Đa năng",
-    "ko": "만능 감탄사"
+    "ko": "만능 감탄사",
+    "th": "ใช้ได้ทุกสถานการณ์",
+    "pt": "Coringa",
+    "fr": "À tout faire",
+    "de": "Allrounder"
    },
    "meaning": {
     "en": "Awesome / No way / Jackpot!",
@@ -66,7 +78,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Genial / No puede ser / Jackpot!",
     "id": "Keren / Masa sih / Jackpot!",
     "vi": "Tuyệt vời / Không thể tin nổi / Trúng lớn!",
-    "ko": "뭐든 잘되거나 황당할 때 다 쓰는 만능 감탄사"
+    "ko": "뭐든 잘되거나 황당할 때 다 쓰는 만능 감탄사",
+    "th": "สุดยอด! / ไม่จริงน่า! / แจ็คพอต!",
+    "pt": "Incrível / Não pode ser / Jackpot!",
+    "fr": "Génial / Pas possible / Jackpot !",
+    "de": "Genial / Krass / Jackpot!"
    }
   },
   {
@@ -86,7 +102,11 @@ window.MALPOP_CATALOG = {
     "es": "De locos",
     "id": "Gila",
     "vi": "Điên rồ",
-    "ko": "극찬 · 소름"
+    "ko": "극찬 · 소름",
+    "th": "บ้าไปแล้ว",
+    "pt": "Insano",
+    "fr": "Dingue",
+    "de": "Wahnsinnig"
    },
    "meaning": {
     "en": "Insane / Unbelievable (good OR wild!)",
@@ -95,7 +115,11 @@ window.MALPOP_CATALOG = {
     "es": "De locos / No me lo creo (¡para lo bueno o lo salvaje!)",
     "id": "Gila / Nggak bisa dipercaya (bagus ATAU parah!)",
     "vi": "Điên rồ / Không thể tin nổi (tốt hay dữ dội đều dùng!)",
-    "ko": "좋은 것도 황당한 것도 전부 “미쳤다”로 — 요즘 가장 뜨거운 리액션"
+    "ko": "좋은 것도 황당한 것도 전부 “미쳤다”로 — 요즘 가장 뜨거운 리액션",
+    "th": "บ้าไปแล้ว… / ไม่น่าเชื่อ (ได้ทั้งเรื่องดีและเรื่องเดือด!)",
+    "pt": "Insano / Inacreditável (de bom ou de louco!)",
+    "fr": "Dingue / Incroyable (dans le bon comme dans le fou !)",
+    "de": "Wahnsinn / Unglaublich (gut ODER verrückt!)"
    }
   },
   {
@@ -115,7 +139,11 @@ window.MALPOP_CATALOG = {
     "es": "Meme Gen-Z",
     "id": "Meme Gen-Z",
     "vi": "Meme Gen Z",
-    "ko": "Z세대 밈"
+    "ko": "Z세대 밈",
+    "th": "มีม Gen-Z",
+    "pt": "Meme da Gen-Z",
+    "fr": "Mème Gen-Z",
+    "de": "Gen-Z-Meme"
    },
    "meaning": {
     "en": "Annoyingly hilarious (Gen-Z meme slang!)",
@@ -124,7 +152,11 @@ window.MALPOP_CATALOG = {
     "es": "Molesto pero graciosísimo (¡slang meme de la Gen-Z!)",
     "id": "Kesel tapi ngakak (slang meme Gen-Z!)",
     "vi": "Tức mà buồn cười (tiếng lóng meme Gen Z!)",
-    "ko": "“킹” + “열받네” — 열받는데 웃긴 상황에 쓰는 Z세대 밈"
+    "ko": "“킹” + “열받네” — 열받는데 웃긴 상황에 쓰는 Z세대 밈",
+    "th": "น่าหงุดหงิดแต่ก็ขำ (สแลงมีมของ Gen-Z!)",
+    "pt": "Irritantemente hilário (gíria-meme da Gen-Z!)",
+    "fr": "Énervant mais hilarant (argot-mème de la Gen-Z !)",
+    "de": "Nervig lustig (Gen-Z-Meme-Slang!)"
    }
   },
   {
@@ -144,7 +176,11 @@ window.MALPOP_CATALOG = {
     "es": "En serio",
     "id": "Beneran",
     "vi": "Thật lòng",
-    "ko": "진짜 보증"
+    "ko": "진짜 보증",
+    "th": "ของแท้",
+    "pt": "É sério",
+    "fr": "Pour de vrai",
+    "de": "Echt halt"
    },
    "meaning": {
     "en": "It's the real deal / Legit!",
@@ -153,7 +189,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Es de verdad / Es legítimo!",
     "id": "Ini beneran / Asli!",
     "vi": "Đồ xịn thật đấy / Chuẩn luôn!",
-    "ko": "“찐(진짜)” + “이다” — 가짜가 아닌 진짜임을 강조할 때"
+    "ko": "“찐(진짜)” + “이다” — 가짜가 아닌 진짜임을 강조할 때",
+    "th": "ของจริง! ของแท้!",
+    "pt": "É o original / De verdade!",
+    "fr": "C'est du vrai / C'est authentique !",
+    "de": "Das ist das Wahre / Echt!"
    }
   },
   {
@@ -173,7 +213,11 @@ window.MALPOP_CATALOG = {
     "es": "Giro de guion",
     "id": "Plot twist",
     "vi": "Lật kịch bản",
-    "ko": "반전 에너지"
+    "ko": "반전 에너지",
+    "th": "หักมุม",
+    "pt": "Reviravolta",
+    "fr": "Twist",
+    "de": "Plot Twist"
    },
    "meaning": {
     "en": "Actually, I love that! (Plot twist energy)",
@@ -182,7 +226,11 @@ window.MALPOP_CATALOG = {
     "es": "¡En realidad me encanta! (energía de giro de guion)",
     "id": "Justru aku suka! (energi plot twist)",
     "vi": "Thật ra tôi thích đấy! (năng lượng lật kịch bản)",
-    "ko": "뜻밖의 전개를 쿨하게 받아치는 반전 에너지"
+    "ko": "뜻밖의 전개를 쿨하게 받아치는 반전 에너지",
+    "th": "จริง ๆ แล้วชอบนะ! (พลังงานหักมุม)",
+    "pt": "Na verdade, eu amei! (energia de reviravolta)",
+    "fr": "Finalement, j'adore ! (énergie du retournement)",
+    "de": "Eigentlich gefällt mir das! (Wendungs-Energie)"
    }
   },
   {
@@ -202,7 +250,11 @@ window.MALPOP_CATALOG = {
     "es": "Comida · Delicioso",
     "id": "Makanan · Enak",
     "vi": "Đồ ăn · Ngon tuyệt",
-    "ko": "음식 · 존맛"
+    "ko": "음식 · 존맛",
+    "th": "อาหาร · อร่อย",
+    "pt": "Comida · Delicioso",
+    "fr": "Cuisine · Délicieux",
+    "de": "Essen · Lecker"
    },
    "meaning": {
     "en": "JMT — ridiculously delicious! (friendly casual slang)",
@@ -211,7 +263,11 @@ window.MALPOP_CATALOG = {
     "es": "JMT — ¡delicioso hasta el ridículo! (jerga casual entre amigos)",
     "id": "JMT — enak banget sampai nggak masuk akal! (slang santai buat teman dekat)",
     "vi": "JMT — ngon tới mức không tin nổi! (tiếng lóng thân mật)",
-    "ko": "“존나 맛있다”를 줄인 말 — 친한 사이에서 쓰는 캐주얼한 표현"
+    "ko": "“존나 맛있다”를 줄인 말 — 친한 사이에서 쓰는 캐주얼한 표현",
+    "th": "JMT — อร่อยจนอยากบ้า! (สแลงสบาย ๆ ใช้กับคนสนิท)",
+    "pt": "JMT — absurdamente gostoso! (gíria informal entre amigos)",
+    "fr": "JMT — incroyablement délicieux ! (argot détendu entre proches)",
+    "de": "JMT — wahnsinnig lecker! (lockerer Slang unter Freunden)"
    }
   },
   {
@@ -231,7 +287,11 @@ window.MALPOP_CATALOG = {
     "es": "Diversión · Adictivo",
     "id": "Seru · Nagih",
     "vi": "Vui · Gây nghiện",
-    "ko": "꿀잼 · 재미"
+    "ko": "꿀잼 · 재미",
+    "th": "สนุก · ติดงอมแงม",
+    "pt": "Diversão · Viciante",
+    "fr": "Fun · Addictif",
+    "de": "Spaß · Suchtfaktor"
    },
    "meaning": {
     "en": "So fun / addictively good!",
@@ -240,7 +300,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Muy divertido / adictivamente bueno!",
     "id": "Seru banget / nagih parah!",
     "vi": "Vui cực / hay gây nghiện!",
-    "ko": "“꿀”만큼 달콤하게 재밌다는 뜻 — 드라마·예능·게임 다 통용"
+    "ko": "“꿀”만큼 달콤하게 재밌다는 뜻 — 드라마·예능·게임 다 통용",
+    "th": "สนุกสุด ๆ / ดีจนติด!",
+    "pt": "Muito divertido / bom pra caramba!",
+    "fr": "Trop marrant / addictif !",
+    "de": "Sooo lustig / süchtig machend gut!"
    }
   },
   {
@@ -260,7 +324,11 @@ window.MALPOP_CATALOG = {
     "es": "Aburrido",
     "id": "Bosen",
     "vi": "Chán",
-    "ko": "노잼 · 무료"
+    "ko": "노잼 · 무료",
+    "th": "น่าเบื่อ",
+    "pt": "Chato",
+    "fr": "Ennuyeux",
+    "de": "Langweilig"
    },
    "meaning": {
     "en": "Super boring / not funny",
@@ -269,7 +337,11 @@ window.MALPOP_CATALOG = {
     "es": "Súper aburrido / nada gracioso",
     "id": "Boring banget / nggak lucu",
     "vi": "Chán cực / không buồn cười",
-    "ko": "재미없다는 뜻 — “노(no)” + “잼(재미)”의 합성어"
+    "ko": "재미없다는 뜻 — “노(no)” + “잼(재미)”의 합성어",
+    "th": "น่าเบื่อมาก / ไม่ขำเลย",
+    "pt": "Muito chato / sem graça",
+    "fr": "Vraiment nul / pas drôle",
+    "de": "Stinklangweilig / nicht witzig"
    }
   },
   {
@@ -289,7 +361,11 @@ window.MALPOP_CATALOG = {
     "es": "Total · De acuerdo",
     "id": "Fakta · Setuju",
     "vi": "Chuẩn · Đồng ý",
-    "ko": "공감 · 인정"
+    "ko": "공감 · 인정",
+    "th": "จริง · เห็นด้วย",
+    "pt": "Fato · Concordo",
+    "fr": "Faits · D'accord",
+    "de": "Fakt · Zustimmung"
    },
    "meaning": {
     "en": "Facts! Totally agree!",
@@ -298,7 +374,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Total! ¡De acuerdo al 100%!",
     "id": "Fakta! Setuju banget!",
     "vi": "Chuẩn luôn! Đồng ý 100%!",
-    "ko": "상대 말에 “맞아, 그렇지”라고 동의할 때 쓰는 한마디"
+    "ko": "상대 말에 “맞아, 그렇지”라고 동의할 때 쓰는 한마디",
+    "th": "จริงเลย! เห็นด้วยสุด ๆ!",
+    "pt": "Fatos! Concordo totalmente!",
+    "fr": "C'est ça ! Tout à fait d'accord !",
+    "de": "Stimmt! Ganz deiner Meinung!"
    }
   },
   {
@@ -318,7 +398,11 @@ window.MALPOP_CATALOG = {
     "es": "Silencio incómodo",
     "id": "Canggung mendadak",
     "vi": "Im lặng ngại ngùng",
-    "ko": "갑분싸 · 정적"
+    "ko": "갑분싸 · 정적",
+    "th": "ความเงียบกระอักกระอ่วน",
+    "pt": "Silêncio constrangedor",
+    "fr": "Silence gênant",
+    "de": "Peinliche Stille"
    },
    "meaning": {
     "en": "Sudden awkward silence!",
@@ -327,7 +411,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Silencio incómodo de repente!",
     "id": "Tiba-tiba sepi canggung!",
     "vi": "Tự nhiên im lặng ngại ngùng!",
-    "ko": "“갑자기 분위기 싸해짐”의 줄임말 — 어색한 침묵이 흐를 때"
+    "ko": "“갑자기 분위기 싸해짐”의 줄임말 — 어색한 침묵이 흐를 때",
+    "th": "ความเงียบกระอักกระอ่วนที่มาแบบไม่ทันตั้งตัว!",
+    "pt": "Silêncio constrangedor do nada!",
+    "fr": "Silence gênant soudain !",
+    "de": "Plötzlich eiskaltes Schweigen!"
    }
   },
   {
@@ -347,7 +435,11 @@ window.MALPOP_CATALOG = {
     "es": "Golpe de realidad",
     "id": "Sadar kenyataan",
     "vi": "Thức tỉnh thực tại",
-    "ko": "현타 · 허무"
+    "ko": "현타 · 허무",
+    "th": "ตื่นจากความฝัน",
+    "pt": "Choque de realidade",
+    "fr": "Retour à la réalité",
+    "de": "Realitätscheck"
    },
    "meaning": {
     "en": "Reality check hit me hard",
@@ -356,7 +448,11 @@ window.MALPOP_CATALOG = {
     "es": "Me dio duro el golpe de realidad",
     "id": "Kena tampar kenyataan banget",
     "vi": "Thực tại giáng một đòn đau",
-    "ko": "“현자타임 왔다”의 줄임말 — 현실을 깨닫고 허무해질 때"
+    "ko": "“현자타임 왔다”의 줄임말 — 현실을 깨닫고 허무해질 때",
+    "th": "โดนความจริงเล่นงานหนักมาก",
+    "pt": "A realidade bateu forte em mim",
+    "fr": "La réalité m'a rattrapé de plein fouet",
+    "de": "Die Realität hat mich voll erwischt"
    }
   },
   {
@@ -376,7 +472,11 @@ window.MALPOP_CATALOG = {
     "es": "Lee el ambiente",
     "id": "Baca situasi",
     "vi": "Đọc không khí",
-    "ko": "눈치 · 분위기"
+    "ko": "눈치 · 분위기",
+    "th": "รู้กาลเทศะ",
+    "pt": "Ler o ambiente",
+    "fr": "Lire l'ambiance",
+    "de": "Lies die Lage"
    },
    "meaning": {
     "en": "Read the room!",
@@ -385,7 +485,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Lee el ambiente!",
     "id": "Baca situasi dong!",
     "vi": "Đọc không khí đi!",
-    "ko": "“분위기 좀 살펴라”는 뜻 — 눈치를 챙기라는 말"
+    "ko": "“분위기 좀 살펴라”는 뜻 — 눈치를 챙기라는 말",
+    "th": "ดูบรรยากาศหน่อย!",
+    "pt": "Lê o ambiente, vai!",
+    "fr": "Lis l'ambiance, quoi !",
+    "de": "Lies die Situation!"
    }
   },
   {
@@ -405,7 +509,11 @@ window.MALPOP_CATALOG = {
     "es": "En shock · Mente derretida",
     "id": "Syok · Otak ngeblank",
     "vi": "Sốc · Đơ não",
-    "ko": "멘붕 · 패닉"
+    "ko": "멘붕 · 패닉",
+    "th": "ช็อก · สมองเบลอ",
+    "pt": "Chocado · Cérebro derretido",
+    "fr": "Choqué · Cerveau fondu",
+    "de": "Schock · Gehirn aus"
    },
    "meaning": {
     "en": "Total brain melt / shook!",
@@ -414,7 +522,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Mente totalmente derretida / en shock!",
     "id": "Otak ngeblank total / syok!",
     "vi": "Đơ toàn tập / sốc nặng!",
-    "ko": "“멘탈 붕괴”의 줄임말 — 정신이 번쩍 무너질 만큼 당황했을 때"
+    "ko": "“멘탈 붕괴”의 줄임말 — 정신이 번쩍 무너질 만큼 당황했을 때",
+    "th": "สมองเบลอไปเลย / ช็อกสุด ๆ!",
+    "pt": "Cérebro derreteu / em choque total!",
+    "fr": "Le cerveau a fondu / complètement sonné !",
+    "de": "Gehirn komplett aus / total geschockt!"
    }
   },
   {
@@ -434,7 +546,11 @@ window.MALPOP_CATALOG = {
     "es": "Vida productiva",
     "id": "Hidup produktif",
     "vi": "Sống kỷ luật",
-    "ko": "갓생 · 루틴"
+    "ko": "갓생 · 루틴",
+    "th": "ชีวิตมีวินัย",
+    "pt": "Vida produtiva",
+    "fr": "Vie productive",
+    "de": "Produktives Leben"
    },
    "meaning": {
     "en": "Living my best productive life",
@@ -443,7 +559,11 @@ window.MALPOP_CATALOG = {
     "es": "Viviendo mi mejor vida productiva",
     "id": "Jalani hidup produktif terbaikku",
     "vi": "Sống phiên bản kỷ luật nhất của mình",
-    "ko": "“갓(God) + 인생” — 자기관리·루틴을 알차게 챙기는 삶"
+    "ko": "“갓(God) + 인생” — 자기관리·루틴을 알차게 챙기는 삶",
+    "th": "ใช้ชีวิตแบบคนเก่งสุด ๆ",
+    "pt": "Vivendo minha melhor vida produtiva",
+    "fr": "Je vis ma meilleure vie productive",
+    "de": "Ich lebe mein bestes produktives Leben"
    }
   },
   {
@@ -463,7 +583,11 @@ window.MALPOP_CATALOG = {
     "es": "En plena forma",
     "id": "Puncak performa",
     "vi": "Phong độ đỉnh",
-    "ko": "폼 · 절정"
+    "ko": "폼 · 절정",
+    "th": "ฟอร์มสุดยอด",
+    "pt": "Em alta",
+    "fr": "Au top",
+    "de": "Topform"
    },
    "meaning": {
     "en": "On fire / peak form!",
@@ -472,7 +596,11 @@ window.MALPOP_CATALOG = {
     "es": "¡On fire / en plena forma!",
     "id": "Lagi on fire / puncak performa!",
     "vi": "Bùng nổ / phong độ đỉnh cao!",
-    "ko": "“폼”은 컨디션·기량 — 지금 완전히 절정이라는 뜻"
+    "ko": "“폼”은 컨디션·기량 — 지금 완전히 절정이라는 뜻",
+    "th": "ไฟลุก! ฟอร์มพีคสุด ๆ!",
+    "pt": "Voando / na melhor forma!",
+    "fr": "En feu / au sommet de sa forme !",
+    "de": "In Hochform / aufgedreht!"
    }
   },
   {
@@ -492,7 +620,11 @@ window.MALPOP_CATALOG = {
     "es": "Reseña honesta",
     "id": "Review jujur",
     "vi": "Review thật lòng",
-    "ko": "자비 구매 후기"
+    "ko": "자비 구매 후기",
+    "th": "รีวิวจริงใจ",
+    "pt": "Resenha honesta",
+    "fr": "Avis honnête",
+    "de": "Ehrliche Review"
    },
    "meaning": {
     "en": "Bought with my own money — honest review",
@@ -501,7 +633,11 @@ window.MALPOP_CATALOG = {
     "es": "Comprado con mi propio dinero — reseña honesta",
     "id": "Beli pakai uang sendiri — review jujur",
     "vi": "Tự bỏ tiền mua — review thật lòng",
-    "ko": "“내 돈 내고 산” — 광고가 아닌 솔직한 후기라는 표시"
+    "ko": "“내 돈 내고 산” — 광고가 아닌 솔직한 후기라는 표시",
+    "th": "ซื้อด้วยเงินตัวเอง — รีวิวแบบไม่ลำเอียง",
+    "pt": "Comprei com meu dinheiro — resenha sincera",
+    "fr": "Acheté avec mon propre argent — avis sans filtre",
+    "de": "Mit eigenem Geld gekauft — ehrliche Bewertung"
    }
   },
   {
@@ -521,7 +657,11 @@ window.MALPOP_CATALOG = {
     "es": "Suerte de protagonista",
     "id": "Hoki tokoh utama",
     "vi": "May mắn nhân vật chính",
-    "ko": "긍정 · 행운"
+    "ko": "긍정 · 행운",
+    "th": "ดวงพระเอกนางเอก",
+    "pt": "Sorte de protagonista",
+    "fr": "Chance de héros",
+    "de": "Hauptdarsteller-Glück"
    },
    "meaning": {
     "en": "Turning bad luck into main-character luck!",
@@ -530,7 +670,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Convirtiendo la mala suerte en suerte de protagonista!",
     "id": "Ubah nasib sial jadi hoki tokoh utama!",
     "vi": "Biến vận rủi thành may mắn nhân vật chính!",
-    "ko": "“럭키(lucky) + 비키(Vicky)” — 안 좋은 일도 행운으로 바꾸는 긍정 에너지"
+    "ko": "“럭키(lucky) + 비키(Vicky)” — 안 좋은 일도 행운으로 바꾸는 긍정 에너지",
+    "th": "เปลี่ยนเรื่องซวยให้เป็นดวงดีแบบตัวเอก!",
+    "pt": "Transformando o azar em sorte de protagonista!",
+    "fr": "Transformer la malchance en chance de star !",
+    "de": "Pech in Hauptdarsteller-Glück verwandeln!"
    }
   },
   {
@@ -550,7 +694,11 @@ window.MALPOP_CATALOG = {
     "es": "Respuesta descarada",
     "id": "Balasan ngeyel",
     "vi": "Cãi cùn",
-    "ko": "어쩌라고 티비"
+    "ko": "어쩌라고 티비",
+    "th": "คำตอบกวน ๆ",
+    "pt": "Resposta de deboche",
+    "fr": "Répartie insolente",
+    "de": "Freche Antwort"
    },
    "meaning": {
     "en": "So what? Go watch TV! (playful sassy comeback)",
@@ -559,7 +707,11 @@ window.MALPOP_CATALOG = {
     "es": "¿Y qué? ¡Ve a ver televisión! (respuesta pícara y algo infantil)",
     "id": "Terus kenapa? Nonton TV sana! (balasan ngeyel yang agak kekanak-kanakan)",
     "vi": "Thì sao? Đi mà xem tivi đi! (câu cãi cùn trẻ con)",
-    "ko": "“어쩌라고 + TV” — 짜증날 때 유치하게 되받아치는 밈"
+    "ko": "“어쩌라고 + TV” — 짜증날 때 유치하게 되받아치는 밈",
+    "th": "แล้วไง? ไปดูทีวีไป! (คำตอบกวน ๆ แบบเล่น ๆ)",
+    "pt": "E daí? Vai ver TV! (resposta de deboche brincando)",
+    "fr": "Et alors ? Va regarder la télé ! (réplique insolente pour rire)",
+    "de": "Na und? Geh Fernsehen gucken! (freche, verspielte Antwort)"
    }
   },
   {
@@ -579,7 +731,11 @@ window.MALPOP_CATALOG = {
     "es": "Resuélvelo bien",
     "id": "Urus aja rapi",
     "vi": "Tự lo cho gọn",
-    "ko": "알아서 잘 · 센스 있게"
+    "ko": "알아서 잘 · 센스 있게",
+    "th": "จัดการให้หน่อย",
+    "pt": "Se vira aí",
+    "fr": "Débrouille-toi",
+    "de": "Mach's einfach"
    },
    "meaning": {
     "en": "Just handle it — neatly and with sense! (short for '알아서 잘 딱 깔끔하고 센스있게')",
@@ -588,7 +744,11 @@ window.MALPOP_CATALOG = {
     "es": "“Hazlo bien, pulcro y con sentido” — súper abreviado",
     "id": "Singkatan dari 'urus sendiri dengan rapi dan berkelas'",
     "vi": "Viết tắt của 'tự làm gọn gàng và tinh tế nhé'",
-    "ko": "“알아서 잘 딱 깔끔하고 센스있게”의 앞글자 — 상대에게 알아서 잘 처리해 달라는 말"
+    "ko": "“알아서 잘 딱 깔끔하고 센스있게”의 앞글자 — 상대에게 알아서 잘 처리해 달라는 말",
+    "th": "จัดการให้เรียบร้อยแบบมีเซนส์เลย! (ย่อจาก '알아서 잘 딱 깔끔하고 센스있게')",
+    "pt": "Dá um jeito — caprichado e com bom gosto! (abreviação de '알아서 잘 딱 깔끔하고 센스있게')",
+    "fr": "Gère ça — proprement et avec goût ! (abrégé de '알아서 잘 딱 깔끔하고 센스있게')",
+    "de": "Mach das einfach — sauber und mit Köpfchen! (Kurzform von '알아서 잘 딱 깔끔하고 센스있게')"
    }
   },
   {
@@ -608,7 +768,11 @@ window.MALPOP_CATALOG = {
     "es": "Encantado de conocerte",
     "id": "Senang berkenalan",
     "vi": "Rất vui được gặp",
-    "ko": "만나서 반가워요 · 잘 부탁드려요"
+    "ko": "만나서 반가워요 · 잘 부탁드려요",
+    "th": "ยินดีที่ได้รู้จัก",
+    "pt": "Prazer em conhecer",
+    "fr": "Enchanté",
+    "de": "Freut mich"
    },
    "meaning": {
     "en": "'Nice to meet you, please treat me kindly' — a cute abbreviation for first meetings",
@@ -617,7 +781,11 @@ window.MALPOP_CATALOG = {
     "es": "“Mucho gusto, encantado” abreviado de forma adorable",
     "id": "Singkatan manis dari 'senang bertemu, mohon kerja samanya'",
     "vi": "Cách rút gọn dễ thương của 'rất vui được gặp, mong giúp đỡ'",
-    "ko": "“만나서 반가워요, 잘 부탁드려요”의 줄임말 — 첫인사로 쓰는 귀여운 인사"
+    "ko": "“만나서 반가워요, 잘 부탁드려요”의 줄임말 — 첫인사로 쓰는 귀여운 인사",
+    "th": "'ยินดีที่ได้รู้จัก ฝากเนื้อฝากตัวด้วยนะ' — คำทักทายน่ารัก ๆ สำหรับเจอกันครั้งแรก",
+    "pt": "'Prazer em te conhecer, conta comigo!' — abreviação fofa para o primeiro contato",
+    "fr": "'Enchanté, prenez soin de moi' — une abréviation mignonne pour la première rencontre",
+    "de": "'Freut mich, bitte sei nett zu mir' — niedliche Abkürzung zur ersten Begegnung"
    }
   },
   {
@@ -637,7 +805,11 @@ window.MALPOP_CATALOG = {
     "es": "Entreno hecho",
     "id": "Olahraga beres",
     "vi": "Xong bài tập",
-    "ko": "오늘 운동 완료"
+    "ko": "오늘 운동 완료",
+    "th": "ออกกำลังกายเสร็จ",
+    "pt": "Treino feito",
+    "fr": "Séance faite",
+    "de": "Training geschafft"
    },
    "meaning": {
     "en": "'Today's workout: done!' — gym check-in slang",
@@ -646,7 +818,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Entrenamiento de hoy: hecho!” — típico en redes fitness",
     "id": "“Olahraga hari ini: beres!” — slang check-in gym",
     "vi": "“Bài tập hôm nay: xong!” — tiếng lóng điểm danh tập gym",
-    "ko": "“오늘 운동 완료”의 줄임말 — 운동 인증할 때 쓰는 말"
+    "ko": "“오늘 운동 완료”의 줄임말 — 운동 인증할 때 쓰는 말",
+    "th": "'วันนี้ซ้อมเสร็จแล้ว!' — สแลงเช็กอินหลังเข้ายิม",
+    "pt": "'Treino de hoje: concluído!' — gíria de check-in na academia",
+    "fr": "'Séance du jour : terminée !' — argot de check-in à la salle",
+    "de": "'Heutiges Training: erledigt!' — Gym-Check-in-Slang"
    }
   },
   {
@@ -666,7 +842,11 @@ window.MALPOP_CATALOG = {
     "es": "Pequeña felicidad",
     "id": "Bahagia kecil",
     "vi": "Hạnh phúc nhỏ",
-    "ko": "소소하지만 확실한 행복"
+    "ko": "소소하지만 확실한 행복",
+    "th": "ความสุขเล็ก ๆ",
+    "pt": "Pequena felicidade",
+    "fr": "Petit bonheur",
+    "de": "Kleines Glück"
    },
    "meaning": {
     "en": "'Small but certain happiness' — a cozy everyday joy",
@@ -675,7 +855,11 @@ window.MALPOP_CATALOG = {
     "es": "“Pequeña pero segura felicidad” — alegrías cotidianas",
     "id": "“Kebahagiaan kecil tapi pasti” — hal-hal sederhana yang bikin senang",
     "vi": "“Niềm hạnh phúc nhỏ nhưng chắc chắn” — niềm vui giản dị mỗi ngày",
-    "ko": "“소소하지만 확실한 행복”의 줄임말 — 일상의 작은 즐거움"
+    "ko": "“소소하지만 확실한 행복”의 줄임말 — 일상의 작은 즐거움",
+    "th": "'ความสุขเล็ก ๆ แต่มั่นใจ' — ความสุขสบาย ๆ ในชีวิตประจำวัน",
+    "pt": "'Felicidade pequena mas certa' — uma alegria aconchegante do dia a dia",
+    "fr": "'Petit mais sûr bonheur' — une joie douillette du quotidien",
+    "de": "'Klein, aber sicheres Glück' — eine gemütliche Alltagsfreude"
    }
   },
   {
@@ -695,7 +879,11 @@ window.MALPOP_CATALOG = {
     "es": "Café con ambiente",
     "id": "Kafe suasana enak",
     "vi": "Quán cà phê xịn",
-    "ko": "분위기 좋은 카페"
+    "ko": "분위기 좋은 카페",
+    "th": "คาเฟ่บรรยากาศดี",
+    "pt": "Café com clima bom",
+    "fr": "Café ambiance",
+    "de": "Café mit Flair"
    },
    "meaning": {
     "en": "'Cafe with great vibes' — the go-to spot for coffee and photos",
@@ -704,7 +892,11 @@ window.MALPOP_CATALOG = {
     "es": "“Café con buen ambiente” — ideal para fotos y café",
     "id": "“Kafe dengan suasana enak” — tempat nongkrong dan foto",
     "vi": "“Quán cà phê không gian đẹp” — chỗ chụp ảnh và uống cà phê",
-    "ko": "“분위기 좋은 카페”의 줄임말 — 사진 찍기 좋은 카페"
+    "ko": "“분위기 좋은 카페”의 줄임말 — 사진 찍기 좋은 카페",
+    "th": "'คาเฟ่บรรยากาศดี' — ร้านโปรดสำหรับจิบกาแฟและถ่ายรูป",
+    "pt": "'Café com ótima vibe' — o point certo pra café e fotos",
+    "fr": "'Café à la super ambiance' — l'adresse pour un café et de belles photos",
+    "de": "'Café mit toller Atmosphäre' — der Lieblingsort für Kaffee und Fotos"
    }
   },
   {
@@ -724,7 +916,11 @@ window.MALPOP_CATALOG = {
     "es": "Agendado",
     "id": "Masuk kalender",
     "vi": "Lưu lịch rồi",
-    "ko": "캘린더 박제"
+    "ko": "캘린더 박제",
+    "th": "ปักหมุดในปฏิทิน",
+    "pt": "Salvo na agenda",
+    "fr": "Noté au calendrier",
+    "de": "Im Kalender gespeichert"
    },
    "meaning": {
     "en": "'Pinned to my calendar' — reserving a date or event right away",
@@ -733,7 +929,11 @@ window.MALPOP_CATALOG = {
     "es": "“Ya está en mi calendario” — apuntar un plan al instante",
     "id": "“Sudah disimpan di kalender” — langsung catat acara",
     "vi": "“Đã lưu vào lịch” — ghi lại sự kiện ngay",
-    "ko": "“캘린더 박제” — 일정이나 약속을 바로 캘린더에 저장한다는 뜻"
+    "ko": "“캘린더 박제” — 일정이나 약속을 바로 캘린더에 저장한다는 뜻",
+    "th": "'ปักในปฏิทินแล้ว' — จองวันหรืออีเวนต์ทันที",
+    "pt": "'Fixado no calendário' — reservar a data ou o evento na hora",
+    "fr": "'Épinglé sur mon calendrier' — réserver une date ou un événement tout de suite",
+    "de": "'Gleich in den Kalender geklatscht' — Termin oder Event sofort eintragen"
    }
   },
   {
@@ -753,7 +953,11 @@ window.MALPOP_CATALOG = {
     "es": "Corazón que no se rinde",
     "id": "Hati tak patah",
     "vi": "Trái tim không gục ngã",
-    "ko": "중요한 건 꺾이지 않는 마음"
+    "ko": "중요한 건 꺾이지 않는 마음",
+    "th": "ไม่ยอมแพ้",
+    "pt": "Nunca desista",
+    "fr": "N'abandonne jamais",
+    "de": "Nie aufgeben"
    },
    "meaning": {
     "en": "'What matters is a heart that doesn't break' — a rallying cry for tough times",
@@ -762,7 +966,11 @@ window.MALPOP_CATALOG = {
     "es": "“Lo importante es un corazón que no se rinde” — grito de ánimo",
     "id": "“Yang penting hati yang tak patah” — semboyan saat susah",
     "vi": "“Điều quan trọng là trái tim không gục ngã” — câu cổ vũ lúc khó khăn",
-    "ko": "“중요한 건 꺾이지 않는 마음”의 앞글자 — 스포츠에서 퍼진 응원 문구"
+    "ko": "“중요한 건 꺾이지 않는 마음”의 앞글자 — 스포츠에서 퍼진 응원 문구",
+    "th": "'สิ่งที่สำคัญคือหัวใจที่ไม่หัก' — คำปลุกใจในยามสู้ชีวิต",
+    "pt": "'O que importa é um coração que não quebra' — grito de guerra para tempos difíceis",
+    "fr": "'Ce qui compte, c'est un cœur qui ne se brise pas' — cri de ralliement dans les moments durs",
+    "de": "'Was zählt, ist ein Herz, das nicht zerbricht' — Mutmach-Spruch für harte Zeiten"
    }
   },
   {
@@ -782,7 +990,11 @@ window.MALPOP_CATALOG = {
     "es": "Americano helado siempre",
     "id": "Es americano dingin",
     "vi": "Mãi yêu cà phê đá",
-    "ko": "얼어 죽어도 아메리카노"
+    "ko": "얼어 죽어도 아메리카노",
+    "th": "กาแฟเย็นตลอดกาล",
+    "pt": "Café gelado sempre",
+    "fr": "Café glacé pour toujours",
+    "de": "Eiskaffee für immer"
    },
    "meaning": {
     "en": "'Iced Americano even if I freeze' — the devoted iced-coffee crew",
@@ -791,7 +1003,11 @@ window.MALPOP_CATALOG = {
     "es": "“Americano helado aunque me congele” — club del café helado todo el año",
     "id": "“Americano dingin walau kedinginan” — sebutan pecinta es kopi",
     "vi": "“Chết cóng cũng phải uống cà phê đá” — hội cuồng cà phê đá",
-    "ko": "“얼어 죽어도 아메리카노”의 줄임말 — 추워도 아이스 아메리카노를 마시는 사람"
+    "ko": "“얼어 죽어도 아메리카노”의 줄임말 — 추워도 아이스 아메리카노를 마시는 사람",
+    "th": "'อเมริกาโน่เย็น حتىถ้าแข็งตาย' — สายกาแฟเย็นตัวจริง",
+    "pt": "'Americano gelado mesmo se eu congelar' — o time fiel do café gelado",
+    "fr": "'Americano glacé même si je gèle' — la team fidèle du café glacé",
+    "de": "'Iced Americano, auch wenn ich erfriere' — die treue Eiskaffee-Fraktion"
    }
   },
   {
@@ -811,7 +1027,11 @@ window.MALPOP_CATALOG = {
     "es": "Calamidad propia",
     "id": "Sial karena sendiri",
     "vi": "Tự chuốc họa",
-    "ko": "스스로 불러온 재앙"
+    "ko": "스스로 불러온 재앙",
+    "th": "ซวยเพราะตัวเอง",
+    "pt": "Culpado de si",
+    "fr": "Souffrance méritée",
+    "de": "Selbstverschuldet"
    },
    "meaning": {
     "en": "'A disaster I brought on myself' — usually said with a sigh and a laugh",
@@ -820,7 +1040,11 @@ window.MALPOP_CATALOG = {
     "es": "“Calamidad que yo mismo atraje” — entre risa y suspiro",
     "id": "“Musibah yang kudatangkan sendiri” — diucapkan sambil senyum getir",
     "vi": "“Tai họa do tự mình chuốc lấy” — nói với tiếng thở dài",
-    "ko": "“스스로 불러온 재앙”의 줄임말 — 자기 잘못으로 일이 꼬였을 때 쓰는 자조"
+    "ko": "“스스로 불러온 재앙”의 줄임말 — 자기 잘못으로 일이 꼬였을 때 쓰는 자조",
+    "th": "'หายนะที่ตัวเองชวนมาเอง' — ปกติพูดพร้อมถอนหายใจแล้วก็หัวเราะ",
+    "pt": "'Desastre que eu mesmo causei' — geralmente dito com um suspiro e uma risada",
+    "fr": "'Un désastre que j'ai provoqué moi-même' — souvent dit avec un soupir et un rire",
+    "de": "'Ein Desaster, das ich mir selbst eingebrockt habe' — meist mit Seufzer und Lachen gesagt"
    }
   },
   {
@@ -840,7 +1064,11 @@ window.MALPOP_CATALOG = {
     "es": "Sin energía",
     "id": "Energi terkuras",
     "vi": "Kiệt sức",
-    "ko": "기 빨려"
+    "ko": "기 빨려",
+    "th": "พลังหมด",
+    "pt": "Sem energia",
+    "fr": "Épuisé",
+    "de": "Ausgelaugt"
    },
    "meaning": {
     "en": "'Drained' — when something or someone sucks all your energy",
@@ -849,7 +1077,11 @@ window.MALPOP_CATALOG = {
     "es": "“Sin pilas” — cuando algo te deja agotado",
     "id": "“Energi habis terkuras” — lelah karena sesuatu",
     "vi": "“Hết năng lượng” — khi bị hút cạn sức lực",
-    "ko": "“기 빨려” — 에너지가 다 빠질 만큼 지치거나 힘들 때 쓰는 말"
+    "ko": "“기 빨려” — 에너지가 다 빠질 만큼 지치거나 힘들 때 쓰는 말",
+    "th": "'พลังหมด' — เมื่ออะไรบางอย่างหรือใครบางคนดูดพลังไปหมด",
+    "pt": "'Drenado' — quando algo ou alguém suga toda a sua energia",
+    "fr": "'Vidé' — quand quelque chose ou quelqu'un vous pompe toute l'énergie",
+    "de": "'Leer' — wenn etwas oder jemand dir alle Energie raubt"
    }
   },
   {
@@ -869,7 +1101,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Por supuesto!",
     "id": "Jelas dong!",
     "vi": "Đương nhiên rồi!",
-    "ko": "당연하지"
+    "ko": "당연하지",
+    "th": "แน่อยู่แล้ว",
+    "pt": "Claro",
+    "fr": "Bien sûr",
+    "de": "Natürlich"
    },
    "meaning": {
     "en": "'Of course! / Obviously!' — a confident, casual yes",
@@ -878,7 +1114,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Por supuesto!” — sí rotundo y casual",
     "id": "“Jelas dong!” — jawaban yakin dan santai",
     "vi": "“Đương nhiên rồi!” — đồng ý đầy tự tin",
-    "ko": "뻔한 사실을 당당하게 확인해 줄 때 쓰는 말"
+    "ko": "뻔한 사실을 당당하게 확인해 줄 때 쓰는 말",
+    "th": "'แน่อยู่แล้ว! / ชัดอยู่แล้ว!' — คำตอบรับแบบมั่นใจและสบาย ๆ",
+    "pt": "'Claro! / Óbvio!' — um sim confiante e descontraído",
+    "fr": "'Bien sûr ! / Évidemment !' — un oui confiant et décontracté",
+    "de": "'Natürlich! / Klar doch!' — ein selbstbewusstes, lockeres Ja"
    }
   },
   {
@@ -898,7 +1138,11 @@ window.MALPOP_CATALOG = {
     "es": "Sobra decirlo",
     "id": "Nggak usah dijelaskan",
     "vi": "Khỏi phải nói",
-    "ko": "말해 뭐해"
+    "ko": "말해 뭐해",
+    "th": "ไม่ต้องพูดแล้ว",
+    "pt": "Precisa dizer mais?",
+    "fr": "Besoin d'en dire plus ?",
+    "de": "Muss ich mehr sagen?"
    },
    "meaning": {
     "en": "'Need I say more?' — it's so obvious it speaks for itself",
@@ -907,7 +1151,11 @@ window.MALPOP_CATALOG = {
     "es": "“Ni falta hace decirlo” — tan obvio que se explica solo",
     "id": "“Nggak perlu dijelasin” — sudah jelas banget",
     "vi": "“Cần gì phải nói” — quá rõ rồi",
-    "ko": "더 설명할 필요가 없다는 뜻 — 너무 뻔하거나 좋을 때"
+    "ko": "더 설명할 필요가 없다는 뜻 — 너무 뻔하거나 좋을 때",
+    "th": "'จะให้พูดอะไรอีก?' — ชัดขนาดนี้ไม่ต้องอธิบายแล้ว",
+    "pt": "'Precisa dizer mais?' — é tão óbvio que fala por si só",
+    "fr": "'Besoin d'en dire plus ?' — tellement évident que ça se passe de commentaires",
+    "de": "'Muss ich mehr sagen?' — so offensichtlich, dass es für sich spricht"
    }
   },
   {
@@ -927,7 +1175,11 @@ window.MALPOP_CATALOG = {
     "es": "Puede pasar",
     "id": "Bisa terjadi",
     "vi": "Chuyện thường mà",
-    "ko": "그럴 수 있어"
+    "ko": "그럴 수 있어",
+    "th": "เกิดขึ้นได้",
+    "pt": "Acontece",
+    "fr": "Ça arrive",
+    "de": "Kann passieren"
    },
    "meaning": {
     "en": "'It can happen / I get it' — a warm way to say no hard feelings",
@@ -936,7 +1188,11 @@ window.MALPOP_CATALOG = {
     "es": "“Puede pasar” — forma cálida de comprender al otro",
     "id": "“Bisa terjadi kok” — cara hangat memahami orang lain",
     "vi": "“Chuyện có thể xảy ra mà” — lời thông cảm dịu dàng",
-    "ko": "상대의 실수나 상황을 이해해 주는 따뜻한 말"
+    "ko": "상대의 실수나 상황을 이해해 주는 따뜻한 말",
+    "th": "'เรื่องแบบนี้เกิดขึ้นได้ / เข้าใจเลย' — พูดอย่างอบอุ่นโดยไม่ถือโทษ",
+    "pt": "'Pode acontecer / Eu entendo' — um jeito carinhoso de dizer que não guarda rancor",
+    "fr": "'Ça peut arriver / Je comprends' — une façon chaleureuse de dire sans rancune",
+    "de": "'Kann vorkommen / Ich versteh's' — eine warme Art, nichts übel zu nehmen"
    }
   },
   {
@@ -956,7 +1212,11 @@ window.MALPOP_CATALOG = {
     "es": "Totalmente de acuerdo",
     "id": "Relate banget",
     "vi": "Cực kỳ đồng cảm",
-    "ko": "완전 공감"
+    "ko": "완전 공감",
+    "th": "อินสุด ๆ",
+    "pt": "Super me identifico",
+    "fr": "À fond d'accord",
+    "de": "Vollstes Verständnis"
    },
    "meaning": {
     "en": "'Totally relate!' — I feel exactly the same way",
@@ -965,7 +1225,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Totalmente de acuerdo!” — lo siento igual que tú",
     "id": "“Relate banget!” — ngerasa sama persis",
     "vi": "“Cực kỳ đồng cảm!” — mình cũng y như vậy",
-    "ko": "상대 말에 “나도 그래”라고 깊이 공감할 때 쓰는 말"
+    "ko": "상대 말에 “나도 그래”라고 깊이 공감할 때 쓰는 말",
+    "th": "'อินมาก!' — ฉันรู้สึกเหมือนกันเป๊ะ",
+    "pt": "'Me identifico total!' — sinto exatamente o mesmo",
+    "fr": "'Je compatis à fond !' — je ressens exactement la même chose",
+    "de": "'Fühle ich total!' — mir geht es genauso"
    }
   },
   {
@@ -985,7 +1249,11 @@ window.MALPOP_CATALOG = {
     "es": "Realmente impresionante",
     "id": "Hebat banget",
     "vi": "Đỉnh thật sự",
-    "ko": "진짜 대단하다"
+    "ko": "진짜 대단하다",
+    "th": "เก่งจริง ๆ",
+    "pt": "Muito impressionante",
+    "fr": "Vraiment impressionnant",
+    "de": "Wirklich stark"
    },
    "meaning": {
     "en": "'Really impressive!' — sincere praise for someone's skill or effort",
@@ -994,7 +1262,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Realmente impresionante!” — elogio sincero",
     "id": "“Hebat banget!” — pujian tulus",
     "vi": "“Đỉnh thật sự!” — lời khen chân thành",
-    "ko": "상대의 실력이나 노력을 진심으로 칭찬할 때"
+    "ko": "상대의 실력이나 노력을 진심으로 칭찬할 때",
+    "th": "'เก่งจริง ๆ!' — คำชมจากใจสำหรับฝีมือหรือความพยายามของใครสักคน",
+    "pt": "'Realmente incrível!' — elogio sincero pelo talento ou esforço de alguém",
+    "fr": "'Vraiment impressionnant !' — un compliment sincère pour le talent ou les efforts de quelqu'un",
+    "de": "'Wirklich stark!' — ehrliches Lob für Können oder Einsatz"
    }
   },
   {
@@ -1014,7 +1286,11 @@ window.MALPOP_CATALOG = {
     "es": "Justo mi estilo",
     "id": "Pas banget seleraku",
     "vi": "Đúng gu của tôi",
-    "ko": "딱 내 스타일"
+    "ko": "딱 내 스타일",
+    "th": "ถูกสเปกสุด ๆ",
+    "pt": "Exatamente meu estilo",
+    "fr": "Tout à fait mon style",
+    "de": "Genau mein Typ"
    },
    "meaning": {
     "en": "'Exactly my style / my type' — instant approval of a look, song or place",
@@ -1023,7 +1299,11 @@ window.MALPOP_CATALOG = {
     "es": "“Justo mi estilo” — me encanta de inmediato",
     "id": "“Pas banget seleraku” — langsung suka",
     "vi": "“Đúng gu của tôi” — thích ngay lập tức",
-    "ko": "옷·음악·장소 등이 취향에 딱 맞을 때 쓰는 말"
+    "ko": "옷·음악·장소 등이 취향에 딱 맞을 때 쓰는 말",
+    "th": "'สไตล์ฉันเป๊ะ / สเปกฉันเลย' — ชอบทันทีกับลุค เพลง หรือสถานที่",
+    "pt": "'Exatamente o meu estilo / meu tipo' — aprovação na hora de um visual, música ou lugar",
+    "fr": "'Exactement mon style / mon genre' — approbation immédiate d'une tenue, chanson ou lieu",
+    "de": "'Genau mein Stil / mein Typ' — sofortige Zustimmung bei Look, Song oder Ort"
    }
   },
   {
@@ -1043,7 +1323,11 @@ window.MALPOP_CATALOG = {
     "es": "Me dio un vuelco el corazón",
     "id": "Deg-degan manis",
     "vi": "Tim đập thình thịch",
-    "ko": "심쿵했어"
+    "ko": "심쿵했어",
+    "th": "หัวใจเต้นแรง",
+    "pt": "Coração acelerou",
+    "fr": "Le cœur a chaviré",
+    "de": "Herz hüpfte"
    },
    "meaning": {
     "en": "'My heart just fluttered' — that sudden cute-heart-thump moment",
@@ -1052,7 +1336,11 @@ window.MALPOP_CATALOG = {
     "es": "“Me dio un vuelco el corazón” — flechazo repentino",
     "id": "“Deg-degan manis” — jantung langsung berdebar",
     "vi": "“Tim đập thình thịch” — rung động bất chợt",
-    "ko": "갑자기 심장이 콩닥거릴 만큼 설레거나 귀여울 때"
+    "ko": "갑자기 심장이 콩닥거릴 만큼 설레거나 귀여울 때",
+    "th": "'หัวใจเต้นแรงขึ้นมาเลย' — ช่วงเวลาน่ารัก ๆ ที่หัวใจเต้นตุ้บตั้บ",
+    "pt": "'Meu coração disparou' — aquele momento fofo de coração batendo forte",
+    "fr": "'Mon cœur s'est emballé' — ce moment mignon où le cœur fait boum",
+    "de": "'Mein Herz hat gerade einen Hüpfer gemacht' — dieser süße Herzklopf-Moment"
    }
   },
   {
@@ -1072,7 +1360,11 @@ window.MALPOP_CATALOG = {
     "es": "Ay, qué ilusión",
     "id": "Sukma banget",
     "vi": "Rung động ghê",
-    "ko": "설레잖아"
+    "ko": "설레잖아",
+    "th": "ตื่นเต้นมาก",
+    "pt": "Tá emocionante",
+    "fr": "Trop excitant",
+    "de": "So aufregend"
    },
    "meaning": {
     "en": "'You know it's exciting' — that butterflies-in-the-stomach feeling",
@@ -1081,7 +1373,11 @@ window.MALPOP_CATALOG = {
     "es": "“Es ilusionante, ¿no?” — mariposas en el estómago",
     "id": "“Sukma banget” — perasaan berbunga-bunga",
     "vi": "“Rung rinh thế chứ” — cảm giác hồi hộp mong chờ",
-    "ko": "기대되거나 두근거리는 마음을 콕 집어 말할 때"
+    "ko": "기대되거나 두근거리는 마음을 콕 집어 말할 때",
+    "th": "'ตื่นเต้นเนอะ' — ความรู้สึกใจเต้นตุ้บ ๆ ที่บอกกัน",
+    "pt": "'Você sabe que é emocionante' — aquela sensação de frio na barriga",
+    "fr": "'Tu sais bien que ça fait vibrer' — cette sensation de papillons dans le ventre",
+    "de": "'Du weißt doch, wie aufregend das ist' — das Kribbeln im Bauch"
    }
   },
   {
@@ -1101,7 +1397,11 @@ window.MALPOP_CATALOG = {
     "es": "Encajan perfecto",
     "id": "Cocok banget",
     "vi": "Hợp cực kỳ",
-    "ko": "찰떡이야"
+    "ko": "찰떡이야",
+    "th": "เข้ากันเป๊ะ",
+    "pt": "Combinação perfeita",
+    "fr": "Accord parfait",
+    "de": "Perfektes Match"
    },
    "meaning": {
     "en": "'A perfect match' — two people, an outfit, or a pairing that just fits",
@@ -1110,7 +1410,11 @@ window.MALPOP_CATALOG = {
     "es": "“Encajan perfecto” — pareja o combinación ideal",
     "id": "“Cocok banget” — pasangan atau kombinasi yang klop",
     "vi": "“Hợp cực kỳ” — cặp đôi hay sự kết hợp cực khớp",
-    "ko": "“찰떡(떡처럼 딱 붙는다)” — 궁합·조합이 완벽할 때 쓰는 말"
+    "ko": "“찰떡(떡처럼 딱 붙는다)” — 궁합·조합이 완벽할 때 쓰는 말",
+    "th": "'เข้ากันเป๊ะ' — สองคน ชุด หรือคู่ที่ลงตัวพอดี",
+    "pt": "'Par perfeito' — duas pessoas, uma roupa ou uma dupla que encaixam certinho",
+    "fr": "'Un accord parfait' — deux personnes, une tenue ou un duo qui collent pile",
+    "de": "'Passt wie die Faust aufs Auge' — zwei Personen, ein Outfit oder ein Duo, das einfach passt"
    }
   },
   {
@@ -1130,7 +1434,11 @@ window.MALPOP_CATALOG = {
     "es": "Legendario",
     "id": "Legendaris",
     "vi": "Huyền thoại",
-    "ko": "레전드네"
+    "ko": "레전드네",
+    "th": "ในตำนาน",
+    "pt": "Lendário",
+    "fr": "Légendaire",
+    "de": "Legendär"
    },
    "meaning": {
     "en": "'Legendary!' — a moment so iconic it belongs in the hall of fame",
@@ -1139,7 +1447,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Legendario!” — momento digno de la historia",
     "id": "“Legendaris!” — momen yang wajib dikenang",
     "vi": "“Huyền thoại!” — khoảnh khắc kinh điển",
-    "ko": "엄청난 장면이나 순간을 “전설”이라며 감탄할 때"
+    "ko": "엄청난 장면이나 순간을 “전설”이라며 감탄할 때",
+    "th": "'ในตำนาน!' — ช่วงเวลาที่ใช่จนควรถูกจดจำไว้",
+    "pt": "'Lendário!' — um momento tão icônico que merece o hall da fama",
+    "fr": "'Légendaire !' — un moment culte qui mérite le panthéon",
+    "de": "'Legendär!' — ein Moment so ikonisch, dass er in die Ruhmeshalle gehört"
    }
   },
   {
@@ -1159,7 +1471,11 @@ window.MALPOP_CATALOG = {
     "es": "Foto de tu vida",
     "id": "Foto terbaik seumur hidup",
     "vi": "Ảnh để đời",
-    "ko": "인생샷"
+    "ko": "인생샷",
+    "th": "รูปถ่ายระดับตำนาน",
+    "pt": "Foto da vida",
+    "fr": "Photo de légende",
+    "de": "Foto des Lebens"
    },
    "meaning": {
     "en": "'Photo of a lifetime' — the shot that's so good it looks like a magazine cover",
@@ -1168,7 +1484,11 @@ window.MALPOP_CATALOG = {
     "es": "“La foto de tu vida” — esa toma perfecta para redes",
     "id": "“Foto terbaik seumur hidup” — sekali jepret langsung sempurna",
     "vi": "“Ảnh để đời” — tấm hình đẹp nhất mọi thời đại",
-    "ko": "“인생 최고의 사진” — 다시 찍지 않아도 될 만큼 잘 나온 사진"
+    "ko": "“인생 최고의 사진” — 다시 찍지 않아도 될 만큼 잘 나온 사진",
+    "th": "'รูปแห่งชีวิต' — รูปที่งามจนเหมือนปกนิตยสาร",
+    "pt": "'Foto da vida' — a foto tão boa que parece capa de revista",
+    "fr": "'Photo d'une vie' — le cliché si réussi qu'il ressemble à une couverture de magazine",
+    "de": "'Foto des Lebens' — so gut, dass es aussieht wie ein Magazincover"
    }
   },
   {
@@ -1188,7 +1508,11 @@ window.MALPOP_CATALOG = {
     "es": "Perfecto nivel dios",
     "id": "Sempurna banget",
     "vi": "Hoàn hảo tuyệt đối",
-    "ko": "갓벽해"
+    "ko": "갓벽해",
+    "th": "เพอร์เฟกต์ระดับพระเจ้า",
+    "pt": "Perfeição divina",
+    "fr": "Parfait divin",
+    "de": "Gottgenial perfekt"
    },
    "meaning": {
     "en": "'Godly perfect' — blend of 'god' and 'perfect', for something flawless",
@@ -1197,7 +1521,11 @@ window.MALPOP_CATALOG = {
     "es": "“Perfecto nivel dios” — mezcla de 'dios' y 'perfecto'",
     "id": "“Sempurna banget” — gabungan 'dewa' dan 'sempurna'",
     "vi": "“Hoàn hảo tuyệt đối” — ghép 'thần' và 'hoàn hảo'",
-    "ko": "“갓(God) + 완벽” — 흠 잡을 데 없이 완벽하다는 뜻"
+    "ko": "“갓(God) + 완벽” — 흠 잡을 데 없이 완벽하다는 뜻",
+    "th": "'เพอร์เฟกต์ระดับพระเจ้า' — คำผสม 'god + perfect' ใช้กับสิ่งที่ไร้ที่ติ",
+    "pt": "'Perfeito dos deuses' — mistura de 'god' e 'perfect' para algo impecável",
+    "fr": "'Parfait comme un dieu' — mélange de « god » et « parfait » pour quelque chose d'impeccable",
+    "de": "'Göttlich perfekt' — Mischung aus 'god' und 'perfect' für etwas Makelloses"
    }
   },
   {
@@ -1217,7 +1545,11 @@ window.MALPOP_CATALOG = {
     "es": "La rompió",
     "id": "Bikin heboh",
     "vi": "Cháy nổ luôn",
-    "ko": "찢었다"
+    "ko": "찢었다",
+    "th": "ยอดเยี่ยมสุด ๆ",
+    "pt": "Arrasou",
+    "fr": "Il a tout déchiré",
+    "de": "Zerlegt"
    },
    "meaning": {
     "en": "'Crushed it!' — blew the stage, the game, or the performance out of the water",
@@ -1226,7 +1558,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡La rompió!” — cuando alguien brilla en escena",
     "id": "“Bikin heboh!” — penampilan yang benar-benar memukau",
     "vi": "“Cháy nổ luôn!” — thể hiện đỉnh cao trên sân khấu",
-    "ko": "무대·경기 등을 완전히 압도했을 때 “발군이었다”는 뜻"
+    "ko": "무대·경기 등을 완전히 압도했을 때 “발군이었다”는 뜻",
+    "th": "'เผาเวที!' — เป่าทั้งเวที ทั้งเกม หรือการแสดงจนกระจุย",
+    "pt": "'Arrasou!' — dominou o palco, o jogo ou a apresentação",
+    "fr": "'Il a tout déchiré !' — a cartonné sur scène, au jeu ou dans sa prestation",
+    "de": "'Zerlegt!' — Bühne, Spiel oder Auftritt komplett gesprengt"
    }
   },
   {
@@ -1246,7 +1582,11 @@ window.MALPOP_CATALOG = {
     "es": "Energía de locos",
     "id": "Energi gila-gilaan",
     "vi": "Năng lượng cực cháy",
-    "ko": "미친 텐션"
+    "ko": "미친 텐션",
+    "th": "พลังล้นทะลัก",
+    "pt": "Energia insana",
+    "fr": "Énergie folle",
+    "de": "Wahnsinns-Energie"
    },
    "meaning": {
     "en": "'Insane energy' — when someone's hype level is off the charts",
@@ -1255,7 +1595,11 @@ window.MALPOP_CATALOG = {
     "es": "“Energía de locos” — alguien que está a tope de intensidad",
     "id": "“Energi gila-gilaan” — orang yang super bersemangat",
     "vi": "“Năng lượng cực cháy” — ai đó đang bùng nổ hết cỡ",
-    "ko": "누군가의 기세나 흥이 비정상적으로 넘칠 때 쓰는 말"
+    "ko": "누군가의 기세나 흥이 비정상적으로 넘칠 때 쓰는 말",
+    "th": "'พลังบ้า!' — เมื่อใครสักคนอัดอั้นความมันส์ไว้ไม่อยู่",
+    "pt": "'Energia insana' — quando a animação de alguém passa de todos os limites",
+    "fr": "'Énergie de fou' — quand quelqu'un est survolté au-delà des limites",
+    "de": "'Verrückte Energie' — wenn jemandes Hype-Level durch die Decke geht"
    }
   },
   {
@@ -1275,7 +1619,11 @@ window.MALPOP_CATALOG = {
     "es": "Toca cortar lazos",
     "id": "Waktunya putusin",
     "vi": "Đến lúc cắt đứt",
-    "ko": "손절각"
+    "ko": "손절각",
+    "th": "ได้เวลาตัดสัมพันธ์",
+    "pt": "Hora de cortar laços",
+    "fr": "C'est l'heure de couper les ponts",
+    "de": "Zeit, den Kontakt abzubrechen"
    },
    "meaning": {
     "en": "'Time to cut ties' — a signal that a relationship or deal has hit its limit",
@@ -1284,7 +1632,11 @@ window.MALPOP_CATALOG = {
     "es": "“Toca cortar lazos” — esa relación llegó a su límite",
     "id": "“Waktunya putusin” — hubungan atau kerja sama sudah mentok",
     "vi": "“Đến lúc cắt đứt” — mối quan hệ đã chạm giới hạn",
-    "ko": "“손절할 각오” — 관계를 끊어야 할 시점이라는 뜻"
+    "ko": "“손절할 각오” — 관계를 끊어야 할 시점이라는 뜻",
+    "th": "'ได้เวลาตัดสัมพันธ์' — สัญญาณว่าความสัมพันธ์หรือดีลมาถึงขีดจำกัดแล้ว",
+    "pt": "'Hora de cortar laços' — um sinal de que uma relação ou acordo chegou ao limite",
+    "fr": "'L'heure de couper les ponts' — le signal qu'une relation ou un deal a atteint sa limite",
+    "de": "'Zeit, die Beziehung zu kappen' — ein Zeichen, dass eine Beziehung oder ein Deal am Limit ist"
    }
   },
   {
@@ -1304,7 +1656,11 @@ window.MALPOP_CATALOG = {
     "es": "Presumir",
     "id": "Pamer",
     "vi": "Khoe hàng",
-    "ko": "플렉스"
+    "ko": "플렉스",
+    "th": "โชว์รวย",
+    "pt": "Flex",
+    "fr": "Flex",
+    "de": "Flex"
    },
    "meaning": {
     "en": "'Flex' — showing off a little, usually by treating yourself or friends",
@@ -1313,7 +1669,11 @@ window.MALPOP_CATALOG = {
     "es": "“Presumir” — darse un gusto o invitar a los amigos",
     "id": "“Pamer” — mentraktir atau beli barang buat pamer tipis-tipis",
     "vi": "“Khoe hàng” — hào phóng khao bạn bè hoặc sắm đồ xịn",
-    "ko": "“플렉스(flex)” — 남에게 돈 씀씀이를 살짝 자랑하는 것"
+    "ko": "“플렉스(flex)” — 남에게 돈 씀씀이를 살짝 자랑하는 것",
+    "th": "'Flex' — อวดนิด ๆ ปกติด้วยการเลี้ยงตัวเองหรือเพื่อน",
+    "pt": "'Flex' — se exibir um pouco, geralmente pagando algo pra si ou pros amigos",
+    "fr": "'Flex' — un peu de frime, souvent en se faisant plaisir ou en régalant ses amis",
+    "de": "'Flex' — ein bisschen angeben, meist indem man sich oder Freunde ausgibt (bezahlt)"
    }
   },
   {
@@ -1333,7 +1693,11 @@ window.MALPOP_CATALOG = {
     "es": "Billetera vacía",
     "id": "Dompet kosong",
     "vi": "Ví rỗng",
-    "ko": "텅장"
+    "ko": "텅장",
+    "th": "กระเป๋าแบน",
+    "pt": "Carteira vazia",
+    "fr": "Portefeuille vide",
+    "de": "Leeres Konto"
    },
    "meaning": {
     "en": "'Empty account' — when your wallet goes from full to zero after payday splurges",
@@ -1342,7 +1706,11 @@ window.MALPOP_CATALOG = {
     "es": "“Billetera vacía” — cuando se vacía la cuenta tras cobrar",
     "id": "“Dompet kosong” — habis gajian langsung ludes",
     "vi": "“Ví rỗng” — vừa lĩnh lương đã tiêu sạch",
-    "ko": "“텅 빈 계좌” — 월급날 바로 다 써서 통장이 비었을 때"
+    "ko": "“텅 빈 계좌” — 월급날 바로 다 써서 통장이 비었을 때",
+    "th": "'บัญชีว่างเปล่า' — เมื่อกระเป๋าเต็มแล้วกลับเป็นศูนย์หลังใช้ฉ่ำวันเงินออก",
+    "pt": "'Conta zerada' — quando a carteira vai do cheio ao zero depois dos gastos do dia do pagamento",
+    "fr": "'Compte vide' — quand le portefeuille passe du plein à zéro après les folies du jour de paie",
+    "de": "'Leeres Konto' — wenn das Portemonnaie nach dem Zahltag-Rausch von voll auf null fällt"
    }
   },
   {
@@ -1362,7 +1730,11 @@ window.MALPOP_CATALOG = {
     "es": "Ladrón de sueldo",
     "id": "Maling gaji",
     "vi": "Kẻ trộm lương",
-    "ko": "월급루팡"
+    "ko": "월급루팡",
+    "th": "ขโมยเงินเดือน",
+    "pt": "Ladrão de salário",
+    "fr": "Voleur de salaire",
+    "de": "Gehaltsdieb"
    },
    "meaning": {
     "en": "'Salary thief' — clocking in just to get paid without doing much",
@@ -1371,7 +1743,11 @@ window.MALPOP_CATALOG = {
     "es": "“Ladrón de sueldo” — cobra sin esforzarse mucho",
     "id": "“Maling gaji” — kerja cuma buat gajian sambil nganggur",
     "vi": "“Kẻ trộm lương” — đi làm chỉ để lĩnh lương mà không làm gì",
-    "ko": "“월급 + 루팡(도둑)” — 일은 안 하고 월급만 챙긴다는 자조"
+    "ko": "“월급 + 루팡(도둑)” — 일은 안 하고 월급만 챙긴다는 자조",
+    "th": "'ขโมยเงินเดือน' — เข้าทำงานแค่ให้ได้เงินเดือนโดยไม่ทำอะไรเท่าไหร่",
+    "pt": "'Ladrão de salário' — bater ponto só pra receber sem fazer quase nada",
+    "fr": "'Voleur de salaire' — pointer uniquement pour toucher le salaire sans trop bosser",
+    "de": "'Gehaltsdieb' — nur einstempeln, um bezahlt zu werden, ohne viel zu tun"
    }
   },
   {
@@ -1391,7 +1767,11 @@ window.MALPOP_CATALOG = {
     "es": "Salir a la hora",
     "id": "Pulang on time",
     "vi": "Tan làm đúng giờ",
-    "ko": "칼퇴"
+    "ko": "칼퇴",
+    "th": "เลิกงานตรงเวลา",
+    "pt": "Saindo na hora",
+    "fr": "Partir à l'heure",
+    "de": "Pünktlich Feierabend"
    },
    "meaning": {
     "en": "'Leaving on the dot' — short for '칼같이 퇴근', cutting out the second work ends",
@@ -1400,7 +1780,11 @@ window.MALPOP_CATALOG = {
     "es": "“Salir a la hora exacta” — cero horas extra",
     "id": "“Pulang tepat waktu” — langsung cabut pas jam habis",
     "vi": "“Tan làm đúng giờ” — hết giờ là đi ngay",
-    "ko": "“칼같이 퇴근”의 줄임말 — 정시에 바로 퇴근한다는 뜻"
+    "ko": "“칼같이 퇴근”의 줄임말 — 정시에 바로 퇴근한다는 뜻",
+    "th": "'ออกเป๊ะเวลา' — ย่อจาก '칼같이 퇴근' ออกทันทีที่เลิกงาน",
+    "pt": "'Sair na batida' — abreviação de '칼같이 퇴근', vazar no segundo que o trabalho acaba",
+    "fr": "'Partir pile à l'heure' — abrégé de '칼같이 퇴근', filer à la seconde où le boulot finit",
+    "de": "'Punktgenau Feierabend' — Kurzform von '칼같이 퇴근', in der Sekunde, in der die Arbeit endet, raus"
    }
   },
   {
@@ -1420,7 +1804,11 @@ window.MALPOP_CATALOG = {
     "es": "Cura el alma",
     "id": "Bikin tenang",
     "vi": "Chữa lành ghê",
-    "ko": "힐링된다"
+    "ko": "힐링된다",
+    "th": "เยียวยาจิตใจ",
+    "pt": "Que acalma",
+    "fr": "Ça recharge",
+    "de": "Zum Runterkommen"
    },
    "meaning": {
     "en": "'Healing' — something calms you down and restores your soul",
@@ -1429,7 +1817,11 @@ window.MALPOP_CATALOG = {
     "es": "“Me cura el alma” — algo que te relaja y recarga",
     "id": "“Bikin tenang” — hati jadi adem dan segar lagi",
     "vi": "“Chữa lành ghê” — cảm giác được nghỉ ngơi, xoa dịu tâm hồn",
-    "ko": "“힐링(치유)된다” — 마음이 편안해지고 충전되는 느낌"
+    "ko": "“힐링(치유)된다” — 마음이 편안해지고 충전되는 느낌",
+    "th": "'ฮีลใจ' — อะไรบางอย่างที่ทำให้ใจสงบและเติมพลังกลับมา",
+    "pt": "'Healing' — algo que acalma você e restaura sua alma",
+    "fr": "'Healing' — quelque chose qui apaise et régénère l'âme",
+    "de": "'Healing' — etwas, das dich beruhigt und die Seele auftankt"
    }
   },
   {
@@ -1449,7 +1841,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Qué refrescante!",
     "id": "Segar banget!",
     "vi": "Sảng khoái ghê!",
-    "ko": "사이다!"
+    "ko": "사이다!",
+    "th": "สะใจ!",
+    "pt": "Refrescante!",
+    "fr": "Rafraîchissant !",
+    "de": "Erfrischend!"
    },
    "meaning": {
     "en": "'Like soda!' — an instant refreshing feeling when someone says what you wanted to hear",
@@ -1458,7 +1854,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Como un refresco!” — cuando alguien dice justo lo que querías oír",
     "id": "“Segar banget!” — lega seperti minum soda pas haus",
     "vi": "“Sảng khoái như uống nước ngọt!” — khi ai đó nói đúng điều bạn muốn nghe",
-    "ko": "“사이다”처럼 막힌 속이 뻥 뚫리는 통쾌한 장면에 쓰는 말"
+    "ko": "“사이다”처럼 막힌 속이 뻥 뚫리는 통쾌한 장면에 쓰는 말",
+    "th": "'เหมือนน้ำอัดลม!' — ความรู้สึกสดชื่นทันทีเมื่อมีคนพูดในสิ่งที่อยากได้ยิน",
+    "pt": "'Tipo refrigerante!' — aquela sensação refrescante na hora em que alguém fala o que você queria ouvir",
+    "fr": "'Comme un soda !' — une sensation rafraîchissante instantanée quand quelqu'un dit ce qu'on voulait entendre",
+    "de": "'Wie Limo!' — ein sofortiges Erfrischungsgefühl, wenn jemand sagt, was du hören wolltest"
    }
   },
   {
@@ -1478,7 +1878,11 @@ window.MALPOP_CATALOG = {
     "es": "Aguantar hasta el final",
     "id": "Tahan terus",
     "vi": "Cố trụ đến cùng",
-    "ko": "존나 버티기"
+    "ko": "존나 버티기",
+    "th": "ทนให้ได้",
+    "pt": "Aguenta firme",
+    "fr": "Tiens bon",
+    "de": "Durchhalten"
    },
    "meaning": {
     "en": "Holding on through something brutal — “just endure it!” (short for '존나 버티기')",
@@ -1487,7 +1891,11 @@ window.MALPOP_CATALOG = {
     "es": "“Aguantar como sea” — abreviatura de “존나 버티기” (aguantar a lo bestia)",
     "id": "“Bertahan mati-matian” — singkatan dari '존나 버티기' (tahan terus)",
     "vi": "“Cố trụ đến cùng” — viết tắt của '존나 버티기' (gắng chịu đựng)",
-    "ko": "“존나 버티기”의 줄임말 — 힘든 상황을 끝까지 버텨 내라는 말"
+    "ko": "“존나 버티기”의 줄임말 — 힘든 상황을 끝까지 버텨 내라는 말",
+    "th": "ทนสู้เรื่องโหด ๆ ให้ผ่านไป — 'ทนไปก่อน!' (ย่อจาก '존나 버티기')",
+    "pt": "Segurar firme numa situação pesada — “só aguenta!” (abreviação de '존나 버티기')",
+    "fr": "Tenir bon dans un truc brutal — « endure, c'est tout ! » (abrégé de '존나 버티기')",
+    "de": "Sich durch etwas Brutales durchbeißen — „einfach aushalten!“ (Kurzform von '존나 버티기')"
    }
   },
   {
@@ -1507,7 +1915,11 @@ window.MALPOP_CATALOG = {
     "es": "Pasarse de rosca",
     "id": "Kebablasan",
     "vi": "Làm quá đà",
-    "ko": "선 넘게 반복"
+    "ko": "선 넘게 반복",
+    "th": "ยัดเยียดเกินไป",
+    "pt": "Exagero",
+    "fr": "Abusé",
+    "de": "Overkill"
    },
    "meaning": {
     "en": "Taking a joke or bit too far until it stops being funny",
@@ -1516,7 +1928,11 @@ window.MALPOP_CATALOG = {
     "es": "Repetir un chiste hasta que deja de tener gracia",
     "id": "Bercanda atau tren yang dilebih-lebihkan sampai nggak lucu lagi",
     "vi": "Đùa hay lặp một trò quá đà đến mức hết buồn cười",
-    "ko": "같은 밈이나 드립을 과하게 반복해 흥이 깨지는 것"
+    "ko": "같은 밈이나 드립을 과하게 반복해 흥이 깨지는 것",
+    "th": "เล่นมุกซ้ำจนเกินงาม จนไม่ขำแล้ว",
+    "pt": "Levar uma piada longe demais até deixar de ter graça",
+    "fr": "Pousser une blague trop loin jusqu'à ce que ça ne fasse plus rire",
+    "de": "Einen Witz so lange treiben, bis er nicht mehr lustig ist"
    }
   },
   {
@@ -1536,7 +1952,11 @@ window.MALPOP_CATALOG = {
     "es": "Bebé divino",
     "id": "Bayi dewa",
     "vi": "Em bé thần thánh",
-    "ko": "갓 + 아기"
+    "ko": "갓 + 아기",
+    "th": "พระเจ้าเบบี๋",
+    "pt": "Deus-bebê",
+    "fr": "Bébé divin",
+    "de": "God-Baby"
    },
    "meaning": {
     "en": "'God + baby' — an adorable, god-tier baby (or young idol who looks like one)",
@@ -1545,7 +1965,11 @@ window.MALPOP_CATALOG = {
     "es": "“Dios + bebé” — un bebé adorable nivel dios",
     "id": "'Dewa + bayi' — bayi yang gemas banget",
     "vi": "'Thần + em bé' — em bé đáng yêu hết nấc",
-    "ko": "“갓 + 아기” — 너무 귀여운 아기나 아기 같은 아이돌을 부르는 말"
+    "ko": "“갓 + 아기” — 너무 귀여운 아기나 아기 같은 아이돌을 부르는 말",
+    "th": "'God + baby' — เด็กน่ารักระดับพระเจ้า (หรือไอดอลวัยรุ่นที่หน้าตาเหมือนเด็ก)",
+    "pt": "'God + baby' — um bebê adorável de nível divino (ou um idol jovem com cara de bebê)",
+    "fr": "'God + baby' — un bébé adorable de niveau divin (ou un jeune idol qui y ressemble)",
+    "de": "'God + Baby' — ein göttlich süßes Baby (oder ein junger Idol, der so aussieht)"
    }
   },
   {
@@ -1565,7 +1989,11 @@ window.MALPOP_CATALOG = {
     "es": "Chic sin esfuerzo",
     "id": "Santai tapi gaya",
     "vi": "Đẹp mà như không",
-    "ko": "꾸민 듯 안 꾸민 듯"
+    "ko": "꾸민 듯 안 꾸민 듯",
+    "th": "ชิคแบบไม่พยายาม",
+    "pt": "Chique sem esforço",
+    "fr": "Chic sans effort",
+    "de": "Lässig schick"
    },
    "meaning": {
     "en": "'Styled but not styled' — that effortless, natural-looking chic",
@@ -1574,7 +2002,11 @@ window.MALPOP_CATALOG = {
     "es": "“Arreglado pero sin arreglar” — elegancia natural y sin esfuerzo",
     "id": "'Dandan tapi kayak nggak dandan' — gaya santai yang kelihatan alami",
     "vi": "'Chăm chút mà như không' — vẻ đẹp tự nhiên, nhẹ nhàng",
-    "ko": "“꾸민 듯 안 꾸민 듯”의 줄임말 — 자연스러운 멋"
+    "ko": "“꾸민 듯 안 꾸민 듯”의 줄임말 — 자연스러운 멋",
+    "th": "'แต่งเหมือนไม่แต่ง' — ชิคแบบธรรมชาติไม่พยายาม",
+    "pt": "'Montado sem parecer montado' — aquele chique natural e despretensioso",
+    "fr": "'Stylé mais pas stylé' — un chic naturel qui a l'air sans effort",
+    "de": "'Gestylt, als wär's nicht gestylt' — dieser unangestrengte, natürliche Chic"
    }
   },
   {
@@ -1594,7 +2026,11 @@ window.MALPOP_CATALOG = {
     "es": "Comida en solitario",
     "id": "Makan sendirian",
     "vi": "Ăn một mình",
-    "ko": "혼자 밥 먹기"
+    "ko": "혼자 밥 먹기",
+    "th": "กินข้าวคนเดียว",
+    "pt": "Refeição solo",
+    "fr": "Repas en solo",
+    "de": "Alleine essen"
    },
    "meaning": {
     "en": "Eating alone — a totally everyday word",
@@ -1603,7 +2039,11 @@ window.MALPOP_CATALOG = {
     "es": "Comer solo — palabra de todos los días",
     "id": "Makan sendirian — istilah sehari-hari",
     "vi": "Ăn cơm một mình — từ thường ngày",
-    "ko": "“혼자 밥 먹기”의 줄임말 — 혼자서 하는 식사"
+    "ko": "“혼자 밥 먹기”의 줄임말 — 혼자서 하는 식사",
+    "th": "กินข้าวคนเดียว — คำธรรมดาในชีวิตประจำวัน",
+    "pt": "Comer sozinho — uma palavra totalmente do dia a dia",
+    "fr": "Manger seul — un mot tout ce qu'il y a de quotidien",
+    "de": "Alleine essen — ein ganz alltägliches Wort"
    }
   },
   {
@@ -1623,7 +2063,11 @@ window.MALPOP_CATALOG = {
     "es": "Karaoke en solitario",
     "id": "Karaoke sendirian",
     "vi": "Hát karaoke một mình",
-    "ko": "혼자 노래방"
+    "ko": "혼자 노래방",
+    "th": "คาราโอเกะคนเดียว",
+    "pt": "Karaokê solo",
+    "fr": "Karaoké en solo",
+    "de": "Solo-Karaoke"
    },
    "meaning": {
     "en": "'Alone + karaoke' — singing your heart out all by yourself",
@@ -1632,7 +2076,11 @@ window.MALPOP_CATALOG = {
     "es": "“Solo + karaoke” — cantar a todo pulmón sin compañía",
     "id": "'Sendiri + karaoke' — nyanyi puas-puas sendirian",
     "vi": "'Một mình + karaoke' — hát thả ga một mình",
-    "ko": "“혼자 노래방”의 줄임말 — 혼자서 실컷 노래 부르기"
+    "ko": "“혼자 노래방”의 줄임말 — 혼자서 실컷 노래 부르기",
+    "th": "'คนเดียว + คาราโอเกะ' — ร้องเพลงเต็มที่คนเดียว",
+    "pt": "'Sozinho + karaokê' — cantar com toda a alma só você",
+    "fr": "'Seul + karaoké' — chanter à pleins poumons tout seul",
+    "de": "'Allein + Karaoke' — sich so richtig allein die Seele aus dem Leib singen"
    }
   },
   {
@@ -1652,7 +2100,11 @@ window.MALPOP_CATALOG = {
     "es": "Brunch",
     "id": "Brunch",
     "vi": "Bữa sáng muộn",
-    "ko": "아침 + 점심"
+    "ko": "아침 + 점심",
+    "th": "มื้อสาย",
+    "pt": "Brunch",
+    "fr": "Brunch",
+    "de": "Brunch"
    },
    "meaning": {
     "en": "'Morning + lunch' — brunch, the lazy weekend meal",
@@ -1661,7 +2113,11 @@ window.MALPOP_CATALOG = {
     "es": "“Desayuno + almuerzo” — brunch de fin de semana",
     "id": "'Pagi + siang' — brunch santai akhir pekan",
     "vi": "'Sáng + trưa' — bữa brunch cuối tuần thong thả",
-    "ko": "“아침 + 점심”의 줄임말 — 늦게 먹는 아침 겸 점심"
+    "ko": "“아침 + 점심”의 줄임말 — 늦게 먹는 아침 겸 점심",
+    "th": "'เช้า + เที่ยง' — บรันช์ มื้อสุดชิลวันหยุด",
+    "pt": "'Manhã + almoço' — brunch, a refeição preguiçosa de fim de semana",
+    "fr": "'Matin + midi' — le brunch, le repas fainéant du week-end",
+    "de": "'Morgen + Mittag' — Brunch, das gemütliche Wochenendessen"
    }
   },
   {
@@ -1681,7 +2137,11 @@ window.MALPOP_CATALOG = {
     "es": "Dulce y salado",
     "id": "Manis asin",
     "vi": "Ngọt mặn",
-    "ko": "달고 짠"
+    "ko": "달고 짠",
+    "th": "หวานเค็ม",
+    "pt": "Doce e salgado",
+    "fr": "Sucré-salé",
+    "de": "Süß & salzig"
    },
    "meaning": {
     "en": "'Sweet + salty' — the irresistible combo of sweet and savory",
@@ -1690,7 +2150,11 @@ window.MALPOP_CATALOG = {
     "es": "“Dulce + salado” — la combinación irresistible",
     "id": "'Manis + asin' — kombinasi yang bikin nagih",
     "vi": "'Ngọt + mặn' — sự kết hợp gây nghiện",
-    "ko": "“달고 짠”의 줄임말 — 달달하면서 짠맛 나는 조합"
+    "ko": "“달고 짠”의 줄임말 — 달달하면서 짠맛 나는 조합",
+    "th": "'หวาน + เค็ม' — สูตรผสมที่อร่อยจนหยุดไม่ได้",
+    "pt": "'Doce + salgado' — a combinação irresistível de doce com salgado",
+    "fr": "'Sucré + salé' — le mélange irrésistible du sucré et du salé",
+    "de": "'Süß + salzig' — die unwiderstehliche Kombi aus süß und herzhaft"
    }
   },
   {
@@ -1710,7 +2174,11 @@ window.MALPOP_CATALOG = {
     "es": "Alma sensible al picante",
     "id": "Si lemah pedas",
     "vi": "Người sợ cay",
-    "ko": "맵찔이"
+    "ko": "맵찔이",
+    "th": "คนกินเผ็ดไม่เก่ง",
+    "pt": "Fraco pro picante",
+    "fr": "Nul en piquant",
+    "de": "Scharf-Weichei"
    },
    "meaning": {
     "en": "Someone who can't handle spicy food at all",
@@ -1719,7 +2187,11 @@ window.MALPOP_CATALOG = {
     "es": "Alguien que no aguanta nada el picante",
     "id": "Orang yang nggak kuat makan pedas",
     "vi": "Người hoàn toàn không chịu được đồ cay",
-    "ko": "매운 것을 잘 못 먹는 사람을 귀엽게 이르는 말"
+    "ko": "매운 것을 잘 못 먹는 사람을 귀엽게 이르는 말",
+    "th": "คนที่กินของเผ็ดไม่ได้เลยสักนิด",
+    "pt": "Alguém que não aguenta comida picante de jeito nenhum",
+    "fr": "Quelqu'un qui ne supporte pas du tout le piment",
+    "de": "Jemand, der überhaupt kein Scharfes verträgt"
    }
   },
   {
@@ -1739,7 +2211,11 @@ window.MALPOP_CATALOG = {
     "es": "Amante del pan",
     "id": "Cewek pecinta roti",
     "vi": "Cô nàng mê bánh mì",
-    "ko": "빵 러버"
+    "ko": "빵 러버",
+    "th": "สาวรักขนมปัง",
+    "pt": "Apaixonada por pão",
+    "fr": "Accro au pain",
+    "de": "Brot-Fan"
    },
    "meaning": {
     "en": "A girl who is crazy about bread and bakeries",
@@ -1748,7 +2224,11 @@ window.MALPOP_CATALOG = {
     "es": "Chica loca por el pan y las panaderías",
     "id": "Cewek yang gila banget sama roti",
     "vi": "Cô gái mê bánh mì đến phát cuồng",
-    "ko": "빵을 유난히 좋아하는 여성을 귀엽게 부르는 말 (남성은 빵돌이)"
+    "ko": "빵을 유난히 좋아하는 여성을 귀엽게 부르는 말 (남성은 빵돌이)",
+    "th": "สาวที่บ้าขนมปังและร้านเบเกอรี่มาก",
+    "pt": "Uma garota louca por pão e padarias",
+    "fr": "Une fille folle de pain et de boulangeries",
+    "de": "Ein Mädchen, das verrückt nach Brot und Bäckereien ist"
    }
   },
   {
@@ -1768,7 +2248,11 @@ window.MALPOP_CATALOG = {
     "es": "Chica casera",
     "id": "Cewek rumah",
     "vi": "Cô nàng mê ở nhà",
-    "ko": "집 러버"
+    "ko": "집 러버",
+    "th": "สาวติดบ้าน",
+    "pt": "Caseira",
+    "fr": "Casanier",
+    "de": "Stubenhockerin"
    },
    "meaning": {
     "en": "A homebody girl who'd rather stay home than go out",
@@ -1777,7 +2261,11 @@ window.MALPOP_CATALOG = {
     "es": "Chica casera que prefiere quedarse en casa",
     "id": "Cewek yang lebih suka di rumah daripada keluar",
     "vi": "Cô gái thích ở nhà hơn ra ngoài",
-    "ko": "나가는 것보다 집에 있는 걸 좋아하는 여성 (남성은 집돌이)"
+    "ko": "나가는 것보다 집에 있는 걸 좋아하는 여성 (남성은 집돌이)",
+    "th": "สาวติดบ้านที่ชอบอยู่บ้านมากกว่าออกไปข้างนอก",
+    "pt": "Uma garota caseira que prefere ficar em casa a sair",
+    "fr": "Une fille casanière qui préfère rester à la maison plutôt que sortir",
+    "de": "Ein Mädchen, das lieber zu Hause bleibt, als rauszugehen"
    }
   },
   {
@@ -1797,7 +2285,11 @@ window.MALPOP_CATALOG = {
     "es": "Alma de la fiesta",
     "id": "Si gaul",
     "vi": "Người hòa đồng",
-    "ko": "아는 사람 많은 사람"
+    "ko": "아는 사람 많은 사람",
+    "th": "คนดังสังคม",
+    "pt": "Popular",
+    "fr": "Populaire",
+    "de": "Beliebt"
    },
    "meaning": {
     "en": "'Insider' — the popular, social one who knows everybody",
@@ -1806,7 +2298,11 @@ window.MALPOP_CATALOG = {
     "es": "“Insider” — el popular que conoce a todo el mundo",
     "id": "'Orang dalam' — si populer yang kenal banyak orang",
     "vi": "'Người trong cuộc' — người nổi tiếng, quen biết rộng",
-    "ko": "“인사이더”의 줄임말 — 어디서나 아는 사람이 많은 인기인"
+    "ko": "“인사이더”의 줄임말 — 어디서나 아는 사람이 많은 인기인",
+    "th": "'Insider' — คนฮอต الاجتماعيที่รู้จักทุกคน",
+    "pt": "'Insider' — o popular, sociável, que conhece todo mundo",
+    "fr": "'Insider' — le populaire, sociable, qui connaît tout le monde",
+    "de": "'Insider' — der Beliebte, Gesellige, der alle kennt"
    }
   },
   {
@@ -1826,7 +2322,11 @@ window.MALPOP_CATALOG = {
     "es": "Solitario",
     "id": "Si anti-gaul",
     "vi": "Người lạc lõng",
-    "ko": "아싸리"
+    "ko": "아싸리",
+    "th": "คนในวงแคบ",
+    "pt": "Na sua",
+    "fr": "Solitaire",
+    "de": "Einzelgänger"
    },
    "meaning": {
     "en": "'Outsider' — the opposite of 인싸; someone who keeps to their own small circle",
@@ -1835,7 +2335,11 @@ window.MALPOP_CATALOG = {
     "es": "“Outsider” — lo contrario de 인싸; alguien que anda en su mundo",
     "id": "'Orang luar' — kebalikan dari 인싸, si penyendiri",
     "vi": "'Người ngoài' — ngược lại với 인싸, thích chơi nhóm nhỏ riêng",
-    "ko": "“아웃사이더”의 줄임말 — 인싸의 반대, 조용히 자기 사람들끼리 노는 타입"
+    "ko": "“아웃사이더”의 줄임말 — 인싸의 반대, 조용히 자기 사람들끼리 노는 타입",
+    "th": "'Outsider' — ตรงข้ามกับ 인싸; คนที่ชอบอยู่กับกลุ่มเล็ก ๆ ของตัวเอง",
+    "pt": "'Outsider' — o oposto de 인싸; alguém que fica no seu próprio grupo pequeno",
+    "fr": "'Outsider' — l'inverse de 인싸 ; quelqu'un qui reste dans son petit cercle",
+    "de": "'Outsider' — das Gegenteil von 인싸; jemand, der in seinem eigenen kleinen Kreis bleibt"
    }
   },
   {
@@ -1855,7 +2359,11 @@ window.MALPOP_CATALOG = {
     "es": "Química",
     "id": "Kimia",
     "vi": "Phản ứng hóa học",
-    "ko": "케미스트리"
+    "ko": "케미스트리",
+    "th": "เคมีเข้ากัน",
+    "pt": "Química",
+    "fr": "Alchimie",
+    "de": "Chemie"
    },
    "meaning": {
     "en": "'Chemistry' — when two people click perfectly together",
@@ -1864,7 +2372,11 @@ window.MALPOP_CATALOG = {
     "es": "“Química” — cuando dos personas conectan a la perfección",
     "id": "'Kimia' — kalau dua orang cocok dan klop banget",
     "vi": "'Hóa học' — khi hai người hợp nhau cực kỳ",
-    "ko": "“케미스트리”의 줄임말 — 두 사람의 호흡이 착착 맞는 것"
+    "ko": "“케미스트리”의 줄임말 — 두 사람의 호흡이 착착 맞는 것",
+    "th": "'เคมี' — เมื่อสองคนเข้ากันได้อย่างลงตัว",
+    "pt": "'Química' — quando duas pessoas combinam perfeitamente juntas",
+    "fr": "'Chimie' — quand deux personnes collent parfaitement ensemble",
+    "de": "'Chemie' — wenn zwei Menschen perfekt zusammenpassen"
    }
   },
   {
@@ -1884,7 +2396,11 @@ window.MALPOP_CATALOG = {
     "es": "Ida y vuelta",
     "id": "Saling lempar",
     "vi": "Đối đáp qua lại",
-    "ko": "핑퐁 대화"
+    "ko": "핑퐁 대화",
+    "th": "โต้ตอบรัว ๆ",
+    "pt": "Bate-bola rápido",
+    "fr": "Joutes rapides",
+    "de": "Schneller Schlagabtausch"
    },
    "meaning": {
     "en": "Quick back-and-forth banter — like a table-tennis rally of jokes",
@@ -1893,7 +2409,11 @@ window.MALPOP_CATALOG = {
     "es": "Charla rápida de ida y vuelta, como un partido de ping-pong",
     "id": "Obrolan saling lempar cepat, kayak ping-pong",
     "vi": "Chuyện trò đối đáp nhịp nhàng như đánh bóng bàn",
-    "ko": "탁구 공처럼 말을 주고받는 속도와 호흡이 척척 맞는 것"
+    "ko": "탁구 공처럼 말을 주고받는 속도와 호흡이 척척 맞는 것",
+    "th": "การเล่นมุกโต้กันไปมาแบบไวไฟ — เหมือนตีปิงปอง",
+    "pt": "Troca rápida de piadas de um lado pro outro — como uma partida de tênis de mesa",
+    "fr": "Des échanges vifs — comme un échange de tennis de table",
+    "de": "Schnelles Hin und Her — wie ein Tischtennis-Match mit Witzen"
    }
   },
   {
@@ -1913,7 +2433,11 @@ window.MALPOP_CATALOG = {
     "es": "Verlo en directo",
     "id": "Nonton live",
     "vi": "Xem trực tiếp",
-    "ko": "본방 사수"
+    "ko": "본방 사수",
+    "th": "ดูสด",
+    "pt": "Assistir ao vivo",
+    "fr": "Regarder en direct",
+    "de": "Live gucken"
    },
    "meaning": {
     "en": "'Catch it live' — never missing an episode when it airs",
@@ -1922,7 +2446,11 @@ window.MALPOP_CATALOG = {
     "es": "“Verlo en directo” — no perderse ni un episodio cuando se emite",
     "id": "'Nonton pas tayang' — nggak pernah ketinggalan episode saat live",
     "vi": "'Xem đúng giờ phát sóng' — không bỏ lỡ tập nào khi lên sóng",
-    "ko": "“본방송 사수”의 줄임말 — 방송 시간에 꼭 본방으로 보는 것"
+    "ko": "“본방송 사수”의 줄임말 — 방송 시간에 꼭 본방으로 보는 것",
+    "th": "'ดูสด' — ไม่พลาดสักตอนเวลาออกอากาศ",
+    "pt": "'Pegar ao vivo' — nunca perder um episódio na hora em que passa",
+    "fr": "'Ne rater la diffusion pour rien' — jamais manquer un épisode à l'antenne",
+    "de": "'Live erwischen' — keine Folge verpassen, wenn sie läuft"
    }
   },
   {
@@ -1942,7 +2470,11 @@ window.MALPOP_CATALOG = {
     "es": "Maratón de series",
     "id": "Maraton nonton",
     "vi": "Cày một mạch",
-    "ko": "몰아보기"
+    "ko": "몰아보기",
+    "th": "ดูมาราธอน",
+    "pt": "Maratona",
+    "fr": "Binge-watching",
+    "de": "Binge-Watch"
    },
    "meaning": {
     "en": "'Direct run' — binge-watching a whole series from start to finish",
@@ -1951,7 +2483,11 @@ window.MALPOP_CATALOG = {
     "es": "“Maratón” — ver una serie entera de corrido",
     "id": "'Nonton maraton' — nonton serial dari awal sampai akhir tanpa berhenti",
     "vi": "'Cày trọn bộ' — xem liền một mạch từ tập đầu đến tập cuối",
-    "ko": "드라마를 처음부터 끝까지 몰아서 보는 것"
+    "ko": "드라마를 처음부터 끝까지 몰아서 보는 것",
+    "th": "'ดูรวดเดียว' — ดูซีรีส์ตั้งแต่ต้นจนจบในทีเดียว",
+    "pt": "'Corrida direta' — maratonar uma série do começo ao fim",
+    "fr": "'D'une traite' — enchaîner toute une série du début à la fin",
+    "de": "'Durchsuchten' — eine ganze Serie von Anfang bis Ende am Stück gucken"
    }
   },
   {
@@ -1971,7 +2507,11 @@ window.MALPOP_CATALOG = {
     "es": "Aviso de spoiler",
     "id": "Awas spoiler",
     "vi": "Cảnh báo spoiler",
-    "ko": "스포일러 주의"
+    "ko": "스포일러 주의",
+    "th": "คำเตือนสปอยล์",
+    "pt": "Alerta de spoiler",
+    "fr": "Alerte spoiler",
+    "de": "Spoiler-Warnung"
    },
    "meaning": {
     "en": "Spoiler alert — a warning before revealing a plot twist",
@@ -1980,7 +2520,11 @@ window.MALPOP_CATALOG = {
     "es": "“Aviso de spoiler” — aviso antes de reventar la trama",
     "id": "'Awas spoiler' — peringatan sebelum membongkar alur cerita",
     "vi": "'Cảnh báo spoiler' — nhắc trước khi tiết lộ tình tiết",
-    "ko": "“스포일러 주의”의 줄임말 — 결말을 미리 알리기 전에 던지는 경고"
+    "ko": "“스포일러 주의”의 줄임말 — 결말을 미리 알리기 전에 던지는 경고",
+    "th": "คำเตือนสปอยล์ — เตือนก่อนจะเผยจุดหักมุม",
+    "pt": "Alerta de spoiler — um aviso antes de revelar uma reviravolta",
+    "fr": "Alerte spoiler — un avertissement avant de révéler un rebondissement",
+    "de": "Spoiler-Alarm — eine Warnung, bevor ein Plot-Twist verraten wird"
    }
   },
   {
@@ -2000,7 +2544,11 @@ window.MALPOP_CATALOG = {
     "es": "Trama que frustra",
     "id": "Alur bikin gemas",
     "vi": "Cốt truyện bức bối",
-    "ko": "답답한 전개"
+    "ko": "답답한 전개",
+    "th": "ปมลุ้นอึดอัด",
+    "pt": "Build-up frustrante",
+    "fr": "Montée frustrante",
+    "de": "Frustrierender Aufbau"
    },
    "meaning": {
     "en": "A frustrating story buildup with no release — like swallowing dry sweet potato",
@@ -2009,7 +2557,11 @@ window.MALPOP_CATALOG = {
     "es": "“Batata” — una trama que atasca y no deja respirar",
     "id": "'Ubi' — alur cerita yang bikin sesak dan nggak kelar-kelar",
     "vi": "'Khoai lang' — mạch phim bức bối, nghẹn ngào không lối thoát",
-    "ko": "답답해서 속이 막히는 전개 — 목에 막힌 고구마처럼 시원하게 풀리지 않는 느낌"
+    "ko": "답답해서 속이 막히는 전개 — 목에 막힌 고구마처럼 시원하게 풀리지 않는 느낌",
+    "th": "การปูเรื่องที่อึดอัดไม่มีทางออก — เหมือนกลืนมันเทศแห้ง ๆ",
+    "pt": "Uma trama frustrante que não alivia — como engolir batata-doce seca",
+    "fr": "Une intrigue frustrante sans soulagement — comme avaler une patate douce sèche",
+    "de": "Ein frustrierender Handlungsaufbau ohne Auflösung — wie trockene Süßkartoffel runterwürgen"
    }
   },
   {
@@ -2029,7 +2581,11 @@ window.MALPOP_CATALOG = {
     "es": "Manos de oro",
     "id": "Tangan emas",
     "vi": "Bàn tay vàng",
-    "ko": "금손"
+    "ko": "금손",
+    "th": "มือทอง",
+    "pt": "Mãos de ouro",
+    "fr": "Mains en or",
+    "de": "Goldene Hände"
    },
    "meaning": {
     "en": "'Golden hands' — someone whose hands make everything look amazing",
@@ -2038,7 +2594,11 @@ window.MALPOP_CATALOG = {
     "es": "“Manos de oro” — alguien que hace todo con una habilidad increíble",
     "id": "'Tangan emas' — orang yang serba bisa bikin sesuatu jadi bagus",
     "vi": "'Bàn tay vàng' — người khéo léo làm gì cũng đẹp",
-    "ko": "만드는 것마다 잘하는 사람 — 손재주가 좋아 '금손'이라 부름"
+    "ko": "만드는 것마다 잘하는 사람 — 손재주가 좋아 '금손'이라 부름",
+    "th": "'มือทอง' — คนที่ทำอะไรก็ออกมาดูดีไปหมด",
+    "pt": "'Mãos de ouro' — alguém que faz tudo ficar incrível",
+    "fr": "'Mains en or' — quelqu'un dont les mains rendent tout magnifique",
+    "de": "'Goldene Hände' — jemand, der mit den Händen alles toll hinbekommt"
    }
   },
   {
@@ -2058,7 +2618,11 @@ window.MALPOP_CATALOG = {
     "es": "Manos torpes",
     "id": "Tangan kaku",
     "vi": "Vụng về",
-    "ko": "똥손"
+    "ko": "똥손",
+    "th": "มือใหม่หัดทำ",
+    "pt": "Mãos de cocô",
+    "fr": "Mains de caca",
+    "de": "Linke Hände"
    },
    "meaning": {
     "en": "'Poop hands' — playfully calling yourself hopeless with crafts or games",
@@ -2067,7 +2631,11 @@ window.MALPOP_CATALOG = {
     "es": "“Manos de mantequilla” — autoburla cariñosa para quien es un desastre con las manos",
     "id": "'Tangan bego' — candaan buat diri sendiri yang nggak jago bikin-bikin",
     "vi": "'Bàn tay vụng' — tự trào mình vụng về, làm gì cũng hỏng",
-    "ko": "손재주가 없어 뭐든 서툰 사람을 놀리듯 이르는 말 — 금손의 반대"
+    "ko": "손재주가 없어 뭐든 서툰 사람을 놀리듯 이르는 말 — 금손의 반대",
+    "th": "'มือขี้' — แซวตัวเองแบบขำ ๆ ว่าทำงานฝีมือหรือเล่นเกมไม่เก่งเลย",
+    "pt": "'Mãos de cocô' — zoando a si mesmo por ser um desastre em trabalhos manuais ou jogos",
+    "fr": "'Mains de caca' — se vanter (pour rire) d'être nul en bricolage ou en jeux",
+    "de": "'Kackhände' — sich spielerisch als hoffnungslos bei Basteln oder Spielen bezeichnen"
    }
   },
   {
@@ -2087,7 +2655,11 @@ window.MALPOP_CATALOG = {
     "es": "Nivel máximo",
     "id": "Level maksimal",
     "vi": "Cấp tối đa",
-    "ko": "만렙"
+    "ko": "만렙",
+    "th": "เลเวลสูงสุด",
+    "pt": "Nível máximo",
+    "fr": "Niveau max",
+    "de": "Max-Level"
    },
    "meaning": {
     "en": "'Max level' — hitting the top level in a game, or being a pro at life",
@@ -2096,7 +2668,11 @@ window.MALPOP_CATALOG = {
     "es": "“Nivel máximo” — llegar al tope en un juego o ser un crack en algo",
     "id": "'Level maks' — mentok level tertinggi di game, atau jago di bidang apa pun",
     "vi": "'Cấp tối đa' — đạt cấp cao nhất trong game, hoặc giỏi hết mức",
-    "ko": "“만 레벨”의 줄임말 — 게임의 최고 레벨, 혹은 어떤 분야의 달인"
+    "ko": "“만 레벨”의 줄임말 — 게임의 최고 레벨, 혹은 어떤 분야의 달인",
+    "th": "'เลเวลเต็ม' — ถึงเลเวลสูงสุดในเกม หรือเป็นเซียนในชีวิตจริง",
+    "pt": "'Nível máximo' — chegar ao topo num jogo, ou ser fera na vida",
+    "fr": "'Niveau max' — atteindre le plus haut niveau dans un jeu, ou être un pro de la vie",
+    "de": "'Max-Level' — das höchste Level im Spiel erreichen oder im Leben ein Profi sein"
    }
   },
   {
@@ -2116,7 +2692,11 @@ window.MALPOP_CATALOG = {
     "es": "Coqueteo",
     "id": "PDKT",
     "vi": "Tán tỉnh mập mờ",
-    "ko": "썸 타는 중"
+    "ko": "썸 타는 중",
+    "th": "คุยกันอยู่ยังไม่เป็นแฟน",
+    "pt": "Ficante sério",
+    "fr": "Plan à deux",
+    "de": "Verliebtes Dazwischen"
    },
    "meaning": {
     "en": "Seeing someone in that flirty, not-yet-official stage",
@@ -2125,7 +2705,11 @@ window.MALPOP_CATALOG = {
     "es": "Estar en esa etapa de coqueteo antes de ser pareja oficial",
     "id": "Lagi PDKT — saling suka tapi belum resmi pacaran",
     "vi": "Đang ở giai đoạn thả thính, chưa chính thức yêu nhau",
-    "ko": "“썸” + “타다” — 서로 좋아하는데 아직 사귀기 전인 단계"
+    "ko": "“썸” + “타다” — 서로 좋아하는데 아직 사귀기 전인 단계",
+    "th": "คบกันแบบคลุมเครือ ชอบกันแล้วแต่ยังไม่เป็นทางการ",
+    "pt": "Sair com alguém naquela fase de flerte, ainda sem namoro oficial",
+    "fr": "Fréquenter quelqu'un dans cette phase de flirt, pas encore officielle",
+    "de": "Sich mit jemandem in dieser flirty Phase treffen, noch nicht offiziell"
    }
   },
   {
@@ -2145,7 +2729,11 @@ window.MALPOP_CATALOG = {
     "es": "Explosión de ilusión",
     "id": "Deg-degan maksimal",
     "vi": "Rung động bùng nổ",
-    "ko": "설렘 폭발"
+    "ko": "설렘 폭발",
+    "th": "ใจเต้นระเบิด",
+    "pt": "Coração explodindo",
+    "fr": "Cœur qui explose",
+    "de": "Herz-Explosion"
    },
    "meaning": {
     "en": "'Flutter explosion' — when your heart skips so hard it's about to burst",
@@ -2154,7 +2742,11 @@ window.MALPOP_CATALOG = {
     "es": "“Explosión de ilusión” — cuando el corazón se acelera de más",
     "id": "'Ledakan deg-degan' — jantung berdebar kencang sampai mau meledak",
     "vi": "'Rung động bùng nổ' — tim đập nhanh đến mức muốn nổ tung",
-    "ko": "설레는 마음이 한계까지 치솟아 터질 듯한 상태"
+    "ko": "설레는 마음이 한계까지 치솟아 터질 듯한 상태",
+    "th": "'ความตื่นเต้นระเบิด!' — เมื่อหัวใจเต้นแรงจนแทบจะระเบิด",
+    "pt": "'Explosão de borboletas' — quando o coração acelera tanto que vai explodir",
+    "fr": "'Explosion de palpitations' — quand le cœur bat si fort qu'il est sur le point d'éclater",
+    "de": "'Kribbel-Explosion' — wenn das Herz so stark springt, dass es gleich platzt"
    }
   },
   {
@@ -2174,7 +2766,11 @@ window.MALPOP_CATALOG = {
     "es": "Feliz a tope",
     "id": "Mood lagi bagus",
     "vi": "Tâm trạng phơi phới",
-    "ko": "기분 최고"
+    "ko": "기분 최고",
+    "th": "อารมณ์ดีสุด ๆ",
+    "pt": "Sentindo incrível",
+    "fr": "Sentiment incroyable",
+    "de": "Gefühl top"
    },
    "meaning": {
     "en": "'Mood is shot up' — feeling absolutely on top of the world",
@@ -2183,7 +2779,11 @@ window.MALPOP_CATALOG = {
     "es": "“Modo euforia” — sentirte arriba, arriba, arriba",
     "id": "'Mood melambung' — lagi seneng banget sampai lupa waktu",
     "vi": "'Tâm trạng lên hương' — vui đến mức muốn bay lên",
-    "ko": "기분이 최고조로 좋아져서 어디로라도 날아갈 듯한 상태"
+    "ko": "기분이 최고조로 좋아져서 어디로라도 날아갈 듯한 상태",
+    "th": "'อารมณ์พุ่งปรี๊ด' — รู้สึกอยู่บนจุดสูงสุดของโลกเลย",
+    "pt": "'O humor disparou' — se sentindo absolutamente no topo do mundo",
+    "fr": "'Le moral a décollé' — se sentir absolument au sommet du monde",
+    "de": "'Stimmung auf Anschlag' — sich absolut auf der Spitze der Welt fühlen"
    }
   },
   {
@@ -2203,7 +2803,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Ánimo hoy también!",
     "id": "Semangat hari ini!",
     "vi": "Hôm nay cũng cố lên!",
-    "ko": "오늘도 화이팅"
+    "ko": "오늘도 화이팅",
+    "th": "สู้ ๆ วันนี้",
+    "pt": "Vai que hoje é seu dia",
+    "fr": "Courage pour aujourd'hui",
+    "de": "Du schaffst das heute"
    },
    "meaning": {
     "en": "'Fighting today too!' — classic all-day cheer to yourself or a friend",
@@ -2212,7 +2816,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Hoy también con todas las ganas!” — ánimo clásico del día a día",
     "id": "'Semangat hari ini juga!' — sorakan klasik buat diri atau teman",
     "vi": "'Hôm nay cũng cố lên nhé!' — câu cổ vũ quen thuộc mỗi ngày",
-    "ko": "“화이팅”의 한국식 발음 — 오늘 하루도 힘내자는 응원"
+    "ko": "“화이팅”의 한국식 발음 — 오늘 하루도 힘내자는 응원",
+    "th": "'สู้ ๆ วันนี้ด้วย!' — คำให้กำลังใจสุดคลาสสิกให้ตัวเองหรือเพื่อน",
+    "pt": "'Fighting hoje de novo!' — clássico incentivo o dia todo pra você ou um amigo",
+    "fr": "'Fighting encore aujourd'hui !' — l'encouragement classique pour soi ou un ami",
+    "de": "'Heute auch wieder Fighting!' — klassischer Mutmacher für sich selbst oder Freunde"
    }
   },
   {
@@ -2232,7 +2840,11 @@ window.MALPOP_CATALOG = {
     "es": "Respeto tu gusto",
     "id": "Hormati selera",
     "vi": "Tôn trọng sở thích",
-    "ko": "취향 존중"
+    "ko": "취향 존중",
+    "th": "เคารพรสนิยม",
+    "pt": "Respeitem o gosto",
+    "fr": "Respect des goûts",
+    "de": "Geschmack respektieren"
    },
    "meaning": {
     "en": "'Respect taste' — to each their own; respect everyone's preferences",
@@ -2241,7 +2853,11 @@ window.MALPOP_CATALOG = {
     "es": "“Cada quien sus gustos” — respeto por las preferencias de todos",
     "id": "'Hormati selera' — tiap orang beda selera, saling hormati",
     "vi": "'Tôn trọng sở thích' — mỗi người một gu, hãy tôn trọng nhau",
-    "ko": "“취향 존중”의 줄임말 — 남의 취향도 존중하자는 말"
+    "ko": "“취향 존중”의 줄임말 — 남의 취향도 존중하자는 말",
+    "th": "'เคารพรสนิยม' — ต่างคนต่างชอบ เคารพความชอบของทุกคน",
+    "pt": "'Respeito ao gosto' — cada um com o seu; respeite as preferências de todos",
+    "fr": "'Respect des goûts' — à chacun ses préférences, on respecte tout le monde",
+    "de": "'Geschmack respektieren' — jedem das Seine; respektiere die Vorlieben aller"
    }
   },
   {
@@ -2261,7 +2877,11 @@ window.MALPOP_CATALOG = {
     "es": "Segundo favorito",
     "id": "Bias kedua",
     "vi": "Thần tượng số hai",
-    "ko": "두 번째 최애"
+    "ko": "두 번째 최애",
+    "th": "ที่สองในใจ",
+    "pt": "Segundo favorito",
+    "fr": "Deuxième favori",
+    "de": "Zweit-Liebling"
    },
    "meaning": {
     "en": "'Second favorite' — your backup bias after your number one",
@@ -2270,7 +2890,11 @@ window.MALPOP_CATALOG = {
     "es": "“Segundo favorito” — tu favorito número dos después del primero",
     "id": "'Bias kedua' — idola cadangan setelah bias utama",
     "vi": "“Thần tượng số hai” — người bạn thích thứ hai sau thần tượng chính",
-    "ko": "“차선 + 최애”의 줄임말 — 두 번째로 좋아하는 아이돌"
+    "ko": "“차선 + 최애”의 줄임말 — 두 번째로 좋아하는 아이돌",
+    "th": "'ที่รักอันดับสอง' — ไอดอลสำรองรองจากอันดับหนึ่งของคุณ",
+    "pt": "'Segundo favorito' — seu viés reserva depois do número um",
+    "fr": "'Deuxième favori' — ton favori de secours après le numéro un",
+    "de": "'Zweiter Favorit' — dein Backup-Bias nach der Nummer eins"
    }
   },
   {
@@ -2290,7 +2914,11 @@ window.MALPOP_CATALOG = {
     "es": "Guapo y tierno",
     "id": "Ganteng dan hangat",
     "vi": "Soái ca ấm áp",
-    "ko": "훈훈한 남자"
+    "ko": "훈훈한 남자",
+    "th": "หนุ่มหล่ออบอุ่น",
+    "pt": "Bonito e gentil",
+    "fr": "Beau et tendre",
+    "de": "Hübscher Schatz"
    },
    "meaning": {
     "en": "A guy who's handsome, warm and kind — not just good-looking",
@@ -2299,7 +2927,11 @@ window.MALPOP_CATALOG = {
     "es": "Un chico guapo y además cálido y amable",
     "id": "Cowok ganteng yang juga hangat dan baik hati",
     "vi": "Chàng trai vừa đẹp trai vừa ấm áp, tốt bụng",
-    "ko": "“훈훈한 남자”의 줄임말 — 잘생기고 분위기까지 따뜻한 남성"
+    "ko": "“훈훈한 남자”의 줄임말 — 잘생기고 분위기까지 따뜻한 남성",
+    "th": "ผู้ชายที่ทั้งหล่อ อบอุ่น และใจดี — ไม่ใช่แค่หน้าตาดี",
+    "pt": "Um cara bonito, caloroso e gentil — não só de boa aparência",
+    "fr": "Un mec beau, chaleureux et gentil — pas seulement beau gosse",
+    "de": "Ein Typ, der gut aussieht, warmherzig und lieb ist — nicht nur attraktiv"
    }
   },
   {
@@ -2319,7 +2951,11 @@ window.MALPOP_CATALOG = {
     "es": "Diosa",
     "id": "Dewi",
     "vi": "Nữ thần",
-    "ko": "여신"
+    "ko": "여신",
+    "th": "เทพธิดา",
+    "pt": "Deusa",
+    "fr": "Déesse",
+    "de": "Göttin"
    },
    "meaning": {
     "en": "'Goddess' — a woman so stunning she seems divine",
@@ -2328,7 +2964,11 @@ window.MALPOP_CATALOG = {
     "es": "“Diosa” — una mujer tan guapa que parece divina",
     "id": "'Dewi' — cewek yang cantiknya kayak dewi",
     "vi": "'Nữ thần' — cô gái đẹp như nữ thần",
-    "ko": "외모와 분위기가 압도적으로 아름다운 여성을 높여 부르는 말"
+    "ko": "외모와 분위기가 압도적으로 아름다운 여성을 높여 부르는 말",
+    "th": "'เทพธิดา' — ผู้หญิงที่งดงามราวกับลงมาจากสวรรค์",
+    "pt": "'Deusa' — uma mulher tão deslumbrante que parece divina",
+    "fr": "'Déesse' — une femme si éblouissante qu'elle paraît divine",
+    "de": "'Göttin' — eine Frau so umwerfend, dass sie göttlich wirkt"
    }
   },
   {
@@ -2348,7 +2988,11 @@ window.MALPOP_CATALOG = {
     "es": "El hijo perfecto de la amiga de mamá",
     "id": "Anak sempurna teman ibu",
     "vi": "Con nhà người ta",
-    "ko": "엄마 친구의 아들"
+    "ko": "엄마 친구의 아들",
+    "th": "ลูกเพื่อนแม่",
+    "pt": "Filho da amiga da mamãe",
+    "fr": "Le fils de l'amie de maman",
+    "de": "Sohn von Mamas Freundin"
    },
    "meaning": {
     "en": "'Mom's friend's son' — the flawless overachiever every parent compares you to",
@@ -2357,7 +3001,11 @@ window.MALPOP_CATALOG = {
     "es": "“El hijo de la amiga de mamá” — el modelo perfecto con el que te comparan",
     "id": "'Anak teman ibu' — sosok serba sempurna yang sering dibandingkan sama orang tua",
     "vi": "“Con nhà người ta” — nhân vật hoàn hảo mà bố mẹ hay so sánh",
-    "ko": "“엄마 친구 아들”의 줄임말 — 부모들이 자주 비교하는 완벽한 옆집 아이"
+    "ko": "“엄마 친구 아들”의 줄임말 — 부모들이 자주 비교하는 완벽한 옆집 아이",
+    "th": "'ลูกชายเพื่อนแม่' — เด็กเพอร์เฟกต์ที่พ่อแม่ชอบเอามาเปรียบเทียบกับคุณ",
+    "pt": "'Filho da amiga da mamãe' — o exemplo perfeito que todo pai usa pra te comparar",
+    "fr": "'Le fils de l'amie de maman' — l'élève parfait que tous les parents te comparent",
+    "de": "'Der Sohn von Mamas Freundin' — der makellose Überflieger, mit dem dich jeder vergleicht"
    }
   },
   {
@@ -2377,7 +3025,11 @@ window.MALPOP_CATALOG = {
     "es": "Doble moral",
     "id": "Standar ganda",
     "vi": "Tiêu chuẩn kép",
-    "ko": "내가 하면 로맨스"
+    "ko": "내가 하면 로맨스",
+    "th": "สองมาตรฐาน",
+    "pt": "Dois pesos, duas medidas",
+    "fr": "Deux poids, deux mesures",
+    "de": "Doppelmoral"
    },
    "meaning": {
     "en": "'If I do it it's romance, if you do it it's a problem' — classic double standard",
@@ -2386,7 +3038,11 @@ window.MALPOP_CATALOG = {
     "es": "“Si lo hago yo es romance, si lo haces tú es un problema” — doble moral",
     "id": "'Kalau aku romantis, kalau kamu masalah' — standar ganda",
     "vi": "“Mình làm là lãng mạn, người ta làm là vấn đề” — tiêu chuẩn kép",
-    "ko": "“내가 하면 로맨스, 남이 하면 불륜”의 줄임말 — 이중 잣대"
+    "ko": "“내가 하면 로맨스, 남이 하면 불륜”의 줄임말 — 이중 잣대",
+    "th": "'ฉันทำคือโรแมนซ์ คนอื่นทำคือปัญหา' — สองมาตรฐานคลาสสิก",
+    "pt": "'Se eu faço é romance, se você faz é problema' — clássico dois pesos, duas medidas",
+    "fr": "'Si je le fais, c'est du romantisme ; si tu le fais, c'est un problème' — le classique deux poids, deux mesures",
+    "de": "'Mach ich's, ist es Romantik; machst du's, ist es ein Problem' — die klassische Doppelmoral"
    }
   },
   {
@@ -2406,7 +3062,11 @@ window.MALPOP_CATALOG = {
     "es": "Estallido repentino",
     "id": "Tiba-tiba emosi",
     "vi": "Nổi cơn đột ngột",
-    "ko": "갑자기 흥분"
+    "ko": "갑자기 흥분",
+    "th": "ระเบิดอารมณ์",
+    "pt": "Surto repentino",
+    "fr": "Coup de sang",
+    "de": "Kurzschluss"
    },
    "meaning": {
     "en": "'Sudden acceleration' — snapping or blowing up out of nowhere",
@@ -2415,7 +3075,11 @@ window.MALPOP_CATALOG = {
     "es": "“Acelerada” — explotar o perder los estribos de repente",
     "id": "'Ngebut tiba-tiba' — tiba-tiba naik emosi atau ngamuk",
     "vi": "'Tăng tốc đột ngột' — tự nhiên nổi cơn, mất bình tĩnh",
-    "ko": "“급발진” 그대로 — 아무 예고 없이 갑자기 화를 내거나 흥분하는 것"
+    "ko": "“급발진” 그대로 — 아무 예고 없이 갑자기 화를 내거나 흥분하는 것",
+    "th": "'ออกตัวแรง' — เครียดหรือโมโหขึ้นมาอย่างไม่มีปี่มีขลุ่ย",
+    "pt": "'Aceleração repentina' — explodir de raiva do nada",
+    "fr": "'Accélération soudaine' — péter un câble ou exploser sans prévenir",
+    "de": "'Plötzliche Explosion' — aus dem Nichts aufbrausen oder hochgehen"
    }
   },
   {
@@ -2435,7 +3099,11 @@ window.MALPOP_CATALOG = {
     "es": "Verdad que duele",
     "id": "Fakta pedas",
     "vi": "Sự thật phũ phàng",
-    "ko": "팩트 폭격"
+    "ko": "팩트 폭격",
+    "th": "ความจริงจ้วงใจ",
+    "pt": "Verdade na cara",
+    "fr": "Vérité qui pique",
+    "de": "Brutale Wahrheit"
    },
    "meaning": {
     "en": "'Fact bombing' — hitting someone with a truth so blunt it hurts",
@@ -2444,7 +3112,11 @@ window.MALPOP_CATALOG = {
     "es": "“Bombardeo de verdades” — soltar una verdad tan directa que duele",
     "id": "'Bombardir fakta' — menyebut kenyataan dengan pedas tapi benar",
     "vi": "'Dội bom sự thật' — nói thẳng sự thật phũ đến mức đau lòng",
-    "ko": "“팩트 폭격”의 줄임말 — 듣기 싫어도 맞는 말을 정면으로 찌르는 것"
+    "ko": "“팩트 폭격”의 줄임말 — 듣기 싫어도 맞는 말을 정면으로 찌르는 것",
+    "th": "'ระดมความจริง' — กระแทกความจริงที่ตรงจนเจ็บใส่หน้า",
+    "pt": "'Bombardeio de fatos' — acertar alguém com uma verdade tão direta que dói",
+    "fr": "'Bombardement de faits' — balancer une vérité tellement franche que ça fait mal",
+    "de": "'Faktenbombe' — jemandem eine so schonungslose Wahrheit um die Ohren hauen, dass es weh tut"
    }
   },
   {
@@ -2464,7 +3136,11 @@ window.MALPOP_CATALOG = {
     "es": "Me dio en el hueso",
     "id": "Kena tembak",
     "vi": "Bị chọc trúng tim đen",
-    "ko": "뼈 때렸어"
+    "ko": "뼈 때렸어",
+    "th": "โดนจี้จุด",
+    "pt": "Foi exposto",
+    "fr": "Croqué",
+    "de": "Getroffen"
    },
    "meaning": {
     "en": "'Hit the bone' — got called out so accurately it stung",
@@ -2473,7 +3149,11 @@ window.MALPOP_CATALOG = {
     "es": "“Me dio en el hueso” — me lo dijo tan directo que me dolió",
     "id": "'Kena tulang' — dibilangin sampai kena banget di hati",
     "vi": "'Trúng xương' — bị nói trúng tim đen, đau điếng",
-    "ko": "“뼈를 맞았다”는 뜻 — 듣기 싫은 팩트에 정통으로 긁혔을 때"
+    "ko": "“뼈를 맞았다”는 뜻 — 듣기 싫은 팩트에 정통으로 긁혔을 때",
+    "th": "'โดนกระดูก' — โดนจับผิดแบบตรงเป๊ะจนเจ็บ",
+    "pt": "'Acertou o osso' — foi exposto com tanta precisão que doeu",
+    "fr": "'Touché à l'os' — tellement bien cerné que ça pique",
+    "de": "'Ins Schwarze getroffen' — so genau bloßgestellt, dass es wehtat"
    }
   },
   {
@@ -2493,7 +3173,11 @@ window.MALPOP_CATALOG = {
     "es": "Giro inesperado",
     "id": "Plot twist",
     "vi": "Cú lật kèo",
-    "ko": "반전"
+    "ko": "반전",
+    "th": "หักมุม",
+    "pt": "Reviravolta",
+    "fr": "Rebondissement",
+    "de": "Plot Twist"
    },
    "meaning": {
     "en": "'Twist' — when the story suddenly flips in a totally unexpected way",
@@ -2502,7 +3186,11 @@ window.MALPOP_CATALOG = {
     "es": "“Giro inesperado” — cuando la historia da un vuelco total",
     "id": "'Twist' — cerita tiba-tiba berbalik tak terduga",
     "vi": "'Cú lật kèo' — câu chuyện đột ngột đảo chiều bất ngờ",
-    "ko": "예상과 전혀 다른 방향으로 상황이 뒤집히는 것"
+    "ko": "예상과 전혀 다른 방향으로 상황이 뒤집히는 것",
+    "th": "'หักมุม' — เมื่อเรื่องราวพลิกผันแบบคาดไม่ถึง",
+    "pt": "'Reviravolta' — quando a história vira de cabeça para baixo de um jeito totalmente inesperado",
+    "fr": "'Twist' — quand l'histoire bascule d'un coup de façon totalement inattendue",
+    "de": "'Wendung' — wenn sich die Geschichte plötzlich völlig unerwartet dreht"
    }
   },
   {
@@ -2522,7 +3210,11 @@ window.MALPOP_CATALOG = {
     "es": "Cerebro en pausa",
     "id": "Otak nge-hang",
     "vi": "Não đơ luôn",
-    "ko": "뇌 정지"
+    "ko": "뇌 정지",
+    "th": "สมองหยุดทำงาน",
+    "pt": "Cérebro congelou",
+    "fr": "Cerveau en panne",
+    "de": "Gehirn-Freeze"
    },
    "meaning": {
     "en": "'Brain stopped' — when you're so shocked or confused your mind goes blank",
@@ -2531,7 +3223,11 @@ window.MALPOP_CATALOG = {
     "es": "“Cerebro en pausa” — quedarte en blanco por la impresión",
     "id": "'Otak hang' — bingung sampai pikiran jadi kosong",
     "vi": "'Não đơ' — sốc đến mức đầu óc trống rỗng",
-    "ko": "너무 놀라거나 어이없어서 생각이 멈춰 버리는 상태"
+    "ko": "너무 놀라거나 어이없어서 생각이 멈춰 버리는 상태",
+    "th": "'สมองดับ' — เมื่อตกใจหรืองงจนความคิดหยุดนิ่ง",
+    "pt": "'Cérebro parou' — quando você fica tão chocado ou confuso que a mente apaga",
+    "fr": "'Cerveau arrêté' — quand tu es tellement choqué ou perdu que ton esprit se vide",
+    "de": "'Gehirn aus' — wenn du so geschockt oder verwirrt bist, dass der Kopf leer wird"
    }
   },
   {
@@ -2551,7 +3247,11 @@ window.MALPOP_CATALOG = {
     "es": "Perdiendo la cabeza",
     "id": "Mental jebol",
     "vi": "Tinh thần sụp đổ",
-    "ko": "멘탈 나감"
+    "ko": "멘탈 나감",
+    "th": "จิตตก",
+    "pt": "Pirando",
+    "fr": "Péter un plomb",
+    "de": "Durchdrehen"
    },
    "meaning": {
     "en": "'Mental is out' — when your composure breaks and you fall apart",
@@ -2560,7 +3260,11 @@ window.MALPOP_CATALOG = {
     "es": "“Se me fue la cabeza” — cuando se te rompe la compostura",
     "id": "'Mental ambyar' — kondisi batin yang langsung runtuh",
     "vi": "'Tinh thần sụp' — khi bình tĩnh vỡ vụn hoàn toàn",
-    "ko": "멘탈이 버티지 못하고 무너져 내리는 것"
+    "ko": "멘탈이 버티지 못하고 무너져 내리는 것",
+    "th": "'สติหลุด' — เมื่อความมั่นคงในใจพังทลายลง",
+    "pt": "'Mental lá fora' — quando a compostura quebra e você se desmonta",
+    "fr": "'Mental out' — quand ton sang-froid craque et tu t'effondres",
+    "de": "'Mental raus' — wenn die Fassung bricht und du zusammenklappst"
    }
   },
   {
@@ -2580,7 +3284,11 @@ window.MALPOP_CATALOG = {
     "es": "Escalofríos",
     "id": "Merinding",
     "vi": "Nổi da gà",
-    "ko": "소름"
+    "ko": "소름",
+    "th": "ขนลุก",
+    "pt": "Arrepios",
+    "fr": "Frissons",
+    "de": "Gänsehaut"
    },
    "meaning": {
     "en": "'Chills' — when something is so cool or creepy your skin crawls",
@@ -2589,7 +3297,11 @@ window.MALPOP_CATALOG = {
     "es": "“Escalofríos” — cuando algo es tan increíble o tétrico que te eriza la piel",
     "id": "'Merinding' — keren atau serem sampai bulu kuduk berdiri",
     "vi": "'Nổi da gà' — quá đỉnh hoặc quá rùng rợn",
-    "ko": "너무 멋지거나 무서워서 몸에 소름이 돋는 것"
+    "ko": "너무 멋지거나 무서워서 몸에 소름이 돋는 것",
+    "th": "'ขนลุก' — เมื่ออะไรบางอย่างเจ๋งหรือน่าขนลุกจนขนลุกซู่",
+    "pt": "'Arrepios' — quando algo é tão incrível ou sinistro que a pele gela",
+    "fr": "'Frissons' — quand quelque chose est si cool ou si creepy que la peau picote",
+    "de": "'Gänsehaut' — wenn etwas so cool oder gruselig ist, dass die Haut kribbelt"
    }
   },
   {
@@ -2609,7 +3321,11 @@ window.MALPOP_CATALOG = {
     "es": "¡Lo máximo!",
     "id": "Top banget!",
     "vi": "Đỉnh nhất!",
-    "ko": "짱이다"
+    "ko": "짱이다",
+    "th": "สุดยอด!",
+    "pt": "O melhor!",
+    "fr": "Le meilleur !",
+    "de": "Das Beste!"
    },
    "meaning": {
     "en": "'It's the best!' — a classic, enthusiastic all-purpose cheer",
@@ -2618,7 +3334,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Lo máximo!” — el clásico y entusiasta piropo para todo",
     "id": "'Top banget!' — pujian klasik yang antusias untuk apa saja",
     "vi": "'Đỉnh nhất!' — lời khen kinh điển, nhiệt tình cho mọi thứ",
-    "ko": "뭐든 최고라고 열광적으로 칭찬할 때 쓰는 말"
+    "ko": "뭐든 최고라고 열광적으로 칭찬할 때 쓰는 말",
+    "th": "'สุดยอด!' — คำชื่นชมคลาสสิกที่ใช้ได้กับทุกอย่าง",
+    "pt": "'É o melhor!' — um elogio clássico, entusiasmado, pra tudo",
+    "fr": "'C'est le meilleur !' — un cri d'enthousiasme classique, passe-partout",
+    "de": "'Ist das Beste!' — ein klassischer, begeisterter Allzweck-Jubel"
    }
   },
   {
@@ -2638,7 +3358,11 @@ window.MALPOP_CATALOG = {
     "es": "Eres lo más",
     "id": "Kamu terbaik",
     "vi": "Em tuyệt nhất",
-    "ko": "최고야"
+    "ko": "최고야",
+    "th": "เก่งที่สุด",
+    "pt": "Você é o melhor",
+    "fr": "T'es le meilleur",
+    "de": "Du bist der Beste"
    },
    "meaning": {
     "en": "'You're the best!' — warmest praise for a person, not just a thing",
@@ -2647,7 +3371,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡Eres lo más!” — el elogio más cálido para una persona",
     "id": "'Kamu terbaik!' — pujian paling tulus untuk seseorang",
     "vi": "'Em tuyệt nhất!' — lời khen ấm áp nhất dành cho một người",
-    "ko": "사람이나 결과물을 진심으로 인정하며 건네는 최고의 칭찬"
+    "ko": "사람이나 결과물을 진심으로 인정하며 건네는 최고의 칭찬",
+    "th": "'เธอที่สุด!' — คำชมที่อบอุ่นที่สุดสำหรับคน ไม่ใช่แค่สิ่งของ",
+    "pt": "'Você é o melhor!' — o elogio mais caloroso para uma pessoa, não só uma coisa",
+    "fr": "'Tu es le meilleur !' — le compliment le plus chaleureux pour une personne, pas juste une chose",
+    "de": "'Du bist der Beste!' — das wärmste Lob für einen Menschen, nicht nur für eine Sache"
    }
   },
   {
@@ -2667,7 +3395,11 @@ window.MALPOP_CATALOG = {
     "es": "¿En serio?",
     "id": "Serius?",
     "vi": "Thật á?",
-    "ko": "정말이에요?"
+    "ko": "정말이에요?",
+    "th": "จริงเหรอ?",
+    "pt": "Sério?",
+    "fr": "Vraiment ?",
+    "de": "Wirklich?"
    },
    "meaning": {
     "en": "'Really?' — polite surprise when you can't quite believe it",
@@ -2676,7 +3408,11 @@ window.MALPOP_CATALOG = {
     "es": "“¿En serio?” — sorpresa educada cuando cuesta creerlo",
     "id": "'Serius?' — kaget sopan saat agak susah percaya",
     "vi": "'Thật á?' — ngạc nhiên lịch sự khi khó tin",
-    "ko": "“정말이에요?”의 줄임 — 믿기지 않을 때 정중하게 되묻는 말"
+    "ko": "“정말이에요?”의 줄임 — 믿기지 않을 때 정중하게 되묻는 말",
+    "th": "'จริงเหรอ?' — ความประหลาดใจแบบสุภาพเมื่อไม่อยากจะเชื่อ",
+    "pt": "'Sério?' — surpresa educada quando você mal consegue acreditar",
+    "fr": "'Vraiment ?' — une surprise polie quand tu n'arrives pas tout à fait à y croire",
+    "de": "'Wirklich?' — höfliche Überraschung, wenn du es kaum glauben kannst"
    }
   },
   {
@@ -2696,7 +3432,11 @@ window.MALPOP_CATALOG = {
     "es": "¡No puede ser!",
     "id": "Nggak mungkin!",
     "vi": "Không thể nào!",
-    "ko": "말도 안 돼"
+    "ko": "말도 안 돼",
+    "th": "ไม่จริงน่า!",
+    "pt": "Não pode ser!",
+    "fr": "Pas possible !",
+    "de": "Kann nicht sein!"
    },
    "meaning": {
     "en": "'That can't be!' — pure disbelief at something absurd or unfair",
@@ -2705,7 +3445,11 @@ window.MALPOP_CATALOG = {
     "es": "“¡No puede ser!” — incredulidad pura ante algo absurdo o injusto",
     "id": "'Nggak mungkin!' — nggak percaya sama hal yang aneh atau nggak adil",
     "vi": "'Không thể nào!' — hoàn toàn không tin nổi trước điều vô lý",
-    "ko": "어처구니없거나 억울한 일에 “그럴 리가 없다”고 내뱉는 말"
+    "ko": "어처구니없거나 억울한 일에 “그럴 리가 없다”고 내뱉는 말",
+    "th": "'ไม่น่าเป็นไปได้!' — ไม่เชื่อสุด ๆ กับเรื่องที่ไร้สาระหรือไม่ยุติธรรม",
+    "pt": "'Isso não pode ser!' — pura descrença diante de algo absurdo ou injusto",
+    "fr": "'Ça ne peut pas être !' — pure incrédulité devant quelque chose d'absurde ou d'injuste",
+    "de": "'Das kann nicht sein!' — purer Unglaube angesichts von etwas Absurdem oder Ungerechtem"
    }
   },
   {
@@ -2725,7 +3469,11 @@ window.MALPOP_CATALOG = {
     "es": "Sin palabras",
     "id": "Speechless",
     "vi": "Bó tay",
-    "ko": "어이없어"
+    "ko": "어이없어",
+    "th": "พูดไม่ออก",
+    "pt": "Sem palavras",
+    "fr": "Sans mots",
+    "de": "Sprachlos"
    },
    "meaning": {
     "en": "'I'm speechless' — used when something is so ridiculous you're just done",
@@ -2734,7 +3482,11 @@ window.MALPOP_CATALOG = {
     "es": "“Sin palabras” — cuando algo es tan ridículo que ya no sabes qué decir",
     "id": "'Speechless' — situasi yang konyol banget sampai bingung mau bilang apa",
     "vi": "'Bó tay' — tình huống vô lý đến mức không nói nên lời",
-    "ko": "황당해서 기가 차고 할 말을 잃었을 때 쓰는 말"
+    "ko": "황당해서 기가 차고 할 말을 잃었을 때 쓰는 말",
+    "th": "'พูดไม่ออก' — ใช้เมื่ออะไรไร้สาระจนหมดคำจะพูด",
+    "pt": "'Estou sem palavras' — usado quando algo é tão absurdo que você desiste",
+    "fr": "'Je suis sans voix' — quand quelque chose est si ridicule que tu abandonnes",
+    "de": "'Ich bin sprachlos' — wenn etwas so lächerlich ist, dass du einfach fertig bist"
    }
   },
   {
@@ -2754,7 +3506,11 @@ window.MALPOP_CATALOG = {
     "es": "Risa agridulce",
     "id": "Lucu tapi sedih",
     "vi": "Cười mà chua xót",
-    "ko": "웃프다"
+    "ko": "웃프다",
+    "th": "ขำปนเศร้า",
+    "pt": "Rir para não chorar",
+    "fr": "Rire triste",
+    "de": "Wehmutslachen"
    },
    "meaning": {
     "en": "'Funny + sad' — so pitiful it's hilarious, so hilarious it's sad",
@@ -2763,7 +3519,11 @@ window.MALPOP_CATALOG = {
     "es": "“Gracioso + triste” — da risa y pena al mismo tiempo",
     "id": "'Lucu + sedih' — bikin ketawa sekaligus bikin trenyuh",
     "vi": "'Buồn cười + đau lòng' — vừa tội vừa buồn cười",
-    "ko": "“웃기다 + 슬프다”의 합성어 — 웃긴데 짠하고, 슬픈데 웃긴 상황"
+    "ko": "“웃기다 + 슬프다”의 합성어 — 웃긴데 짠하고, 슬픈데 웃긴 상황",
+    "th": "'ตลก + เศร้า' — น่าสงสารจนขำ และขำจนเศร้า",
+    "pt": "'Engraçado + triste' — tão lastimável que é hilário, tão hilário que é triste",
+    "fr": "'Drôle + triste' — tellement pitoyable que c'est hilarant, tellement hilarant que c'est triste",
+    "de": "'Lustig + traurig' — so bemitleidenswert, dass es zum Lachen ist, und so lustig, dass es traurig macht"
    }
   },
   {
@@ -2783,7 +3543,11 @@ window.MALPOP_CATALOG = {
     "es": "Bellísima",
     "id": "Cantik banget",
     "vi": "Xinh hết nấc",
-    "ko": "존나 예뻐"
+    "ko": "존나 예뻐",
+    "th": "สวยมากกก",
+    "pt": "Linda demais",
+    "fr": "Trop belle",
+    "de": "Mega hübsch"
    },
    "meaning": {
     "en": "'Insanely pretty' — short for '존나 예쁘다' (stay casual!)",
@@ -2792,7 +3556,11 @@ window.MALPOP_CATALOG = {
     "es": "“Bellísima” — abreviatura de “존나 예쁘다” (nivel casual)",
     "id": "'Cantik banget' — singkatan dari '존나 예쁘다' (bahasa gaul)",
     "vi": "'Xinh hết nấc' — viết tắt của '존나 예쁘다' (cách nói thân mật)",
-    "ko": "“존나 예쁘다”의 줄임말 — 외모를 최고로 칭찬할 때 쓰는 속어"
+    "ko": "“존나 예쁘다”의 줄임말 — 외모를 최고로 칭찬할 때 쓰는 속어",
+    "th": "'สวยบ้าไปแล้ว' — ย่อจาก '존나 예쁘다' (ใช้แบบสบาย ๆ!)",
+    "pt": "'Linda pra caramba' — abreviação de '존나 예쁘다' (só em contexto informal!)",
+    "fr": "'Incroyablement belle' — abréviation de '존나 예쁘다' (à utiliser en mode décontracté !)",
+    "de": "'Wahnsinnig hübsch' — Kurzform von '존나 예쁘다' (bitte locker verwenden!)"
    }
   },
   {
@@ -2812,7 +3580,11 @@ window.MALPOP_CATALOG = {
     "es": "Juego divino",
     "id": "Game dewa",
     "vi": "Game thần thánh",
-    "ko": "갓 + 게임"
+    "ko": "갓 + 게임",
+    "th": "เกมระดับพระเจ้า",
+    "pt": "Jogo divino",
+    "fr": "Jeu divin",
+    "de": "Gott-Tier-Spiel"
    },
    "meaning": {
     "en": "'God + game' — a game so good it feels blessed",
@@ -2821,7 +3593,11 @@ window.MALPOP_CATALOG = {
     "es": "“Juego Dios” — un juego tan bueno que parece divino",
     "id": "'Game dewa' — game yang saking bagusnya kayak punya dewa",
     "vi": "'Game thần thánh' — tựa game hay đến mức như có phép",
-    "ko": "“갓 + 게임” — 완성도가 높아 감탄이 나오는 게임"
+    "ko": "“갓 + 게임” — 완성도가 높아 감탄이 나오는 게임",
+    "th": "'God + game' — เกมที่ดีจนรู้สึกว่าได้พรจากสวรรค์",
+    "pt": "'God + game' — um jogo tão bom que parece abençoado",
+    "fr": "'God + game' — un jeu si bon qu'il semble béni",
+    "de": "'God + Game' — ein Spiel so gut, dass es gesegnet wirkt"
    }
   },
   {
@@ -2841,7 +3617,11 @@ window.MALPOP_CATALOG = {
     "es": "Favorito absoluto",
     "id": "Bias utama",
     "vi": "Thần tượng ruột",
-    "ko": "최고로 사랑하는"
+    "ko": "최고로 사랑하는",
+    "th": "ที่รักสุดหัวใจ",
+    "pt": "Bias supremo",
+    "fr": "Ultime favori",
+    "de": "Ultimativer Bias"
    },
    "meaning": {
     "en": "'Top favorite' — your number-one idol or character, the one you love most",
@@ -2850,7 +3630,11 @@ window.MALPOP_CATALOG = {
     "es": "“Favorito absoluto” — tu ídolo o personaje número uno",
     "id": "'Bias utama' — idola atau karakter nomor satu yang paling kamu suka",
     "vi": "“Thần tượng ruột” — người bạn yêu thích nhất",
-    "ko": "“최고로 사랑하는”의 줄임말 — 가장 좋아하는 아이돌이나 캐릭터"
+    "ko": "“최고로 사랑하는”의 줄임말 — 가장 좋아하는 아이돌이나 캐릭터",
+    "th": "'ที่รักอันดับหนึ่ง' — ไอดอลหรือตัวละครอันดับหนึ่งที่คุณรักที่สุด",
+    "pt": "'Favorito absoluto' — seu idol ou personagem número um, o que você mais ama",
+    "fr": "'Favori absolu' — ton idol ou personnage numéro un, celui que tu aimes le plus",
+    "de": "'Top-Favorit' — dein Idol oder Charakter Nummer eins, den du am meisten liebst"
    }
   },
   {
@@ -2870,7 +3654,11 @@ window.MALPOP_CATALOG = {
     "es": "Caer en el fandom",
     "id": "Masuk fandom",
     "vi": "Sa vào fandom",
-    "ko": "입덕"
+    "ko": "입덕",
+    "th": "ตกหลุมรักไอดอล",
+    "pt": "Entrando no fandom",
+    "fr": "Tomber dans le fandom",
+    "de": "Im Fandom landen"
    },
    "meaning": {
     "en": "'Entering + fandom' — falling hard for an idol or group and becoming a fan",
@@ -2879,7 +3667,11 @@ window.MALPOP_CATALOG = {
     "es": "“Entrar al fandom” — enamorarte de un ídolo o grupo y volverte fan",
     "id": "'Masuk fandom' — jatuh cinta sama idola atau grup dan jadi fans",
     "vi": "'Sa vào fandom' — mê mệt một thần tượng hay nhóm nhạc và thành fan",
-    "ko": "“입문 + 덕질”의 줄임말 — 좋아하는 아이돌이나 그룹에 빠져드는 것"
+    "ko": "“입문 + 덕질”의 줄임말 — 좋아하는 아이돌이나 그룹에 빠져드는 것",
+    "th": "'เข้า + แฟนด้อม' — หลงรักไอดอลหรือกลุ่มแล้วกลายเป็นแฟนตัวยง",
+    "pt": "'Entrar + fandom' — se apaixonar por um idol ou grupo e virar fã",
+    "fr": "'Entrer + fandom' — tomber follement amoureux d'un idol ou d'un groupe et devenir fan",
+    "de": "'Einstieg + Fandom' — sich heftig in ein Idol oder eine Gruppe verlieben und Fan werden"
    }
   },
   {
@@ -2899,7 +3691,11 @@ window.MALPOP_CATALOG = {
     "es": "Dejar el fandom",
     "id": "Keluar dari fandom",
     "vi": "Rời fandom",
-    "ko": "탈덕"
+    "ko": "탈덕",
+    "th": "เลิกเป็นแฟน",
+    "pt": "Saindo do fandom",
+    "fr": "Quitter le fandom",
+    "de": "Fandom verlassen"
    },
    "meaning": {
     "en": "'Exit + fandom' — stepping away from a fandom and stopping your devotion",
@@ -2908,7 +3704,11 @@ window.MALPOP_CATALOG = {
     "es": "“Salir del fandom” — dejar de seguir a tu ídolo y soltar la devoción",
     "id": "'Keluar fandom' — berhenti jadi fans dan melepas idola",
     "vi": "'Rời fandom' — dừng theo đuổi thần tượng và rời khỏi fandom",
-    "ko": "“탈출 + 덕질”의 줄임말 — 좋아하던 아이돌을 그만 두는 것"
+    "ko": "“탈출 + 덕질”의 줄임말 — 좋아하던 아이돌을 그만 두는 것",
+    "th": "'ออก + แฟนด้อม' — ถอยห่างจากแฟนด้อมและเลิกคลั่งไคล้",
+    "pt": "'Sair + fandom' — se afastar de um fandom e parar a devoção",
+    "fr": "'Sortir + fandom' — s'éloigner d'un fandom et arrêter sa dévotion",
+    "de": "'Ausstieg + Fandom' — sich von einem Fandom abwenden und die Hingabe beenden"
    }
   }
  ],
@@ -2930,7 +3730,11 @@ window.MALPOP_CATALOG = {
     "es": "Frase de cine #1",
     "id": "Kalimat Film #1",
     "vi": "Thoại phim #1",
-    "ko": "영화급 대사 #1"
+    "ko": "영화급 대사 #1",
+    "th": "บทภาพยนตร์ #1",
+    "pt": "Fala de cinema #1",
+    "fr": "Réplique ciné #1",
+    "de": "Kino-Zeile #1"
    },
    "meaning": {
     "en": "Don't go. I still have something to say.",
@@ -2939,7 +3743,11 @@ window.MALPOP_CATALOG = {
     "es": "No te vayas. Todavía tengo algo que decirte.",
     "id": "Jangan pergi. Aku masih ada yang mau bilang.",
     "vi": "Đừng đi. Tôi vẫn còn điều muốn nói.",
-    "ko": "떠나려는 사람을 붙잡는 대표 대사 — 살짝 애절하게"
+    "ko": "떠나려는 사람을 붙잡는 대표 대사 — 살짝 애절하게",
+    "th": "อย่าไปเลย ฉันยังมีเรื่องอยากพูดอยู่",
+    "pt": "Não vá. Ainda tenho algo pra dizer.",
+    "fr": "Ne pars pas. J'ai encore quelque chose à te dire.",
+    "de": "Geh nicht. Ich habe noch etwas zu sagen."
    }
   },
   {
@@ -2959,7 +3767,11 @@ window.MALPOP_CATALOG = {
     "es": "Frase de cine #2",
     "id": "Kalimat Film #2",
     "vi": "Thoại phim #2",
-    "ko": "영화급 대사 #2"
+    "ko": "영화급 대사 #2",
+    "th": "บทภาพยนตร์ #2",
+    "pt": "Fala de cinema #2",
+    "fr": "Réplique ciné #2",
+    "de": "Kino-Zeile #2"
    },
    "meaning": {
     "en": "Listen carefully to what I'm about to say.",
@@ -2968,7 +3780,11 @@ window.MALPOP_CATALOG = {
     "es": "Escucha con atención lo que estoy a punto de decir.",
     "id": "Dengerin baik-baik yang mau aku bilang.",
     "vi": "Hãy nghe kỹ những gì tôi sắp nói.",
-    "ko": "중요한 고백 전, 분위기를 잡는 한 마디 — 또박또박"
+    "ko": "중요한 고백 전, 분위기를 잡는 한 마디 — 또박또박",
+    "th": "ตั้งใจฟังสิ่งที่ฉันจะพูดนะ",
+    "pt": "Escuta com atenção o que eu vou dizer agora.",
+    "fr": "Écoute bien ce que je vais dire.",
+    "de": "Hör gut zu, was ich jetzt sage."
    }
   },
   {
@@ -2988,7 +3804,11 @@ window.MALPOP_CATALOG = {
     "es": "Frase de cine #3",
     "id": "Kalimat Film #3",
     "vi": "Thoại phim #3",
-    "ko": "영화급 대사 #3"
+    "ko": "영화급 대사 #3",
+    "th": "บทภาพยนตร์ #3",
+    "pt": "Fala de cinema #3",
+    "fr": "Réplique ciné #3",
+    "de": "Kino-Zeile #3"
    },
    "meaning": {
     "en": "You're the best plot twist of my life.",
@@ -2997,7 +3817,11 @@ window.MALPOP_CATALOG = {
     "es": "Eres el mejor giro de guion de mi vida.",
     "id": "Kamu plot twist terbaik dalam hidupku.",
     "vi": "Bạn là cú lật kịch bản tuyệt nhất đời tôi.",
-    "ko": "상대를 인생 최고의 반전으로 부르는 고백 — 눈을 보며"
+    "ko": "상대를 인생 최고의 반전으로 부르는 고백 — 눈을 보며",
+    "th": "เธอคือจุดหักมุมที่ดีที่สุดในชีวิตฉัน",
+    "pt": "Você é a melhor reviravolta da minha vida.",
+    "fr": "Tu es le meilleur rebondissement de ma vie.",
+    "de": "Du bist die beste Wendung meines Lebens."
    }
   },
   {
@@ -3017,7 +3841,11 @@ window.MALPOP_CATALOG = {
     "es": "Frase de cine #4",
     "id": "Kalimat Film #4",
     "vi": "Thoại phim #4",
-    "ko": "영화급 대사 #4"
+    "ko": "영화급 대사 #4",
+    "th": "บทภาพยนตร์ #4",
+    "pt": "Fala de cinema #4",
+    "fr": "Réplique ciné #4",
+    "de": "Kino-Zeile #4"
    },
    "meaning": {
     "en": "If we meet again, I won't let you go.",
@@ -3026,7 +3854,11 @@ window.MALPOP_CATALOG = {
     "es": "Si nos volvemos a ver, no te dejaré ir.",
     "id": "Kalau ketemu lagi, aku nggak bakal melepasmu.",
     "vi": "Nếu gặp lại, tôi sẽ không để bạn đi nữa.",
-    "ko": "재회를 약속하는 여운 있는 마무리 — 천천히"
+    "ko": "재회를 약속하는 여운 있는 마무리 — 천천히",
+    "th": "ถ้าเราบังเอิญเจอกันอีก ครั้งนั้นฉันจะไม่ปล่อยเธอไป",
+    "pt": "Se a gente se encontrar de novo, dessa vez eu não te deixo ir.",
+    "fr": "Si on se revoit, cette fois je ne te laisserai pas partir.",
+    "de": "Wenn wir uns wiedersehen, lasse ich dich diesmal nicht gehen."
    }
   },
   {
@@ -3046,7 +3878,11 @@ window.MALPOP_CATALOG = {
     "es": "Thriller",
     "id": "Thriller",
     "vi": "Giật gân",
-    "ko": "스릴러"
+    "ko": "스릴러",
+    "th": "ทริลเลอร์",
+    "pt": "Thriller",
+    "fr": "Thriller",
+    "de": "Thriller"
    },
    "meaning": {
     "en": "Once you walk out, never look back.",
@@ -3055,7 +3891,11 @@ window.MALPOP_CATALOG = {
     "es": "Cuando salgas por esa puerta, nunca mires atrás.",
     "id": "Begitu keluar dari sini, jangan pernah menoleh ke belakang.",
     "vi": "Bước ra khỏi đây rồi, tuyệt đối đừng ngoảnh lại.",
-    "ko": "떠나는 순간 미련을 버리라는 스릴러 한 줄 — 차갑게"
+    "ko": "떠나는 순간 미련을 버리라는 스릴러 한 줄 — 차갑게",
+    "th": "ออกไปจากตรงนี้แล้ว อย่าหันกลับมาเด็ดขาด",
+    "pt": "Depois que sair daqui, nunca olhe para trás.",
+    "fr": "Une fois sorti d'ici, ne te retourne jamais.",
+    "de": "Wenn du hier rausgehst, schau niemals zurück."
    }
   },
   {
@@ -3075,7 +3915,11 @@ window.MALPOP_CATALOG = {
     "es": "Romance",
     "id": "Romantis",
     "vi": "Lãng mạn",
-    "ko": "로맨스"
+    "ko": "로맨스",
+    "th": "โรแมนซ์",
+    "pt": "Romance",
+    "fr": "Romance",
+    "de": "Romance"
    },
    "meaning": {
     "en": "Just for tonight, can I stay by your side?",
@@ -3084,7 +3928,11 @@ window.MALPOP_CATALOG = {
     "es": "Solo por esta noche, ¿puedo quedarme a tu lado?",
     "id": "Cuma buat malam ini, boleh aku di sampingmu?",
     "vi": "Chỉ đêm nay thôi, tôi ở bên cạnh bạn được không?",
-    "ko": "조심스럽게 마음을 여는 로맨스 한 줄 — 낮게, 살짝 떨리게"
+    "ko": "조심스럽게 마음을 여는 로맨스 한 줄 — 낮게, 살짝 떨리게",
+    "th": "แค่คืนนี้ ขออยู่ข้างเธอได้ไหม?",
+    "pt": "Só por esta noite, posso ficar do seu lado?",
+    "fr": "Juste pour ce soir, je peux rester à tes côtés ?",
+    "de": "Nur für heute Nacht — darf ich an deiner Seite bleiben?"
    }
   },
   {
@@ -3104,7 +3952,11 @@ window.MALPOP_CATALOG = {
     "es": "Giro de guion",
     "id": "Plot twist",
     "vi": "Lật kịch bản",
-    "ko": "반전"
+    "ko": "반전",
+    "th": "หักมุม",
+    "pt": "Reviravolta",
+    "fr": "Rebondissement",
+    "de": "Plot Twist"
    },
    "meaning": {
     "en": "I knew everything. I just pretended I didn't.",
@@ -3113,7 +3965,11 @@ window.MALPOP_CATALOG = {
     "es": "Yo lo sabía todo. Solo fingí que no.",
     "id": "Aku tahu semuanya. Cuma pura-pura nggak tahu.",
     "vi": "Tôi biết hết rồi. Chỉ giả vờ không biết thôi.",
-    "ko": "반전을 고백하는 순간 — 담담하게, 눈을 보며"
+    "ko": "반전을 고백하는 순간 — 담담하게, 눈을 보며",
+    "th": "ฉันรู้ทุกอย่าง เพียงแค่แกล้งทำเป็นไม่รู้",
+    "pt": "Eu sabia de tudo. Só fingi que não sabia.",
+    "fr": "Je savais tout. J'ai juste fait semblant de ne pas savoir.",
+    "de": "Ich wusste alles. Ich habe nur so getan, als wüsste ich nichts."
    }
   },
   {
@@ -3133,7 +3989,11 @@ window.MALPOP_CATALOG = {
     "es": "Consuelo",
     "id": "Menenangkan",
     "vi": "Chữa lành",
-    "ko": "위로"
+    "ko": "위로",
+    "th": "ปลอบใจ",
+    "pt": "Conforto",
+    "fr": "Réconfort",
+    "de": "Trost"
    },
    "meaning": {
     "en": "Cry if you need to. Nobody's watching.",
@@ -3142,7 +4002,11 @@ window.MALPOP_CATALOG = {
     "es": "Llora si lo necesitas. Nadie está mirando.",
     "id": "Nangis aja kalau perlu. Nggak ada yang lihat.",
     "vi": "Muốn khóc thì cứ khóc. Không ai nhìn đâu.",
-    "ko": "지친 친구를 다독이는 위로 한 줄 — 부드럽게"
+    "ko": "지친 친구를 다독이는 위로 한 줄 — 부드럽게",
+    "th": "อยากร้องไห้ก็ร้องมา ไม่มีใครมองอยู่หรอก",
+    "pt": "Chora se precisar. Ninguém está olhando.",
+    "fr": "Pleure si tu en as besoin. Personne ne regarde.",
+    "de": "Wein, wenn du musst. Niemand schaut zu."
    }
   },
   {
@@ -3162,7 +4026,11 @@ window.MALPOP_CATALOG = {
     "es": "Regreso",
     "id": "Comeback",
     "vi": "Tái xuất",
-    "ko": "컴백"
+    "ko": "컴백",
+    "th": "คัมแบ็ก",
+    "pt": "Volta por cima",
+    "fr": "Retour",
+    "de": "Comeback"
    },
    "meaning": {
     "en": "Kept you waiting? It's my turn now.",
@@ -3171,7 +4039,11 @@ window.MALPOP_CATALOG = {
     "es": "¿Te hice esperar? Ahora es mi turno.",
     "id": "Bikin nunggu? Sekarang giliranku.",
     "vi": "Đợi lâu rồi nhỉ? Giờ đến lượt tôi.",
-    "ko": "재기하는 주인공의 등장 — 자신만만하게"
+    "ko": "재기하는 주인공의 등장 — 자신만만하게",
+    "th": "ให้รอแย่เลยใช่ไหม? ถึงตาฉันแล้ว",
+    "pt": "Fiz você esperar? Agora é a minha vez.",
+    "fr": "Je t'ai fait attendre ? C'est mon tour maintenant.",
+    "de": "Habe ich dich warten lassen? Jetzt bin ich dran."
    }
   },
   {
@@ -3191,7 +4063,11 @@ window.MALPOP_CATALOG = {
     "es": "Amistad",
     "id": "Persahabatan",
     "vi": "Tình bạn",
-    "ko": "우정"
+    "ko": "우정",
+    "th": "มิตรภาพ",
+    "pt": "Amizade",
+    "fr": "Amitié",
+    "de": "Freundschaft"
    },
    "meaning": {
     "en": "No matter what happens, I'm on your side.",
@@ -3200,7 +4076,11 @@ window.MALPOP_CATALOG = {
     "es": "Pase lo que pase, estoy de tu lado.",
     "id": "Apa pun yang terjadi, aku di pihakmu.",
     "vi": "Dù có chuyện gì, tôi vẫn đứng về phía bạn.",
-    "ko": "의리의 우정 한 줄 — 힘 있게, 가슴을 펴고"
+    "ko": "의리의 우정 한 줄 — 힘 있게, 가슴을 펴고",
+    "th": "ไม่ว่าเรื่องอะไรจะเกิดขึ้น ฉันอยู่ข้างเธอเสมอ",
+    "pt": "Não importa o que aconteça, eu estou do seu lado.",
+    "fr": "Quoi qu'il arrive, je suis de ton côté.",
+    "de": "Was auch passiert — ich stehe auf deiner Seite."
    }
   },
   {
@@ -3220,7 +4100,11 @@ window.MALPOP_CATALOG = {
     "es": "Comedia",
     "id": "Komedi",
     "vi": "Hài hước",
-    "ko": "코미디"
+    "ko": "코미디",
+    "th": "คอมเมดี้",
+    "pt": "Comédia",
+    "fr": "Comédie",
+    "de": "Komödie"
    },
    "meaning": {
     "en": "Wait a second — this is way off the plan!",
@@ -3229,7 +4113,11 @@ window.MALPOP_CATALOG = {
     "es": "Espera un segundo — ¡esto se salió muchísimo del plan!",
     "id": "Sebentar — ini jauh banget dari rencana!",
     "vi": "Khoan đã — cái này lệch kế hoạch ban đầu quá trời!",
-    "ko": "진지한 장면을 깨는 코미디 한 줄 — 당황해서 빠르게"
+    "ko": "진지한 장면을 깨는 코미디 한 줄 — 당황해서 빠르게",
+    "th": "เดี๋ยวนะ นี่มันไม่เหมือนแผนเลยสักนิด!",
+    "pt": "Peraí — isso está bem fora do plano!",
+    "fr": "Attends — ça s'écarte carrément du plan !",
+    "de": "Moment mal — das weicht ja total vom Plan ab!"
    }
   },
   {
@@ -3249,7 +4137,11 @@ window.MALPOP_CATALOG = {
     "es": "Despedida",
     "id": "Perpisahan",
     "vi": "Tạm biệt",
-    "ko": "작별"
+    "ko": "작별",
+    "th": "อำลา",
+    "pt": "Despedida",
+    "fr": "Adieu",
+    "de": "Abschied"
    },
    "meaning": {
     "en": "Take care of yourself. Don't worry about me.",
@@ -3258,7 +4150,11 @@ window.MALPOP_CATALOG = {
     "es": "Cuídate mucho. No te preocupes por mí.",
     "id": "Jaga diri baik-baik. Jangan khawatirin aku.",
     "vi": "Giữ gìn sức khỏe nhé. Đừng lo cho tôi.",
-    "ko": "작별의 마지막 한마디 — 담담하게, 살짝 미소와 함께"
+    "ko": "작별의 마지막 한마디 — 담담하게, 살짝 미소와 함께",
+    "th": "ดูแลตัวเองด้วยนะ ไม่ต้องห่วงฉัน",
+    "pt": "Se cuida. Não se preocupe comigo.",
+    "fr": "Prends soin de toi. Ne t'inquiète pas pour moi.",
+    "de": "Pass auf dich auf. Mach dir keine Sorgen um mich."
    }
   },
   {
@@ -3278,7 +4174,11 @@ window.MALPOP_CATALOG = {
     "es": "Chispa inicial",
     "id": "Percikan pertama",
     "vi": "Chút rung động đầu",
-    "ko": "설렘의 시작"
+    "ko": "설렘의 시작",
+    "th": "ประกายแรก",
+    "pt": "Primeira faísca",
+    "fr": "Première étincelle",
+    "de": "Erster Funke"
    },
    "meaning": {
     "en": "From the moment you walked into my heart, you were already special.",
@@ -3287,7 +4187,11 @@ window.MALPOP_CATALOG = {
     "es": "Desde el momento en que entraste a mi corazón, ya eras especial.",
     "id": "Sejak detik kamu masuk ke hatiku, kamu sudah istimewa.",
     "vi": "Từ khoảnh khắc em bước vào tim tôi, em đã đặc biệt rồi.",
-    "ko": "마음에 든 순간부터 이미 특별했다는 고백 — 부드럽게"
+    "ko": "마음에 든 순간부터 이미 특별했다는 고백 — 부드럽게",
+    "th": "ตั้งแต่เสี้ยววินาทีที่เธอเข้ามาในหัวใจ เธอก็พิเศษแล้ว",
+    "pt": "Desde o momento em que você entrou no meu coração, já era especial.",
+    "fr": "Dès la seconde où tu es entré dans mon cœur, tu étais déjà spécial.",
+    "de": "In dem Moment, als du in mein Herz kamst, warst du schon besonders."
    }
   },
   {
@@ -3307,7 +4211,11 @@ window.MALPOP_CATALOG = {
     "es": "Confesión silenciosa",
     "id": "Pengakuan tanpa kata",
     "vi": "Lời tỏ tình không lời",
-    "ko": "말 없는 고백"
+    "ko": "말 없는 고백",
+    "th": "คำสารภาพเงียบ ๆ",
+    "pt": "Confissão silenciosa",
+    "fr": "Confession muette",
+    "de": "Stille Geständnis"
    },
    "meaning": {
     "en": "You don't have to say it. Your eyes are saying everything.",
@@ -3316,7 +4224,11 @@ window.MALPOP_CATALOG = {
     "es": "No hace falta decirlo. Tus ojos lo dicen todo.",
     "id": "Nggak perlu bilang apa-apa. Matamu sudah bicara semuanya.",
     "vi": "Không cần nói đâu. Ánh mắt em đã nói tất cả rồi.",
-    "ko": "눈빛만으로도 마음이 전해진다는 로맨스 한 줄 — 조용히, 눈을 보며"
+    "ko": "눈빛만으로도 마음이 전해진다는 로맨스 한 줄 — 조용히, 눈을 보며",
+    "th": "ไม่ต้องพูดก็ได้ ตาของเธอบอกทุกอย่างแล้ว",
+    "pt": "Você não precisa dizer. Seus olhos já dizem tudo.",
+    "fr": "Tu n'as pas besoin de le dire. Tes yeux disent tout.",
+    "de": "Du musst es nicht sagen. Deine Augen sagen alles."
    }
   },
   {
@@ -3336,7 +4248,11 @@ window.MALPOP_CATALOG = {
     "es": "La persona única",
     "id": "Satu-satunya",
     "vi": "Người duy nhất",
-    "ko": "세상에 하나뿐인 사람"
+    "ko": "세상에 하나뿐인 사람",
+    "th": "คนเดียวในโลก",
+    "pt": "A pessoa certa",
+    "fr": "L'élu(e)",
+    "de": "Der eine Mensch"
    },
    "meaning": {
     "en": "I found the one and only person in this world. It's you.",
@@ -3345,7 +4261,11 @@ window.MALPOP_CATALOG = {
     "es": "Apareció la persona única en este mundo. Eres tú.",
     "id": "Aku menemukan satu-satunya orang di dunia ini. Itu kamu.",
     "vi": "Tôi đã tìm thấy người duy nhất trên thế giới này. Đó là em.",
-    "ko": "운명 같은 사람을 만났다는 고백 — 눈을 똑바로 보며"
+    "ko": "운명 같은 사람을 만났다는 고백 — 눈을 똑바로 보며",
+    "th": "ฉันเจอคนที่มีเพียงหนึ่งเดียวในโลกนี้แล้ว นั่นก็คือเธอ",
+    "pt": "Encontrei a única pessoa neste mundo. É você.",
+    "fr": "J'ai trouvé la personne unique en ce monde. C'est toi.",
+    "de": "Ich habe den einen Menschen auf dieser Welt gefunden. Es bist du."
    }
   },
   {
@@ -3365,7 +4285,11 @@ window.MALPOP_CATALOG = {
     "es": "Cada mañana",
     "id": "Tiap pagi",
     "vi": "Mỗi sáng",
-    "ko": "매일 아침"
+    "ko": "매일 아침",
+    "th": "ทุกเช้า",
+    "pt": "Toda manhã",
+    "fr": "Chaque matin",
+    "de": "Jeden Morgen"
    },
    "meaning": {
     "en": "I've got someone I want to see first thing every morning. You.",
@@ -3374,7 +4298,11 @@ window.MALPOP_CATALOG = {
     "es": "Cada mañana, tengo a alguien a quien quiero ver primero. Tú.",
     "id": "Tiap pagi, aku ingin melihat wajahmu duluan. Kamu.",
     "vi": "Mỗi sáng thức dậy, tôi muốn thấy em đầu tiên. Là em đó.",
-    "ko": "아침마다 먼저 보고 싶은 사람이 생겼다는 로맨스 — 잔잔하게"
+    "ko": "아침마다 먼저 보고 싶은 사람이 생겼다는 로맨스 — 잔잔하게",
+    "th": "ฉันมีคนที่อยากเห็นเป็นคนแรกทุกเช้าแล้ว นั่นก็คือเธอ",
+    "pt": "Arranjei alguém que quero ver logo de manhã todos os dias. Você.",
+    "fr": "J'ai quelqu'un que j'ai envie de voir dès le matin, chaque jour. Toi.",
+    "de": "Ich habe jemanden, den ich jeden Morgen als Erstes sehen will. Dich."
    }
   },
   {
@@ -3394,7 +4322,11 @@ window.MALPOP_CATALOG = {
     "es": "Solo tú",
     "id": "Cuma kamu",
     "vi": "Chỉ còn em",
-    "ko": "너밖에 안 보여"
+    "ko": "너밖에 안 보여",
+    "th": "มีแค่เธอ",
+    "pt": "Só você",
+    "fr": "Rien que toi",
+    "de": "Nur du"
    },
    "meaning": {
     "en": "I can't see anyone else anymore. Now it's only you.",
@@ -3403,7 +4335,11 @@ window.MALPOP_CATALOG = {
     "es": "Ya no veo a nadie más. Ahora solo te veo a ti.",
     "id": "Nggak lihat orang lain lagi. Sekarang cuma kamu.",
     "vi": "Không còn thấy ai khác nữa. Giờ chỉ thấy mỗi em thôi.",
-    "ko": "다른 사람은 눈에 안 들어온다는 절정의 로맨스 — 단호하게"
+    "ko": "다른 사람은 눈에 안 들어온다는 절정의 로맨스 — 단호하게",
+    "th": "ฉันมองใครคนอื่นไม่ได้อีกแล้ว ตอนนี้มีแค่เธอ",
+    "pt": "Não consigo mais ver mais ninguém. Agora é só você.",
+    "fr": "Je ne vois plus personne d'autre. Maintenant, il n'y a que toi.",
+    "de": "Ich sehe niemanden anderen mehr. Jetzt gibt es nur noch dich."
    }
   },
   {
@@ -3423,7 +4359,11 @@ window.MALPOP_CATALOG = {
     "es": "Tu sonrisa",
     "id": "Senyummu",
     "vi": "Nụ cười em",
-    "ko": "네가 웃으면"
+    "ko": "네가 웃으면",
+    "th": "รอยยิ้มเธอ",
+    "pt": "Seu sorriso",
+    "fr": "Ton sourire",
+    "de": "Dein Lächeln"
    },
    "meaning": {
     "en": "When you smile, my whole day lights up.",
@@ -3432,7 +4372,11 @@ window.MALPOP_CATALOG = {
     "es": "Cuando sonríes, todo mi día se ilumina.",
     "id": "Kalau kamu tersenyum, seharianku jadi cerah.",
     "vi": "Khi em cười, cả ngày của tôi bừng sáng.",
-    "ko": "좋아하는 사람의 미소로 하루가 밝아진다는 말 — 따뜻하게"
+    "ko": "좋아하는 사람의 미소로 하루가 밝아진다는 말 — 따뜻하게",
+    "th": "เมื่อเธอยิ้ม ทั้งวันของฉันก็สว่างขึ้นมา",
+    "pt": "Quando você sorri, o meu dia inteiro clareia.",
+    "fr": "Quand tu souris, toute ma journée s'illumine.",
+    "de": "Wenn du lächelst, wird mein ganzer Tag hell."
    }
   },
   {
@@ -3452,7 +4396,11 @@ window.MALPOP_CATALOG = {
     "es": "La verdad",
     "id": "Kebenaran",
     "vi": "Sự thật",
-    "ko": "진실"
+    "ko": "진실",
+    "th": "ความจริง",
+    "pt": "A verdade",
+    "fr": "La vérité",
+    "de": "Die Wahrheit"
    },
    "meaning": {
     "en": "The truth doesn't hide with time. It always comes out.",
@@ -3461,7 +4409,11 @@ window.MALPOP_CATALOG = {
     "es": "La verdad no se esconde con el tiempo. Siempre sale a la luz.",
     "id": "Kebenaran nggak tersembunyi oleh waktu. Pasti terungkap.",
     "vi": "Sự thật không trốn theo thời gian. Nó luôn phơi bày.",
-    "ko": "시간이 지나도 진실은 드러난다는 드라마 한 줄 — 낮고 또렷하게"
+    "ko": "시간이 지나도 진실은 드러난다는 드라마 한 줄 — 낮고 또렷하게",
+    "th": "ความจริงไม่เคยหนีไปตามกาลเวลา สักวันมันต้องปรากฏ",
+    "pt": "A verdade não se esconde com o tempo. Ela sempre aparece.",
+    "fr": "La vérité ne se cache pas avec le temps. Elle finit toujours par éclater.",
+    "de": "Die Wahrheit versteckt sich nicht mit der Zeit. Sie kommt immer ans Licht."
    }
   },
   {
@@ -3481,7 +4433,11 @@ window.MALPOP_CATALOG = {
     "es": "Enfrentamiento",
     "id": "Adu kekuatan",
     "vi": "Đối đầu",
-    "ko": "정면 대결"
+    "ko": "정면 대결",
+    "th": "การประจันหน้า",
+    "pt": "Confronto final",
+    "fr": "Duel final",
+    "de": "Showdown"
    },
    "meaning": {
     "en": "You think you can stop me? It's already too late.",
@@ -3490,7 +4446,11 @@ window.MALPOP_CATALOG = {
     "es": "¿Crees que puedes detenerme? Ya es tarde.",
     "id": "Kamu pikir bisa menghentikanku? Sudah terlambat.",
     "vi": "Ngươi nghĩ có thể ngăn ta? Đã quá muộn rồi.",
-    "ko": "주인공이 최후의 대결을 선언하는 대사 — 낮게, 천천히"
+    "ko": "주인공이 최후의 대결을 선언하는 대사 — 낮게, 천천히",
+    "th": "คิดว่าจะหยุดฉันได้งั้นเหรอ? สายไปแล้ว",
+    "pt": "Acha que pode me parar? Já é tarde demais.",
+    "fr": "Tu crois pouvoir m'arrêter ? C'est déjà trop tard.",
+    "de": "Glaubst du, du kannst mich aufhalten? Es ist schon zu spät."
    }
   },
   {
@@ -3510,7 +4470,11 @@ window.MALPOP_CATALOG = {
     "es": "Misión",
     "id": "Misi",
     "vi": "Sứ mệnh",
-    "ko": "사명"
+    "ko": "사명",
+    "th": "ภารกิจ",
+    "pt": "Missão",
+    "fr": "Mission",
+    "de": "Mission"
    },
    "meaning": {
     "en": "Someone has to do this. If it's me, I have no regrets.",
@@ -3519,7 +4483,11 @@ window.MALPOP_CATALOG = {
     "es": "Alguien tiene que hacer esto. Si soy yo, no me arrepiento.",
     "id": "Seseorang harus melakukan ini. Kalau itu aku, aku tak menyesal.",
     "vi": "Phải có người làm việc này. Nếu là tôi, tôi không hối hận.",
-    "ko": "누군가는 해야 할 일을 자처하는 각오 — 힘 있게, 또박또박"
+    "ko": "누군가는 해야 할 일을 자처하는 각오 — 힘 있게, 또박또박",
+    "th": "ต้องมีสักคนที่ทำเรื่องนี้ ถ้าเป็นฉัน ฉันไม่เสียใจ",
+    "pt": "Alguém tem que fazer isso. Se for eu, não me arrependo.",
+    "fr": "Quelqu'un doit le faire. Si c'est moi, je n'ai aucun regret.",
+    "de": "Jemand muss das tun. Wenn ich es bin, bereue ich nichts."
    }
   },
   {
@@ -3539,7 +4507,11 @@ window.MALPOP_CATALOG = {
     "es": "Segunda oportunidad",
     "id": "Kesempatan kedua",
     "vi": "Cơ hội thứ hai",
-    "ko": "두 번째 기회"
+    "ko": "두 번째 기회",
+    "th": "โอกาสที่สอง",
+    "pt": "Segunda chance",
+    "fr": "Seconde chance",
+    "de": "Zweite Chance"
    },
    "meaning": {
     "en": "Give me one more chance, and this time I won't let it slip.",
@@ -3548,7 +4520,11 @@ window.MALPOP_CATALOG = {
     "es": "Si me das una oportunidad más, esta vez no la dejaré escapar.",
     "id": "Kalau diberi satu kesempatan lagi, kali ini nggak akan kulepas.",
     "vi": "Nếu cho tôi thêm một cơ hội, lần này tôi sẽ không để tuột mất.",
-    "ko": "다시 기회를 달라는 간절한 다짐 — 천천히, 눈을 보며"
+    "ko": "다시 기회를 달라는 간절한 다짐 — 천천히, 눈을 보며",
+    "th": "ขอโอกาสอีกครั้งเดียว ครั้งนี้ฉันจะไม่ปล่อยให้หลุดมือ",
+    "pt": "Me dá mais uma chance, e dessa vez eu não deixo escapar.",
+    "fr": "Donne-moi une dernière chance, et cette fois je ne la laisserai pas filer.",
+    "de": "Gib mir noch eine Chance, und diesmal lasse ich sie nicht entgehen."
    }
   },
   {
@@ -3568,7 +4544,11 @@ window.MALPOP_CATALOG = {
     "es": "Secreto",
     "id": "Rahasia",
     "vi": "Bí mật",
-    "ko": "비밀"
+    "ko": "비밀",
+    "th": "ความลับ",
+    "pt": "Segredo",
+    "fr": "Secret",
+    "de": "Geheimnis"
    },
    "meaning": {
     "en": "I'll keep the secret. But you tell me first.",
@@ -3577,7 +4557,11 @@ window.MALPOP_CATALOG = {
     "es": "Guardaré el secreto. Pero tú habla primero.",
     "id": "Rahasia akan kujaga. Tapi, kamu yang bilang duluan.",
     "vi": "Tôi sẽ giữ bí mật. Nhưng em phải nói trước.",
-    "ko": "비밀을 지켜 주는 대신 먼저 말하라는 밀당 대사 — 장난스럽게"
+    "ko": "비밀을 지켜 주는 대신 먼저 말하라는 밀당 대사 — 장난스럽게",
+    "th": "ฉันจะเก็บความลับให้ แต่เธอต้องบอกฉันก่อน",
+    "pt": "Eu guardo o segredo. Mas você me conta primeiro.",
+    "fr": "Je garde le secret. Mais dis-le-moi d'abord.",
+    "de": "Ich behalte das Geheimnis. Aber du sagst es mir zuerst."
    }
   },
   {
@@ -3597,7 +4581,11 @@ window.MALPOP_CATALOG = {
     "es": "Solo descansa",
     "id": "Istirahat aja",
     "vi": "Cứ nghỉ ngơi đi",
-    "ko": "오늘은 푹 쉬어"
+    "ko": "오늘은 푹 쉬어",
+    "th": "พักก่อน",
+    "pt": "Só descansa",
+    "fr": "Repose-toi",
+    "de": "Ruh dich aus"
    },
    "meaning": {
     "en": "It's okay. Today you're allowed to just rest.",
@@ -3606,7 +4594,11 @@ window.MALPOP_CATALOG = {
     "es": "Está bien. Hoy puedes simplemente descansar.",
     "id": "Nggak apa-apa. Hari ini kamu boleh istirahat aja.",
     "vi": "Không sao đâu. Hôm nay em cứ nghỉ ngơi cho thoải mái đi.",
-    "ko": "지친 사람에게 건네는 위로 — 다정하고 느리게"
+    "ko": "지친 사람에게 건네는 위로 — 다정하고 느리게",
+    "th": "ไม่เป็นไร วันนี้เธอพักเฉย ๆ ได้เลย",
+    "pt": "Tudo bem. Hoje você pode só descansar.",
+    "fr": "C'est bon. Aujourd'hui, tu as le droit de juste te reposer.",
+    "de": "Ist gut. Heute darfst du einfach nur ausruhen."
    }
   },
   {
@@ -3626,7 +4618,11 @@ window.MALPOP_CATALOG = {
     "es": "No es tu culpa",
     "id": "Bukan salahmu",
     "vi": "Không phải lỗi em",
-    "ko": "네 잘못이 아니야"
+    "ko": "네 잘못이 아니야",
+    "th": "ไม่ใช่ความผิดเธอ",
+    "pt": "Não é sua culpa",
+    "fr": "Ce n'est pas ta faute",
+    "de": "Nicht deine Schuld"
    },
    "meaning": {
     "en": "It's not your fault. So don't blame yourself.",
@@ -3635,7 +4631,11 @@ window.MALPOP_CATALOG = {
     "es": "No es tu culpa. Así que no te culpes.",
     "id": "Ini bukan salahmu. Jadi jangan menyalahkan diri sendiri.",
     "vi": "Không phải lỗi của em đâu. Vậy nên đừng tự trách mình.",
-    "ko": "자책하는 사람을 붙잡아 주는 위로 — 단호하지만 다정하게"
+    "ko": "자책하는 사람을 붙잡아 주는 위로 — 단호하지만 다정하게",
+    "th": "ไม่ใช่ความผิดของเธอ อย่าโทษตัวเองเลย",
+    "pt": "Não é sua culpa. Então não se culpe.",
+    "fr": "Ce n'est pas ta faute. Alors ne te blâme pas.",
+    "de": "Es ist nicht deine Schuld. Also mach dich nicht selbst fertig."
    }
   },
   {
@@ -3655,7 +4655,11 @@ window.MALPOP_CATALOG = {
     "es": "A tu ritmo",
     "id": "Sesuai ritmemu",
     "vi": "Theo nhịp của em",
-    "ko": "네 속도대로"
+    "ko": "네 속도대로",
+    "th": "จังหวะของเธอ",
+    "pt": "No seu ritmo",
+    "fr": "À ton rythme",
+    "de": "Dein eigenes Tempo"
    },
    "meaning": {
     "en": "You don't have to rush. Just go at your own pace.",
@@ -3664,7 +4668,11 @@ window.MALPOP_CATALOG = {
     "es": "No tienes que apurarte. Ve a tu propio ritmo.",
     "id": "Nggak perlu buru-buru. Jalan aja sesuai ritmemu.",
     "vi": "Không cần vội đâu. Cứ đi theo nhịp của riêng em.",
-    "ko": "조급해하는 사람에게 건네는 말 — 천천히, 편안하게"
+    "ko": "조급해하는 사람에게 건네는 말 — 천천히, 편안하게",
+    "th": "ไม่ต้องรีบ เดินตามจังหวะของตัวเองก็พอ",
+    "pt": "Você não precisa ter pressa. Só vá no seu ritmo.",
+    "fr": "Tu n'as pas besoin de te presser. Avance juste à ton rythme.",
+    "de": "Du musst dich nicht beeilen. Geh einfach in deinem eigenen Tempo."
    }
   },
   {
@@ -3684,7 +4692,11 @@ window.MALPOP_CATALOG = {
     "es": "Lo hiciste bien",
     "id": "Hebat, kamu sudah berjuang",
     "vi": "Em đã vất vả rồi",
-    "ko": "여기까지 정말 수고했어"
+    "ko": "여기까지 정말 수고했어",
+    "th": "ทำได้ดีแล้ว",
+    "pt": "Muito bem",
+    "fr": "Bravo",
+    "de": "Gut gemacht"
    },
    "meaning": {
     "en": "It must have been hard. You did so well to make it this far.",
@@ -3693,7 +4705,11 @@ window.MALPOP_CATALOG = {
     "es": "Ha debido ser duro. Lo hiciste muy bien en llegar hasta aquí.",
     "id": "Pasti berat ya. Kamu hebat sudah bertahan sampai sini.",
     "vi": "Em đã vất vả nhiều rồi. Đi được đến đây em giỏi lắm.",
-    "ko": "먼 길을 버텨 온 사람을 토닥이는 위로 — 따뜻하게"
+    "ko": "먼 길을 버텨 온 사람을 토닥이는 위로 — 따뜻하게",
+    "th": "คงลำบากมากเลยนะ เธอทำได้ดีมากที่มาถึงตรงนี้",
+    "pt": "Deve ter sido difícil. Você se saiu muito bem por chegar até aqui.",
+    "fr": "Ça a dû être dur. Tu as tellement bien tenu jusqu'ici.",
+    "de": "Es muss schwer gewesen sein. Du hast so gut durchgehalten, bis hierher zu kommen."
    }
   },
   {
@@ -3713,7 +4729,11 @@ window.MALPOP_CATALOG = {
     "es": "Me quedo contigo",
     "id": "Aku di sampingmu",
     "vi": "Có em ở bên",
-    "ko": "내가 옆에 있어 줄게"
+    "ko": "내가 옆에 있어 줄게",
+    "th": "ฉันจะอยู่ข้างเธอ",
+    "pt": "Fico do seu lado",
+    "fr": "Je reste avec toi",
+    "de": "Ich bleibe bei dir"
    },
    "meaning": {
     "en": "It's okay even if you look tired. I'll stay by your side.",
@@ -3722,7 +4742,11 @@ window.MALPOP_CATALOG = {
     "es": "Está bien aunque te veas cansado. Me quedaré a tu lado.",
     "id": "Nggak masalah kalau kelihatan lelah. Aku akan ada di sampingmu.",
     "vi": "Trông mệt mỏi cũng không sao. Tôi sẽ ở bên cạnh em.",
-    "ko": "지친 사람 곁을 지켜 주겠다는 약속 — 낮고 다정하게"
+    "ko": "지친 사람 곁을 지켜 주겠다는 약속 — 낮고 다정하게",
+    "th": "ดูเหนื่อยก็ไม่เป็นไร ฉันจะอยู่ข้าง ๆ เธอเอง",
+    "pt": "Tudo bem parecer cansado. Eu fico do seu lado.",
+    "fr": "Ce n'est pas grave d'avoir l'air fatigué. Je reste à tes côtés.",
+    "de": "Es ist okay, auch wenn du müde aussiehst. Ich bleibe an deiner Seite."
    }
   },
   {
@@ -3742,7 +4766,11 @@ window.MALPOP_CATALOG = {
     "es": "Empezar ya es suficiente",
     "id": "Mulai saja sudah cukup",
     "vi": "Bắt đầu là đủ rồi",
-    "ko": "시작한 것만으로 충분해"
+    "ko": "시작한 것만으로 충분해",
+    "th": "แค่เริ่มก็พอ",
+    "pt": "Começar já basta",
+    "fr": "Commencer suffit",
+    "de": "Anfangen reicht"
    },
    "meaning": {
     "en": "It's okay if it doesn't go well. Just starting is enough.",
@@ -3751,7 +4779,11 @@ window.MALPOP_CATALOG = {
     "es": "Está bien si no sale bien. Ya con haber empezado es suficiente.",
     "id": "Nggak apa-apa kalau belum berhasil. Mulai saja sudah cukup.",
     "vi": "Không suôn sẻ cũng không sao. Chỉ cần bắt đầu là đã đủ rồi.",
-    "ko": "새로운 도전을 응원하는 말 — 부드럽게, 힘 있게"
+    "ko": "새로운 도전을 응원하는 말 — 부드럽게, 힘 있게",
+    "th": "ทำไม่ดีก็ไม่เป็นไร แค่ได้เริ่มก็เพียงพอแล้ว",
+    "pt": "Tudo bem se não der certo. Só de começar já basta.",
+    "fr": "Ce n'est pas grave si ça se passe mal. Le simple fait de commencer suffit.",
+    "de": "Es ist okay, wenn es nicht klappt. Schon anzufangen reicht."
    }
   },
   {
@@ -3771,7 +4803,11 @@ window.MALPOP_CATALOG = {
     "es": "Un mañana mejor",
     "id": "Besok lebih baik",
     "vi": "Ngày mai sẽ ổn hơn",
-    "ko": "내일은 조금 더 웃기를"
+    "ko": "내일은 조금 더 웃기를",
+    "th": "พรุ่งนี้ที่ดีกว่า",
+    "pt": "Um amanhã melhor",
+    "fr": "Un lendemain meilleur",
+    "de": "Ein besserer Morgen"
    },
    "meaning": {
     "en": "Tomorrow you'll smile a little more than today.",
@@ -3780,7 +4816,11 @@ window.MALPOP_CATALOG = {
     "es": "Mañana podrás sonreír un poco más que hoy.",
     "id": "Besok kamu bakal bisa tersenyum sedikit lebih banyak dari hari ini.",
     "vi": "Ngày mai em sẽ cười nhiều hơn hôm nay một chút.",
-    "ko": "슬픈 날의 끝에 건네는 희망 한 줄 — 잔잔하게"
+    "ko": "슬픈 날의 끝에 건네는 희망 한 줄 — 잔잔하게",
+    "th": "พรุ่งนี้เธอจะยิ้มได้มากกว่าวันนี้อีกนิด",
+    "pt": "Amanhã você vai sorrir um pouco mais do que hoje.",
+    "fr": "Demain, tu souriras un peu plus qu'aujourd'hui.",
+    "de": "Morgen wirst du ein bisschen mehr lächeln als heute."
    }
   },
   {
@@ -3800,7 +4840,11 @@ window.MALPOP_CATALOG = {
     "es": "Solo tu nombre",
     "id": "Cuma namamu",
     "vi": "Chỉ gọi tên em",
-    "ko": "이름만 불러도"
+    "ko": "이름만 불러도",
+    "th": "แค่ชื่อเธอ",
+    "pt": "Só seu nome",
+    "fr": "Rien que ton nom",
+    "de": "Nur dein Name"
    },
    "meaning": {
     "en": "When I call your name, somehow my heart goes quiet.",
@@ -3809,7 +4853,11 @@ window.MALPOP_CATALOG = {
     "es": "Cuando digo tu nombre, mi corazón se calma sin saber por qué.",
     "id": "Waktu aku memanggil namamu, hatiku entah kenapa jadi tenang.",
     "vi": "Khi gọi tên em, lòng tôi bỗng lặng yên lạ thường.",
-    "ko": "이름을 부르는 것만으로 마음이 가라앉는 설렘 한 줄 — 나직하게"
+    "ko": "이름을 부르는 것만으로 마음이 가라앉는 설렘 한 줄 — 나직하게",
+    "th": "พอเรียกชื่อเธอ ใจฉันก็สงบลงอย่างบอกไม่ถูก",
+    "pt": "Quando eu chamo seu nome, de algum jeito meu coração fica quieto.",
+    "fr": "Quand j'appelle ton nom, mon cœur s'apaise, allez savoir pourquoi.",
+    "de": "Wenn ich deinen Namen sage, wird mein Herz irgendwie still."
    }
   },
   {
@@ -3829,7 +4877,11 @@ window.MALPOP_CATALOG = {
     "es": "Sonríe hoy",
     "id": "Senyum hari ini",
     "vi": "Hôm nay hãy cười nhé",
-    "ko": "오늘은 웃는 날"
+    "ko": "오늘은 웃는 날",
+    "th": "รอยยิ้มของเธอวันนี้",
+    "pt": "Seu sorriso hoje",
+    "fr": "Ton sourire aujourd'hui",
+    "de": "Dein Lächeln heute"
    },
    "meaning": {
     "en": "I hope today is a day you smile. That alone is enough for me.",
@@ -3838,7 +4890,11 @@ window.MALPOP_CATALOG = {
     "es": "Ojalá que hoy sea un día en que sonrías. Con eso me basta.",
     "id": "Semoga hari ini adalah hari di mana kamu tersenyum. Itu saja cukup buatku.",
     "vi": "Mong hôm nay là một ngày em cười. Chỉ vậy thôi là đủ với tôi.",
-    "ko": "웃는 얼굴만 보고 싶은 로맨스 한 줄 — 포근하게, 미소 띠며"
+    "ko": "웃는 얼굴만 보고 싶은 로맨스 한 줄 — 포근하게, 미소 띠며",
+    "th": "ขอให้วันนี้เป็นวันที่เธอยิ้ม แค่นี้ฉันก็พอใจแล้ว",
+    "pt": "Espero que hoje seja um dia em que você sorria. Só isso já me basta.",
+    "fr": "J'espère que ta journée sera une journée où tu souris. Ça seul me suffit.",
+    "de": "Ich hoffe, heute ist ein Tag, an dem du lächelst. Das allein reicht mir."
    }
   },
   {
@@ -3858,7 +4914,11 @@ window.MALPOP_CATALOG = {
     "es": "Quizá ya nos conocíamos",
     "id": "Mungkin kita dulu pernah kenal",
     "vi": "Có khi nào đã quen từ lâu",
-    "ko": "오래전부터 아는 사이"
+    "ko": "오래전부터 아는 사이",
+    "th": "เราอาจเคยเจอกันมาก่อน",
+    "pt": "Talvez a gente já se conheça",
+    "fr": "Peut-être qu'on s'est déjà vus",
+    "de": "Vielleicht kennen wir uns schon"
    },
    "meaning": {
     "en": "Maybe we've known each other for a long, long time already.",
@@ -3867,7 +4927,11 @@ window.MALPOP_CATALOG = {
     "es": "Quizá tú y yo ya nos conocíamos desde hace mucho.",
     "id": "Mungkin kita sudah saling kenal sejak lama sekali.",
     "vi": "Biết đâu đấy, từ lâu lắm rồi chúng ta đã quen nhau.",
-    "ko": "운명을 암시하는 첫 만남의 한 줄 — 신비롭게, 눈을 마주치며"
+    "ko": "운명을 암시하는 첫 만남의 한 줄 — 신비롭게, 눈을 마주치며",
+    "th": "บางทีเราอาจจะรู้จักกันมาตั้งนานแล้วก็ได้",
+    "pt": "Talvez a gente já se conheça há muito, muito tempo.",
+    "fr": "Peut-être qu'on se connaît depuis très, très longtemps déjà.",
+    "de": "Vielleicht kennen wir uns schon von ganz langer Zeit."
    }
   },
   {
@@ -3887,7 +4951,11 @@ window.MALPOP_CATALOG = {
     "es": "A cualquier parte contigo",
     "id": "Ke mana saja bersamamu",
     "vi": "Đi đâu cũng được cùng em",
-    "ko": "손 잡으면 어디든"
+    "ko": "손 잡으면 어디든",
+    "th": "ไปไหนก็ได้กับเธอ",
+    "pt": "A qualquer lugar com você",
+    "fr": "N'importe où avec toi",
+    "de": "Überall mit dir"
    },
    "meaning": {
     "en": "If you hold my hand, I can go anywhere.",
@@ -3896,7 +4964,11 @@ window.MALPOP_CATALOG = {
     "es": "Si me tomas de la mano, puedo ir a cualquier parte.",
     "id": "Kalau kamu genggam tanganku, aku bisa pergi ke mana saja.",
     "vi": "Nếu em nắm tay tôi, tôi có thể đi đến bất cứ đâu.",
-    "ko": "손만 잡아 주면 어디든 갈 수 있다는 고백 — 힘 있게, 다정하게"
+    "ko": "손만 잡아 주면 어디든 갈 수 있다는 고백 — 힘 있게, 다정하게",
+    "th": "ถ้าเธอจับมือฉัน ฉันไปได้ทุกที่เลย",
+    "pt": "Se você segurar minha mão, eu posso ir a qualquer lugar.",
+    "fr": "Si tu me tiens la main, je peux aller n'importe où.",
+    "de": "Wenn du meine Hand hältst, kann ich überall hin."
    }
   },
   {
@@ -3916,7 +4988,11 @@ window.MALPOP_CATALOG = {
     "es": "¿Ya puedo decirlo?",
     "id": "Boleh aku bilang sekarang?",
     "vi": "Giờ tôi nói được chưa?",
-    "ko": "이제 말해도 돼?"
+    "ko": "이제 말해도 돼?",
+    "th": "พูดตอนนี้ได้ไหม?",
+    "pt": "Posso dizer agora?",
+    "fr": "Je peux le dire maintenant ?",
+    "de": "Darf ich es jetzt sagen?"
    },
    "meaning": {
     "en": "I've been saving the words 'I like you.' Can I say them now?",
@@ -3925,7 +5001,11 @@ window.MALPOP_CATALOG = {
     "es": "Llevaba tiempo guardando las palabras «me gustas». ¿Ya puedo decirlas?",
     "id": "Kata 'aku suka kamu' udah lama aku simpan. Sekarang boleh aku ucapkan?",
     "vi": "Ba câu 'tôi thích em', tôi giữ mãi. Giờ nói ra được chưa?",
-    "ko": "고백의 타이밍을 묻는 떨리는 한 줄 — 조심스럽게, 숨을 고르며"
+    "ko": "고백의 타이밍을 묻는 떨리는 한 줄 — 조심스럽게, 숨을 고르며",
+    "th": "ฉันเก็บคำว่า 'ชอบเธอ' ไว้ตั้งนาน ตอนนี้พูดได้หรือยัง?",
+    "pt": "Guardei as palavras 'eu gosto de você'. Posso dizê-las agora?",
+    "fr": "J'ai gardé les mots « je t'aime bien » pour plus tard. Je peux les dire maintenant ?",
+    "de": "Ich habe die Worte 'Ich mag dich' aufgespart. Darf ich sie jetzt sagen?"
    }
   },
   {
@@ -3945,7 +5025,11 @@ window.MALPOP_CATALOG = {
     "es": "Un paseo bajo la lluvia",
     "id": "Jalan kaki saat hujan",
     "vi": "Đi dạo dưới mưa",
-    "ko": "비 오는 날 산책"
+    "ko": "비 오는 날 산책",
+    "th": "เดินวันฝนตก",
+    "pt": "Caminhada na chuva",
+    "fr": "Balade sous la pluie",
+    "de": "Regenspaziergang"
    },
    "meaning": {
     "en": "I don't mind the rain. I get to walk beside you under one umbrella.",
@@ -3954,7 +5038,11 @@ window.MALPOP_CATALOG = {
     "es": "No me importa que llueva. Puedo caminar a tu lado bajo un solo paraguas.",
     "id": "Nggak masalah kalau hujan. Aku bisa jalan di sampingmu dengan satu payung.",
     "vi": "Mưa cũng chẳng sao. Vì tôi được đi cạnh em dưới một chiếc ô.",
-    "ko": "한 우산 아래 나란히 걷는 낭만 — 빗소리에 맞춰 잔잔하게"
+    "ko": "한 우산 아래 나란히 걷는 낭만 — 빗소리에 맞춰 잔잔하게",
+    "th": "ฝนตกก็ไม่เป็นไร ฉันได้เดินข้างเธอใต้ร่มเดียวกันก็พอ",
+    "pt": "Não me importo com a chuva. Posso caminhar do seu lado debaixo de um guarda-chuva só.",
+    "fr": "La pluie ne me dérange pas. Je peux marcher à tes côtés sous un seul parapluie.",
+    "de": "Der Regen macht mir nichts aus. Ich darf neben dir unter einem Schirm gehen."
    }
   },
   {
@@ -3974,7 +5062,11 @@ window.MALPOP_CATALOG = {
     "es": "El tiempo va lento",
     "id": "Waktu jalan pelan",
     "vi": "Thời gian trôi chậm",
-    "ko": "너와 있으면 느리게"
+    "ko": "너와 있으면 느리게",
+    "th": "เวลาช้าลง",
+    "pt": "O tempo desacelera",
+    "fr": "Le temps ralentit",
+    "de": "Die Zeit wird langsam"
    },
    "meaning": {
     "en": "Only the time I spend with you feels like the clock slows down.",
@@ -3983,7 +5075,11 @@ window.MALPOP_CATALOG = {
     "es": "Solo cuando estoy contigo siento que el reloj va más lento.",
     "id": "Cuma waktu bareng kamu, jam terasa berjalan pelan.",
     "vi": "Chỉ riêng khoảng thời gian bên em, kim đồng hồ mới chậm lại.",
-    "ko": "함께 있는 순간만 시간이 길어지는 것 같은 설렘 — 부드럽게"
+    "ko": "함께 있는 순간만 시간이 길어지는 것 같은 설렘 — 부드럽게",
+    "th": "มีแต่เวลาที่ได้อยู่กับเธอ ที่รู้สึกเหมือนนาฬิกาเดินช้าลง",
+    "pt": "Só o tempo que passo com você parece que o relógio desacelera.",
+    "fr": "Il n'y a que le temps passé avec toi où j'ai l'impression que l'horloge ralentit.",
+    "de": "Nur die Zeit mit dir fühlt sich an, als würde die Uhr langsamer laufen."
    }
   },
   {
@@ -4003,7 +5099,11 @@ window.MALPOP_CATALOG = {
     "es": "Llamada con la primera nieve",
     "id": "Telepon saat salju pertama",
     "vi": "Gọi ngay khi có tuyết đầu mùa",
-    "ko": "첫눈 오면 제일 먼저"
+    "ko": "첫눈 오면 제일 먼저",
+    "th": "โทรหาวันหิมะแรก",
+    "pt": "Ligação da primeira neve",
+    "fr": "Appel du premier flocon",
+    "de": "Erster-Schnee-Anruf"
    },
    "meaning": {
     "en": "When the first snow falls, you're the first person I'll call.",
@@ -4012,7 +5112,11 @@ window.MALPOP_CATALOG = {
     "es": "Cuando caiga la primera nieve, te llamaré a ti primero.",
     "id": "Saat salju pertama turun, kamu yang pertama aku telepon.",
     "vi": "Khi tuyết đầu mùa rơi, tôi sẽ gọi cho em đầu tiên.",
-    "ko": "첫눈이 오면 제일 먼저 생각날 사람이 너라는 약속 — 두근거리게"
+    "ko": "첫눈이 오면 제일 먼저 생각날 사람이 너라는 약속 — 두근거리게",
+    "th": "พอหิมะแรกตกลงมา คนแรกที่ฉันจะโทรหาคือเธอ",
+    "pt": "Quando a primeira neve cair, você é a primeira pessoa que eu vou ligar.",
+    "fr": "Quand le premier flocon tombera, tu es la première personne que j'appellerai.",
+    "de": "Wenn der erste Schnee fällt, rufe ich als Erstes dich an."
    }
   },
   {
@@ -4032,7 +5136,11 @@ window.MALPOP_CATALOG = {
     "es": "Cada vez que dices mi nombre",
     "id": "Tiap kamu panggil namaku",
     "vi": "Mỗi lần em gọi tên tôi",
-    "ko": "이름을 부를 때마다"
+    "ko": "이름을 부를 때마다",
+    "th": "เรียกชื่อฉัน",
+    "pt": "Diga meu nome",
+    "fr": "Dis mon nom",
+    "de": "Sag meinen Namen"
    },
    "meaning": {
     "en": "Every time you say my name, it feels like my day starts all over again.",
@@ -4041,7 +5149,11 @@ window.MALPOP_CATALOG = {
     "es": "Cada vez que dices mi nombre, siento que mi día empieza de nuevo.",
     "id": "Tiap kali kamu memanggil namaku, rasanya hariku mulai lagi dari awal.",
     "vi": "Mỗi lần em gọi tên tôi, tôi thấy như một ngày mới lại bắt đầu.",
-    "ko": "이름 한 번에 하루가 새로워지는 사랑 — 아침 햇살처럼 따뜻하게"
+    "ko": "이름 한 번에 하루가 새로워지는 사랑 — 아침 햇살처럼 따뜻하게",
+    "th": "ทุกครั้งที่เธอเรียกชื่อฉัน รู้สึกเหมือนวันของฉันเริ่มต้นใหม่อีกครั้ง",
+    "pt": "Toda vez que você diz meu nome, parece que o meu dia começa de novo.",
+    "fr": "Chaque fois que tu dis mon nom, j'ai l'impression que ma journée recommence.",
+    "de": "Jedes Mal, wenn du meinen Namen sagst, fühlt es sich an, als würde mein Tag neu beginnen."
    }
   },
   {
@@ -4061,7 +5173,11 @@ window.MALPOP_CATALOG = {
     "es": "Como si nos conociéramos de antes",
     "id": "Kayak udah kenal lama",
     "vi": "Như đã quen từ lâu",
-    "ko": "처음인데 오래된 사람"
+    "ko": "처음인데 오래된 사람",
+    "th": "เหมือนเพื่อนเก่า",
+    "pt": "Como um velho amigo",
+    "fr": "Comme un vieil ami",
+    "de": "Wie ein alter Freund"
    },
    "meaning": {
     "en": "On the day we first met, it felt like I was meeting someone I'd known for years.",
@@ -4070,7 +5186,11 @@ window.MALPOP_CATALOG = {
     "es": "El día que nos conocimos, sentí como si conociera a esa persona desde hacía años.",
     "id": "Di hari pertama kita ketemu, rasanya seperti bertemu orang yang sudah lama kukenal.",
     "vi": "Ngày đầu gặp nhau, tôi thấy như mình đã quen em từ rất lâu rồi.",
-    "ko": "첫 만남인데 오래된 인연 같았던 순간 — 잔잔하게, 눈을 보며"
+    "ko": "첫 만남인데 오래된 인연 같았던 순간 — 잔잔하게, 눈을 보며",
+    "th": "วันที่เราเจอกันครั้งแรก รู้สึกเหมือนได้เจอคนที่รู้จักกันมาหลายปี",
+    "pt": "No dia em que nos conhecemos, pareceu que eu estava reencontrando alguém que conhecia há anos.",
+    "fr": "Le jour de notre première rencontre, j'ai eu l'impression de retrouver quelqu'un que je connaissais depuis des années.",
+    "de": "Am Tag unseres ersten Treffens fühlte es sich an, als würde ich jemanden treffen, den ich seit Jahren kenne."
    }
   },
   {
@@ -4090,7 +5210,11 @@ window.MALPOP_CATALOG = {
     "es": "Se acabaron las mentiras",
     "id": "Cukup bohongnya",
     "vi": "Đừng nói dối nữa",
-    "ko": "이제 거짓말은 그만"
+    "ko": "이제 거짓말은 그만",
+    "th": "พอแล้วกับคำโกหก",
+    "pt": "Chega de mentiras",
+    "fr": "Assez de mensonges",
+    "de": "Genug gelogen"
    },
    "meaning": {
     "en": "Enough lying. Let's talk it out again from the very beginning.",
@@ -4099,7 +5223,11 @@ window.MALPOP_CATALOG = {
     "es": "Se acabaron las mentiras. Hablemos otra vez desde el principio.",
     "id": "Cukup bohongnya. Kita ngobrol ulang dari awal.",
     "vi": "Đừng nói dối nữa. Mình nói chuyện lại từ đầu đi.",
-    "ko": "숨긴 진실을 마주하고 처음부터 다시 시작하려는 대사 — 또박또박, 단호하게"
+    "ko": "숨긴 진실을 마주하고 처음부터 다시 시작하려는 대사 — 또박또박, 단호하게",
+    "th": "พอแล้วกับคำโกหก เรามาเริ่มคุยกันใหม่ตั้งแต่ต้น",
+    "pt": "Chega de mentir. Vamos conversar de novo desde o começo.",
+    "fr": "Assez de mensonges. Reparlons de tout depuis le début.",
+    "de": "Genug gelogen. Lass uns noch einmal von vorn reden."
    }
   },
   {
@@ -4119,7 +5247,11 @@ window.MALPOP_CATALOG = {
     "es": "Terminemos hoy",
     "id": "Akhiri hari ini",
     "vi": "Kết thúc hôm nay đi",
-    "ko": "오늘로 끝내자"
+    "ko": "오늘로 끝내자",
+    "th": "จบวันนี้",
+    "pt": "Acabar hoje",
+    "fr": "Finir aujourd'hui",
+    "de": "Heute beenden"
    },
    "meaning": {
     "en": "What you hid and what I pretended not to see — let's end all of it today.",
@@ -4128,7 +5260,11 @@ window.MALPOP_CATALOG = {
     "es": "Lo que escondiste y lo que hice como que no veía: terminemos todo hoy.",
     "id": "Yang kamu sembunyikan dan yang pura-pura nggak kulihat, kita akhiri hari ini.",
     "vi": "Điều em giấu, điều tôi giả vờ không biết — hôm nay kết thúc tất cả đi.",
-    "ko": "서로 숨긴 진실을 더는 참지 않겠다는 선언 — 낮게, 서늘하게"
+    "ko": "서로 숨긴 진실을 더는 참지 않겠다는 선언 — 낮게, 서늘하게",
+    "th": "ทั้งเรื่องที่เธอปิดบัง และเรื่องที่ฉันแกล้งทำเป็นไม่เห็น วันนี้เรามาจบมันซะ",
+    "pt": "O que você escondeu e o que eu fingi não ver — vamos encerrar tudo isso hoje.",
+    "fr": "Ce que tu as caché et ce que j'ai fait semblant de ne pas voir — finissons-en aujourd'hui.",
+    "de": "Was du verheimlicht hast und was ich nicht gesehen habe — lass uns das heute alles beenden."
    }
   },
   {
@@ -4148,7 +5284,11 @@ window.MALPOP_CATALOG = {
     "es": "Es una elección",
     "id": "Itu pilihan",
     "vi": "Là lựa chọn",
-    "ko": "말이 아니라 선택"
+    "ko": "말이 아니라 선택",
+    "th": "ไม่ใช่คำพูด แต่คือการเลือก",
+    "pt": "Uma escolha, não palavras",
+    "fr": "Un choix, pas des mots",
+    "de": "Eine Wahl, keine Worte"
    },
    "meaning": {
     "en": "Protecting someone is not words — it's a choice.",
@@ -4157,7 +5297,11 @@ window.MALPOP_CATALOG = {
     "es": "Proteger a alguien no es cuestión de palabras, sino de elección.",
     "id": "Melindungi seseorang bukan soal kata-kata, tapi pilihan.",
     "vi": "Bảo vệ một người không phải bằng lời nói, mà bằng lựa chọn.",
-    "ko": "무게감 있는 한 줄 — 천천히, 눈을 똑바로 보며"
+    "ko": "무게감 있는 한 줄 — 천천히, 눈을 똑바로 보며",
+    "th": "การปกป้องใครสักคนไม่ใช่คำพูด แต่มันคือการเลือก",
+    "pt": "Proteger alguém não é palavra — é escolha.",
+    "fr": "Protéger quelqu'un, ce ne sont pas des mots — c'est un choix.",
+    "de": "Jemanden zu schützen sind keine Worte — es ist eine Entscheidung."
    }
   },
   {
@@ -4177,7 +5321,11 @@ window.MALPOP_CATALOG = {
     "es": "Vete si quieres",
     "id": "Kalau mau pergi, pergi",
     "vi": "Muốn đi thì đi",
-    "ko": "떠날 거면 떠나"
+    "ko": "떠날 거면 떠나",
+    "th": "เดินจากไป",
+    "pt": "Vá embora",
+    "fr": "Va-t'en",
+    "de": "Geh einfach"
    },
    "meaning": {
     "en": "If you're leaving, then go. Just don't regret it later.",
@@ -4186,7 +5334,11 @@ window.MALPOP_CATALOG = {
     "es": "Si te vas a ir, vete. Pero no te arrepientas después.",
     "id": "Kalau mau pergi, pergi. Tapi jangan menyesal belakangan.",
     "vi": "Muốn đi thì đi. Nhưng đừng có hối hận về sau.",
-    "ko": "냉정하게 등을 돌리는 대사 — 차갑게, 짧게 끊어서"
+    "ko": "냉정하게 등을 돌리는 대사 — 차갑게, 짧게 끊어서",
+    "th": "ถ้าจะไปก็ไป แต่ภายหลังอย่ามาเสียใจ",
+    "pt": "Se for pra ir, vá. Só não se arrependa depois.",
+    "fr": "Si tu dois partir, pars. Ne le regrette juste pas après.",
+    "de": "Wenn du gehen willst, dann geh. Aber bereue es später nicht."
    }
   },
   {
@@ -4206,7 +5358,11 @@ window.MALPOP_CATALOG = {
     "es": "No sé perder",
     "id": "Aku nggak biasa kalah",
     "vi": "Tôi không quen thua",
-    "ko": "지는 게 익숙하지 않아"
+    "ko": "지는 게 익숙하지 않아",
+    "th": "ฉันไม่แพ้",
+    "pt": "Eu não perco",
+    "fr": "Je ne perds pas",
+    "de": "Ich verliere nicht"
    },
    "meaning": {
     "en": "I'm not used to losing. And today I won't lose either.",
@@ -4215,7 +5371,11 @@ window.MALPOP_CATALOG = {
     "es": "No estoy acostumbrado a perder. Y hoy tampoco perderé.",
     "id": "Aku nggak biasa kalah. Dan hari ini juga aku nggak akan kalah.",
     "vi": "Tôi không quen thua. Và hôm nay cũng sẽ không thua.",
-    "ko": "주인공의 오만한 자신감 — 낮게, 씩 웃으며"
+    "ko": "주인공의 오만한 자신감 — 낮게, 씩 웃으며",
+    "th": "ฉันไม่คุ้นเคยกับการแพ้ และวันนี้ฉันก็จะไม่แพ้",
+    "pt": "Não estou acostumado a perder. E hoje também não vou perder.",
+    "fr": "Je n'ai pas l'habitude de perdre. Et aujourd'hui non plus, je ne vais pas perdre.",
+    "de": "Ich bin es nicht gewohnt zu verlieren. Und heute verliere ich auch nicht."
    }
   },
   {
@@ -4235,7 +5395,11 @@ window.MALPOP_CATALOG = {
     "es": "La prueba habla",
     "id": "Bukti akan bicara",
     "vi": "Bằng chứng sẽ lên tiếng",
-    "ko": "증거는 말한다"
+    "ko": "증거는 말한다",
+    "th": "หลักฐานพูดเอง",
+    "pt": "A evidência fala",
+    "fr": "La preuve parle",
+    "de": "Beweise sprechen"
    },
    "meaning": {
     "en": "Evidence says nothing. But in the end, it always tells everything.",
@@ -4244,7 +5408,11 @@ window.MALPOP_CATALOG = {
     "es": "Las pruebas no hablan. Pero al final siempre lo dicen todo.",
     "id": "Bukti nggak bicara. Tapi pada akhirnya selalu mengatakan segalanya.",
     "vi": "Bằng chứng không nói gì. Nhưng cuối cùng nó luôn nói ra tất cả.",
-    "ko": "추적극의 으름장 한 줄 — 나직하게, 의미심장하게"
+    "ko": "추적극의 으름장 한 줄 — 나직하게, 의미심장하게",
+    "th": "หลักฐานไม่พูดอะไร แต่สุดท้ายมันจะบอกทุกอย่าง",
+    "pt": "A evidência não diz nada. Mas no fim, ela sempre conta tudo.",
+    "fr": "La preuve ne dit rien. Mais au final, elle dit toujours tout.",
+    "de": "Beweise sagen nichts. Aber am Ende sagen sie immer alles."
    }
   },
   {
@@ -4264,7 +5432,11 @@ window.MALPOP_CATALOG = {
     "es": "La verdad te sigue",
     "id": "Kebenaran mengejar",
     "vi": "Sự thật sẽ đuổi theo",
-    "ko": "진실은 따라간다"
+    "ko": "진실은 따라간다",
+    "th": "ความจริงตามติด",
+    "pt": "A verdade persegue",
+    "fr": "La vérité poursuit",
+    "de": "Die Wahrheit folgt"
    },
    "meaning": {
     "en": "No matter how well you hide it, once the truth speaks it follows you to the end.",
@@ -4273,7 +5445,11 @@ window.MALPOP_CATALOG = {
     "es": "Por mucho que lo escondas, cuando la verdad habla te sigue hasta el final.",
     "id": "Sebaik apa pun kamu menyembunyikannya, begitu kebenaran bicara, dia akan mengejar sampai akhir.",
     "vi": "Em giấu kỹ đến đâu, một khi sự thật đã cất tiếng, nó sẽ theo đến cùng.",
-    "ko": "진실을 추궁하는 대사 — 서늘하게, 또박또박"
+    "ko": "진실을 추궁하는 대사 — 서늘하게, 또박또박",
+    "th": "ไม่ว่าเธอจะซ่อนเก่งแค่ไหน พอความจริงพูดออกมา มันจะตามไปจนถึงที่สุด",
+    "pt": "Não importa o quanto você esconda: quando a verdade fala, ela te segue até o fim.",
+    "fr": "Tu as beau bien cacher, une fois que la vérité parle, elle te suit jusqu'au bout.",
+    "de": "Egal wie gut du es versteckst — sobald die Wahrheit spricht, folgt sie dir bis zum Ende."
    }
   },
   {
@@ -4293,7 +5469,11 @@ window.MALPOP_CATALOG = {
     "es": "Perdonar, no olvidar",
     "id": "Maafkan, tapi tak lupa",
     "vi": "Tha thứ, chứ không quên",
-    "ko": "용서는 해도 잊지는 않아"
+    "ko": "용서는 해도 잊지는 않아",
+    "th": "ให้อภัย แต่ไม่ลืม",
+    "pt": "Perdoar, não esquecer",
+    "fr": "Pardonner, pas oublier",
+    "de": "Vergeben, nicht vergessen"
    },
    "meaning": {
     "en": "I can forgive. But I won't forget.",
@@ -4302,7 +5482,11 @@ window.MALPOP_CATALOG = {
     "es": "Puedo perdonar. Pero no lo olvidaré.",
     "id": "Aku bisa memaafkan. Tapi nggak akan melupakan.",
     "vi": "Tôi có thể tha thứ. Nhưng sẽ không quên.",
-    "ko": "묵직한 결심 한 줄 — 차분하게, 눈빛만으로"
+    "ko": "묵직한 결심 한 줄 — 차분하게, 눈빛만으로",
+    "th": "ฉันให้อภัยได้ แต่ฉันจะไม่ลืม",
+    "pt": "Eu posso perdoar. Mas eu não vou esquecer.",
+    "fr": "Je peux pardonner. Mais je n'oublierai pas.",
+    "de": "Ich kann verzeihen. Aber ich werde nicht vergessen."
    }
   },
   {
@@ -4322,7 +5506,11 @@ window.MALPOP_CATALOG = {
     "es": "Lo digo con mi nombre",
     "id": "Kujamin pakai namaku",
     "vi": "Lấy danh dự tôi ra bảo đảm",
-    "ko": "내 이름을 걸고"
+    "ko": "내 이름을 걸고",
+    "th": "บนชื่อของฉัน",
+    "pt": "Em meu nome",
+    "fr": "Sur mon nom",
+    "de": "Bei meinem Namen"
    },
    "meaning": {
     "en": "Here and now, I'll stake my name on what I say.",
@@ -4331,7 +5519,11 @@ window.MALPOP_CATALOG = {
     "es": "Hoy, aquí mismo, lo digo poniendo mi nombre en juego.",
     "id": "Hari ini di sini, aku bicara dengan mempertaruhkan namaku.",
     "vi": "Hôm nay, tại đây, tôi lấy tên mình ra mà nói.",
-    "ko": "결연한 다짐 한 줄 — 당당하게, 목소리를 높여"
+    "ko": "결연한 다짐 한 줄 — 당당하게, 목소리를 높여",
+    "th": "ณ ที่นี้และตอนนี้ ฉันขอเอาชื่อของตัวเองเป็นประกันในสิ่งที่พูด",
+    "pt": "Aqui e agora, eu ponho meu nome no que vou dizer.",
+    "fr": "Ici et maintenant, je mets mon nom en gage sur ce que je dis.",
+    "de": "Hier und jetzt setze ich meinen Namen für das ein, was ich sage."
    }
   },
   {
@@ -4351,7 +5543,11 @@ window.MALPOP_CATALOG = {
     "es": "Ya no hay vuelta atrás",
     "id": "Tak bisa kembali",
     "vi": "Không thể quay lại",
-    "ko": "돌아갈 수 없어"
+    "ko": "돌아갈 수 없어",
+    "th": "ไม่มีทางย้อนกลับ",
+    "pt": "Sem volta",
+    "fr": "Sans retour",
+    "de": "Kein Weg zurück"
    },
    "meaning": {
     "en": "There's no going back now. So I'll only move forward.",
@@ -4360,7 +5556,11 @@ window.MALPOP_CATALOG = {
     "es": "Ya no puedo volver atrás. Por eso solo iré hacia adelante.",
     "id": "Sekarang nggak bisa kembali. Jadi aku akan jalan ke depan saja.",
     "vi": "Giờ không thể quay lại nữa. Nên tôi sẽ chỉ đi về phía trước.",
-    "ko": "돌아설 수 없는 결단 — 힘 있게, 앞을 보며"
+    "ko": "돌아설 수 없는 결단 — 힘 있게, 앞을 보며",
+    "th": "ตอนนี้ย้อนกลับไปไม่ได้แล้ว ดังนั้นฉันจะเดินไปข้างหน้าเท่านั้น",
+    "pt": "Agora não dá mais pra voltar. Então eu só vou seguir em frente.",
+    "fr": "Maintenant, impossible de revenir en arrière. Alors j'avancerai, c'est tout.",
+    "de": "Jetzt gibt es kein Zurück mehr. Also gehe ich nur noch vorwärts."
    }
   },
   {
@@ -4380,7 +5580,11 @@ window.MALPOP_CATALOG = {
     "es": "Hoy también lo lograste",
     "id": "Hari ini pun kamu berhasil",
     "vi": "Hôm nay em đã trụ được rồi",
-    "ko": "오늘 하루도 버텨냈어"
+    "ko": "오늘 하루도 버텨냈어",
+    "th": "วันนี้เธอทำได้",
+    "pt": "Você venceu hoje",
+    "fr": "Tu as tenu aujourd'hui",
+    "de": "Du hast den Tag geschafft"
    },
    "meaning": {
     "en": "You made it through today too. That alone is truly amazing.",
@@ -4389,7 +5593,11 @@ window.MALPOP_CATALOG = {
     "es": "También sobreviviste a hoy. Con eso ya es increíble.",
     "id": "Kamu berhasil melewati hari ini juga. Itu saja sudah luar biasa.",
     "vi": "Hôm nay em cũng đã trụ qua được rồi. Chỉ thế thôi đã quá giỏi.",
-    "ko": "하루를 무사히 건너낸 것만으로 충분하다는 위로 — 다정하고 느리게"
+    "ko": "하루를 무사히 건너낸 것만으로 충분하다는 위로 — 다정하고 느리게",
+    "th": "วันนี้เธอก็ผ่านมาได้อีกวัน แค่นี้ก็เก่งมากแล้ว",
+    "pt": "Você aguentou mais um dia. Só isso já é incrível de verdade.",
+    "fr": "Tu as tenu bon aujourd'hui encore. Ça seul, c'est vraiment formidable.",
+    "de": "Du hast auch heute durchgehalten. Das allein ist schon großartig."
    }
   },
   {
@@ -4409,7 +5617,11 @@ window.MALPOP_CATALOG = {
     "es": "A tu propio ritmo",
     "id": "Sesuai musimmu sendiri",
     "vi": "Nở theo mùa của riêng em",
-    "ko": "너의 계절대로"
+    "ko": "너의 계절대로",
+    "th": "ฤดูของเธอเอง",
+    "pt": "A sua própria estação",
+    "fr": "Ta propre saison",
+    "de": "Deine eigene Jahreszeit"
    },
    "meaning": {
     "en": "You don't have to keep up with everyone else. Just bloom in your own season.",
@@ -4418,7 +5630,11 @@ window.MALPOP_CATALOG = {
     "es": "No tienes que seguir el ritmo de los demás. Florece en tu propia estación.",
     "id": "Nggak harus ikut kecepatan orang lain. Mekar saja sesuai musimmu sendiri.",
     "vi": "Không cần chạy theo tốc độ của người khác. Cứ nở theo mùa của riêng em.",
-    "ko": "각자 꽃피는 시기가 다르다는 위로 — 잔잔하게, 따뜻하게"
+    "ko": "각자 꽃피는 시기가 다르다는 위로 — 잔잔하게, 따뜻하게",
+    "th": "ไม่ต้องเร่งตามคนอื่นก็ได้ เธอแค่บานในฤดูของตัวเองก็พอ",
+    "pt": "Você não precisa acompanhar o ritmo dos outros. Só floresça na sua própria estação.",
+    "fr": "Tu n'as pas à suivre le rythme des autres. Éclos juste à ta propre saison.",
+    "de": "Du musst nicht mit den anderen mithalten. Blühe einfach in deiner eigenen Jahreszeit."
    }
   },
   {
@@ -4438,7 +5654,11 @@ window.MALPOP_CATALOG = {
     "es": "Está bien llorar",
     "id": "Nangis nggak apa-apa",
     "vi": "Khóc cũng được",
-    "ko": "울어도 괜찮아"
+    "ko": "울어도 괜찮아",
+    "th": "ร้องไห้ได้นะ",
+    "pt": "Pode chorar",
+    "fr": "Tu peux pleurer",
+    "de": "Weinen ist okay"
    },
    "meaning": {
     "en": "It's okay to cry. Tears are just rinsing your heart clean.",
@@ -4447,7 +5667,11 @@ window.MALPOP_CATALOG = {
     "es": "Está bien llorar. Las lágrimas te limpian el corazón.",
     "id": "Nangis nggak apa-apa. Air mata membasuh hatimu.",
     "vi": "Khóc cũng chẳng sao. Nước mắt đang rửa sạch lòng em đấy.",
-    "ko": "눈물을 참지 않아도 된다는 위로 — 포근하게, 조용히"
+    "ko": "눈물을 참지 않아도 된다는 위로 — 포근하게, 조용히",
+    "th": "ร้องไห้ได้นะ น้ำตาแค่ล้างหัวใจให้สะอาดขึ้น",
+    "pt": "Tudo bem chorar. As lágrimas só estão lavando o seu coração.",
+    "fr": "Tu peux pleurer. Les larmes ne font que nettoyer ton cœur.",
+    "de": "Weinen ist okay. Tränen waschen dein Herz einfach sauber."
    }
   },
   {
@@ -4467,7 +5691,11 @@ window.MALPOP_CATALOG = {
     "es": "Yo lo sé",
     "id": "Aku tahu",
     "vi": "Tôi biết mà",
-    "ko": "나도 알아"
+    "ko": "나도 알아",
+    "th": "ฉันรู้ว่าเธอทำดีแล้ว",
+    "pt": "Eu sei que você foi bem",
+    "fr": "Je sais que tu as bien fait",
+    "de": "Ich weiß, du warst gut"
    },
    "meaning": {
     "en": "You did well. Even if nobody else knows it, I do.",
@@ -4476,7 +5704,11 @@ window.MALPOP_CATALOG = {
     "es": "Lo hiciste bien. Aunque nadie lo sepa, yo sí.",
     "id": "Kamu sudah melakukannya dengan baik. Biarpun nggak ada yang tahu, aku tahu.",
     "vi": "Em làm tốt lắm. Dù không ai biết, tôi biết.",
-    "ko": "누구에게도 인정받지 못해도 괜찮다는 위로 — 단단하게, 다정하게"
+    "ko": "누구에게도 인정받지 못해도 괜찮다는 위로 — 단단하게, 다정하게",
+    "th": "เธอทำได้ดีแล้ว ถึงคนอื่นจะไม่รู้ แต่ฉันรู้",
+    "pt": "Você foi bem. Mesmo que ninguém saiba, eu sei.",
+    "fr": "Tu as bien fait. Même si personne ne le sait, moi, je le sais.",
+    "de": "Du warst gut. Auch wenn es sonst keiner weiß — ich weiß es."
    }
   },
   {
@@ -4496,7 +5728,11 @@ window.MALPOP_CATALOG = {
     "es": "Descansar es la tarea de hoy",
     "id": "Istirahat tugas hari ini",
     "vi": "Nghỉ ngơi là việc hôm nay",
-    "ko": "쉬는 것도 오늘의 할 일"
+    "ko": "쉬는 것도 오늘의 할 일",
+    "th": "พักผ่อนคือภารกิจวันนี้",
+    "pt": "Descansar é a tarefa de hoje",
+    "fr": "Se reposer, c'est la tâche du jour",
+    "de": "Ausruhen ist heutige Aufgabe"
    },
    "meaning": {
     "en": "Sometimes you don't have to do anything. Resting is today's task too.",
@@ -4505,7 +5741,11 @@ window.MALPOP_CATALOG = {
     "es": "A veces no tienes que hacer nada. Descansar también es la tarea de hoy.",
     "id": "Kadang nggak perlu ngapa-ngapain. Istirahat juga tugas hari ini.",
     "vi": "Đôi khi chẳng cần làm gì cả. Nghỉ ngơi cũng là việc của hôm nay.",
-    "ko": "쉬어도 된다는 허락 같은 위로 — 나긋나긋하게"
+    "ko": "쉬어도 된다는 허락 같은 위로 — 나긋나긋하게",
+    "th": "บางครั้งก็ไม่ต้องทำอะไรเลย การพักผ่อนก็เป็นสิ่งที่ต้องทำของวันนี้เหมือนกัน",
+    "pt": "Às vezes você não precisa fazer nada. Descansar também é a tarefa de hoje.",
+    "fr": "Parfois, tu n'as rien à faire. Se reposer aussi fait partie de la tâche du jour.",
+    "de": "Manchmal musst du gar nichts tun. Ausruhen ist heute auch deine Aufgabe."
    }
   },
   {
@@ -4525,7 +5765,11 @@ window.MALPOP_CATALOG = {
     "es": "El camino recorrido",
     "id": "Jalan yang sudah dilalui",
     "vi": "Con đường em đã đi",
-    "ko": "걸어온 길이 멀다"
+    "ko": "걸어온 길이 멀다",
+    "th": "ดูสิว่าเธอมาไกลแค่ไหน",
+    "pt": "Veja o quanto você avançou",
+    "fr": "Regarde le chemin parcouru",
+    "de": "Sieh, wie weit du bist"
    },
    "meaning": {
     "en": "The road you've walked is far longer and cooler than you think.",
@@ -4534,7 +5778,11 @@ window.MALPOP_CATALOG = {
     "es": "El camino que has recorrido es mucho más largo y admirable de lo que crees.",
     "id": "Jalan yang sudah kamu lewati jauh lebih panjang dan keren dari yang kamu kira.",
     "vi": "Con đường em đã đi dài và đẹp hơn em tưởng rất nhiều.",
-    "ko": "스스로를 자랑스러워해도 된다는 위로 — 힘 있게, 따뜻하게"
+    "ko": "스스로를 자랑스러워해도 된다는 위로 — 힘 있게, 따뜻하게",
+    "th": "เส้นทางที่เธอเดินมานั้นไกลและเท่มากกว่าที่เธอคิด",
+    "pt": "O caminho que você percorreu é muito mais longo e mais maneiro do que você imagina.",
+    "fr": "Le chemin que tu as parcouru est bien plus long et stylé que tu ne le crois.",
+    "de": "Der Weg, den du gegangen bist, ist viel länger und cooler, als du denkst."
    }
   },
   {
@@ -4554,7 +5802,11 @@ window.MALPOP_CATALOG = {
     "es": "Un paso basta",
     "id": "Satu langkah cukup",
     "vi": "Một bước là đủ",
-    "ko": "한 걸음이면 충분해"
+    "ko": "한 걸음이면 충분해",
+    "th": "ก้าวเดียวก็พอ",
+    "pt": "Um passo já basta",
+    "fr": "Un pas suffit",
+    "de": "Ein Schritt reicht"
    },
    "meaning": {
     "en": "You just need to move one step further than yesterday's you — that's enough.",
@@ -4563,7 +5815,11 @@ window.MALPOP_CATALOG = {
     "es": "Basta con que hoy avances un solo paso más que ayer.",
     "id": "Cukup kalau hari ini kamu melangkah satu langkah lebih jauh dari dirimu kemarin.",
     "vi": "Chỉ cần hôm nay em tiến thêm một bước so với em của hôm qua là đủ.",
-    "ko": "작은 발전도 충분하다는 위로 — 잔잔하게, 미소를 띠며"
+    "ko": "작은 발전도 충분하다는 위로 — 잔잔하게, 미소를 띠며",
+    "th": "เธอแค่ก้าวไปข้างหน้าอีกก้าวจากเมื่อวานนี้ก็พอแล้ว",
+    "pt": "Você só precisa dar um passo além do seu eu de ontem — isso já basta.",
+    "fr": "Tu as juste besoin de faire un pas de plus que toi d'hier — ça suffit.",
+    "de": "Du musst nur einen Schritt weiter gehen als dein Ich von gestern — das reicht."
    }
   },
   {
@@ -4583,7 +5839,11 @@ window.MALPOP_CATALOG = {
     "es": "Te ayudo a cargarlo",
     "id": "Biar aku bantu bawa",
     "vi": "Để tôi cầm giúp một lát",
-    "ko": "내가 잠시 들어 줄게"
+    "ko": "내가 잠시 들어 줄게",
+    "th": "ให้ฉันช่วยแบก",
+    "pt": "Deixa eu carregar",
+    "fr": "Je peux le porter",
+    "de": "Lass mich tragen"
    },
    "meaning": {
     "en": "When your heart feels heavy, you can put it down. I'll carry it for a while.",
@@ -4592,7 +5852,11 @@ window.MALPOP_CATALOG = {
     "es": "Cuando tu corazón pese, puedes soltarlo. Yo te lo sostengo un rato.",
     "id": "Kalau hatimu berat, boleh diletakkan. Sebentar aku bantu bawa.",
     "vi": "Khi lòng em nặng trĩu, cứ đặt xuống. Tôi cầm giúp em một lát.",
-    "ko": "짐을 대신 들어 주겠다는 다정한 위로 — 낮게, 천천히"
+    "ko": "짐을 대신 들어 주겠다는 다정한 위로 — 낮게, 천천히",
+    "th": "เวลาใจเธอหนัก ก็วางมันลงได้ ฉันจะช่วยถือไว้สักพัก",
+    "pt": "Quando seu coração estiver pesado, você pode largá-lo. Eu carrego um pouco.",
+    "fr": "Quand ton cœur est lourd, tu peux le poser. Je le porte un moment.",
+    "de": "Wenn dein Herz schwer ist, kannst du es ablegen. Ich trage es eine Weile."
    }
   },
   {
@@ -4612,7 +5876,11 @@ window.MALPOP_CATALOG = {
     "es": "No estás solo",
     "id": "Kamu nggak sendiri",
     "vi": "Em không một mình đâu",
-    "ko": "너는 혼자가 아니야"
+    "ko": "너는 혼자가 아니야",
+    "th": "เธอไม่ได้อยู่คนเดียว",
+    "pt": "Você não está sozinho",
+    "fr": "Tu n'es pas seul",
+    "de": "Du bist nicht allein"
    },
    "meaning": {
     "en": "You're not alone. Turn around — I'm standing right here.",
@@ -4621,7 +5889,11 @@ window.MALPOP_CATALOG = {
     "es": "No estás solo. Mira atrás, estoy aquí de pie.",
     "id": "Kamu nggak sendirian. Tengok ke belakang, aku berdiri di sini.",
     "vi": "Em không hề một mình đâu. Ngoảnh lại đi, tôi đang đứng đây.",
-    "ko": "뒤에 내가 있다는 든든한 위로 — 조용하지만 힘 있게"
+    "ko": "뒤에 내가 있다는 든든한 위로 — 조용하지만 힘 있게",
+    "th": "เธอไม่ได้อยู่คนเดียว หันมาสิ ฉันยืนอยู่ตรงนี้",
+    "pt": "Você não está sozinho. Olha para trás — eu estou bem aqui.",
+    "fr": "Tu n'es pas seul. Retourne-toi — je suis juste là.",
+    "de": "Du bist nicht allein. Dreh dich um — ich stehe genau hier."
    }
   },
   {
@@ -4641,7 +5913,11 @@ window.MALPOP_CATALOG = {
     "es": "Para el tú de mañana",
     "id": "Untuk kamu besok",
     "vi": "Gửi em của ngày mai",
-    "ko": "내일의 너에게"
+    "ko": "내일의 너에게",
+    "th": "ข้อความถึงเธอในวันพรุ่งนี้",
+    "pt": "Mensagem para o você de amanhã",
+    "fr": "Message à toi de demain",
+    "de": "Botschaft an dein Morgen-Ich"
    },
    "meaning": {
     "en": "I'll tell tomorrow's you to hug today's you a little longer.",
@@ -4650,7 +5926,11 @@ window.MALPOP_CATALOG = {
     "es": "Le diré a tu yo de mañana que abrace un poco más a tu yo de hoy.",
     "id": "Aku akan bilang ke kamu yang besok supaya lebih lama memeluk kamu yang hari ini.",
     "vi": "Tôi sẽ nhắn với em của ngày mai hãy ôm em của hôm nay thêm một chút nữa.",
-    "ko": "하루의 끝에 건네는 마지막 위로 — 아주 천천히, 다정하게"
+    "ko": "하루의 끝에 건네는 마지막 위로 — 아주 천천히, 다정하게",
+    "th": "ฉันจะฝากบอกเธอในวันพรุ่งนี้ ให้กอดเธอในวันนี้ไว้อีกนิด",
+    "pt": "Vou dizer ao você de amanhã para abraçar o você de hoje um pouquinho mais.",
+    "fr": "Je dirai à toi de demain d'enlacer encore un peu toi d'aujourd'hui.",
+    "de": "Ich sage deinem Ich von morgen, dein Ich von heute noch ein bisschen länger zu umarmen."
    }
   }
  ],
@@ -4665,7 +5945,11 @@ window.MALPOP_CATALOG = {
     "ko": "밥 먹었어?",
     "es": "¿Ya comiste?",
     "id": "Udah makan?",
-    "vi": "Bạn ăn cơm chưa?"
+    "vi": "Bạn ăn cơm chưa?",
+    "th": "กินข้าวหรือยัง?",
+    "pt": "Já comeu?",
+    "fr": "Tu as mangé ?",
+    "de": "Hast du schon gegessen?"
    },
    "items": {
     "seoul": {
@@ -4680,7 +5964,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Ya comiste?",
      "id": "Udah makan?",
      "vi": "Bạn ăn cơm chưa?",
-     "standard": "밥 먹었어요?"
+     "standard": "밥 먹었어요?",
+     "th": "กินข้าวหรือยัง?",
+     "pt": "Já comeu?",
+     "fr": "Tu as mangé ?",
+     "de": "Hast du schon gegessen?"
     },
     "gyeongsang": {
      "ko": "밥 뭇나?",
@@ -4694,7 +5982,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Ya comiste?",
      "id": "Udah makan?",
      "vi": "Bạn ăn cơm chưa?",
-     "standard": "밥 먹었어요?"
+     "standard": "밥 먹었어요?",
+     "th": "กินข้าวหรือยัง?",
+     "pt": "Já comeu?",
+     "fr": "Tu as mangé ?",
+     "de": "Hast du schon gegessen?"
     },
     "jeolla": {
      "ko": "밥 묵었어?",
@@ -4708,7 +6000,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Ya comiste?",
      "id": "Udah makan?",
      "vi": "Bạn ăn cơm chưa?",
-     "standard": "밥 먹었어요?"
+     "standard": "밥 먹었어요?",
+     "th": "กินข้าวหรือยัง?",
+     "pt": "Já comeu?",
+     "fr": "Tu as mangé ?",
+     "de": "Hast du schon gegessen?"
     },
     "chungcheong": {
      "ko": "밥 먹었슈?",
@@ -4722,7 +6018,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Ya comiste?",
      "id": "Udah makan?",
      "vi": "Bạn ăn cơm chưa?",
-     "standard": "밥 먹었어요?"
+     "standard": "밥 먹었어요?",
+     "th": "กินข้าวหรือยัง?",
+     "pt": "Já comeu?",
+     "fr": "Tu as mangé ?",
+     "de": "Hast du schon gegessen?"
     },
     "jeju": {
      "ko": "밥 먹었수과?",
@@ -4736,7 +6036,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Ya comiste?",
      "id": "Udah makan?",
      "vi": "Bạn ăn cơm chưa?",
-     "standard": "밥 먹었어요?"
+     "standard": "밥 먹었어요?",
+     "th": "กินข้าวหรือยัง?",
+     "pt": "Já comeu?",
+     "fr": "Tu as mangé ?",
+     "de": "Hast du schon gegessen?"
     }
    }
   },
@@ -4750,7 +6054,11 @@ window.MALPOP_CATALOG = {
     "ko": "진짜? 말도 안 돼!",
     "es": "¿En serio? ¡No puede ser!",
     "id": "Serius? Masa sih!",
-    "vi": "Thật á? Không thể nào!"
+    "vi": "Thật á? Không thể nào!",
+    "th": "จริงดิ? ไม่มีทาง!",
+    "pt": "Sério? Não pode ser!",
+    "fr": "Sérieux ? Pas possible !",
+    "de": "Echt? Kann nicht sein!"
    },
    "items": {
     "seoul": {
@@ -4765,7 +6073,11 @@ window.MALPOP_CATALOG = {
      "es": "¿En serio? ¡No puede ser!",
      "id": "Serius? Masa sih!",
      "vi": "Thật á? Không thể nào!",
-     "standard": "진짜예요? 말도 안 돼!"
+     "standard": "진짜예요? 말도 안 돼!",
+     "th": "จริงดิ? ไม่มีทาง!",
+     "pt": "Sério? Não pode ser!",
+     "fr": "Sérieux ? Pas possible !",
+     "de": "Echt? Kann nicht sein!"
     },
     "gyeongsang": {
      "ko": "뭐라노? 말도 안 된다!",
@@ -4779,7 +6091,11 @@ window.MALPOP_CATALOG = {
      "es": "¿En serio? ¡No puede ser!",
      "id": "Serius? Masa sih!",
      "vi": "Thật á? Không thể nào!",
-     "standard": "진짜예요? 말도 안 돼!"
+     "standard": "진짜예요? 말도 안 돼!",
+     "th": "จริงดิ? ไม่มีทาง!",
+     "pt": "Sério? Não pode ser!",
+     "fr": "Sérieux ? Pas possible !",
+     "de": "Echt? Kann nicht sein!"
     },
     "jeolla": {
      "ko": "뭐시여? 말도 안 된당!",
@@ -4793,7 +6109,11 @@ window.MALPOP_CATALOG = {
      "es": "¿En serio? ¡No puede ser!",
      "id": "Serius? Masa sih!",
      "vi": "Thật á? Không thể nào!",
-     "standard": "진짜예요? 말도 안 돼!"
+     "standard": "진짜예요? 말도 안 돼!",
+     "th": "จริงดิ? ไม่มีทาง!",
+     "pt": "Sério? Não pode ser!",
+     "fr": "Sérieux ? Pas possible !",
+     "de": "Echt? Kann nicht sein!"
     },
     "chungcheong": {
      "ko": "진짜여유? 말도 안 되네유.",
@@ -4807,7 +6127,11 @@ window.MALPOP_CATALOG = {
      "es": "¿En serio? ¡No puede ser!",
      "id": "Serius? Masa sih!",
      "vi": "Thật á? Không thể nào!",
-     "standard": "진짜예요? 말도 안 돼!"
+     "standard": "진짜예요? 말도 안 돼!",
+     "th": "จริงดิ? ไม่มีทาง!",
+     "pt": "Sério? Não pode ser!",
+     "fr": "Sérieux ? Pas possible !",
+     "de": "Echt? Kann nicht sein!"
     },
     "jeju": {
      "ko": "진짜꽈? 말도 안 되수다.",
@@ -4821,7 +6145,11 @@ window.MALPOP_CATALOG = {
      "es": "¿En serio? ¡No puede ser!",
      "id": "Serius? Masa sih!",
      "vi": "Thật á? Không thể nào!",
-     "standard": "진짜예요? 말도 안 돼!"
+     "standard": "진짜예요? 말도 안 돼!",
+     "th": "จริงดิ? ไม่มีทาง!",
+     "pt": "Sério? Não pode ser!",
+     "fr": "Sérieux ? Pas possible !",
+     "de": "Echt? Kann nicht sein!"
     }
    }
   },
@@ -4835,7 +6163,11 @@ window.MALPOP_CATALOG = {
     "ko": "지금 뭐 해?",
     "es": "¿Qué estás haciendo?",
     "id": "Lagi ngapain?",
-    "vi": "Bạn đang làm gì đấy?"
+    "vi": "Bạn đang làm gì đấy?",
+    "th": "ตอนนี้ทำอะไรอยู่?",
+    "pt": "O que você está fazendo?",
+    "fr": "Tu fais quoi là ?",
+    "de": "Was machst du gerade?"
    },
    "items": {
     "seoul": {
@@ -4850,7 +6182,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Qué estás haciendo ahora?",
      "id": "Lagi ngapain sekarang?",
      "vi": "Bạn đang làm gì bây giờ?",
-     "standard": "지금 뭐 하는 거예요?"
+     "standard": "지금 뭐 하는 거예요?",
+     "th": "ตอนนี้เธอทำอะไรอยู่?",
+     "pt": "O que você está fazendo agora?",
+     "fr": "Qu'est-ce que tu fais en ce moment ?",
+     "de": "Was machst du gerade jetzt?"
     },
     "gyeongsang": {
      "ko": "지금 뭐하노?",
@@ -4864,7 +6200,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Qué estás haciendo ahora?",
      "id": "Lagi ngapain sekarang?",
      "vi": "Bạn đang làm gì bây giờ?",
-     "standard": "지금 뭐 하는 거예요?"
+     "standard": "지금 뭐 하는 거예요?",
+     "th": "ตอนนี้เธอทำอะไรอยู่?",
+     "pt": "O que você está fazendo agora?",
+     "fr": "Qu'est-ce que tu fais en ce moment ?",
+     "de": "Was machst du gerade jetzt?"
     },
     "jeolla": {
      "ko": "지금 뭐하시여?",
@@ -4878,7 +6218,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Qué estás haciendo ahora?",
      "id": "Lagi ngapain sekarang?",
      "vi": "Bạn đang làm gì bây giờ?",
-     "standard": "지금 뭐 하는 거예요?"
+     "standard": "지금 뭐 하는 거예요?",
+     "th": "ตอนนี้เธอทำอะไรอยู่?",
+     "pt": "O que você está fazendo agora?",
+     "fr": "Qu'est-ce que tu fais en ce moment ?",
+     "de": "Was machst du gerade jetzt?"
     },
     "chungcheong": {
      "ko": "지금 뭐하슈?",
@@ -4892,7 +6236,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Qué estás haciendo ahora?",
      "id": "Lagi ngapain sekarang?",
      "vi": "Bạn đang làm gì bây giờ?",
-     "standard": "지금 뭐 하는 거예요?"
+     "standard": "지금 뭐 하는 거예요?",
+     "th": "ตอนนี้เธอทำอะไรอยู่?",
+     "pt": "O que você está fazendo agora?",
+     "fr": "Qu'est-ce que tu fais en ce moment ?",
+     "de": "Was machst du gerade jetzt?"
     },
     "jeju": {
      "ko": "지금 뭐하우꽈?",
@@ -4906,7 +6254,11 @@ window.MALPOP_CATALOG = {
      "es": "¿Qué estás haciendo ahora?",
      "id": "Lagi ngapain sekarang?",
      "vi": "Bạn đang làm gì bây giờ?",
-     "standard": "지금 뭐 하는 거예요?"
+     "standard": "지금 뭐 하는 거예요?",
+     "th": "ตอนนี้เธอทำอะไรอยู่?",
+     "pt": "O que você está fazendo agora?",
+     "fr": "Qu'est-ce que tu fais en ce moment ?",
+     "de": "Was machst du gerade jetzt?"
     }
    }
   },
@@ -4920,7 +6272,11 @@ window.MALPOP_CATALOG = {
     "ko": "맛있다!",
     "es": "¡Qué rico!",
     "id": "Enak banget!",
-    "vi": "Ngon lắm!"
+    "vi": "Ngon lắm!",
+    "th": "อร่อยมาก!",
+    "pt": "Muito bom / Gostoso!",
+    "fr": "Trop bon / Délicieux !",
+    "de": "Total lecker / Lecker!"
    },
    "items": {
     "seoul": {
@@ -4935,7 +6291,11 @@ window.MALPOP_CATALOG = {
      "es": "¡Qué rico! ¡Está buenísimo!",
      "id": "Enak banget!",
      "vi": "Ngon lắm!",
-     "standard": "진짜 맛있다!"
+     "standard": "진짜 맛있다!",
+     "th": "อร่อยจริง ๆ! / อร่อยมาก!",
+     "pt": "Muito bom mesmo! / Gostoso!",
+     "fr": "Trop bon ! / Délicieux !",
+     "de": "Wirklich lecker! / Lecker!"
     },
     "gyeongsang": {
      "ko": "억수로 맛있네!",
@@ -4949,7 +6309,11 @@ window.MALPOP_CATALOG = {
      "es": "¡Está increíblemente rico!",
      "id": "Enak banget, lho!",
      "vi": "Ngon cực kỳ!",
-     "standard": "진짜 맛있다!"
+     "standard": "진짜 맛있다!",
+     "th": "อร่อยสุด ๆ!",
+     "pt": "Gostoso pra caramba!",
+     "fr": "Super délicieux !",
+     "de": "Super lecker!"
     },
     "jeolla": {
      "ko": "엄청 맛있당께!",
@@ -4963,7 +6327,11 @@ window.MALPOP_CATALOG = {
      "es": "¡Está delicioso!",
      "id": "Enak banget, ya!",
      "vi": "Ngon hết sảy!",
-     "standard": "진짜 맛있다!"
+     "standard": "진짜 맛있다!",
+     "th": "อร่อยมากก!",
+     "pt": "Muito delicioso!",
+     "fr": "Trop délicieux !",
+     "de": "So lecker!"
     },
     "chungcheong": {
      "ko": "되게 맛있구먼유!",
@@ -4977,7 +6345,11 @@ window.MALPOP_CATALOG = {
      "es": "¡Qué sabroso!",
      "id": "Enak banget, nih!",
      "vi": "Ngon thật đấy!",
-     "standard": "진짜 맛있다!"
+     "standard": "진짜 맛있다!",
+     "th": "อร่อยจริง ๆ!",
+     "pt": "Muito gostoso mesmo!",
+     "fr": "Vraiment délicieux !",
+     "de": "Wirklich lecker!"
     },
     "jeju": {
      "ko": "하영 맛좋다!",
@@ -4991,7 +6363,11 @@ window.MALPOP_CATALOG = {
      "es": "¡Muy delicioso!",
      "id": "Enak banget!",
      "vi": "Ngon lắm nhé!",
-     "standard": "진짜 맛있다!"
+     "standard": "진짜 맛있다!",
+     "th": "อร่อยมากจ้า!",
+     "pt": "Muito delicioso mesmo!",
+     "fr": "Vraiment trop bon !",
+     "de": "Wirklich total lecker!"
     }
    }
   }
