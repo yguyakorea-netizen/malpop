@@ -22,4 +22,4 @@ Both demos show a slim "Web preview — Google Play Closed Beta coming soon" ban
 
 GitHub Pages, branch `main`, root folder (`/`). Everything is static — no build step, no external requests.
 
-Contact: yguyakorea@gmail.com · © 2026 Onvia / MalPop
+Contact: onviatrading365@gmail.com · © 2026 Onvia / MalPop

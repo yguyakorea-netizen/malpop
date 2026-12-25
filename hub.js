@@ -93,7 +93,7 @@
       footKorean: "MalPop Korean — Web",
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "말팝 Privacy",
-      footContact: "Contact · yguyakorea@gmail.com"
+      footContact: "Contact · onviatrading365@gmail.com"
     },
     ja: {
       docTitle: "MalPop — 1日1分で本物の韓国語・英語・中国語・日本語",
@@ -181,7 +181,7 @@
       footKorean: "MalPop Korean — Web",
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "말팝 プライバシー",
-      footContact: "お問い合わせ · yguyakorea@gmail.com"
+      footContact: "お問い合わせ · onviatrading365@gmail.com"
     },
     zh: {
       docTitle: "MalPop — 每天 1 分鐘說出真正的韓語、英語、中文、日語",
@@ -269,7 +269,7 @@
       footKorean: "MalPop Korean — 網頁版",
       footMalpop: "말팝 (MalPop) — 網頁版",
       footPrivacyMalpop: "말팝 隱私權",
-      footContact: "聯絡我們 · yguyakorea@gmail.com"
+      footContact: "聯絡我們 · onviatrading365@gmail.com"
     },
     es: {
       docTitle: "MalPop — Habla coreano real y EN/ZH/JA en 1 minuto al día",
@@ -357,7 +357,7 @@
       footKorean: "MalPop Korean — Web",
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Privacidad de 말팝",
-      footContact: "Contacto · yguyakorea@gmail.com"
+      footContact: "Contacto · onviatrading365@gmail.com"
     },
     id: {
       docTitle: "MalPop — Ngobrol Bahasa Korea Asli & EN/ZH/JA dalam 1 Menit Sehari",
@@ -445,7 +445,7 @@
       footKorean: "MalPop Korean — Web",
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Privasi 말팝",
-      footContact: "Kontak · yguyakorea@gmail.com"
+      footContact: "Kontak · onviatrading365@gmail.com"
     },
     vi: {
       docTitle: "MalPop — Nói tiếng Hàn thật & EN/ZH/JA mỗi ngày 1 phút",
@@ -533,7 +533,7 @@
       footKorean: "MalPop Korean — Web",
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Quyền riêng tư 말팝",
-      footContact: "Liên hệ · yguyakorea@gmail.com"
+      footContact: "Liên hệ · onviatrading365@gmail.com"
     },
     ko: {
       docTitle: "MalPop — 하루 1분, 진짜 한국어와 영·중·일",
@@ -621,7 +621,7 @@
       footKorean: "MalPop Korean — 웹",
       footMalpop: "말팝 (MalPop) — 웹",
       footPrivacyMalpop: "말팝 개인정보",
-      footContact: "문의 · yguyakorea@gmail.com"
+      footContact: "문의 · onviatrading365@gmail.com"
     }
   };
 
