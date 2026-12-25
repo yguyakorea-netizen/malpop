@@ -83,10 +83,10 @@ function applyPatPhon() {
 function patExInner(ex, L, k) {
   let h = '<span class="pat-ex-n">예문 ' + (k + 1) + '</span>';
   h += '<p class="pat-ex-text" lang="' + L.tts + '">' + escHtml(ex.text) + '</p>';
-  if (L.id === 'zh' && ex.pinyin) h += '<p class="pat-ex-pin">' + escHtml(ex.pinyin) + '</p>';
-  if (L.id === 'ja' && ex.reading) h += '<p class="pat-ex-read">' + escHtml(ex.reading) + '</p>';
-  if (ex.phonetic_ko) h += '<p class="pat-ex-phon pat-phon">🔊 ' + escHtml(ex.phonetic_ko) + '</p>';
-  if (ex.ko) h += '<p class="pat-ex-ko">' + escHtml(ex.ko) + '</p>';
+  if (L.id === 'zh' && ex.pinyin) h += '<p class="pat-ex-pin" translate="no">' + escHtml(ex.pinyin) + '</p>';
+  if (L.id === 'ja' && ex.reading) h += '<p class="pat-ex-read" translate="no">' + escHtml(ex.reading) + '</p>';
+  if (ex.phonetic_ko) h += '<p class="pat-ex-phon pat-phon" translate="no">🔊 ' + escHtml(ex.phonetic_ko) + '</p>';
+  if (ex.ko) h += '<p class="pat-ex-ko" translate="no">' + escHtml(ex.ko) + '</p>';
   return h;
 }
 
@@ -186,12 +186,12 @@ function renderPatterns() {
 
     if (it.phonetic_ko) {
       const ph = document.createElement('p');
-      ph.className = 'pat-phon';
+      ph.className = 'pat-phon'; ph.setAttribute('translate', 'no');
       ph.textContent = '🔊 ' + it.phonetic_ko;
       card.appendChild(ph);
     }
     const ko = document.createElement('p');
-    ko.className = 'pat-ko';
+    ko.className = 'pat-ko'; ko.setAttribute('translate', 'no');
     ko.textContent = '“' + it.meaning + '”';
     card.appendChild(ko);
 

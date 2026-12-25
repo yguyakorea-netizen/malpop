@@ -350,10 +350,10 @@
         '<span class="chip sit-chip">' + s.icon + ' ' + esc(sitLabel(s)) + '</span>' +
       '</div>' +
       '<div class="ko-row">' +
-        '<h3 class="hangul">' + esc(it.ko) + '</h3>' +
+        '<h3 class="hangul" translate="no">' + esc(it.ko) + '</h3>' +
         '<button class="speak-big" type="button" data-speak="' + esc(it.ko) + '" data-rate="1" aria-label="' + esc(t('listen')) + ': ' + esc(it.ko) + '">🔊</button>' +
       '</div>' +
-      '<p class="phonetic">' + esc(dPhon(it)) + '</p>' +
+      '<p class="phonetic" translate="no">' + esc(dPhon(it)) + '</p>' +
       '<p class="meaning">' + esc(dMeaning(it)) + '</p>' +
       '<div class="vibe"><i class="vibe-dot"></i>' + r.flag + ' ' + esc(rVibe(r)) + '</div>' +
       '<div class="tip-box"><span class="tip-tag">' + esc(t('tipTag')) + '</span><p>' + esc(dTip(it)) + '</p></div>' +
@@ -404,10 +404,10 @@
           '<span class="chip sit-chip">' + c.icon + ' ' + esc(catName(c)) + '</span>' +
         '</div>' +
         '<div class="ko-row">' +
-          '<h3 class="hangul">' + esc(it.hangul) + '</h3>' +
+          '<h3 class="hangul" translate="no">' + esc(it.hangul) + '</h3>' +
           '<button class="speak-big" type="button" data-speak="' + esc(it.hangul) + '" data-rate="1" aria-label="' + esc(t('listen')) + ': ' + esc(it.hangul) + '">🔊</button>' +
         '</div>' +
-        '<p class="phonetic">' + esc(sPhon(it)) + '</p>' +
+        '<p class="phonetic" translate="no">' + esc(sPhon(it)) + '</p>' +
         '<p class="meaning">' + esc(sMeaning(it)) + '</p>' +
         '<div class="tip-box"><span class="tip-tag">' + esc(t('tipTag')) + '</span><p>' + esc(sTip(it)) + '</p></div>' +
         '<div class="actions">' +
@@ -423,10 +423,10 @@
         '<span class="pro-badge">👑 PRO</span>' +
       '</div>' +
       '<div class="ko-row">' +
-        '<h3 class="hangul">' + esc(it.hangul) + '</h3>' +
+        '<h3 class="hangul" translate="no">' + esc(it.hangul) + '</h3>' +
         '<span class="lock-ico" aria-hidden="true">🔒</span>' +
       '</div>' +
-      '<p class="phonetic locked-phon" aria-hidden="true">' + esc(sPhon(it)) + '</p>' +
+      '<p class="phonetic locked-phon" aria-hidden="true" translate="no">' + esc(sPhon(it)) + '</p>' +
       '<p class="meaning">' + esc(sMeaning(it)) + '</p>' +
       '<button class="lock-row" type="button" data-pro-open="1"><span>' + esc(t('lockRow')) + '</span><span class="lock-arrow">›</span></button>' +
     '</article>';
@@ -453,7 +453,7 @@
       var it = dialectById[s.variants[rid]];
       return '<div class="cmp-row r-' + rid + '">' +
         '<div class="cmp-region"><span class="flag">' + r.flag + '</span><span>' + esc(rShort(r)) + '</span></div>' +
-        '<div class="cmp-phrase"><span class="cmp-ko">' + esc(it.ko) + '</span><span class="phonetic">' + esc(dPhon(it)) + '</span></div>' +
+        '<div class="cmp-phrase"><span class="cmp-ko" translate="no">' + esc(it.ko) + '</span><span class="phonetic" translate="no">' + esc(dPhon(it)) + '</span></div>' +
         '<button class="cmp-listen" type="button" data-speak="' + esc(it.ko) + '" data-rate="1" aria-label="' + esc(t('listen')) + ': ' + esc(it.ko) + '">🔊</button>' +
       '</div>';
     }).join('');

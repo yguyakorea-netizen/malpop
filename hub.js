@@ -194,19 +194,19 @@
       heroTrust: '무료 웹 미리보기 · 가입 없음 · 아이폰·안드로이드 브라우저에서 동작',
       artCaption: '서울 한옥 카페 · 한 모금에 한마디',
       artChip: '🎧 5개 지역 한국어 들어보기 ↓',
-      teaserKicker: '지금 바로 · 설치 없이',
+      teaserKicker: '설치 없이 지금 바로 들어 보세요',
       teaserTitle: '서울 vs 부산 vs 전라 vs 충청 vs 제주!',
       teaserSub: '같은 말도 지역마다 다섯 가지 맛. 문장을 고르고 지역을 누른 뒤 재생만 누르면, 인앱 브라우저에서도 바로 한국어 음성이 나옵니다.',
       teaserPick1: '1 · 문장 고르기',
       teaserPick2: '2 · 지역 고르기',
       ttsNote: '진짜 한국어 음성 파일 — 인앱 브라우저에서도 바로 재생돼요.',
       play1x: '1.0x 듣기',
-      playSlow: '0.75x 천천히',
+      playSlow: '0.75x 느리게',
       playing: '재생 중…',
       tapAgain: '한 번 더 누르면 소리가 나요',
       ttsUnsupported: '이 브라우저는 음성 재생을 지원하지 않아요 — 발음을 소리 내어 읽어 보세요!',
-      appsKicker: '두 앱 · 한 곳에서',
-      appsTitle: '내게 맞는 MalPop 고르기',
+      appsKicker: '두 가지 앱 · 한 곳에서',
+      appsTitle: '나에게 맞는 말팝 고르기',
       appsSub: '두 앱 모두 지금 Google Play 심사 중 — 전체 웹 데모는 오늘부터 누구나 무료로 써볼 수 있어요.',
       c1Tag: '해외 학습자용',
       c1Live: '운영 중 · 웹 데모',
@@ -249,12 +249,12 @@
     seoul: {
       cls: 'r-seoul', flag: '🏙️',
       name: { en: 'Seoul · Standard', ja: 'ソウル・標準語', zh: '首爾・標準語', ko: '서울 · 표준어' },
-      vibe: { en: 'Clean & neutral', ja: 'きれいで中立', zh: '乾淨中性', ko: '어디서나 통하는 표준어' }
+      vibe: { en: 'Clean & neutral', ja: 'きれいで中立', zh: '乾淨中性', ko: '깔끔하고 표준적인 말투' }
     },
     gyeongsang: {
       cls: 'r-busan', flag: '🌊',
       name: { en: 'Busan · Gyeongsang', ja: '釜山・慶尚道', zh: '釜山・慶尚道', ko: '부산 · 경상도' },
-      vibe: { en: 'Bold & warm-hearted', ja: '直球で心は熱い', zh: '直率又熱情', ko: '시원하고 정 많은 말투' }
+      vibe: { en: 'Bold & warm-hearted', ja: '直球で心は熱い', zh: '直率又熱情', ko: '시원하고 정감 있는 말투' }
     },
     jeolla: {
       cls: 'r-jeolla', flag: '🌾',
@@ -269,14 +269,14 @@
     jeju: {
       cls: 'r-jeju', flag: '🍊',
       name: { en: 'Jeju', ja: '済州島', zh: '濟州島', ko: '제주' },
-      vibe: { en: 'Soft island speech', ja: '島のやわらかな言葉', zh: '溫柔的島嶼腔', ko: '바다 냄새 나는 제주 사투리' }
+      vibe: { en: 'Soft island speech', ja: '島のやわらかな言葉', zh: '溫柔的島嶼腔', ko: '정겹고 독특한 섬 사투리' }
     }
   };
 
   var PHRASES = [
     {
       emoji: '🍚', clip: 'set1',
-      label: { en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', ko: '밥 먹었어요?' },
+      label: { en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', ko: '밥 먹었어?' },
       items: {
         seoul: { ko: '밥 먹었어요?', easy: 'bop mug-uh-ssuh-yo?', kana: 'パプ モゴッソヨ？', zhPhon: '帕普 莫勾搜喲？', roman: 'bap meogeosseoyo?', en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', standard: '밥 먹었어요?' },
         gyeongsang: { ko: '밥 뭇나?', easy: 'bop moot-nah?', kana: 'パプ ムンナ？', zhPhon: '帕普 穆納？', roman: 'bap mutna?', en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', standard: '밥 먹었어요?' },
@@ -298,7 +298,7 @@
     },
     {
       emoji: '🤔', clip: 'set3',
-      label: { en: 'What are you doing?', ja: '今何してるの？', zh: '你現在在幹嘛？', ko: '지금 뭐 해요?' },
+      label: { en: 'What are you doing?', ja: '今何してるの？', zh: '你現在在幹嘛？', ko: '지금 뭐 해?' },
       items: {
         seoul: { ko: '지금 뭐 하는 거예요?', easy: 'jee-geum mwuh hah-neun guh-yeh-yo?', kana: 'チグム ムォ ハヌン コエヨ？', zhPhon: '吉根 穆沃 哈嫩 勾耶喲？', roman: 'jigeum mwo haneun geoyeyo?', en: 'What are you doing right now?', ja: '今何してるの？', zh: '你現在在幹嘛？', standard: '지금 뭐 하는 거예요?' },
         gyeongsang: { ko: '지금 뭐하노?', easy: 'jee-geum mwuh-hah-noh?', kana: 'チグム ムォハノ？', zhPhon: '吉根 穆沃哈諾？', roman: 'jigeum mwohano?', en: 'What are you doing right now?', ja: '今何してるの？', zh: '現在在幹嘛？', standard: '지금 뭐 하는 거예요?' },
@@ -337,11 +337,11 @@
   function phonOf(item) {
     if (lang === 'ja') return item.kana;
     if (lang === 'zh') return item.zhPhon;
-    if (lang === 'ko') return item.roman;
+    if (lang === 'ko') return '외국인 발음: ' + item.easy;
     return item.easy;
   }
   function meaningOf(item) {
-    if (lang === 'ko') return '표준어: ' + item.standard;
+    if (lang === 'ko') return regionId === 'seoul' ? item.en : '표준어: ' + item.standard;
     return item[lang] || item.en;
   }
 

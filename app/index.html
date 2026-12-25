@@ -565,8 +565,8 @@ body.phon-off .pat-phon{display:none !important}
       <div class="rep-card">
         <div class="rep-meta" id="repMeta"></div>
         <p class="rep-pattern" id="repPattern"></p>
-        <p class="pat-phon rep-phon" id="repPhon"></p>
-        <p class="rep-ko" id="repKo"></p>
+        <p class="pat-phon rep-phon" id="repPhon" translate="no"></p>
+        <p class="rep-ko" id="repKo" translate="no"></p>
         <div class="pat-exs" id="repExs"></div>
       </div>
       <p class="rep-say" id="repSay" hidden></p>
@@ -887,7 +887,7 @@ function addTutorBubble(text, kr) {
   const img = document.createElement('img'); img.className = 'mini'; img.src = 'assets/malpop-tutor-emily.png'; img.alt = '';
   const b = document.createElement('div'); b.className = 'bubble';
   b.textContent = text;
-  if (kr) { const t = document.createElement('span'); t.className = 'tr'; t.textContent = kr; b.appendChild(t); }
+  if (kr) { const t = document.createElement('span'); t.className = 'tr'; t.setAttribute('translate','no'); t.textContent = kr; b.appendChild(t); }
   row.appendChild(img); row.appendChild(b);
   el.scroll.appendChild(row); scrollBottom();
   return row;
