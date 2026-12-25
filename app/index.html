@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FBF5EA">
-<meta name="description" content="말팝(MalPop) — 1분 회화 파트너 에밀리와 하루 딱 1분, 상황별 회화. 영·중·일·스페인·베트남·태국·프랑스어 7개 언어 10가지 상황 센스 멘트 3,760개(설렘·플러팅 멘트 700개 포함) + 핵심 패턴 420개.">
+<meta name="description" content="말팝(MalPop) — 1분 회화 파트너 에밀리와 하루 딱 1분, 1분 실전 대화 10종(카페·공항·호텔·출근·쇼핑·식당·택시·병원·데이트·전화) + 영·중·일·스페인·베트남·태국·프랑스어 7개 언어 스몰톡·상황멘트 3,760개(설렘·플러팅 멘트 700개 포함) + 핵심 패턴 420개.">
 <title>말팝 — 하루 1분, 7개 언어 회화</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/webp" href="assets/malpop-logo-v2.webp">
@@ -88,6 +88,8 @@ img{max-width:100%}
 .tint-2 .ico{background:var(--sky);color:var(--sky-ink)}
 .tint-3 .ico{background:var(--mint);color:var(--mint-ink)}
 .tint-4 .ico{background:var(--coral-soft);color:var(--coral-d)}
+.tint-5 .ico{background:#F0E9FC;color:#5A3CA8}
+.tint-6 .ico{background:#FFE7EE;color:#A62B54}
 
 .tip{margin-top:10px;display:flex;align-items:center;gap:10px;background:#FFF9EC;border:1px dashed var(--sand-line);border-radius:18px;padding:10px 14px}
 .tip .tip-mascot{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:center 42%;flex:none;background:#FDF2EC;border:1px solid #fff;box-shadow:0 4px 10px -8px rgba(21,36,63,.5)}
@@ -167,6 +169,8 @@ body.admob-on .toast{bottom:148px}
 .fix-orig{font-size:12.5px;color:var(--ink-3);text-decoration:line-through;text-decoration-color:rgba(138,147,166,.6)}
 .fix-better{display:flex;align-items:flex-start;gap:6px;margin-top:3px;font-size:14.5px;font-weight:800;color:var(--ink);line-height:1.38}
 .fix-better span{flex:1}
+.fix-ko{margin-top:4px;font-size:12.5px;color:var(--ink-2);font-weight:600;line-height:1.4}
+.fix-phon{margin-top:1px;font-size:12px;color:var(--coral-d);font-weight:700;line-height:1.4}
 .say-btn{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;border:1px solid var(--sand-line);display:grid;place-items:center;font-size:12px;margin-top:-2px}
 .fix-why{margin-top:7px;padding-top:7px;border-top:1px dashed var(--sand-line);font-size:12.5px;color:#6B4B14;line-height:1.45}
 .fix-why b{color:var(--sand-ink)}
@@ -420,7 +424,7 @@ body.phon-off .pat-phon{display:none !important}
       <small>하루 3회 무료 · 매일 자정에 새로 채워져요</small>
     </div>
 
-    <div class="sec-head"><h2>오늘 말할 상황</h2><span>4가지 상황 · 매일 1분</span></div>
+    <div class="sec-head"><h2>오늘 말할 상황</h2><span>1분 실전 대화 10종 · 매일 1분</span></div>
     <div class="grid" id="scenarioGrid">
       <button class="sc tint-1" data-id="cafe">
         <span class="ico">☕</span>
@@ -445,6 +449,42 @@ body.phon-off .pat-phon{display:none !important}
         <span class="t">출근·미팅</span>
         <span class="d">주말 인사 · 업무 보고</span>
         <span class="m"><span>1분</span><span class="dot"></span><span>중급</span></span>
+      </button>
+      <button class="sc tint-6" data-id="shopping">
+        <span class="ico">🛍️</span>
+        <span class="t">쇼핑 · 사이즈</span>
+        <span class="d">사이즈 확인 · 입어보기<br>가격 · 텍스 리펀드</span>
+        <span class="m"><span>1분</span><span class="dot"></span><span>입문</span></span>
+      </button>
+      <button class="sc tint-1" data-id="restaurant">
+        <span class="ico">🍽️</span>
+        <span class="t">식당 · 주문/계산</span>
+        <span class="d">두 명 자리 · 추천<br>덜 맵게 · 계산서</span>
+        <span class="m"><span>1분</span><span class="dot"></span><span>입문</span></span>
+      </button>
+      <button class="sc tint-2" data-id="taxi">
+        <span class="ico">🚕</span>
+        <span class="t">택시 · 길 찾기</span>
+        <span class="d">목적지 · 소요 시간<br>세워 주세요 · 지하철역</span>
+        <span class="m"><span>1분</span><span class="dot"></span><span>초급</span></span>
+      </button>
+      <button class="sc tint-3" data-id="hospital">
+        <span class="ico">🏥</span>
+        <span class="t">병원 · 약국</span>
+        <span class="d">증상 · 두통·열<br>약 복용법 · 알레르기</span>
+        <span class="m"><span>1분</span><span class="dot"></span><span>초급</span></span>
+      </button>
+      <button class="sc tint-4" data-id="date">
+        <span class="ico">💘</span>
+        <span class="t">데이트 · 첫 만남</span>
+        <span class="d">첫인사 · 칭찬<br>저녁 약속 · 다음 만남</span>
+        <span class="m"><span>1분</span><span class="dot"></span><span>중급</span></span>
+      </button>
+      <button class="sc tint-5" data-id="phone">
+        <span class="ico">📞</span>
+        <span class="t">전화 · 예약</span>
+        <span class="d">테이블 예약 · 시간 변경<br>이름 확인 · 마무리</span>
+        <span class="m"><span>1분</span><span class="dot"></span><span>초급</span></span>
       </button>
       <button class="sc sc-wide" data-id="smalltalk" aria-label="해외 스몰톡·작업멘트 열기">
         <span class="ico">🔥</span>
@@ -582,7 +622,7 @@ body.phon-off .pat-phon{display:none !important}
       <h2 id="pwTitle">오늘 1분이, 매일의 회화 습관이 돼요</h2>
       <p class="sub" id="pwSub">무제한 대화 · 7개 언어 3,760문장 · 핵심 패턴 420개 · 광고 제거</p>
       <ul class="feat">
-        <li><span class="ck">✓</span><span>무제한 대화<small>하루 3회 제한 없이, 하고 싶을 때마다</small></span></li>
+        <li><span class="ck">✓</span><span>무제한 대화<small>하루 3회 제한 없이, 10가지 상황을 하고 싶을 때마다</small></span></li>
         <li><span class="ck">🔥</span><span><span id="packFeatTitle">7개 언어 3,760문장 전체</span><small id="packFeatSub">영·중·일 3,000 + 스페인·베트남·태국·프랑스어 760문장(설렘·플러팅 100개씩 포함) 전부 + 쉬운 한글 발음·팁·따라 말하기</small></span></li>
         <li><span class="ck">🎯</span><span>핵심 패턴 420개 전체<small>영·중·일 300 + 스페인·베트남·태국·프랑스어 120 핵심 패턴 전부 열람</small></span></li>
         <li><span class="ck">🔁</span><span>3회 반복 학습 무제한<small>1.0x → 0.75x → 따라 말하기, 모든 패턴에서</small></span></li>
@@ -649,130 +689,303 @@ body.phon-off .pat-phon{display:none !important}
 'use strict';
 /* ─────────────────────────────────────────────────────────────
    말팝 MalPop — 메인 (v1.1)
-   · 음성: MalPopTTS 브리지 — 무료 체험 카드는 내장 MP3(tts.js) → Android WebView는
-            @capacitor-community/text-to-speech → 웹 미리보기는 Web Speech API(speechSynthesis)
-            (음성 목록 로딩을 잠깐 기다림) 폴백. 엔진이 없으면 가짜 대기 없이 즉시 안내 토스트.
+   · 음성: MalPopTTS 브리지 — Android WebView는 @capacitor-community/text-to-speech,
+            웹 미리보기는 Web Speech API(speechSynthesis) 폴백. 엔진이 없으면 즉시 안내 토스트.
    · 교정: 내장 분기 스크립트(상황별 4턴 × 선택지 3개)
    · 상태: localStorage(malpop_state_v2) — 오늘 남은 무료 횟수·연속일(하루 첫 완료에 1일)
    · 결제: 페이월 모달(정식 출시 버전에서 Google Play 결제 예정)
    ───────────────────────────────────────────────────────────── */
 const SCENARIOS = {
   cafe: {
-    emoji: '☕', title: '카페 주문', multiply: 'cafe',
+    emoji: "☕", title: "카페 주문", multiply: "cafe",
     nodes: [
       { tutor: "Hi there! Welcome to Sunny Café ☕ What can I get for you today?", kr: "어서 오세요! 오늘은 뭐 드실래요?",
         choices: [
-          { say: "I want coffee.", better: "Could I get an iced latte, please?", why: "‘I want’은 단순한 요구로 들려요. 주문할 땐 ‘Could I get ~, please?’가 가장 자연스러워요.", reply: "Sure! What size would you like — small or large?", next: 1 },
-          { say: "One iced latte, please.", better: "Could I get one iced latte, please?", why: "메뉴만 말해도 통해요! 앞에 ‘Could I get’을 붙이면 훨씬 공손해져요.", reply: "Great choice! What size would you like — small or large?", next: 1 },
-          { say: "Can I get a latte?", better: "Could I get a latte, please?", why: "‘Can I’도 좋지만 ‘Could I’가 조금 더 정중한 표현이에요.", reply: "Of course! What size would you like — small or large?", next: 1 }
+          { say: "I want coffee.", better: "Could I get an iced latte, please?", ko: "아이스 라떼 한 잔 주시겠어요?", phonetic_ko: "쿠다이 게러 어 아이스트 라테, 플리즈?", why: "‘I want’은 단순한 요구로 들려요. 주문할 땐 ‘Could I get ~, please?’가 가장 자연스러워요.", reply: "Sure! What size would you like — small or large?", next: 1 },
+          { say: "One iced latte, please.", better: "Could I get one iced latte, please?", ko: "아이스 라떼 하나 주시겠어요?", phonetic_ko: "쿠다이 게러 원 아이스트 라테, 플리즈?", why: "메뉴만 말해도 통해요! 앞에 ‘Could I get’을 붙이면 훨씬 공손해져요.", reply: "Great choice! What size would you like — small or large?", next: 1 },
+          { say: "Can I get a latte?", better: "Could I get a latte, please?", ko: "라테 한 잔 주시겠어요?", phonetic_ko: "쿠다이 게러 어 라테, 플리즈?", why: "‘Can I’도 좋지만 ‘Could I’가 조금 더 정중한 표현이에요.", reply: "Of course! What size would you like — small or large?", next: 1 }
         ]},
       { tutor: "What size would you like — small or large?", kr: "사이즈는 어떻게 하실래요?",
         choices: [
-          { say: "Big size.", better: "Could I get a large, please?", why: "‘Big size’는 콩글리시예요. 카페에선 ‘large’나 ‘grande’를 써요.", reply: "One large coming up. For here or to go?", next: 2 },
-          { say: "Small, please.", better: "Small, please.", why: "완벽해요! 짧고 정확한 사이즈 표현이에요.", reply: "One small latte. For here or to go?", next: 2 },
-          { say: "Tall.", better: "Could I get a tall, please?", why: "‘tall’은 스타벅스식 사이즈 이름이에요. 일반 카페에선 ‘small’이 안전해요.", reply: "Got it — one tall. For here or to go?", next: 2 }
+          { say: "Big size.", better: "Could I get a large, please?", ko: "큰 걸로 주세요.", phonetic_ko: "쿠다이 게러 어 라지, 플리즈?", why: "‘Big size’는 콩글리시예요. 카페에선 ‘large’나 ‘grande’를 써요.", reply: "One large coming up. For here or to go?", next: 2 },
+          { say: "Small, please.", better: "Small, please.", ko: "작은 걸로 주세요.", phonetic_ko: "스몰, 플리즈.", why: "완벽해요! 짧고 정확한 사이즈 표현이에요.", reply: "One small latte. For here or to go?", next: 2 },
+          { say: "Tall.", better: "Could I get a tall, please?", ko: "톨 사이즈로 주세요.", phonetic_ko: "쿠다이 게러 어 톨, 플리즈?", why: "‘tall’은 스타벅스식 사이즈 이름이에요. 일반 카페에선 ‘small’이 안전해요.", reply: "Got it — one tall. For here or to go?", next: 2 }
         ]},
       { tutor: "For here or to go?", kr: "드시고 가세요, 포장이세요?",
         choices: [
-          { say: "To go.", better: "To go, please.", why: "포장은 ‘to go’! 영국에선 ‘takeaway’라고도 해요.", reply: "That’ll be $4.50. Cash or card?", next: 3 },
-          { say: "For here.", better: "For here, please.", why: "매장에서 먹으면 ‘for here’. 미국에선 이 표현이 가장 흔해요.", reply: "That’ll be $4.50. Cash or card?", next: 3 },
-          { say: "I eat here.", better: "For here, please.", why: "‘I eat here’는 문법은 맞지만 주문할 땐 어색해요. ‘For here, please.’가 정답!", reply: "Got it, for here. That’ll be $4.50. Cash or card?", next: 3 }
+          { say: "To go.", better: "To go, please.", ko: "포장해 주세요.", phonetic_ko: "투 고, 플리즈.", why: "포장은 ‘to go’! 영국에선 ‘takeaway’라고도 해요.", reply: "That’ll be $4.50. Cash or card?", next: 3 },
+          { say: "For here.", better: "For here, please.", ko: "매장에서 먹을게요.", phonetic_ko: "포 히어, 플리즈.", why: "매장에서 먹으면 ‘for here’. 미국에선 이 표현이 가장 흔해요.", reply: "That’ll be $4.50. Cash or card?", next: 3 },
+          { say: "I eat here.", better: "For here, please.", ko: "매장에서 먹을게요.", phonetic_ko: "포 히어, 플리즈.", why: "‘I eat here’는 문법은 맞지만 주문할 땐 어색해요. ‘For here, please.’가 정답!", reply: "Got it, for here. That’ll be $4.50. Cash or card?", next: 3 }
         ]},
       { tutor: "That’ll be $4.50. Cash or card?", kr: "4달러 50센트입니다. 현금 아니면 카드요?",
         choices: [
-          { say: "Card.", better: "Card, please.", why: "한 단어도 통해요. ‘please’만 붙이면 예쁜 문장이 돼요.", reply: "Perfect! Your latte will be ready in two minutes. Have a great day! ☕", next: -1 },
-          { say: "Cash.", better: "Cash, please.", why: "완벽해요! ‘Here you go.’를 덧붙이면 더 자연스러워요.", reply: "Perfect! Your latte will be ready in two minutes. Have a great day! ☕", next: -1 },
-          { say: "Can I pay by phone?", better: "Can I pay by phone?", why: "좋은 질문이에요! 요즘 카페에선 ‘Can I pay by phone?’이 자연스러워요.", reply: "Sure, we accept mobile pay. Your latte will be ready in two minutes. Enjoy! ☕", next: -1 }
+          { say: "Card.", better: "Card, please.", ko: "카드로 할게요.", phonetic_ko: "카드, 플리즈.", why: "한 단어도 통해요. ‘please’만 붙이면 예쁜 문장이 돼요.", reply: "Perfect! Your latte will be ready in two minutes. Have a great day! ☕", next: -1 },
+          { say: "Cash.", better: "Cash, please.", ko: "현금으로 할게요.", phonetic_ko: "캐시, 플리즈.", why: "완벽해요! ‘Here you go.’를 덧붙이면 더 자연스러워요.", reply: "Perfect! Your latte will be ready in two minutes. Have a great day! ☕", next: -1 },
+          { say: "Can I pay by phone?", better: "Can I pay by phone?", ko: "휴대폰으로 결제할 수 있나요?", phonetic_ko: "캔 아이 페이 바이 폰?", why: "좋은 질문이에요! 요즘 카페에선 ‘Can I pay by phone?’이 자연스러워요.", reply: "Sure, we accept mobile pay. Your latte will be ready in two minutes. Enjoy! ☕", next: -1 }
         ]}
     ]
   },
   airport: {
-    emoji: '✈️', title: '공항 입국', multiply: 'airport',
+    emoji: "✈️", title: "공항 입국", multiply: "airport",
     nodes: [
       { tutor: "Good morning. Welcome to the United States. May I see your passport, please?", kr: "좋은 아침입니다. 여권 보여주시겠어요?",
         choices: [
-          { say: "Here you are.", better: "Here you are, officer.", why: "‘Here you are’는 자연스러워요. 상대를 부를 땐 ‘officer’나 ‘sir/ma’am’을 붙여요.", reply: "Thank you. What’s the purpose of your visit?", next: 1 },
-          { say: "This is my passport.", better: "Here’s my passport.", why: "‘This is’도 통해요. 건네며 ‘Here you are.’라고 하면 가장 자연스러워요.", reply: "Thank you. What’s the purpose of your visit?", next: 1 },
-          { say: "Yes, here.", better: "Here you are, sir.", why: "‘Yes, here’는 어색해요. 건넬 때는 ‘Here you are.’ 한마디면 돼요.", reply: "Thanks. What’s the purpose of your visit?", next: 1 }
+          { say: "Here you are.", better: "Here you are, officer.", ko: "여기 있습니다, 심사관님.", phonetic_ko: "히어 유 아, 어피서.", why: "‘Here you are’는 자연스러워요. 상대를 부를 땐 ‘officer’나 ‘sir/ma’am’을 붙여요.", reply: "Thank you. What’s the purpose of your visit?", next: 1 },
+          { say: "This is my passport.", better: "Here’s my passport.", ko: "제 여권입니다.", phonetic_ko: "히어즈 마이 패스포트.", why: "‘This is’도 통해요. 건네며 ‘Here you are.’라고 하면 가장 자연스러워요.", reply: "Thank you. What’s the purpose of your visit?", next: 1 },
+          { say: "Yes, here.", better: "Here you are, sir.", ko: "여기 있습니다, 선생님.", phonetic_ko: "히어 유 아, 서.", why: "‘Yes, here’는 어색해요. 건넬 때는 ‘Here you are.’ 한마디면 돼요.", reply: "Thanks. What’s the purpose of your visit?", next: 1 }
         ]},
       { tutor: "What’s the purpose of your visit?", kr: "방문 목적이 뭐죠?",
         choices: [
-          { say: "I came to travel.", better: "I’m here for tourism.", why: "입국 심사에선 ‘I’m here for ~’가 짧고 분명해요. 관광은 ‘tourism’ 또는 ‘vacation’.", reply: "I see. How long will you be staying?", next: 2 },
-          { say: "Sightseeing.", better: "I’m here for sightseeing.", why: "‘Sightseeing’만으로도 통하지만 문장으로 말하면 더 분명해요.", reply: "Great. How long will you be staying?", next: 2 },
-          { say: "Travel.", better: "I’m here on vacation.", why: "한 단어보다 ‘I’m here on vacation.’처럼 문장으로 답해요.", reply: "Okay. How long will you be staying?", next: 2 }
+          { say: "I came to travel.", better: "I’m here for tourism.", ko: "관광하러 왔습니다.", phonetic_ko: "암 히어 포 투어리즘.", why: "입국 심사에선 ‘I’m here for ~’가 짧고 분명해요. 관광은 ‘tourism’ 또는 ‘vacation’.", reply: "I see. How long will you be staying?", next: 2 },
+          { say: "Sightseeing.", better: "I’m here for sightseeing.", ko: "관광하러 왔습니다.", phonetic_ko: "암 히어 포 사잇씨잉.", why: "‘Sightseeing’만으로도 통하지만 문장으로 말하면 더 분명해요.", reply: "Great. How long will you be staying?", next: 2 },
+          { say: "Travel.", better: "I’m here on vacation.", ko: "휴가차 왔습니다.", phonetic_ko: "암 히어 온 베케이션.", why: "한 단어보다 ‘I’m here on vacation.’처럼 문장으로 답해요.", reply: "Okay. How long will you be staying?", next: 2 }
         ]},
       { tutor: "How long will you be staying?", kr: "얼마나 머무를 건가요?",
         choices: [
-          { say: "Seven days.", better: "I’ll be staying for seven days.", why: "‘Seven days’도 통해요! ‘I’ll be staying for ~’가 정중한 표현이에요.", reply: "And where will you be staying?", next: 3 },
-          { say: "I stay 1 week.", better: "I’m staying for a week.", why: "현재형 ‘I stay’ 대신 진행형 ‘I’m staying’을 써요.", reply: "And where will you be staying?", next: 3 },
-          { say: "Until next Friday.", better: "Until next Friday.", why: "완벽해요! 날짜로 답해도 좋아요.", reply: "Got it. Where will you be staying?", next: 3 }
+          { say: "Seven days.", better: "I’ll be staying for seven days.", ko: "7일 동안 머물 예정입니다.", phonetic_ko: "아일 비 스테잉 포 세븐 데이즈.", why: "‘Seven days’도 통해요! ‘I’ll be staying for ~’가 정중한 표현이에요.", reply: "And where will you be staying?", next: 3 },
+          { say: "I stay 1 week.", better: "I’m staying for a week.", ko: "일주일 머물 예정입니다.", phonetic_ko: "암 스테잉 포 어 위크.", why: "현재형 ‘I stay’ 대신 진행형 ‘I’m staying’을 써요.", reply: "And where will you be staying?", next: 3 },
+          { say: "Until next Friday.", better: "Until next Friday.", ko: "다음 주 금요일까지요.", phonetic_ko: "언틸 넥스트 프라이데이.", why: "완벽해요! 날짜로 답해도 좋아요.", reply: "Got it. Where will you be staying?", next: 3 }
         ]},
       { tutor: "Where will you be staying?", kr: "어디에 머무를 건가요?",
         choices: [
-          { say: "Riverside hotel in downtown.", better: "I’m staying at the Riverside Hotel in downtown.", why: "호텔 이름 앞엔 ‘at’, 동네 이름 앞엔 ‘in’을 써요.", reply: "Everything looks good. Welcome to the United States — enjoy your trip!", next: -1 },
-          { say: "At my friend’s house.", better: "I’m staying at my friend’s house.", why: "‘at’으로 장소를 말하면 완벽해요.", reply: "Sounds good. Welcome to the United States — enjoy your trip!", next: -1 },
-          { say: "Hotel.", better: "I’m staying at a hotel downtown.", why: "어느 호텔인지, 어디쯤인지 붙여 말하면 좋아요.", reply: "Alright. Welcome to the United States — enjoy your trip!", next: -1 }
+          { say: "Riverside hotel in downtown.", better: "I’m staying at the Riverside Hotel in downtown.", ko: "시내 리버사이드 호텔에 머뭅니다.", phonetic_ko: "암 스테잉 앳 더 리버사이드 호텔 인 다운타운.", why: "호텔 이름 앞엔 ‘at’, 동네 이름 앞엔 ‘in’을 써요.", reply: "Everything looks good. Welcome to the United States — enjoy your trip!", next: -1 },
+          { say: "At my friend’s house.", better: "I’m staying at my friend’s house.", ko: "친구 집에 머뭅니다.", phonetic_ko: "암 스테잉 앳 마이 프렌즈 하우스.", why: "‘at’으로 장소를 말하면 완벽해요.", reply: "Sounds good. Welcome to the United States — enjoy your trip!", next: -1 },
+          { say: "Hotel.", better: "I’m staying at a hotel downtown.", ko: "시내 호텔에 머뭅니다.", phonetic_ko: "암 스테잉 앳 어 호텔 다운타운.", why: "어느 호텔인지, 어디쯤인지 붙여 말하면 좋아요.", reply: "Alright. Welcome to the United States — enjoy your trip!", next: -1 }
         ]}
     ]
   },
   hotel: {
-    emoji: '🏨', title: '호텔 체크인', multiply: 'hotel',
+    emoji: "🏨", title: "호텔 체크인", multiply: "hotel",
     nodes: [
       { tutor: "Good evening! Welcome to Harbor Hotel. Do you have a reservation?", kr: "안녕하세요, 하버 호텔입니다. 예약하셨나요?",
         choices: [
-          { say: "Yes, I book yesterday.", better: "Yes, I have a reservation under Park.", why: "예약은 동사 ‘book’이 아니라 명사 ‘reservation’. 이름은 ‘under + 성’으로 말해요.", reply: "Let me check… Yes, a double room for three nights. Your passport, please.", next: 1 },
-          { say: "Yes, reservation.", better: "Yes, I have a reservation under the name Park.", why: "한 단어 대답도 통하지만 ‘have a reservation under + 이름’이 자연스러워요.", reply: "Let me check… Yes, a double room for three nights. Your passport, please.", next: 1 },
-          { say: "Yes, I booked a room.", better: "Yes, I booked a room yesterday.", why: "거의 정답! ‘yesterday’ 같은 시점이 빠졌어요.", reply: "Let me check… Yes, a double room for three nights. Your passport, please.", next: 1 }
+          { say: "Yes, I book yesterday.", better: "Yes, I have a reservation under Park.", ko: "네, 박 이름으로 예약했어요.", phonetic_ko: "예스, 아이 해브 어 레저베이션 언더 파크.", why: "예약은 동사 ‘book’이 아니라 명사 ‘reservation’. 이름은 ‘under + 성’으로 말해요.", reply: "Let me check… Yes, a double room for three nights. Your passport, please.", next: 1 },
+          { say: "Yes, reservation.", better: "Yes, I have a reservation under the name Park.", ko: "네, 박이라는 이름으로 예약했어요.", phonetic_ko: "예스, 아이 해브 어 레저베이션 언더 더 네임 파크.", why: "한 단어 대답도 통하지만 ‘have a reservation under + 이름’이 자연스러워요.", reply: "Let me check… Yes, a double room for three nights. Your passport, please.", next: 1 },
+          { say: "Yes, I booked a room.", better: "Yes, I booked a room yesterday.", ko: "네, 어제 방을 예약했어요.", phonetic_ko: "예스, 아이 북트 어 룸 예스터데이.", why: "거의 정답! ‘yesterday’ 같은 시점이 빠졌어요.", reply: "Let me check… Yes, a double room for three nights. Your passport, please.", next: 1 }
         ]},
       { tutor: "A double room for three nights — is that right?", kr: "더블룸 3박 맞으시죠?",
         choices: [
-          { say: "Yes, correct.", better: "Yes, that’s correct.", why: "‘Yes, correct’도 통해요. ‘That’s correct’가 더 자연스러워요.", reply: "Breakfast is included. Would you like a wake-up call?", next: 2 },
-          { say: "No, 2 nights.", better: "Actually, it’s for two nights.", why: "틀린 걸 고칠 땐 ‘Actually,’로 시작하면 부드러워요.", reply: "My apologies. Two nights, breakfast included. Would you like a wake-up call?", next: 2 },
-          { say: "Yes.", better: "Yes, that’s right.", why: "짧은 대답도 좋지만 문장으로 답하면 더 매끄러워요.", reply: "Great. Would you like a wake-up call?", next: 2 }
+          { say: "Yes, correct.", better: "Yes, that’s correct.", ko: "네, 맞아요.", phonetic_ko: "예스, 댓츠 커렉트.", why: "‘Yes, correct’도 통해요. ‘That’s correct’가 더 자연스러워요.", reply: "Breakfast is included. Would you like a wake-up call?", next: 2 },
+          { say: "No, 2 nights.", better: "Actually, it’s for two nights.", ko: "사실 2박이에요.", phonetic_ko: "액츄얼리, 잇츠 포 투 나이츠.", why: "틀린 걸 고칠 땐 ‘Actually,’로 시작하면 부드러워요.", reply: "My apologies. Two nights, breakfast included. Would you like a wake-up call?", next: 2 },
+          { say: "Yes.", better: "Yes, that’s right.", ko: "네, 맞아요.", phonetic_ko: "예스, 댓츠 라이트.", why: "짧은 대답도 좋지만 문장으로 답하면 더 매끄러워요.", reply: "Great. Would you like a wake-up call?", next: 2 }
         ]},
       { tutor: "Breakfast is included. Would you like a wake-up call?", kr: "조식이 포함돼 있어요. 모닝콜이 필요하신가요?",
         choices: [
-          { say: "Yes, 7 o’clock, please.", better: "Yes, a wake-up call at 7 a.m., please.", why: "‘wake-up call at + 시간’ 구조를 기억하세요.", reply: "Done — 7 a.m. Here’s your key card, room 504. The elevator is on your left.", next: 3 },
-          { say: "No, thank you.", better: "No, thank you.", why: "완벽해요! 짧고 공손한 거절이에요.", reply: "No problem. Here’s your key card, room 504. The elevator is on your left.", next: 3 },
-          { say: "What time breakfast?", better: "What time is breakfast served?", why: "의문문은 ‘is’가 주어 앞으로! ‘What time is ~?’ 순서예요.", reply: "Breakfast is from 6:30 to 10 a.m. Here’s your key card, room 504.", next: 3 }
+          { say: "Yes, 7 o’clock, please.", better: "Yes, a wake-up call at 7 a.m., please.", ko: "네, 오전 7시에 모닝콜 부탁해요.", phonetic_ko: "예스, 어 웨이크업 콜 앳 세븐 에이엠, 플리즈.", why: "‘wake-up call at + 시간’ 구조를 기억하세요.", reply: "Done — 7 a.m. Here’s your key card, room 504. The elevator is on your left.", next: 3 },
+          { say: "No, thank you.", better: "No, thank you.", ko: "아니요, 괜찮아요.", phonetic_ko: "노, 땡큐.", why: "완벽해요! 짧고 공손한 거절이에요.", reply: "No problem. Here’s your key card, room 504. The elevator is on your left.", next: 3 },
+          { say: "What time breakfast?", better: "What time is breakfast served?", ko: "조식은 몇 시에 시작하나요?", phonetic_ko: "왓 타임 이즈 브렉퍼스트 서브드?", why: "의문문은 ‘is’가 주어 앞으로! ‘What time is ~?’ 순서예요.", reply: "Breakfast is from 6:30 to 10 a.m. Here’s your key card, room 504.", next: 3 }
         ]},
       { tutor: "Here’s your key card, room 504. The elevator is on your left.", kr: "키 카드 드릴게요, 504호입니다. 엘리베이터는 왼쪽에 있어요.",
         choices: [
-          { say: "Thank you.", better: "Thank you. What’s the Wi-Fi password?", why: "체크인할 때 Wi-Fi 비밀번호를 함께 물어보면 편해요.", reply: "It’s ‘harbor-guest’. Enjoy your stay! 🏨", next: -1 },
-          { say: "Where is my room?", better: "Thank you. Where is room 504?", why: "객실 번호를 넣어 물으면 더 분명해요.", reply: "It’s on the fifth floor, to the right of the elevator. Enjoy your stay! 🏨", next: -1 },
-          { say: "Thanks, what time is check-out?", better: "Thanks. What time is check-out?", why: "좋은 질문이에요! 체크아웃 시간은 꼭 확인하세요.", reply: "Check-out is at 11 a.m. Enjoy your stay! 🏨", next: -1 }
+          { say: "Thank you.", better: "Thank you. What’s the Wi-Fi password?", ko: "감사합니다. 와이파이 비밀번호가 뭐예요?", phonetic_ko: "땡큐. 왓츠 더 와이파이 패스워드?", why: "체크인할 때 Wi-Fi 비밀번호를 함께 물어보면 편해요.", reply: "It’s ‘harbor-guest’. Enjoy your stay! 🏨", next: -1 },
+          { say: "Where is my room?", better: "Thank you. Where is room 504?", ko: "감사합니다. 504호가 어디예요?", phonetic_ko: "땡큐. 웨어 이즈 룸 파이브 오 포?", why: "객실 번호를 넣어 물으면 더 분명해요.", reply: "It’s on the fifth floor, to the right of the elevator. Enjoy your stay! 🏨", next: -1 },
+          { say: "Thanks, what time is check-out?", better: "Thanks. What time is check-out?", ko: "감사합니다. 체크아웃은 몇 시예요?", phonetic_ko: "땡스. 왓 타임 이즈 체크아웃?", why: "좋은 질문이에요! 체크아웃 시간은 꼭 확인하세요.", reply: "Check-out is at 11 a.m. Enjoy your stay! 🏨", next: -1 }
         ]}
     ]
   },
   office: {
-    emoji: '💼', title: '출근·미팅', multiply: 'office',
+    emoji: "💼", title: "출근·미팅", multiply: "office",
     nodes: [
       { tutor: "Good morning, Alex. Did you have a good weekend?", kr: "좋은 아침이에요. 주말 잘 보냈어요?",
         choices: [
-          { say: "Yes, I go to hiking.", better: "Yes, I went hiking.", why: "‘go’의 과거형은 ‘went’. ‘go hiking’이 ‘went hiking’이 돼요.", reply: "Nice! Can you give us a quick update on the project?", next: 1 },
-          { say: "Yes, very good.", better: "Yes, it was great, thanks.", why: "주말 이야기엔 ‘It was great, thanks.’가 자연스러워요.", reply: "Glad to hear it! Can you give us a quick update on the project?", next: 1 },
-          { say: "Weekend was good.", better: "It was good, thanks. How about yours?", why: "‘It was good’으로 시작하고 상대에게 되묻는 말을 붙이면 좋아요.", reply: "Mine was relaxing, thanks! Can you give us a quick update on the project?", next: 1 }
+          { say: "Yes, I go to hiking.", better: "Yes, I went hiking.", ko: "네, 등산 갔다 왔어요.", phonetic_ko: "예스, 아이 웬트 하이킹.", why: "‘go’의 과거형은 ‘went’. ‘go hiking’이 ‘went hiking’이 돼요.", reply: "Nice! Can you give us a quick update on the project?", next: 1 },
+          { say: "Yes, very good.", better: "Yes, it was great, thanks.", ko: "네, 아주 좋았어요, 고마워요.", phonetic_ko: "예스, 잇 워즈 그레이트, 땡스.", why: "주말 이야기엔 ‘It was great, thanks.’가 자연스러워요.", reply: "Glad to hear it! Can you give us a quick update on the project?", next: 1 },
+          { say: "Weekend was good.", better: "It was good, thanks. How about yours?", ko: "좋았어요, 고마워요. 주말은 어땠어요?", phonetic_ko: "잇 워즈 굿, 땡스. 하우 어바웃 유어즈?", why: "‘It was good’으로 시작하고 상대에게 되묻는 말을 붙이면 좋아요.", reply: "Mine was relaxing, thanks! Can you give us a quick update on the project?", next: 1 }
         ]},
       { tutor: "Can you give us a quick update on the project?", kr: "프로젝트 진행 상황 짧게 공유해 줄래요?",
         choices: [
-          { say: "I finish the report yesterday.", better: "I finished the report yesterday.", why: "어제 끝낸 일은 과거형 ‘finished’를 써요.", reply: "Great. Do you have any questions?", next: 2 },
-          { say: "Report is done.", better: "The report is done, and we’re on schedule.", why: "간단하지만 확실하게! ‘on schedule’을 붙이면 더 좋아요.", reply: "Good to hear. Do you have any questions?", next: 2 },
-          { say: "I’m working on it.", better: "I’m working on the final draft.", why: "진행 중이라면 ‘working on + 무엇’을 붙여요.", reply: "Okay, keep me posted. Do you have any questions?", next: 2 }
+          { say: "I finish the report yesterday.", better: "I finished the report yesterday.", ko: "어제 보고서를 끝냈어요.", phonetic_ko: "아이 피니시트 더 리포트 예스터데이.", why: "어제 끝낸 일은 과거형 ‘finished’를 써요.", reply: "Great. Do you have any questions?", next: 2 },
+          { say: "Report is done.", better: "The report is done, and we’re on schedule.", ko: "보고서는 끝났고 일정대로 진행 중이에요.", phonetic_ko: "더 리포트 이즈 던, 앤 위아 온 스케줄.", why: "간단하지만 확실하게! ‘on schedule’을 붙이면 더 좋아요.", reply: "Good to hear. Do you have any questions?", next: 2 },
+          { say: "I’m working on it.", better: "I’m working on the final draft.", ko: "최종 초안 작업 중이에요.", phonetic_ko: "암 워킹 온 더 파이널 드래프트.", why: "진행 중이라면 ‘working on + 무엇’을 붙여요.", reply: "Okay, keep me posted. Do you have any questions?", next: 2 }
         ]},
       { tutor: "Do you have any questions?", kr: "질문 있나요?",
         choices: [
-          { say: "When is deadline?", better: "When is the deadline?", why: "특정 마감일엔 ‘the’를 꼭 붙여요 — ‘the deadline’.", reply: "Friday at 5 p.m. Anything else?", next: 3 },
-          { say: "No question.", better: "No, I don’t have any questions.", why: "복수형 ‘questions’이 자연스러워요. ‘No questions for now.’도 좋아요.", reply: "Alright. Anything else before we wrap up?", next: 3 },
-          { say: "Can I extend it?", better: "Could we extend the deadline?", why: "‘Could we’가 더 공손하고, 팀을 주어로 쓰면 부드러워요.", reply: "Sure, we can revisit it this afternoon. Anything else?", next: 3 }
+          { say: "When is deadline?", better: "When is the deadline?", ko: "마감이 언제예요?", phonetic_ko: "웬 이즈 더 데드라인?", why: "특정 마감일엔 ‘the’를 꼭 붙여요 — ‘the deadline’.", reply: "Friday at 5 p.m. Anything else?", next: 3 },
+          { say: "No question.", better: "No, I don’t have any questions.", ko: "아니요, 질문은 없어요.", phonetic_ko: "노, 아이 돈트 해브 애니 퀘스천즈.", why: "복수형 ‘questions’이 자연스러워요. ‘No questions for now.’도 좋아요.", reply: "Alright. Anything else before we wrap up?", next: 3 },
+          { say: "Can I extend it?", better: "Could we extend the deadline?", ko: "마감을 연장할 수 있을까요?", phonetic_ko: "쿠드 위 익스텐드 더 데드라인?", why: "‘Could we’가 더 공손하고, 팀을 주어로 쓰면 부드러워요.", reply: "Sure, we can revisit it this afternoon. Anything else?", next: 3 }
         ]},
       { tutor: "Anything else before we wrap up?", kr: "마무리 전에 더 있을까요?",
         choices: [
-          { say: "That’s all, thanks.", better: "That’s all for now. Thank you.", why: "‘That’s all’만으로도 충분! ‘for now’를 붙이면 더 자연스러워요.", reply: "Perfect. Let’s wrap up here. Great talk, Alex! 💼", next: -1 },
-          { say: "No, that’s all.", better: "No, that’s all. Thanks.", why: "완벽해요! 짧고 자연스러워요.", reply: "Perfect. Let’s wrap up here. Great talk, Alex! 💼", next: -1 },
-          { say: "I will send email after.", better: "I’ll send you an email right after the meeting.", why: "‘after’만으로는 어색해요. ‘after the meeting’처럼 무엇 뒤인지 말해요.", reply: "Sounds good. Let’s wrap up here. Great talk, Alex! 💼", next: -1 }
+          { say: "That’s all, thanks.", better: "That’s all for now. Thank you.", ko: "지금은 그게 다예요. 감사합니다.", phonetic_ko: "댓츠 올 포 나우. 땡큐.", why: "‘That’s all’만으로도 충분! ‘for now’를 붙이면 더 자연스러워요.", reply: "Perfect. Let’s wrap up here. Great talk, Alex! 💼", next: -1 },
+          { say: "No, that’s all.", better: "No, that’s all. Thanks.", ko: "아니요, 그게 다예요. 고마워요.", phonetic_ko: "노, 댓츠 올. 땡스.", why: "완벽해요! 짧고 자연스러워요.", reply: "Perfect. Let’s wrap up here. Great talk, Alex! 💼", next: -1 },
+          { say: "I will send email after.", better: "I’ll send you an email right after the meeting.", ko: "회의 끝나고 바로 메일 보낼게요.", phonetic_ko: "아일 센드 유 언 이메일 라이트 애프터 더 미팅.", why: "‘after’만으로는 어색해요. ‘after the meeting’처럼 무엇 뒤인지 말해요.", reply: "Sounds good. Let’s wrap up here. Great talk, Alex! 💼", next: -1 }
         ]}
     ]
-  }
+  },
+  shopping: {
+    emoji: "🛍️", title: "쇼핑 · 사이즈", multiply: "shopping",
+    nodes: [
+      { tutor: "Hi! Are you looking for something in particular?", kr: "안녕하세요! 특별히 찾으시는 거 있으세요?",
+        choices: [
+          { say: "I want this shirt.", better: "I’m looking for this shirt in a medium.", ko: "이 셔츠 미디엄 사이즈를 찾고 있어요.", phonetic_ko: "암 루킹 포 디스 셔트 인 어 미디엄.", why: "‘I want’보다 ‘I’m looking for ~’가 쇼핑할 때 훨씬 자연스러워요.", reply: "Sure! We have it in small, medium and large. What size are you looking for, and would you like to try it on?", reply_kr: "네! 스몰·미디엄·라지 다 있어요. 어떤 사이즈 찾으시고, 한번 입어 보시겠어요?", next: 1 },
+          { say: "Do you have this in M?", better: "Do you have this in a medium?", ko: "이거 미디엄 사이즈 있나요?", phonetic_ko: "두 유 해브 디스 인 어 미디엄?", why: "영어로 말할 땐 ‘M’을 ‘medium’으로 읽어요.", reply: "Yes, we do! What size are you looking for, and would you like to try it on?", reply_kr: "네, 있어요! 어떤 사이즈 찾으시고, 한번 입어 보시겠어요?", next: 1 },
+          { say: "Can I see this?", better: "Could I take a look at this one?", ko: "이거 한번 볼 수 있을까요?", phonetic_ko: "쿠다이 테이크 어 룩 앳 디스 원?", why: "‘Could I take a look at ~?’가 가게에서 가장 부드러운 표현이에요.", reply: "Of course! It comes in small, medium and large. What size are you looking for, and would you like to try it on?", reply_kr: "물론이죠! 스몰·미디엄·라지 사이즈가 있어요. 어떤 사이즈 찾으시고, 한번 입어 보시겠어요?", next: 1 }
+        ]},
+      { tutor: "What size are you looking for, and would you like to try it on?", kr: "어떤 사이즈 찾으시고, 한번 입어 보시겠어요?",
+        choices: [
+          { say: "Medium. Can I try?", better: "I’m a medium. Could I try it on?", ko: "미디엄이요. 입어 봐도 될까요?", phonetic_ko: "암 어 미디엄. 쿠다이 트라이 잇 온?", why: "‘입어 보다’는 ‘try it on’ — ‘on’을 꼭 붙여요.", reply: "Of course! The fitting room is right over there. How does it fit? That one is $39.99.", reply_kr: "물론이죠! 피팅룸은 저쪽에 있어요. 잘 맞으세요? 그건 39달러 99센트예요.", next: 2 },
+          { say: "I want try on.", better: "I’d like to try this on.", ko: "이거 입어 보고 싶어요.", phonetic_ko: "아이드 라이크 투 트라이 디스 온.", why: "‘want to’ 뒤엔 동사원형! ‘I’d like to try this on’이 더 공손해요.", reply: "Sure — the fitting room is just around the corner. How does it fit? That one is $39.99.", reply_kr: "네 — 피팅룸은 모퉁이만 돌면 있어요. 잘 맞으세요? 그건 39달러 99센트예요.", next: 2 },
+          { say: "Large, please. Try?", better: "I’m a large. May I try it on?", ko: "라지요. 입어 봐도 될까요?", phonetic_ko: "암 어 라지. 메이 아이 트라이 잇 온?", why: "‘May I’는 ‘Can I’보다 한 단계 더 정중한 표현이에요.", reply: "Perfect. The fitting room is over there on the left. How does it fit? That one is $39.99.", reply_kr: "좋아요. 피팅룸은 왼쪽에 있어요. 잘 맞으세요? 그건 39달러 99센트예요.", next: 2 }
+        ]},
+      { tutor: "How does it fit? That one is $39.99.", kr: "잘 맞으세요? 그건 39달러 99센트예요.",
+        choices: [
+          { say: "It’s too expensive.", better: "That’s a bit pricey for me. Is it on sale?", ko: "저한테는 좀 비싸네요. 할인하나요?", phonetic_ko: "댓츠 어 빗 프라이시 포 미. 이짓 온 세일?", why: "‘too expensive’는 ‘너무 비싸다’며 딱 잘라 말하는 느낌이에요. ‘a bit pricey’가 부드러워요.", reply: "It is on sale! 10% off today — so it’s $35.99. Will that be all? And are you visiting from abroad?", reply_kr: "할인 중이에요! 오늘 10% 할인이라 35.99달러예요. 이게 다인가요? 해외에서 오셨나요?", next: 3 },
+          { say: "I take it.", better: "I’ll take it, please.", ko: "이걸로 할게요.", phonetic_ko: "아일 테이크 잇, 플리즈.", why: "‘I take it’ 대신 미래형 ‘I’ll take it’이 자연스러워요.", reply: "Great choice! With the discount, that comes to $35.99. Will that be all? And are you visiting from abroad?", reply_kr: "좋은 선택이에요! 할인 적용하면 35.99달러예요. 이게 다인가요? 해외에서 오셨나요?", next: 3 },
+          { say: "39 dollar?", better: "Is it $39.99 with tax included?", ko: "39.99달러에 세금 포함인가요?", phonetic_ko: "이짓 써티나인 나인티나인 위드 택스 인클루디드?", why: "뒤에 ‘with tax included’를 붙이면 세금 포함 여부를 바로 확인할 수 있어요.", reply: "Tax is added at the register. Anything else for you today? And are you visiting from abroad?", reply_kr: "세금은 계산대에서 붙어요. 오늘 더 필요한 거 있으세요? 해외에서 오셨나요?", next: 3 }
+        ]},
+      { tutor: "Will that be all? And are you visiting from abroad?", kr: "이게 다인가요? 해외에서 오셨나요?",
+        choices: [
+          { say: "Yes. Tax refund?", better: "Yes. Can I get a tax refund on this?", ko: "네. 이거 텍스 리펀드 받을 수 있나요?", phonetic_ko: "예스. 캔 아이 갯 어 택스 리펀드 온 디스?", why: "면세점이 아닌 가게에선 ‘tax refund’(텍스 리펀드)라고 물어요.", reply: "Yes! Just show your passport at the counter and we’ll fill out the form for you.", reply_kr: "네! 계산대에서 여권만 보여 주시면 저희가 서류를 작성해 드릴게요.", next: -1 },
+          { say: "I’m a tourist. Receipt?", better: "I’m a tourist. Could I get a receipt for the tax refund?", ko: "관광객이에요. 텍스 리펀드용 영수증 받을 수 있을까요?", phonetic_ko: "암 어 투어리스트. 쿠다이 갯 어 리시트 포 더 택스 리펀드?", why: "환급받으려면 영수증이 꼭 필요해요 — ‘receipt’(리시트)를 챙기세요.", reply: "Of course — here’s your receipt. Have a great trip!", reply_kr: "물론이죠 — 영수증 여기 있어요. 즐거운 여행 되세요!", next: -1 },
+          { say: "Yes, thank you.", better: "Yes, that’s all. Thank you!", ko: "네, 그게 다예요. 감사합니다!", phonetic_ko: "예스, 댓츠 올. 땡큐!", why: "깔끔하게 끝낼 땐 ‘That’s all, thanks.’ 한마디면 충분해요.", reply: "You’re all set! Enjoy the rest of your trip. 🛍️", reply_kr: "준비 끝났어요! 남은 여행도 즐겁게 보내세요. 🛍️", next: -1 }
+        ]}
+    ]
+  },
+  restaurant: {
+    emoji: "🍽️", title: "식당 · 주문/계산", multiply: "restaurant",
+    nodes: [
+      { tutor: "Good evening! Welcome to Olive Bistro. How many people?", kr: "안녕하세요, 올리브 비스트로입니다. 몇 분이세요?",
+        choices: [
+          { say: "Two people.", better: "A table for two, please.", ko: "두 명 자리 부탁해요.", phonetic_ko: "어 테이블 포 투, 플리즈.", why: "식당에선 ‘Two people’보다 ‘A table for two’가 자연스러워요.", reply: "Of course! Right this way. Here’s the menu — do you know what you’d like, or do you need a recommendation?", reply_kr: "물론이죠! 이쪽으로 오세요. 메뉴판 여기 있어요 — 뭘 드실지 정하셨어요, 아니면 추천해 드릴까요?", next: 1 },
+          { say: "I have two.", better: "We’re a party of two.", ko: "저희는 두 명이에요.", phonetic_ko: "위아 어 파티 오브 투.", why: "‘We’re a party of two’는 식당에서 자주 쓰는 표현이에요.", reply: "Perfect. Follow me! Here’s the menu — do you know what you’d like, or do you need a recommendation?", reply_kr: "좋아요, 따라오세요! 메뉴판 여기 있어요 — 뭘 드실지 정하셨어요, 아니면 추천해 드릴까요?", next: 1 },
+          { say: "Table for 2.", better: "A table for two, please.", ko: "2인용 자리 부탁해요.", phonetic_ko: "어 테이블 포 투, 플리즈.", why: "한 단어처럼 말해도 통하지만 ‘A table for two, please.’가 완성된 문장이에요.", reply: "Sure! Right this way. Here’s the menu — do you know what you’d like, or do you need a recommendation?", reply_kr: "네! 이쪽으로 오세요. 메뉴판 여기 있어요 — 뭘 드실지 정하셨어요, 아니면 추천해 드릴까요?", next: 1 }
+        ]},
+      { tutor: "Do you know what you’d like, or do you need a recommendation?", kr: "뭘 드실지 정하셨어요, 아니면 추천해 드릴까요?",
+        choices: [
+          { say: "What is delicious?", better: "What do you recommend?", ko: "뭐가 맛있어요?", phonetic_ko: "왓 두 유 레커멘드?", why: "‘맛있는 거’를 물을 땐 ‘What do you recommend?’가 가장 자연스러워요.", reply: "Our grilled salmon is very popular. Good choice! Is there anything you can’t eat?", reply_kr: "그릴드 연어가 아주 인기 있어요. 좋은 선택이에요! 못 드시는 게 있나요?", next: 2 },
+          { say: "Recommend please.", better: "Could you recommend something popular?", ko: "인기 있는 걸로 추천해 주실래요?", phonetic_ko: "쿠쥬 레커멘드 썸씽 파퓰러?", why: "‘Recommend’만으로도 통해요. ‘Could you ~?’를 붙이면 공손해져요.", reply: "The pasta and the grilled salmon are our best sellers. Is there anything you can’t eat?", reply_kr: "파스타와 그릴드 연어가 제일 잘 나가요. 못 드시는 게 있나요?", next: 2 },
+          { say: "What is best here?", better: "What’s the most popular dish here?", ko: "여기 제일 인기 있는 요리가 뭐예요?", phonetic_ko: "왓츠 더 모스트 파퓰러 디시 히어?", why: "‘most popular dish’가 ‘제일 인기 있는 요리’예요.", reply: "Definitely the grilled salmon — people love it! Is there anything you can’t eat?", reply_kr: "단연 그릴드 연어예요 — 다들 좋아하죠! 못 드시는 게 있나요?", next: 2 }
+        ]},
+      { tutor: "Is there anything you can’t eat?", kr: "못 드시는 게 있나요?",
+        choices: [
+          { say: "I allergy nuts.", better: "I’m allergic to nuts.", ko: "저는 견과류 알레르기가 있어요.", phonetic_ko: "암 어러직 투 넛츠.", why: "알레르기는 ‘be allergic to + 무엇’ — ‘I’m allergic to nuts.’예요.", reply: "Thanks for telling me. I’ll make sure there are no nuts in your dish. Here’s your food — how is everything?", reply_kr: "말씀해 주셔서 감사해요. 견과류가 안 들어가게 챙길게요. 음식 나왔어요 — 어떠세요?", next: 3 },
+          { say: "Little spicy please.", better: "Could I have it less spicy, please?", ko: "덜 맵게 해 주실 수 있나요?", phonetic_ko: "쿠다이 해브 잇 레스 스파이시, 플리즈?", why: "‘덜 맵게’는 ‘less spicy’ — ‘a little spicy’는 ‘조금 맵게’예요.", reply: "Of course, we can make it less spicy for you. Here’s your food — how is everything?", reply_kr: "물론이죠, 덜 맵게 해 드릴게요. 음식 나왔어요 — 어떠세요?", next: 3 },
+          { say: "No spicy.", better: "I’d like it not spicy, please.", ko: "안 맵게 해 주세요.", phonetic_ko: "아이드 라이크 잇 낫 스파이시, 플리즈.", why: "‘Not spicy’만 말해도 통해요. ‘I’d like it ~’로 문장을 만들면 자연스러워요.", reply: "No problem — we’ll make it mild. Here’s your food — how is everything?", reply_kr: "문제없어요, 안 맵게 해 드릴게요. 음식 나왔어요 — 어떠세요?", next: 3 }
+        ]},
+      { tutor: "Here’s your food — how is everything?", kr: "음식 나왔어요 — 어떠세요?",
+        choices: [
+          { say: "Check please.", better: "Could we get the check, please?", ko: "계산서 주시겠어요?", phonetic_ko: "쿠드 위 갯 더 체크, 플리즈?", why: "미국에선 계산서를 ‘check’라고 해요. ‘Could we get the check, please?’가 표준!", reply: "Of course! Here’s your check. Thank you for dining with us! 🍽️", reply_kr: "물론이죠! 계산서 여기 있어요. 저희와 함께해 주셔서 감사합니다! 🍽️", next: -1 },
+          { say: "I want pay.", better: "We’d like to pay now, please.", ko: "지금 계산하고 싶어요.", phonetic_ko: "위드 라이크 투 페이 나우, 플리즈.", why: "‘want pay’는 어색해요. ‘would like to pay’가 자연스러워요.", reply: "Sure! Here’s your check — you can pay at the register or by card.", reply_kr: "네! 계산서 여기 있어요 — 계산대나 카드로 결제하실 수 있어요.", next: -1 },
+          { say: "Everything good. Bill?", better: "Everything was delicious. The bill, please.", ko: "맛있었어요. 계산서 주세요.", phonetic_ko: "에브리씽 워즈 딜리셔스. 더 빌, 플리즈.", why: "‘The bill, please’도 자연스러워요. 한마디로 충분해요.", reply: "Thank you! Here’s the bill. Have a wonderful evening! 🍽️", reply_kr: "감사합니다! 계산서 여기 있어요. 멋진 저녁 보내세요! 🍽️", next: -1 }
+        ]}
+    ]
+  },
+  taxi: {
+    emoji: "🚕", title: "택시 · 길 찾기", multiply: "taxi",
+    nodes: [
+      { tutor: "Hi there! Where to?", kr: "안녕하세요! 어디로 가시나요?",
+        choices: [
+          { say: "I go airport.", better: "Could you take me to the airport, please?", ko: "공항으로 가 주세요.", phonetic_ko: "쿠쥬 테이크 미 투 디 에어포트, 플리즈?", why: "택시에선 ‘take me to + 장소’가 정답! ‘I go’는 어색해요.", reply: "Sure thing! It’s about 30 minutes with traffic. Is that okay?", reply_kr: "좋아요! 교통 상황에 따라 30분쯤 걸려요. 괜찮으세요?", next: 1 },
+          { say: "Airport, please.", better: "The airport, please.", ko: "공항이요.", phonetic_ko: "디 에어포트, 플리즈.", why: "장소 앞엔 ‘the’를 붙여요 — ‘The airport, please.’", reply: "No problem. Hop in — it’s about 30 minutes with traffic. Is that okay?", reply_kr: "문제없어요, 타세요 — 교통 상황에 따라 30분쯤 걸려요. 괜찮으세요?", next: 1 },
+          { say: "International airport.", better: "Could you take me to the international airport, please?", ko: "국제공항으로 가 주세요.", phonetic_ko: "쿠쥬 테이크 미 투 디 인터내셔널 에어포트, 플리즈?", why: "어느 공항인지 이름을 붙여 말하면 더 분명해요.", reply: "Got it — the international airport. It’s about 30 minutes with traffic. Is that okay?", reply_kr: "알겠어요 — 국제공항이요. 교통 상황에 따라 30분쯤 걸려요. 괜찮으세요?", next: 1 }
+        ]},
+      { tutor: "It’s about 30 minutes with traffic. Is that okay?", kr: "교통 상황에 따라 30분쯤 걸려요. 괜찮으세요?",
+        choices: [
+          { say: "30 minute?", better: "How long will it take?", ko: "얼마나 걸려요?", phonetic_ko: "하우 롱 윌 잇 테이크?", why: "‘How long will it take?’가 ‘얼마나 걸려요?’의 기본 문장이에요.", reply: "About 30 minutes, unless traffic gets worse. Where exactly should I drop you off?", reply_kr: "교통이 더 막지 않으면 30분쯤 걸려요. 어디에서 내려 드릴까요?", next: 2 },
+          { say: "Okay, faster please.", better: "Could you take the fastest route, please?", ko: "제일 빠른 길로 가 주세요.", phonetic_ko: "쿠쥬 테이크 더 패스티스트 루트, 플리즈?", why: "‘제일 빠른 길’은 ‘the fastest route’예요.", reply: "Sure, I’ll take the highway — about 25 minutes. Where exactly should I drop you off?", reply_kr: "네, 고속도로로 갈게요 — 25분쯤 걸려요. 어디에서 내려 드릴까요?", next: 2 },
+          { say: "Yes, fine.", better: "That’s fine, thank you.", ko: "괜찮아요, 감사합니다.", phonetic_ko: "댓츠 파인, 땡큐.", why: "‘That’s fine’에 ‘thank you’를 붙이면 더 다정해요.", reply: "Great. We should be there in about 30 minutes. Where exactly should I drop you off?", reply_kr: "좋아요. 30분쯤이면 도착할 거예요. 어디에서 내려 드릴까요?", next: 2 }
+        ]},
+      { tutor: "Where exactly should I drop you off?", kr: "어디에서 내려 드릴까요?",
+        choices: [
+          { say: "Stop here.", better: "Could you pull over here, please?", ko: "여기서 세워 주세요.", phonetic_ko: "쿠쥬 풀 오버 히어, 플리즈?", why: "택시 멈춰 달라고 할 땐 ‘pull over’! ‘Stop here’도 통해요.", reply: "Sure, I’ll pull over right here. That’s $18.50 — card or cash?", reply_kr: "네, 여기서 세워 드릴게요. 18달러 50센트입니다 — 카드요, 현금이요?", next: 3 },
+          { say: "In front of station.", better: "Could you drop me off in front of the station?", ko: "역 앞에 내려 주세요.", phonetic_ko: "쿠쥬 드롭 미 오프 인 프런트 오브 더 스테이션?", why: "내려 달라고 할 땐 ‘drop me off’를 써요.", reply: "Got it — right in front of the station. That’s $18.50 — card or cash?", reply_kr: "알겠어요 — 역 앞에 내려 드릴게요. 18달러 50센트입니다 — 카드요, 현금이요?", next: 3 },
+          { say: "Here is okay.", better: "Here is fine, thank you.", ko: "여기서 내려도 괜찮아요.", phonetic_ko: "히어 이즈 파인, 땡큐.", why: "‘Here is okay’도 통해요. ‘Here is fine’이 조금 더 자연스러워요.", reply: "Alright, I’ll stop right here. That’s $18.50 — card or cash?", reply_kr: "좋아요, 여기서 세울게요. 18달러 50센트입니다 — 카드요, 현금이요?", next: 3 }
+        ]},
+      { tutor: "That’s $18.50 — card or cash?", kr: "18달러 50센트입니다 — 카드요, 현금이요?",
+        choices: [
+          { say: "Card. Where subway?", better: "Card, please. Where is the subway station?", ko: "카드로 할게요. 지하철역이 어디예요?", phonetic_ko: "카드, 플리즈. 웨어 이즈 더 서브웨이 스테이션?", why: "두 문장을 이어 말할 때 사이에 ‘please’를 넣으면 자연스러워요.", reply: "Tap here, please. The subway entrance is just ahead — Exit 3.", reply_kr: "여기에 대 주세요. 지하철 입구는 바로 앞 — 3번 출구예요.", next: -1 },
+          { say: "Cash, here. Which exit?", better: "Here you go — cash. Which exit is the subway?", ko: "여기 현금이요. 지하철은 몇 번 출구예요?", phonetic_ko: "히어 유 고 — 캐시. 위치 엑싯 이즈 더 서브웨이?", why: "돈을 건넬 땐 ‘Here you go’가 가장 자연스러워요.", reply: "Thanks! For the subway, take Exit 3 — it’s right around the corner.", reply_kr: "감사합니다! 지하철은 3번 출구로 가세요 — 바로 모퉁이에 있어요.", next: -1 },
+          { say: "Keep it. Exit 3?", better: "Keep the change. Is Exit 3 the way to the subway?", ko: "거스름돈은 됐어요. 3번 출구가 지하철 가는 길인가요?", phonetic_ko: "킵 더 체인지. 이즈 엑싯 쓰리 더 웨이 투 더 서브웨이?", why: "‘Keep the change’는 거스름돈을 됐다고 할 때 쓰는 표현이에요.", reply: "Thank you! Yes, Exit 3 is right over there. Have a great day! 🚕", reply_kr: "고마워요! 네, 3번 출구가 바로 저쪽에 있어요. 좋은 하루 보내세요! 🚕", next: -1 }
+        ]}
+    ]
+  },
+  hospital: {
+    emoji: "🏥", title: "병원 · 약국", multiply: "hospital",
+    nodes: [
+      { tutor: "Hello, how can I help you today?", kr: "안녕하세요, 어떻게 도와드릴까요?",
+        choices: [
+          { say: "I sick.", better: "I’m not feeling well.", ko: "몸이 좀 안 좋아요.", phonetic_ko: "암 낫 필링 웰.", why: "‘I sick’은 어색해요. ‘I’m not feeling well.’이 자연스러워요.", reply: "I’m sorry to hear that. How long have you been feeling sick? Do you have a fever?", reply_kr: "안타깝네요. 얼마나 오래 아프셨어요? 열도 있나요?", next: 1 },
+          { say: "I have headache.", better: "I have a headache.", ko: "머리가 아파요.", phonetic_ko: "아이 해브 어 헤데익.", why: "‘headache’ 앞에 ‘a’를 꼭 붙여요.", reply: "I see. How long have you been feeling sick? Do you have a fever?", reply_kr: "그렇군요. 얼마나 오래 아프셨어요? 열도 있나요?", next: 1 },
+          { say: "Need medicine.", better: "I need some medicine for a cold.", ko: "감기약이 필요해요.", phonetic_ko: "아이 니드 썸 메디신 포 어 콜드.", why: "어떤 약인지 ‘for + 증상’으로 붙이면 정확해요.", reply: "Of course. Let me ask a few questions first — how long have you been feeling sick? Do you have a fever?", reply_kr: "물론이죠. 몇 가지 먼저 여쭤볼게요 — 얼마나 오래 아프셨어요? 열도 있나요?", next: 1 }
+        ]},
+      { tutor: "How long have you been feeling sick? Do you have a fever?", kr: "얼마나 오래 아프셨어요? 열도 있나요?",
+        choices: [
+          { say: "Since yesterday. Fever yes.", better: "Since yesterday, and I think I have a fever.", ko: "어제부터요. 열도 있는 것 같아요.", phonetic_ko: "신스 예스터데이, 앤 아이 씽크 아이 해브 어 피버.", why: "‘Since + 시점’은 ‘~부터’예요. ‘I think I have a fever.’로 이어 말해요.", reply: "Let me check your temperature… Yes, it’s a mild fever. Take this medicine twice a day after meals.", reply_kr: "체온을 재 볼게요… 네, 가벼운 열이네요. 이 약을 하루 두 번, 식후에 드세요.", next: 2 },
+          { say: "Two days. Headache bad.", better: "For two days, and my head hurts a lot.", ko: "이틀째요. 머리가 많이 아파요.", phonetic_ko: "포 투 데이즈, 앤 마이 헤드 허츠 어 랏.", why: "기간은 ‘For + 기간’! ‘headache’ 대신 ‘my head hurts’라고 해도 좋아요.", reply: "Okay, let’s check your temperature… Yes, you have a fever. Take this medicine twice a day after meals.", reply_kr: "알겠어요, 체온을 재 볼게요… 네, 열이 있네요. 이 약을 하루 두 번, 식후에 드세요.", next: 2 },
+          { say: "Yesterday start. Very hot.", better: "It started yesterday, and I feel very hot.", ko: "어제 시작했어요. 열이 많이 나요.", phonetic_ko: "잇 스타티드 예스터데이, 앤 아이 필 베리 핫.", why: "‘It started yesterday’가 ‘어제 시작했어요’의 자연스러운 표현이에요.", reply: "Let me take your temperature. Yes, you have a fever. Take this medicine twice a day after meals.", reply_kr: "체온을 재 드릴게요. 네, 열이 있네요. 이 약을 하루 두 번, 식후에 드세요.", next: 2 }
+        ]},
+      { tutor: "Take this medicine twice a day after meals.", kr: "이 약을 하루 두 번, 식후에 드세요.",
+        choices: [
+          { say: "How many take?", better: "How many times a day should I take it?", ko: "하루에 몇 번 먹어야 하나요?", phonetic_ko: "하우 매니 타임즈 어 데이 슈드 아이 테이크 잇?", why: "‘How many times a day’가 ‘하루에 몇 번’이에요.", reply: "Twice a day — one tablet after breakfast and one after dinner. One more thing — are you allergic to any medicine?", reply_kr: "하루 두 번 — 아침 식후 한 알, 저녁 식후 한 알이에요. 한 가지 더요 — 혹시 약에 알레르기가 있으세요?", next: 3 },
+          { say: "Two tablet at once?", better: "Should I take two tablets at once?", ko: "한 번에 두 알씩 먹어야 하나요?", phonetic_ko: "슈드 아이 테이크 투 태블릿츠 앳 원스?", why: "‘at once’는 ‘한 번에’, 알약은 ‘tablet’이에요.", reply: "No, just one tablet each time — twice a day. One more thing — are you allergic to any medicine?", reply_kr: "아니요, 한 번에 한 알씩 — 하루 두 번이에요. 한 가지 더요 — 혹시 약에 알레르기가 있으세요?", next: 3 },
+          { say: "Before meal?", better: "Should I take it before or after meals?", ko: "식전에 먹어요, 식후에 먹어요?", phonetic_ko: "슈드 아이 테이크 잇 비포어 오어 애프터 밀즈?", why: "‘before or after meals’를 한 번에 물으면 헷갈리지 않아요.", reply: "After meals, please — twice a day. One more thing — are you allergic to any medicine?", reply_kr: "식후에 드세요 — 하루 두 번이에요. 한 가지 더요 — 혹시 약에 알레르기가 있으세요?", next: 3 }
+        ]},
+      { tutor: "One more thing — are you allergic to any medicine?", kr: "한 가지 더요 — 혹시 약에 알레르기가 있으세요?",
+        choices: [
+          { say: "Yes, penicillin allergy.", better: "Yes, I’m allergic to penicillin.", ko: "네, 페니실린 알레르기가 있어요.", phonetic_ko: "예스, 암 어러직 투 페니실린.", why: "‘be allergic to + 약 이름’ — 꼭 ‘to’를 써요.", reply: "Thank you for telling me. I’ll give you a different medicine that’s safe for you.", reply_kr: "말씀해 주셔서 감사해요. 안전한 다른 약으로 드릴게요.", next: -1 },
+          { say: "No allergy.", better: "No, I’m not allergic to anything.", ko: "아니요, 알레르기는 없어요.", phonetic_ko: "노, 암 낫 어러직 투 애니씽.", why: "‘No, I’m not allergic to anything.’이 자연스러워요.", reply: "Great. Take this medicine twice a day and get some rest. Feel better soon! 🏥", reply_kr: "좋아요. 이 약을 하루 두 번 드시고 푹 쉬세요. 빨리 나으세요! 🏥", next: -1 },
+          { say: "I allergy aspirin.", better: "I’m allergic to aspirin.", ko: "아스피린 알레르기가 있어요.", phonetic_ko: "암 어러직 투 애스프린.", why: "아스피린은 ‘aspirin’ — ‘be allergic to aspirin’이에요.", reply: "Got it. I’ll make sure to give you something without aspirin. Feel better soon! 🏥", reply_kr: "알겠어요. 아스피린이 없는 약으로 챙겨 드릴게요. 빨리 나으세요! 🏥", next: -1 }
+        ]}
+    ]
+  },
+  date: {
+    emoji: "💘", title: "데이트 · 첫 만남", multiply: "date",
+    nodes: [
+      { tutor: "Hi! I’m Daniel. Nice to finally meet you — is this your first time at this café?", kr: "안녕하세요, 다니엘입니다. 만나서 반가워요. 이 카페는 처음 오세요?",
+        choices: [
+          { say: "Yes, first time. Nice meet you.", better: "Yes, it’s my first time here. Nice to meet you, Daniel.", ko: "네, 처음 와요. 만나서 반가워요, 다니엘.", phonetic_ko: "예스, 잇츠 마이 퍼스트 타임 히어. 나이스 투 미트 유, 대니얼.", why: "‘Nice to meet you’에 ‘to’를 꼭 넣어요!", reply: "Well, I’m glad you said yes. I was a little nervous to ask you out. By the way, I like your jacket — it suits you.", reply_kr: "와, 와 줘서 다행이에요. 데이트 신청할 때 좀 떨렸거든요. 그런데 재킷 정말 잘 어울리세요.", next: 1 },
+          { say: "No, I come often. You?", better: "No, I come here often. How about you?", ko: "아니요, 자주 와요. 여긴 어떻게 아세요?", phonetic_ko: "노, 아이 컴 히어 오픈. 하우 어바웃 유?", why: "‘How about you?’를 붙이면 대화가 자연스럽게 이어져요.", reply: "It’s my favorite spot — the coffee is great and the music is relaxing. By the way, I like your jacket — it suits you.", reply_kr: "제가 제일 좋아하는 곳이에요 — 커피도 좋고 음악도 편안하죠. 그런데 재킷 정말 잘 어울리세요.", next: 1 },
+          { say: "I like this place.", better: "It’s my first time here — I really like the vibe.", ko: "여긴 처음인데 분위기가 정말 좋네요.", phonetic_ko: "잇츠 마이 퍼스트 타임 히어 — 아이 리얼리 라이크 더 바이브.", why: "‘vibe’(분위기)는 데이트에서 자주 쓰는 센스 있는 단어예요.", reply: "Right? The vibe here is amazing. You have good taste. By the way, I like your jacket — it suits you.", reply_kr: "그죠? 여기 분위기 정말 좋아요. 안목이 좋으시네요. 그런데 재킷 정말 잘 어울리세요.", next: 1 }
+        ]},
+      { tutor: "I like your jacket — it suits you.", kr: "재킷 정말 잘 어울리세요.",
+        choices: [
+          { say: "Thank you. You too.", better: "Thank you! You look great too.", ko: "감사해요! 너도 멋져 보여요.", phonetic_ko: "땡큐! 유 룩 그레이트 투.", why: "‘You too’만 말하면 어색해요. ‘You look great too.’로 칭찬을 돌려주세요.", reply: "Haha, thanks! So, tell me a little about yourself. I know a great dinner place nearby. Would you like to grab dinner after our coffee?", reply_kr: "하하, 고마워요! 그럼 자기소개 좀 해 주세요. 근처에 좋은 저녁집이 있어요. 커피 마시고 저녁 먹으러 갈래요?", next: 2 },
+          { say: "No, not good.", better: "Thank you! Actually, I love your smile.", ko: "감사해요! 사실 미소가 정말 좋네요.", phonetic_ko: "땡큐! 액츄얼리, 아이 러브 유어 스마일.", why: "겸손하게 ‘No’라고만 하기보다 칭찬을 받아들이고 돌려주면 분위기가 좋아져요.", reply: "Oh, thank you! That’s really sweet of you. I know a great dinner place nearby. Would you like to grab dinner after our coffee?", reply_kr: "오, 고마워요! 정말 다정하시네요. 근처에 좋은 저녁집이 있어요. 커피 마시고 저녁 먹으러 갈래요?", next: 2 },
+          { say: "Thanks. It’s new.", better: "Thanks! I got it for today.", ko: "감사해요! 오늘을 위해 새로 샀어요.", phonetic_ko: "땡스! 아이 갓 잇 포 투데이.", why: "‘I got it for today’처럼 가볍게 얘기를 이어가면 좋아요.", reply: "Really? That’s a nice touch. You’re making me smile. I know a great dinner place nearby. Would you like to grab dinner after our coffee?", reply_kr: "정말요? 센스 있으시네요. 절 웃게 만드시네요. 근처에 좋은 저녁집이 있어요. 커피 마시고 저녁 먹으러 갈래요?", next: 2 }
+        ]},
+      { tutor: "Would you like to grab dinner after our coffee?", kr: "커피 마시고 저녁 먹으러 갈래요?",
+        choices: [
+          { say: "Yes, I love dinner.", better: "I’d love to! What kind of food do you like?", ko: "좋아요! 어떤 음식 좋아하세요?", phonetic_ko: "아이드 러브 투! 왓 카인드 오브 푸드 두 유 라이크?", why: "제안을 받을 땐 ‘I’d love to!’ — ‘I love dinner’는 어색해요.", reply: "There’s a great Italian place around the corner. Do you like pasta? I’m really glad you came today — I’d love to see you again.", reply_kr: "모퉁이에 좋은 이탈리안 식당이 있어요. 파스타 좋아하세요? 오늘 나와 줘서 정말 기뻐요 — 또 만나고 싶어요.", next: 3 },
+          { say: "Dinner? Okay.", better: "Dinner sounds great — but maybe just coffee today?", ko: "저녁도 좋지만 오늘은 커피만 마실래요?", phonetic_ko: "디너 사운즈 그레이트 — 벗 메이비 저스트 커피 투데이?", why: "부드럽게 거절할 땐 ‘sounds great, but ~’ 구조를 써요.", reply: "Of course! Coffee today, and maybe dinner next time. I’m really glad you came today — I’d love to see you again.", reply_kr: "물론이죠! 오늘은 커피, 다음엔 저녁이요. 오늘 나와 줘서 정말 기뻐요 — 또 만나고 싶어요.", next: 3 },
+          { say: "Where dinner?", better: "Sure! Where is the dinner place?", ko: "좋아요! 저녁집이 어디예요?", phonetic_ko: "슈어! 웨어 이즈 더 디너 플레이스?", why: "‘Sure!’로 먼저 수락하고 ‘Where is ~?’로 장소를 물어요.", reply: "It’s just two blocks away — you’ll love it. I’m really glad you came today — I’d love to see you again.", reply_kr: "두 블록만 가면 돼요 — 마음에 들 거예요. 오늘 나와 줘서 정말 기뻐요 — 또 만나고 싶어요.", next: 3 }
+        ]},
+      { tutor: "I’m really glad you came today — I’d love to see you again.", kr: "오늘 나와 줘서 정말 기뻐요 — 또 만나고 싶어요.",
+        choices: [
+          { say: "Me too. Next weekend?", better: "I’d love that. How about next weekend?", ko: "저도요. 다음 주말 어때요?", phonetic_ko: "아이드 러브 댓. 하우 어바웃 넥스트 위켄드?", why: "‘How about ~?’은 다음 약속을 잡을 때 가장 자연스러워요.", reply: "Next weekend works for me. It’s a date! 💘", reply_kr: "다음 주말 좋아요. 그럼 데이트 확정! 💘", next: -1 },
+          { say: "Okay. Call me.", better: "Maybe I’ll let you pick the place next time.", ko: "다음엔 네가 장소 골라 봐.", phonetic_ko: "메이비 아일 렛 유 픽 더 플레이스 넥스트 타임.", why: "장난스럽게 다음 약속을 이어가면 분위기가 더 좋아져요.", reply: "Deal! I know a great little dessert place. It’s a date! 💘", reply_kr: "좋아요! 작고 좋은 디저트집을 알아요. 그럼 데이트 확정! 💘", next: -1 },
+          { say: "Me too. Text me.", better: "Same here. Text me when you get home, okay?", ko: "저도요. 집에 도착하면 문자해요, 알았죠?", phonetic_ko: "세임 히어. 텍스트 미 웬 유 겟 홈, 오케이?", why: "‘Text me’에 ‘when you get home’을 붙이면 다정하게 들려요.", reply: "I will — talk to you soon! 💘", reply_kr: "그럴게요 — 곧 연락해요! 💘", next: -1 }
+        ]}
+    ]
+  },
+  phone: {
+    emoji: "📞", title: "전화 · 예약", multiply: "phone",
+    nodes: [
+      { tutor: "Thank you for calling Maple Grill. How can I help you?", kr: "메이플 그릴입니다. 무엇을 도와드릴까요?",
+        choices: [
+          { say: "I want book table.", better: "I’d like to make a reservation for two.", ko: "두 명 자리를 예약하고 싶어요.", phonetic_ko: "아이드 라이크 투 메이크 어 레저베이션 포 투.", why: "예약은 ‘make a reservation’ — ‘book a table’도 자연스러워요.", reply: "Of course! We have a table on Friday at 7 p.m. Shall I book that for you?", reply_kr: "물론이죠! 금요일 오후 7시에 자리가 있어요. 그때로 예약해 드릴까요?", next: 1 },
+          { say: "Table reservation, please.", better: "Hi, I’m calling to book a table for two.", ko: "안녕하세요, 2인 자리 예약하려고 전화했어요.", phonetic_ko: "하이, 암 콜링 투 북 어 테이블 포 투.", why: "‘I’m calling to ~’로 시작하면 전화 예약이 깔끔해져요.", reply: "Sure! We have a table on Friday at 7 p.m. Shall I book that for you?", reply_kr: "네! 금요일 오후 7시에 자리가 있어요. 그때로 예약해 드릴까요?", next: 1 },
+          { say: "Book table Friday.", better: "I’d like to book a table for two on Friday evening.", ko: "금요일 저녁에 두 명 자리를 예약하고 싶어요.", phonetic_ko: "아이드 라이크 투 북 어 테이블 포 투 온 프라이데이 이브닝.", why: "날짜·시간을 미리 붙여 말하면 통화가 빨라져요.", reply: "Friday evening — great! Let me check… Yes, 7 p.m. is available. Shall I book that for you?", reply_kr: "금요일 저녁이요 — 좋아요! 확인해 볼게요… 네, 7시 가능해요. 그때로 예약해 드릴까요?", next: 1 }
+        ]},
+      { tutor: "Friday at 7 p.m. is available. Shall I book that for you?", kr: "금요일 오후 7시에 자리가 있어요. 그때로 예약해 드릴까요?",
+        choices: [
+          { say: "7 is late. 6?", better: "Could we make it 6 p.m. instead?", ko: "7시는 늦어요. 6시로 바꿀 수 있을까요?", phonetic_ko: "쿠드 위 메이크 잇 식스 피엠 인스테드?", why: "시간을 바꿀 땐 ‘make it + 시간’이라고 해요.", reply: "Let me check… Yes, 6 p.m. is available. Can I have your name and a phone number, please?", reply_kr: "확인해 볼게요… 네, 6시 가능해요. 성함과 전화번호를 알려 주시겠어요?", next: 2 },
+          { say: "Can change 6:30?", better: "Could we change it to 6:30, please?", ko: "6시 30분으로 바꿀 수 있을까요?", phonetic_ko: "쿠드 위 체인지 잇 투 식스 써티, 플리즈?", why: "‘change it to + 시간’ 구조를 기억하세요.", reply: "6:30 works! Can I have your name and a phone number, please?", reply_kr: "6시 30분 괜찮아요! 성함과 전화번호를 알려 주시겠어요?", next: 2 },
+          { say: "Yes, 7 is good.", better: "Yes, 7 p.m. works for us.", ko: "네, 7시 괜찮아요.", phonetic_ko: "예스, 세븐 피엠 웍스 포 어스.", why: "‘7 p.m. works for us’는 가능하다는 뜻의 자연스러운 표현이에요.", reply: "Perfect. Can I have your name and a phone number, please?", reply_kr: "좋습니다. 성함과 전화번호를 알려 주시겠어요?", next: 2 }
+        ]},
+      { tutor: "Can I have your name and a phone number, please?", kr: "성함과 전화번호를 알려 주시겠어요?",
+        choices: [
+          { say: "My name Park. Phone 010-1234-5678.", better: "It’s under the name Park, and my number is 010-1234-5678.", ko: "박입니다. 번호는 010-1234-5678이에요.", phonetic_ko: "잇츠 언더 더 네임 파크, 앤 마이 넘버 이즈 공일공 일이삼사 오육칠팔.", why: "예약자 이름은 ‘under the name + 성’으로 말해요.", reply: "Thank you, Mr. Park. Let me confirm: a table for two on Friday evening. Is that correct?", reply_kr: "박 선생님, 감사합니다. 확인해 드릴게요 — 금요일 저녁, 두 분 자리 맞으세요?", next: 3 },
+          { say: "Park, 010-1234-5678.", better: "Park. My number is 010-1234-5678.", ko: "박이요. 번호는 010-1234-5678입니다.", phonetic_ko: "파크. 마이 넘버 이즈 공일공 일이삼사 오육칠팔.", why: "성만 말해도 통해요. ‘My number is ~’를 붙여요.", reply: "Got it. Let me confirm: a table for two on Friday evening. Is that correct?", reply_kr: "알겠습니다. 확인해 드릴게요 — 금요일 저녁, 두 분 자리 맞으세요?", next: 3 },
+          { say: "Spell P-A-R-K.", better: "It’s Park — P-A-R-K — and my number is 010-1234-5678.", ko: "박입니다 — P-A-R-K — 번호는 010-1234-5678이에요.", phonetic_ko: "잇츠 파크 — 피에이알케이 — 앤 마이 넘버 이즈 공일공 일이삼사 오육칠팔.", why: "이름을 직접 철자로 말해 주면 전화에서 오해가 없어요.", reply: "Thank you! Let me confirm: a table for two on Friday evening. Is that correct?", reply_kr: "감사합니다! 확인해 드릴게요 — 금요일 저녁, 두 분 자리 맞으세요?", next: 3 }
+        ]},
+      { tutor: "Let me confirm: a table for two on Friday evening. Is that correct?", kr: "확인해 드릴게요 — 금요일 저녁, 두 분 자리 맞으세요?",
+        choices: [
+          { say: "Yes. Thank you.", better: "Yes, that’s correct. Thank you so much for your help.", ko: "네, 맞아요. 도와주셔서 정말 감사합니다.", phonetic_ko: "예스, 댓츠 커렉트. 땡큐 소 머치 포 유어 헬프.", why: "통화 끝엔 ‘Thank you for your help’ 한마디가 예쁜 마무리예요.", reply: "You’re all set, Mr. Park. We look forward to seeing you on Friday! 📞", reply_kr: "예약 완료됐어요, 박 선생님. 금요일에 뵙겠습니다! 📞", next: -1 },
+          { say: "Correct. See you Friday.", better: "That’s right. See you on Friday — bye!", ko: "맞아요. 금요일에 뵐게요, 안녕!", phonetic_ko: "댓츠 라이트. 씨 유 온 프라이데이 — 바이!", why: "‘See you on + 요일’ — 요일 앞엔 ‘on’을 붙여요.", reply: "See you Friday — have a great day! 📞", reply_kr: "금요일에 뵐게요 — 좋은 하루 보내세요! 📞", next: -1 },
+          { say: "Yes, good. Bye.", better: "Yes, everything looks good. Have a nice day!", ko: "네, 다 괜찮아요. 좋은 하루 보내세요!", phonetic_ko: "예스, 에브리씽 룩스 굿. 해브 어 나이스 데이!", why: "‘Have a nice day!’로 마무리하면 정중하고 다정해요.", reply: "Thank you, you too! We’ll see you on Friday. 📞", reply_kr: "감사합니다, 선생님도요! 금요일에 뵙겠습니다. 📞", next: -1 }
+        ]}
+    ]
+  },
 };
 
 const DAILY_FREE = 3;
@@ -1004,7 +1217,7 @@ function addMeBubble(text) {
   row.appendChild(b); el.scroll.appendChild(row); scrollBottom();
   return row;
 }
-function addFixCard(orig, better, why) {
+function addFixCard(orig, better, why, ko, phon) {
   const card = document.createElement('div');
   card.className = 'fix';
   const same = orig.trim().toLowerCase() === better.trim().toLowerCase();
@@ -1012,9 +1225,13 @@ function addFixCard(orig, better, why) {
     '<div class="fix-top"><span class="fix-badge">교정</span><b>' + (same ? '이 표현, 완벽해요!' : '더 자연스럽게') + '</b></div>' +
     (same ? '' : '<div class="fix-orig"></div>') +
     '<div class="fix-better"><span></span><button class="say-btn" aria-label="문장 듣기">🔊</button></div>' +
+    (ko ? '<p class="fix-ko" translate="no"></p>' : '') +
+    (phon ? '<p class="fix-phon" translate="no"></p>' : '') +
     '<p class="fix-why"><b>왜?</b> <span></span></p>';
   if (!same) card.querySelector('.fix-orig').textContent = orig;
   card.querySelector('.fix-better span').textContent = better;
+  if (ko) card.querySelector('.fix-ko').textContent = ko;
+  if (phon) card.querySelector('.fix-phon').textContent = '🔊 ' + phon;
   card.querySelector('.fix-why span').textContent = why;
   card.querySelector('.say-btn').addEventListener('click', () => { speak(better); });
   el.scroll.appendChild(card); scrollBottom();
@@ -1032,6 +1249,7 @@ function renderChips(node) {
     btn.className = 'chip';
     btn.type = 'button';
     btn.textContent = c.say;
+    if (c.ko) btn.title = c.say + ' — ' + c.ko + (c.phonetic_ko ? ' [' + c.phonetic_ko + ']' : '');
     btn.addEventListener('click', () => { if (!state.busy) handleChoice(c, c.say); });
     el.chips.appendChild(btn);
   });
@@ -1082,7 +1300,7 @@ function showNode(idx, first) {
   setTimeout(() => {
     if (session !== state.sessionSeq) return;
     typing.remove();
-    addTutorBubble(node.tutor, first ? node.kr : null);
+    addTutorBubble(node.tutor, node.kr || null);
     renderChips(node);
     state.busy = false;
     state.lastNode = node;
@@ -1102,11 +1320,11 @@ function handleChoice(choice, spokenText) {
   addMeBubble(spokenText);
   setTimeout(() => {
     if (session !== state.sessionSeq || state.endedShown) return;
-    addFixCard(spokenText, choice.better, choice.why);
+    addFixCard(spokenText, choice.better, choice.why, choice.ko, choice.phonetic_ko);
   }, 260);
   setTimeout(() => {
     if (session !== state.sessionSeq || state.endedShown) return;
-    addTutorBubble(choice.reply, null);
+    addTutorBubble(choice.reply, choice.reply_kr || null);
     if (choice.next === -1) {
       state.ended = true;
       state.busy = false;
