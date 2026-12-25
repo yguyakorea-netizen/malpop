@@ -10,7 +10,8 @@ One clean home for the **MalPop (말팝)** apps — live in your browser, no ins
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `hub.css`, `hub.js` | Brand hub: 7-way language switch (EN / 日本語 / 中文 / ES / ID / VI / 한국어, `localStorage: malpop_hub_lang_v1`), live Seoul vs Busan vs Jeolla vs Chungcheong vs Jeju sound teaser (bundled MP3 clips, 1.0x / 0.75x), 18 slang + 12 K-cinema cards with a random spotlight, two app cards, honest status, footer |
+| `index.html`, `hub.css`, `hub.js` | Brand hub: 7-way language switch (EN / 日本語 / 中文 / ES / ID / VI / 한국어, `localStorage: malpop_hub_lang_v1`), live Seoul vs Busan vs Jeolla vs Chungcheong vs Jeju sound teaser (4 phrases × 5 regions = 20 bundled MP3 clips, 1.0x / 0.75x), 100-line catalog — 50 slang + 30 original K-cinema cards + 20 dialect clips — with filter pills, show-all toggle and a random spotlight over all 100 lines, two app cards, honest status, footer |
+| `catalog-data.js` | The 100-line catalog data (50 slang · 30 original K-cinema lines · 4 dialect phrases × 5 regions), each entry translated across all 7 languages. Rendered into `index.html` by `hub.js` so the HTML stays light. |
 | `korean/` | MalPop Korean web demo — 100 regional dialects, 50 survival phrases, 20 compare sets (EN / 日本語 / 中文) |
 | `app/` | 말팝 (MalPop) web demo — 3,000 situation lines, 300 core patterns, 6 AI tutors, 3-step repeat loop |
 | `assets/` | Logo, mascot, wordmark, Hanok café photo, 1200×630 OpenGraph image (`og-hanok.png`) |
