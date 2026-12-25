@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF5EA">
+<meta name="description" content="MalPop Korean — learn real Korean and regional dialects in bite-sized pops. 100 regional dialects, 50 survival phrases, 5 regions compared. English, 日本語 & 中文.">
+<title>MalPop Korean — Learn Real Korean &amp; Regional Dialects</title>
+<link rel="icon" type="image/png" href="assets/malpop-logo-v2.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- Web preview banner — shown on the GitHub Pages hub (/malpop/korean/) -->
+  <div class="webpreview-bar" role="note">
+    <a class="wp-back" href="../">← MalPop</a>
+    <span class="wp-txt wp-lang-en">Web preview — Google Play Closed Beta coming soon</span>
+    <span class="wp-txt wp-lang-ja">Webプレビュー — Google Play クローズドベータ近日公開</span>
+    <span class="wp-txt wp-lang-zh">網頁預覽 — Google Play 封閉測試即將推出</span>
+  </div>
+
+  <header class="top">
+    <div class="brand">
+      <img class="logo-img" src="assets/malpop-logo-v2.png" alt="MalPop app icon">
+      <span class="brand-name">Mal<span class="pop">Pop</span></span>
+      <span class="brand-sub">Korean</span>
+    </div>
+    <div class="top-right">
+      <div class="lang-switch" role="group" aria-label="Learner language">
+        <button class="lang-btn is-active" type="button" data-lang="en" id="langEn" aria-pressed="true">EN</button>
+        <button class="lang-btn" type="button" data-lang="ja" id="langJa" aria-pressed="false">日本語</button>
+        <button class="lang-btn" type="button" data-lang="zh" id="langZh" aria-pressed="false">中文</button>
+      </div>
+      <button class="pro-pill" type="button" id="proTopBtn"><span>👑</span> Pro</button>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Welcome">
+    <div class="hero-main">
+      <div class="mascot"><img src="assets/malpop-mascot.png" alt="Malpopi, the MalPop Korean mascot"></div>
+      <div class="hero-txt">
+        <span class="streak" id="streakBadge">🔥 Day 1 streak</span>
+        <h1 id="heroTitle" data-i18n-html="heroTitle">Speak real Korean,<br>one pop at a time.</h1>
+        <p class="hero-sub" id="heroSub" data-i18n="heroSub">100 regional dialects · 50 survival phrases</p>
+      </div>
+    </div>
+    <div class="phon-row">
+      <div class="phon-label">
+        <span class="phon-title" data-i18n="phonTitle">Easy Phonetic</span>
+        <span class="phon-sample" data-i18n="phonSample">“bop moot-nah?” style</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="phonToggle" checked aria-label="Easy Phonetic">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </section>
+
+  <div class="tabs-wrap">
+    <nav class="mode-tabs" role="tablist" aria-label="Modes">
+      <button class="mode-tab is-active" type="button" role="tab" aria-selected="true" data-tab="dialects" id="tab-dialects" data-i18n="tabDialects">Real Dialects (100)</button>
+      <button class="mode-tab" type="button" role="tab" aria-selected="false" data-tab="survival" id="tab-survival" data-i18n="tabSurvival">Survival Korean (50)</button>
+      <button class="mode-tab" type="button" role="tab" aria-selected="false" data-tab="compare" id="tab-compare" data-i18n="tabCompare">Compare Regions</button>
+    </nav>
+  </div>
+
+  <main>
+    <section class="panel" id="panel-dialects" role="tabpanel" aria-labelledby="tab-dialects">
+      <div class="pills" id="regionPills" aria-label="Region filter"></div>
+      <div class="pills" id="sitPills" aria-label="Situation filter"></div>
+      <div class="list-meta">
+        <span class="count" id="dialectCount">100 expressions</span>
+        <span data-i18n="metaHintDialect">Tap 🔊 to hear it</span>
+      </div>
+      <div class="card-list" id="dialectList"></div>
+      <div class="empty" id="dialectEmpty" hidden data-i18n="emptyDialect">No expressions match those filters.</div>
+    </section>
+
+    <section class="panel" id="panel-survival" role="tabpanel" aria-labelledby="tab-survival" hidden>
+      <div class="pills" id="catPills" aria-label="Category filter"></div>
+      <div class="cat-banner" id="catBanner"></div>
+      <div class="list-meta">
+        <span class="count" id="survivalCount">10 expressions</span>
+        <span data-i18n="metaHintSurvival">First 3 free in every category</span>
+      </div>
+      <div class="card-list" id="survivalList"></div>
+    </section>
+
+    <section class="panel" id="panel-compare" role="tabpanel" aria-labelledby="tab-compare" hidden>
+      <div class="compare-intro">
+        <h2 data-i18n="compareTitle">Same phrase, five flavors</h2>
+        <p data-i18n-html="compareIntro">Tap any phrase to see how <b>Seoul · Busan · Jeolla · Chungcheong · Jeju</b> say the exact same thing.</p>
+      </div>
+      <div class="card-list" id="compareList"></div>
+    </section>
+
+    <p class="foot" data-i18n="footNote">MalPop Korean · Prototype preview — no real payments</p>
+  </main>
+</div>
+
+<!-- ───────── 3-Step Repeat Loop Modal ───────── -->
+<div class="modal" id="repeatModal" hidden>
+  <div class="modal-backdrop" data-close="repeatModal"></div>
+  <div class="sheet repeat-sheet" role="dialog" aria-modal="true" aria-labelledby="repHangul">
+    <div class="sheet-grip"></div>
+    <button class="sheet-close" type="button" data-close="repeatModal" aria-label="Close">✕</button>
+    <span class="rep-kicker" data-i18n="repKicker">🔁 3-Step Repeat Loop</span>
+    <div class="rep-steps" id="repSteps">
+      <div class="rep-step" data-step="1"><span class="rep-num">1</span><span class="rep-lbl" data-i18n="repStep1">1.0x Listen</span></div>
+      <span class="rep-link"></span>
+      <div class="rep-step" data-step="2"><span class="rep-num">2</span><span class="rep-lbl" data-i18n="repStep2">0.75x Slow</span></div>
+      <span class="rep-link"></span>
+      <div class="rep-step" data-step="3"><span class="rep-num">3</span><span class="rep-lbl" data-i18n="repStep3">Say it!</span></div>
+    </div>
+    <div class="rep-card" id="repCard">
+      <div class="card-top" id="repChips"></div>
+      <h2 class="hangul" id="repHangul"></h2>
+      <p class="phonetic" id="repPhon"></p>
+      <p class="meaning" id="repMeaning"></p>
+    </div>
+    <div class="rep-stage" id="repStage"></div>
+    <div class="rep-foot">
+      <span class="rep-count" id="repCount">0 repeats completed</span>
+      <span class="rep-audio-note" id="repAudioNote" hidden data-i18n="repAudioNote">🔇 No speech audio here — read it out loud!</span>
+    </div>
+  </div>
+</div>
+
+<!-- ───────── MalPop Korean Pro preview modal ───────── -->
+<div class="modal" id="proModal" hidden>
+  <div class="modal-backdrop" data-close="proModal"></div>
+  <div class="sheet pro-sheet" role="dialog" aria-modal="true" aria-labelledby="proTitle">
+    <div class="sheet-grip"></div>
+    <button class="sheet-close" type="button" data-close="proModal" aria-label="Close">✕</button>
+    <div class="pro-hero">
+      <div class="pro-crown">👑</div>
+      <span class="pro-kicker">MALPOP KOREAN</span>
+      <h2 id="proTitle" data-i18n-html="proTitle">Go <span>Pro</span></h2>
+      <p data-i18n="proSub">Unlock all 50 Survival Korean phrases and master every dialect.</p>
+    </div>
+    <ul class="pro-features">
+      <li><span>🔓</span><div><b data-i18n="proF1t">All 50 Survival Korean phrases</b><small data-i18n="proF1s">Unlock the 7 locked phrases in all 5 categories</small></div></li>
+      <li><span>🔁</span><div><b data-i18n="proF2t">Unlimited 3× Repeat Loops</b><small data-i18n="proF2s">1.0x → 0.75x → say it, on every phrase</small></div></li>
+      <li><span>🗺️</span><div><b data-i18n="proF3t">All 20 region comparisons</b><small data-i18n="proF3s">Seoul · Busan · Jeolla · Chungcheong · Jeju</small></div></li>
+      <li><span>✨</span><div><b data-i18n="proF4t">Every cultural tip &amp; vibe</b><small data-i18n="proF4s">Sound like a local, not a textbook</small></div></li>
+    </ul>
+    <div class="price-grid">
+      <button class="price-card" type="button" data-plan="monthly" aria-pressed="false">
+        <span class="price-tag" data-i18n="priceMonthly">Monthly</span>
+        <span class="price"><b>$6.99</b><small data-i18n="perMo">/mo</small></span>
+        <span class="price-sub" data-i18n="priceMonthlySub">Cancel anytime</span>
+      </button>
+      <button class="price-card is-selected" type="button" data-plan="lifetime" aria-pressed="true">
+        <span class="ribbon" data-i18n="ribbon">★ BEST VALUE</span>
+        <span class="price-tag" data-i18n="priceLifetime">Launch Lifetime</span>
+        <span class="price"><b>$24.99</b><small data-i18n="once">once</small></span>
+        <span class="price-sub" data-i18n="priceLifetimeSub">Launch price · keep forever</span>
+      </button>
+    </div>
+    <button class="btn-primary big pro-cta" type="button" id="proCtaBtn" data-i18n="proCta">Start 7-day free trial</button>
+    <p class="pro-fine" data-i18n="proFine">Prototype preview only — no payment will be charged.</p>
+    <button class="pro-later" type="button" data-close="proModal" data-i18n="proLater">Maybe later</button>
+  </div>
+</div>
+
+<!-- ───────── AdMob banner slot (shown only inside the native app) ───────── -->
+<div class="adbar" id="adbar" aria-hidden="true">
+  <div class="adbar-in"><b>AD</b> <span>AdMob banner slot · Remove ads with Pro</span></div>
+</div>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* Progressive-enhancement flag: lets CSS/JS distinguish JS-enabled WebViews (app logic lives in app.js). */
+document.documentElement.className += ' js';
+</script>
+<script src="data-dialects.js"></script>
+<script src="data-survival.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

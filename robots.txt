@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yguyakorea-netizen.github.io/malpop/sitemap.xml
