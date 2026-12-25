@@ -3,7 +3,7 @@
 One clean home for the **MalPop (말팝)** apps — live in your browser, no install needed.
 
 - **Hub** → https://malpop.com/
-- **MalPop Korean** (global learners · 10 languages) → https://korean.malpop.com/
+- **MalPop Korean** (global learners · 10 languages · 300 core patterns / 600 examples) → https://korean.malpop.com/
 - **말팝 (MalPop)** (Korean speakers · 10 learning languages) → https://kr.malpop.com/
 
 Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝 v1.3.0) still work.
