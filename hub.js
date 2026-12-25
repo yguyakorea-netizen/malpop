@@ -12,7 +12,7 @@
       docDesc: "MalPop — two flagship apps, one hub. MalPop Korean: 100 regional dialects, 150 travel survival phrases, 300 core patterns, 20 regional comparison sets, 200 slang + 150 original K-cinema lines, in 10 learner languages. 말팝 (MalPop): 4,330 situation & conversation lines, 1,000 global flirting lines, 510 core patterns (1,020 examples), 10 interactive 1-minute real chats and 13 AI tutors in 10 learning languages. Free web demo — no install, no sign-up.",
       heroEyebrow: "NEW · Two flagship apps, one MalPop — live web demos, no install",
       heroH1: "One MalPop, Two Apps —<br><span class=\"hl\">Korean in 10 Languages,</span><br>10 Languages in 1 Minute a Day",
-      heroSub: "MalPop Korean — 100 regional dialects, 150 travel survival phrases, 300 core patterns and 20 comparison sets in 10 learner languages. 말팝 (MalPop) — 4,330 situation lines, 1,000 flirting lines, 510 core patterns, 10 real chats and 13 AI tutors in 10 learning languages. Try both right here in your browser — no install, no sign-up.",
+      heroSub: "MalPop Korean: 100 dialects · 150 survival · 300 patterns in 10 languages. 말팝: 4,330 lines · 13 AI tutors. Both free in your browser.",
       cta1Main: "Try MalPop Korean (Web)",
       cta1Sub: "For global learners · Learn Korean · 10 languages",
       cta2Main: "Try 말팝 (for Korean speakers)",
@@ -116,7 +116,7 @@
       docDesc: "MalPop — 2つの主力アプリをひとつの入り口で。MalPop Korean：地域方言100・旅の生存フレーズ150・コアパターン300・地域比較20・スラング200・Kシネマ150を10言語で。말팝：場面別・会話フレーズ4,330・フラート1,000・コアパターン510（例文1,020）・実戦会話10種・AIチューター13人を10言語で。無料Webデモ、インストール不要。",
       heroEyebrow: "NEW · 2つの主力アプリ、ひとつのMalPop — Webデモ公開中、インストール不要",
       heroH1: "2つのアプリ、ひとつのMalPop —<br><span class=\"hl\">韓国語を10言語で、</span><br>10言語の会話を1日1分で",
-      heroSub: "MalPop Korean — 10言語で学ぶ地域方言100・旅の生存フレーズ150・コアパターン300・地域比較20。말팝（MalPop） — 10言語で場面別フレーズ4,330・フラート1,000・コアパターン510・実戦会話10種・AIチューター13人。どちらも今すぐブラウザで試せます（インストール・登録不要）。",
+      heroSub: "MalPop Korean：10言語で地域方言100・旅の生存フレーズ150・コアパターン300。말팝：場面別フレーズ4,330・AIチューター13人。どちらもブラウザで無料ですぐ試せます。",
       cta1Main: "MalPop Korean を体験 (Web)",
       cta1Sub: "海外の方向け · 韓国語を学ぶ · 10言語",
       cta2Main: "말팝（韓国語話者向け）を体験",
@@ -220,7 +220,7 @@
       docDesc: "MalPop — 兩款主力 App 一個入口。MalPop Korean：100 句地域方言、150 句旅遊生存韓語、300 個核心句型、20 組地區比較、200 句流行語 + 150 句原創 K 電影台詞，支援 10 種學習語言。말팝：4,330 句情境會話、1,000 句全球曖昧撩人金句、510 個核心句型（1,020 個例句）、10 種互動式 1 分鐘實戰對話、13 位 AI 家教，共 10 種學習語言。免費網頁版，免安裝。",
       heroEyebrow: "NEW · 兩款主力 App，同一個 MalPop — 網頁版上線，免安裝",
       heroH1: "兩個 App，一個 MalPop —<br><span class=\"hl\">用 10 種語言學韓語，</span><br>10 種語言會話每天 1 分鐘",
-      heroSub: "MalPop Korean — 用 10 種語言學：100 句地域方言、150 句旅遊生存韓語、300 個核心句型、20 組地區比較。말팝（MalPop）— 10 種語言：4,330 句情境會話、1,000 句曖昧撩人、510 個核心句型、10 種實戰對話、13 位 AI 家教。兩個都能直接在瀏覽器體驗，免安裝、免註冊。",
+      heroSub: "MalPop Korean：用 10 種語言學 100 句地域方言、150 句旅遊生存、300 個核心句型。말팝：4,330 句會話、13 位 AI 家教。兩個都能在瀏覽器免費立即體驗。",
       cta1Main: "體驗 MalPop Korean（網頁版）",
       cta1Sub: "給全球學習者 · 學韓語 · 10 種語言",
       cta2Main: "體驗 말팝（韓語使用者）",
@@ -324,7 +324,7 @@
       docDesc: "MalPop — dos apps estrella en un solo lugar. MalPop Korean: 100 dialectos regionales, 150 frases de supervivencia para viajar, 300 patrones clave, 20 comparaciones regionales, 200 de jerga + 150 de K-cine, en 10 idiomas de estudio. 말팝: 4.330 frases de situación y conversación, 1.000 de coqueteo, 510 patrones clave (1.020 ejemplos), 10 charlas reales interactivas de 1 minuto y 13 tutores de IA en 10 idiomas. Web demo gratis — sin instalar ni registrarte.",
       heroEyebrow: "NUEVO · Dos apps estrella, un solo MalPop — web demos en vivo, sin instalar",
       heroH1: "Un MalPop, dos apps —<br><span class=\"hl\">coreano en 10 idiomas,</span><br>10 idiomas en 1 minuto al día",
-      heroSub: "MalPop Korean — 100 dialectos regionales, 150 frases de supervivencia para viajar, 300 patrones clave y 20 comparaciones regionales en 10 idiomas de estudio. 말팝 (MalPop) — 4.330 frases de situación, 1.000 de coqueteo, 510 patrones clave, 10 charlas reales y 13 tutores de IA en 10 idiomas. Prueba las dos aquí mismo, en tu navegador: sin instalar ni registrarte.",
+      heroSub: "MalPop Korean: 100 dialectos, 150 frases de supervivencia y 300 patrones en 10 idiomas. 말팝: 4.330 frases y 13 tutores de IA. Prueba ambas gratis en tu navegador.",
       cta1Main: "Probar MalPop Korean (Web)",
       cta1Sub: "Para estudiantes globales · aprende coreano · 10 idiomas",
       cta2Main: "Probar 말팝 (para coreanos)",
@@ -428,7 +428,7 @@
       docDesc: "MalPop — dua aplikasi unggulan dalam satu pintu. MalPop Korean: 100 dialek daerah, 150 frasa penting buat jalan-jalan, 300 pola inti, 20 perbandingan daerah, 200 slang + 150 K-cinema orisinal dalam 10 bahasa belajar. 말팝: 4.330 kalimat situasi & percakapan, 1.000 kalimat gombal, 510 pola inti (1.020 contoh), 10 obrolan nyata interaktif 1 menit, dan 13 tutor AI dalam 10 bahasa belajar. Web demo gratis — tanpa instal, tanpa daftar.",
       heroEyebrow: "BARU · Dua aplikasi unggulan, satu MalPop — web demo langsung, tanpa instal",
       heroH1: "Satu MalPop, Dua Aplikasi —<br><span class=\"hl\">Bahasa Korea dalam 10 Bahasa,</span><br>10 Bahasa dalam 1 Menit Sehari",
-      heroSub: "MalPop Korean — 100 dialek daerah, 150 frasa penting buat jalan-jalan, 300 pola inti, dan 20 perbandingan daerah dalam 10 bahasa belajar. 말팝 (MalPop) — 4.330 kalimat situasi, 1.000 kalimat gombal, 510 pola inti, 10 obrolan nyata, dan 13 tutor AI dalam 10 bahasa belajar. Coba dua-duanya langsung di browser — tanpa instal, tanpa daftar.",
+      heroSub: "MalPop Korean: 100 dialek, 150 frasa penting, 300 pola inti dalam 10 bahasa. 말팝: 4.330 kalimat dan 13 tutor AI. Coba keduanya gratis di browser.",
       cta1Main: "Coba MalPop Korean (Web)",
       cta1Sub: "Untuk pelajar global · belajar bahasa Korea · 10 bahasa",
       cta2Main: "Coba 말팝 (untuk orang Korea)",
@@ -532,7 +532,7 @@
       docDesc: "MalPop — hai ứng dụng chủ lực trong một nơi. MalPop Korean: 100 phương ngữ vùng miền, 150 câu sinh tồn khi du lịch, 300 mẫu câu cốt lõi, 20 bộ so sánh vùng miền, 200 tiếng lóng + 150 lời thoại K-cinema trong 10 ngôn ngữ học. 말팝: 4.330 câu tình huống & hội thoại, 1.000 câu thả thính, 510 mẫu câu cốt lõi (1.020 ví dụ), 10 cuộc hội thoại thực tế 1 phút và 13 gia sư AI trong 10 ngôn ngữ học. Web demo miễn phí — không cần cài đặt, không cần đăng ký.",
       heroEyebrow: "MỚI · Hai ứng dụng chủ lực, một MalPop — web demo trực tiếp, không cần cài đặt",
       heroH1: "Một MalPop, hai ứng dụng —<br><span class=\"hl\">Tiếng Hàn bằng 10 ngôn ngữ,</span><br>10 ngôn ngữ mỗi ngày 1 phút",
-      heroSub: "MalPop Korean — 100 phương ngữ vùng miền, 150 câu sinh tồn khi du lịch, 300 mẫu câu cốt lõi và 20 bộ so sánh vùng miền trong 10 ngôn ngữ học. 말팝 (MalPop) — 4.330 câu tình huống, 1.000 câu thả thính, 510 mẫu câu cốt lõi, 10 cuộc hội thoại thực và 13 gia sư AI trong 10 ngôn ngữ học. Thử cả hai ngay trên trình duyệt — không cần cài đặt, không cần đăng ký.",
+      heroSub: "MalPop Korean: 100 phương ngữ, 150 câu sinh tồn, 300 mẫu câu trong 10 ngôn ngữ. 말팝: 4.330 câu hội thoại và 13 gia sư AI. Dùng thử cả hai miễn phí trên trình duyệt.",
       cta1Main: "Thử MalPop Korean (Web)",
       cta1Sub: "Cho người học toàn cầu · học tiếng Hàn · 10 ngôn ngữ",
       cta2Main: "Thử 말팝 (cho người Hàn)",
@@ -636,7 +636,7 @@
       docDesc: "MalPop — 두 대표 앱을 한 곳에서. MalPop Korean: 지역 사투리 100, 여행 생존 150문장, 핵심 패턴 300, 지역 비교 20세트, 신조어 200 + K-시네마 150을 10개 언어로. 말팝: 상황·회화 4,330문장, 플러팅 1,000, 핵심 패턴 510(예문 1,020), 실전 대화 10종, AI 튜터 13명을 10개 언어로. 무료 웹 데모, 설치 없음.",
       heroEyebrow: "NEW · 두 대표 앱, 하나의 말팝 — 웹 데모 공개, 설치 없이 바로",
       heroH1: "두 앱, 하나의 말팝 —<br><span class=\"hl\">한국어는 10개 언어로,</span><br>10개 언어 회화는 하루 1분",
-      heroSub: "MalPop Korean — 10개 언어로 배우는 지역 사투리 100개, 여행 생존 회화 150문장, 핵심 패턴 300개, 지역 비교 20세트. 말팝(MalPop) — 10개 언어 상황·회화 4,330문장, 플러팅 1,000, 핵심 패턴 510개, 실전 대화 10종, AI 튜터 13명. 두 앱 모두 설치 없이 지금 브라우저에서 바로 체험해 보세요.",
+      heroSub: "MalPop Korean: 10개 언어로 배우는 사투리 100 · 여행 회화 150 · 핵심 패턴 300. 말팝: 회화 4,330문장 · AI 튜터 13명. 둘 다 브라우저에서 무료로 바로 체험하세요.",
       cta1Main: "MalPop Korean 체험하기 (웹)",
       cta1Sub: "외국인용 · 한국어 배우기 · 10개 언어",
       cta2Main: "말팝 (한국인용) 체험하기",
@@ -740,7 +740,7 @@
       docDesc: "MalPop — สองแอปหลักในที่เดียว MalPop Korean: สำเนียงท้องถิ่น 100, ประโยคเอาตัวรอดสำหรับเที่ยว 150, แพตเทิร์นหลัก 300, ชุดเปรียบเทียบภูมิภาค 20, สแลง 200 + K-Cinema 150 ใน 10 ภาษาที่เรียนได้ 말팝: 4,330 ประโยคตามสถานการณ์และการสนทนา, ประโยคจีบ 1,000, แพตเทิร์นหลัก 510 (1,020 ตัวอย่าง), บทสนทนาจริงโต้ตอบ 10 แบบ และ AI ติวเตอร์ 13 คน ใน 10 ภาษาที่เรียนได้ เว็บเดโมฟรี ไม่ต้องติดตั้ง ไม่ต้องสมัคร",
       heroEyebrow: "ใหม่ · สองแอปหลัก MalPop เดียว — เว็บเดโมสด ไม่ต้องติดตั้ง",
       heroH1: "MalPop เดียว สองแอป —<br><span class=\"hl\">เกาหลีใน 10 ภาษา</span><br>และ 10 ภาษา วันละ 1 นาที",
-      heroSub: "MalPop Korean — 100 สำเนียงท้องถิ่น, 150 ประโยคเอาตัวรอดสำหรับเที่ยว, 300 แพตเทิร์นหลัก และ 20 ชุดเปรียบเทียบภูมิภาค ใน 10 ภาษาที่เรียนได้. 말팝 (MalPop) — 4,330 ประโยคตามสถานการณ์, 1,000 ประโยคจีบ, 510 แพตเทิร์นหลัก, 10 บทสนทนาจริง และ AI ติวเตอร์ 13 คน ใน 10 ภาษาที่เรียนได้ ลองทั้งสองได้ตรงนี้ในเบราว์เซอร์ — ไม่ต้องติดตั้ง ไม่ต้องสมัคร",
+      heroSub: "MalPop Korean: 100 สำเนียง · 150 ประโยคเอาตัวรอด · 300 แพตเทิร์น ใน 10 ภาษา. 말팝: 4,330 ประโยค · AI ติวเตอร์ 13 คน ลองฟรีได้ในเบราว์เซอร์",
       cta1Main: "ลอง MalPop Korean (เว็บ)",
       cta1Sub: "สำหรับผู้เรียนทั่วโลก · เรียนภาษาเกาหลี · 10 ภาษา",
       cta2Main: "ลอง 말팝 (สำหรับคนเกาหลี)",
@@ -844,7 +844,7 @@
       docDesc: "MalPop — dois apps principais num só lugar. MalPop Korean: 100 dialetos regionais, 150 frases de sobrevivência para viagem, 300 padrões essenciais, 20 comparações regionais, 200 gírias + 150 falas de K-cinema em 10 idiomas de estudo. 말팝: 4.330 frases de situação e conversação, 1.000 de paquera, 510 padrões essenciais (1.020 exemplos), 10 conversas reais interativas de 1 minuto e 13 tutores de IA em 10 idiomas. Web demo grátis — sem instalar, sem cadastro.",
       heroEyebrow: "NOVO · Dois apps principais, um só MalPop — web demos ao vivo, sem instalar",
       heroH1: "Um MalPop, dois apps —<br><span class=\"hl\">coreano em 10 idiomas,</span><br>10 idiomas em 1 minuto por dia",
-      heroSub: "MalPop Korean — 100 dialetos regionais, 150 frases de sobrevivência para viagem, 300 padrões essenciais e 20 comparações regionais em 10 idiomas de estudo. 말팝 (MalPop) — 4.330 frases de situação, 1.000 de paquera, 510 padrões essenciais, 10 conversas reais e 13 tutores de IA em 10 idiomas. Teste os dois aqui mesmo, no seu navegador — sem instalar, sem cadastro.",
+      heroSub: "MalPop Korean: 100 dialetos, 150 frases de sobrevivência e 300 padrões em 10 idiomas. 말팝: 4.330 frases e 13 tutores de IA. Teste os dois grátis no navegador.",
       cta1Main: "Testar MalPop Korean (Web)",
       cta1Sub: "Para learners globais · aprenda coreano · 10 idiomas",
       cta2Main: "Testar 말팝 (para falantes de coreano)",
@@ -948,7 +948,7 @@
       docDesc: "MalPop — deux applis phares en un seul endroit. MalPop Korean : 100 dialectes régionaux, 150 phrases de survie en voyage, 300 structures clés, 20 comparaisons régionales, 200 argots + 150 répliques de K-cinéma en 10 langues d'apprentissage. 말팝 : 4 330 phrases de situation et de conversation, 1 000 de drague, 510 structures clés (1 020 exemples), 10 discussions réelles interactives d'1 minute et 13 tuteurs IA en 10 langues d'apprentissage. Web démo gratuite — sans installation ni inscription.",
       heroEyebrow: "NOUVEAU · Deux applis phares, un seul MalPop — web démos en direct, rien à installer",
       heroH1: "Un seul MalPop, deux applis —<br><span class=\"hl\">le coréen en 10 langues,</span><br>10 langues en 1 minute par jour",
-      heroSub: "MalPop Korean — 100 dialectes régionaux, 150 phrases de survie en voyage, 300 structures clés et 20 comparaisons régionales en 10 langues d'apprentissage. 말팝 (MalPop) — 4 330 phrases de situation, 1 000 de drague, 510 structures clés, 10 discussions réelles et 13 tuteurs IA en 10 langues d'apprentissage. Essayez les deux ici même, dans votre navigateur — sans installation ni inscription.",
+      heroSub: "MalPop Korean : 100 dialectes, 150 phrases de survie et 300 structures en 10 langues. 말팝 : 4 330 phrases et 13 tuteurs IA. Essayez les deux gratuitement dans votre navigateur.",
       cta1Main: "Essayer MalPop Korean (Web)",
       cta1Sub: "Pour les apprenants du monde · apprendre le coréen · 10 langues",
       cta2Main: "Essayer 말팝 (pour les coréanophones)",
@@ -1052,7 +1052,7 @@
       docDesc: "MalPop — zwei Flaggschiff-Apps an einem Ort. MalPop Korean: 100 regionale Dialekte, 150 Reise-Survival-Sätze, 300 Kernmuster, 20 regionale Vergleiche, 200 Slang + 150 K-Kino-Zeilen in 10 Lernsprachen. 말팝: 4.330 Situations- und Gesprächssätze, 1.000 Flirt-Sprüche, 510 Kernmuster (1.020 Beispiele), 10 interaktive 1-Minuten-Echtchats und 13 KI-Tutoren in 10 Lernsprachen. Kostenlose Web-Demo — ohne Installation, ohne Registrierung.",
       heroEyebrow: "NEU · Zwei Flaggschiff-Apps, ein MalPop — Live-Web-Demos, keine Installation",
       heroH1: "Ein MalPop, zwei Apps —<br><span class=\"hl\">Koreanisch in 10 Sprachen,</span><br>10 Sprachen in 1 Minute am Tag",
-      heroSub: "MalPop Korean — 100 regionale Dialekte, 150 Reise-Survival-Sätze, 300 Kernmuster und 20 regionale Vergleiche in 10 Lernsprachen. 말팝 (MalPop) — 4.330 Situationssätze, 1.000 Flirt-Sprüche, 510 Kernmuster, 10 echte Chats und 13 KI-Tutoren in 10 Lernsprachen. Probier beide direkt hier im Browser — ohne Installation, ohne Registrierung.",
+      heroSub: "MalPop Korean: 100 Dialekte, 150 Survival-Sätze und 300 Muster in 10 Sprachen. 말팝: 4.330 Sätze und 13 KI-Tutoren. Beide gratis im Browser testen.",
       cta1Main: "MalPop Korean testen (Web)",
       cta1Sub: "Für Lernende weltweit · Koreanisch lernen · 10 Sprachen",
       cta2Main: "말팝 testen (für Koreanischsprechende)",
@@ -1571,9 +1571,11 @@
     $('#spotKind').textContent = t(spotItem.kind === 'cinema' ? 'spotKindCinema' : (spotItem.kind === 'dialect' ? 'spotKindDialect' : 'spotKindSlang'));
   }
 
+  var spotOpener = null;
   function openSpot() {
     var box = $('#spotlight');
     if (!box || !spotItem) return;
+    if (!spotOpener) spotOpener = document.activeElement || $('#randomBtn');
     box.hidden = false;
     document.body.classList.add('spot-open');
     syncSpot();
@@ -1587,6 +1589,19 @@
     box.hidden = true;
     document.body.classList.remove('spot-open');
     stopPlayback();
+    if (spotOpener && spotOpener.focus) { try { spotOpener.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+    spotOpener = null;
+  }
+
+  /* Keep keyboard focus inside the spotlight dialog while it is open */
+  function trapSpotFocus(e) {
+    var box = $('#spotlight');
+    if (!box || box.hidden || e.key !== 'Tab') return;
+    var focusables = $$('#spotlight .spot-card button, #spotlight .spot-card a[href]').filter(function (el) { return el.offsetParent !== null; });
+    if (!focusables.length) return;
+    var first = focusables[0], last = focusables[focusables.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
 
   function buildRandomPool() {
@@ -1662,6 +1677,14 @@
       b.classList.toggle('is-active', active);
       b.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
+    // Mobile: the language strip is a single scrollable row — keep the active language visible.
+    var langStrip = $('.lang-switch');
+    var activeLangBtn = langStrip ? langStrip.querySelector('.lang-btn.is-active') : null;
+    if (langStrip && activeLangBtn && langStrip.scrollWidth > langStrip.clientWidth + 2) {
+      var sr = langStrip.getBoundingClientRect(), ar = activeLangBtn.getBoundingClientRect();
+      var delta = (ar.left - sr.left) - (langStrip.clientWidth - ar.width) / 2;
+      if (Math.abs(delta) > 1) langStrip.scrollLeft = Math.max(0, langStrip.scrollLeft + delta);
+    }
 
     renderTeaser();
     renderCatalogTexts();
@@ -1743,7 +1766,8 @@
     $$('[data-spot-close]').forEach(function (el) { el.addEventListener('click', closeSpot); });
     document.addEventListener('keydown', function (e) {
       var sp = $('#spotlight');
-      if (sp && !sp.hidden && (e.key === 'Escape' || e.key === 'Esc')) closeSpot();
+      if (sp && !sp.hidden && (e.key === 'Escape' || e.key === 'Esc')) { closeSpot(); return; }
+      trapSpotFocus(e);
     });
     applyFilters();
 
