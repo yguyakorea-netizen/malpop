@@ -1,4 +1,4 @@
-/* MalPop 100-line catalog — 50 viral slang + 30 original K-cinema lines + 20 dialect clips (4 phrases × 5 regions).
+/* MalPop 180-line catalog — 100 viral slang + 60 original K-cinema lines + 20 dialect clips (4 phrases × 5 regions).
    Loaded before hub.js as a plain global (window.MALPOP_CATALOG) so index.html stays light. */
 window.MALPOP_CATALOG = {
  "version": 1,
@@ -1460,6 +1460,1456 @@ window.MALPOP_CATALOG = {
     "vi": "“Sảng khoái như uống nước ngọt!” — khi ai đó nói đúng điều bạn muốn nghe",
     "ko": "“사이다”처럼 막힌 속이 뻥 뚫리는 통쾌한 장면에 쓰는 말"
    }
+  },
+  {
+   "id": "jonbeo",
+   "clip": "slang-jonbeo.mp3",
+   "cat": "trend",
+   "theme": "s-coral",
+   "emoji": "🧗",
+   "ko": "존버",
+   "easy": "jon-buh",
+   "kana": "ジョンボ",
+   "zhPhon": "死撐到底",
+   "tag": {
+    "en": "Hold the line",
+    "ja": "とにかく耐える",
+    "zh": "硬撐到底",
+    "es": "Aguantar hasta el final",
+    "id": "Tahan terus",
+    "vi": "Cố trụ đến cùng",
+    "ko": "존나 버티기"
+   },
+   "meaning": {
+    "en": "Holding on through something brutal — “just endure it!” (short for '존나 버티기')",
+    "ja": "「とにかく耐え続けること」— 「존나（めっちゃ）＋버티기（耐える）」の略語",
+    "zh": "「死撐到底」— 由「존나（超）＋버티기（撐住）」縮寫而成",
+    "es": "“Aguantar como sea” — abreviatura de “존나 버티기” (aguantar a lo bestia)",
+    "id": "“Bertahan mati-matian” — singkatan dari '존나 버티기' (tahan terus)",
+    "vi": "“Cố trụ đến cùng” — viết tắt của '존나 버티기' (gắng chịu đựng)",
+    "ko": "“존나 버티기”의 줄임말 — 힘든 상황을 끝까지 버텨 내라는 말"
+   }
+  },
+  {
+   "id": "noejeol",
+   "clip": "slang-noejeol.mp3",
+   "cat": "trend",
+   "theme": "s-sand",
+   "emoji": "🌀",
+   "ko": "뇌절",
+   "easy": "noe-jeol",
+   "kana": "ネジョル",
+   "zhPhon": "玩過頭 反覆到膩",
+   "tag": {
+    "en": "Overkill",
+    "ja": "やりすぎ",
+    "zh": "玩過頭",
+    "es": "Pasarse de rosca",
+    "id": "Kebablasan",
+    "vi": "Làm quá đà",
+    "ko": "선 넘게 반복"
+   },
+   "meaning": {
+    "en": "Taking a joke or bit too far until it stops being funny",
+    "ja": "同じネタをやりすぎて冷めること — 「空回り」",
+    "zh": "同一個梗玩太多次，玩到冷場",
+    "es": "Repetir un chiste hasta que deja de tener gracia",
+    "id": "Bercanda atau tren yang dilebih-lebihkan sampai nggak lucu lagi",
+    "vi": "Đùa hay lặp một trò quá đà đến mức hết buồn cười",
+    "ko": "같은 밈이나 드립을 과하게 반복해 흥이 깨지는 것"
+   }
+  },
+  {
+   "id": "gatgi",
+   "clip": "slang-gatgi.mp3",
+   "cat": "trend",
+   "theme": "s-sky",
+   "emoji": "🍼",
+   "ko": "갓기",
+   "easy": "gat-gi",
+   "kana": "カッキ",
+   "zhPhon": "神級寶寶 超可愛",
+   "tag": {
+    "en": "God-baby",
+    "ja": "神ベビー",
+    "zh": "神級寶寶",
+    "es": "Bebé divino",
+    "id": "Bayi dewa",
+    "vi": "Em bé thần thánh",
+    "ko": "갓 + 아기"
+   },
+   "meaning": {
+    "en": "'God + baby' — an adorable, god-tier baby (or young idol who looks like one)",
+    "ja": "「갓（神）＋아기（赤ちゃん）」— 可愛すぎる赤ちゃん・赤ちゃんみたいなアイドル",
+    "zh": "「神＋寶寶」— 可愛到犯規的寶寶（或像寶寶的年輕偶像）",
+    "es": "“Dios + bebé” — un bebé adorable nivel dios",
+    "id": "'Dewa + bayi' — bayi yang gemas banget",
+    "vi": "'Thần + em bé' — em bé đáng yêu hết nấc",
+    "ko": "“갓 + 아기” — 너무 귀여운 아기나 아기 같은 아이돌을 부르는 말"
+   }
+  },
+  {
+   "id": "kkuankku",
+   "clip": "slang-kkuankku.mp3",
+   "cat": "trend",
+   "theme": "s-mint",
+   "emoji": "👗",
+   "ko": "꾸안꾸",
+   "easy": "kkoo-ahn-kkoo",
+   "kana": "ックアンック",
+   "zhPhon": "好像打扮又像沒打扮",
+   "tag": {
+    "en": "Effortless chic",
+    "ja": "手抜き風おしゃれ",
+    "zh": "隨性時尚",
+    "es": "Chic sin esfuerzo",
+    "id": "Santai tapi gaya",
+    "vi": "Đẹp mà như không",
+    "ko": "꾸민 듯 안 꾸민 듯"
+   },
+   "meaning": {
+    "en": "'Styled but not styled' — that effortless, natural-looking chic",
+    "ja": "「おしゃれしたけど、してない風」— 自然体のおしゃれ",
+    "zh": "「有打扮又像沒打扮」— 不費力的自然時髦",
+    "es": "“Arreglado pero sin arreglar” — elegancia natural y sin esfuerzo",
+    "id": "'Dandan tapi kayak nggak dandan' — gaya santai yang kelihatan alami",
+    "vi": "'Chăm chút mà như không' — vẻ đẹp tự nhiên, nhẹ nhàng",
+    "ko": "“꾸민 듯 안 꾸민 듯”의 줄임말 — 자연스러운 멋"
+   }
+  },
+  {
+   "id": "honbap",
+   "clip": "slang-honbap.mp3",
+   "cat": "food",
+   "theme": "s-violet",
+   "emoji": "🍚",
+   "ko": "혼밥",
+   "easy": "hon-bap",
+   "kana": "ホンバプ",
+   "zhPhon": "一個人吃飯",
+   "tag": {
+    "en": "Solo meal",
+    "ja": "おひとりごはん",
+    "zh": "獨自吃飯",
+    "es": "Comida en solitario",
+    "id": "Makan sendirian",
+    "vi": "Ăn một mình",
+    "ko": "혼자 밥 먹기"
+   },
+   "meaning": {
+    "en": "Eating alone — a totally everyday word",
+    "ja": "「一人でご飯を食べること」— 日常的な言葉",
+    "zh": "「一個人吃飯」— 很日常的說法",
+    "es": "Comer solo — palabra de todos los días",
+    "id": "Makan sendirian — istilah sehari-hari",
+    "vi": "Ăn cơm một mình — từ thường ngày",
+    "ko": "“혼자 밥 먹기”의 줄임말 — 혼자서 하는 식사"
+   }
+  },
+  {
+   "id": "honkono",
+   "clip": "slang-honkono.mp3",
+   "cat": "food",
+   "theme": "s-pink",
+   "emoji": "🎤",
+   "ko": "혼코노",
+   "easy": "hon-ko-no",
+   "kana": "ホンコノ",
+   "zhPhon": "一個人唱K",
+   "tag": {
+    "en": "Solo karaoke",
+    "ja": "おひとりカラオケ",
+    "zh": "一個人唱K",
+    "es": "Karaoke en solitario",
+    "id": "Karaoke sendirian",
+    "vi": "Hát karaoke một mình",
+    "ko": "혼자 노래방"
+   },
+   "meaning": {
+    "en": "'Alone + karaoke' — singing your heart out all by yourself",
+    "ja": "「一人＋カラオケ」— ひとりで思う存分歌うこと",
+    "zh": "「一個人＋卡拉OK」— 自己一個唱個過癮",
+    "es": "“Solo + karaoke” — cantar a todo pulmón sin compañía",
+    "id": "'Sendiri + karaoke' — nyanyi puas-puas sendirian",
+    "vi": "'Một mình + karaoke' — hát thả ga một mình",
+    "ko": "“혼자 노래방”의 줄임말 — 혼자서 실컷 노래 부르기"
+   }
+  },
+  {
+   "id": "ajeom",
+   "clip": "slang-ajeom.mp3",
+   "cat": "food",
+   "theme": "s-coral",
+   "emoji": "🥐",
+   "ko": "아점",
+   "easy": "ah-juhm",
+   "kana": "アジョム",
+   "zhPhon": "早午餐",
+   "tag": {
+    "en": "Brunch",
+    "ja": "ブランチ",
+    "zh": "早午餐",
+    "es": "Brunch",
+    "id": "Brunch",
+    "vi": "Bữa sáng muộn",
+    "ko": "아침 + 점심"
+   },
+   "meaning": {
+    "en": "'Morning + lunch' — brunch, the lazy weekend meal",
+    "ja": "「朝＋昼」— ゆっくり週末のブランチ",
+    "zh": "「早餐＋午餐」— 週末慢慢吃的早午餐",
+    "es": "“Desayuno + almuerzo” — brunch de fin de semana",
+    "id": "'Pagi + siang' — brunch santai akhir pekan",
+    "vi": "'Sáng + trưa' — bữa brunch cuối tuần thong thả",
+    "ko": "“아침 + 점심”의 줄임말 — 늦게 먹는 아침 겸 점심"
+   }
+  },
+  {
+   "id": "danjjan",
+   "clip": "slang-danjjan.mp3",
+   "cat": "food",
+   "theme": "s-sand",
+   "emoji": "🍟",
+   "ko": "단짠",
+   "easy": "dahn-jjahn",
+   "kana": "タンッチャン",
+   "zhPhon": "甜鹹甜鹹",
+   "tag": {
+    "en": "Sweet & salty",
+    "ja": "甘しょっぱい",
+    "zh": "甜鹹",
+    "es": "Dulce y salado",
+    "id": "Manis asin",
+    "vi": "Ngọt mặn",
+    "ko": "달고 짠"
+   },
+   "meaning": {
+    "en": "'Sweet + salty' — the irresistible combo of sweet and savory",
+    "ja": "「甘い＋しょっぱい」— やみつきになる味の組み合わせ",
+    "zh": "「甜＋鹹」— 讓人停不下來的邪惡組合",
+    "es": "“Dulce + salado” — la combinación irresistible",
+    "id": "'Manis + asin' — kombinasi yang bikin nagih",
+    "vi": "'Ngọt + mặn' — sự kết hợp gây nghiện",
+    "ko": "“달고 짠”의 줄임말 — 달달하면서 짠맛 나는 조합"
+   }
+  },
+  {
+   "id": "maepjjiri",
+   "clip": "slang-maepjjiri.mp3",
+   "cat": "food",
+   "theme": "s-sky",
+   "emoji": "🌶️",
+   "ko": "맵찔이",
+   "easy": "maep-jjee-ree",
+   "kana": "メップチリ",
+   "zhPhon": "怕辣鬼",
+   "tag": {
+    "en": "Spice weakling",
+    "ja": "辛さ弱虫",
+    "zh": "怕辣鬼",
+    "es": "Alma sensible al picante",
+    "id": "Si lemah pedas",
+    "vi": "Người sợ cay",
+    "ko": "맵찔이"
+   },
+   "meaning": {
+    "en": "Someone who can't handle spicy food at all",
+    "ja": "辛いものが全然ダメな人",
+    "zh": "完全吃不了辣的人",
+    "es": "Alguien que no aguanta nada el picante",
+    "id": "Orang yang nggak kuat makan pedas",
+    "vi": "Người hoàn toàn không chịu được đồ cay",
+    "ko": "매운 것을 잘 못 먹는 사람을 귀엽게 이르는 말"
+   }
+  },
+  {
+   "id": "bbangsuni",
+   "clip": "slang-bbangsuni.mp3",
+   "cat": "food",
+   "theme": "s-mint",
+   "emoji": "🥖",
+   "ko": "빵순이",
+   "easy": "bbang-soo-nee",
+   "kana": "パンスニ",
+   "zhPhon": "麵包控女孩",
+   "tag": {
+    "en": "Bread lover",
+    "ja": "パン好き女子",
+    "zh": "麵包控女孩",
+    "es": "Amante del pan",
+    "id": "Cewek pecinta roti",
+    "vi": "Cô nàng mê bánh mì",
+    "ko": "빵 러버"
+   },
+   "meaning": {
+    "en": "A girl who is crazy about bread and bakeries",
+    "ja": "パンが大好きな女の子 — パン屋巡りも好き",
+    "zh": "超愛麵包、愛逛麵包店的女生",
+    "es": "Chica loca por el pan y las panaderías",
+    "id": "Cewek yang gila banget sama roti",
+    "vi": "Cô gái mê bánh mì đến phát cuồng",
+    "ko": "빵을 유난히 좋아하는 여성을 귀엽게 부르는 말 (남성은 빵돌이)"
+   }
+  },
+  {
+   "id": "jipsuni",
+   "clip": "slang-jipsuni.mp3",
+   "cat": "food",
+   "theme": "s-violet",
+   "emoji": "🏠",
+   "ko": "집순이",
+   "easy": "jeep-soo-nee",
+   "kana": "チプスニ",
+   "zhPhon": "宅女",
+   "tag": {
+    "en": "Homebody",
+    "ja": "おうち大好き女子",
+    "zh": "宅女",
+    "es": "Chica casera",
+    "id": "Cewek rumah",
+    "vi": "Cô nàng mê ở nhà",
+    "ko": "집 러버"
+   },
+   "meaning": {
+    "en": "A homebody girl who'd rather stay home than go out",
+    "ja": "家にいるのが何より好きな女の子",
+    "zh": "比起出門更愛待在家裡的女生",
+    "es": "Chica casera que prefiere quedarse en casa",
+    "id": "Cewek yang lebih suka di rumah daripada keluar",
+    "vi": "Cô gái thích ở nhà hơn ra ngoài",
+    "ko": "나가는 것보다 집에 있는 걸 좋아하는 여성 (남성은 집돌이)"
+   }
+  },
+  {
+   "id": "inssa",
+   "clip": "slang-inssa.mp3",
+   "cat": "trend",
+   "theme": "s-pink",
+   "emoji": "🕶️",
+   "ko": "인싸",
+   "easy": "een-ssah",
+   "kana": "インッサ",
+   "zhPhon": "社交咖 人氣王",
+   "tag": {
+    "en": "Social butterfly",
+    "ja": "陽キャ",
+    "zh": "社交咖",
+    "es": "Alma de la fiesta",
+    "id": "Si gaul",
+    "vi": "Người hòa đồng",
+    "ko": "아는 사람 많은 사람"
+   },
+   "meaning": {
+    "en": "'Insider' — the popular, social one who knows everybody",
+    "ja": "「インサイダー」— 人脈が広くてノリの良い人気者",
+    "zh": "「圈內人」— 人脈廣、很會社交的人氣王",
+    "es": "“Insider” — el popular que conoce a todo el mundo",
+    "id": "'Orang dalam' — si populer yang kenal banyak orang",
+    "vi": "'Người trong cuộc' — người nổi tiếng, quen biết rộng",
+    "ko": "“인사이더”의 줄임말 — 어디서나 아는 사람이 많은 인기인"
+   }
+  },
+  {
+   "id": "assa",
+   "clip": "slang-assa.mp3",
+   "cat": "trend",
+   "theme": "s-coral",
+   "emoji": "🙈",
+   "ko": "아싸",
+   "easy": "ah-ssah",
+   "kana": "アッサ",
+   "zhPhon": "邊緣人 圈外人",
+   "tag": {
+    "en": "Outsider",
+    "ja": "陰キャ",
+    "zh": "邊緣人",
+    "es": "Solitario",
+    "id": "Si anti-gaul",
+    "vi": "Người lạc lõng",
+    "ko": "아싸리"
+   },
+   "meaning": {
+    "en": "'Outsider' — the opposite of 인싸; someone who keeps to their own small circle",
+    "ja": "「アウトサイダー」— インサ（陽キャ）の反対、自分の世界を持つ人",
+    "zh": "「圈外人」— 和「인싸」相反，比較獨來獨往的人",
+    "es": "“Outsider” — lo contrario de 인싸; alguien que anda en su mundo",
+    "id": "'Orang luar' — kebalikan dari 인싸, si penyendiri",
+    "vi": "'Người ngoài' — ngược lại với 인싸, thích chơi nhóm nhỏ riêng",
+    "ko": "“아웃사이더”의 줄임말 — 인싸의 반대, 조용히 자기 사람들끼리 노는 타입"
+   }
+  },
+  {
+   "id": "kemi",
+   "clip": "slang-kemi.mp3",
+   "cat": "food",
+   "theme": "s-sand",
+   "emoji": "🧪",
+   "ko": "케미",
+   "easy": "keh-mee",
+   "kana": "ケミ",
+   "zhPhon": "化學反應",
+   "tag": {
+    "en": "Chemistry",
+    "ja": "相性バッチリ",
+    "zh": "化學反應",
+    "es": "Química",
+    "id": "Kimia",
+    "vi": "Phản ứng hóa học",
+    "ko": "케미스트리"
+   },
+   "meaning": {
+    "en": "'Chemistry' — when two people click perfectly together",
+    "ja": "「ケミストリー」— 二人の相性がぴったり合うこと",
+    "zh": "「化學反應」— 兩個人超合拍、互動超好笑",
+    "es": "“Química” — cuando dos personas conectan a la perfección",
+    "id": "'Kimia' — kalau dua orang cocok dan klop banget",
+    "vi": "'Hóa học' — khi hai người hợp nhau cực kỳ",
+    "ko": "“케미스트리”의 줄임말 — 두 사람의 호흡이 착착 맞는 것"
+   }
+  },
+  {
+   "id": "tikitaka",
+   "clip": "slang-tikitaka.mp3",
+   "cat": "food",
+   "theme": "s-sky",
+   "emoji": "🏓",
+   "ko": "티키타카",
+   "easy": "tee-kee-tah-kah",
+   "kana": "ティキタカ",
+   "zhPhon": "一來一往 默契接話",
+   "tag": {
+    "en": "Rapid banter",
+    "ja": "息ぴったりな掛け合い",
+    "zh": "一來一往",
+    "es": "Ida y vuelta",
+    "id": "Saling lempar",
+    "vi": "Đối đáp qua lại",
+    "ko": "핑퐁 대화"
+   },
+   "meaning": {
+    "en": "Quick back-and-forth banter — like a table-tennis rally of jokes",
+    "ja": "卓球のようにテンポよく返し合う会話",
+    "zh": "像打桌球一樣，你來我往接話超順",
+    "es": "Charla rápida de ida y vuelta, como un partido de ping-pong",
+    "id": "Obrolan saling lempar cepat, kayak ping-pong",
+    "vi": "Chuyện trò đối đáp nhịp nhàng như đánh bóng bàn",
+    "ko": "탁구 공처럼 말을 주고받는 속도와 호흡이 척척 맞는 것"
+   }
+  },
+  {
+   "id": "bonbangsasu",
+   "clip": "slang-bonbangsasu.mp3",
+   "cat": "food",
+   "theme": "s-mint",
+   "emoji": "📡",
+   "ko": "본방사수",
+   "easy": "bon-bahng-sah-soo",
+   "kana": "ポンバンサス",
+   "zhPhon": "準時追直播",
+   "tag": {
+    "en": "Watch it live",
+    "ja": "リアタイ全力",
+    "zh": "準時追直播",
+    "es": "Verlo en directo",
+    "id": "Nonton live",
+    "vi": "Xem trực tiếp",
+    "ko": "본방 사수"
+   },
+   "meaning": {
+    "en": "'Catch it live' — never missing an episode when it airs",
+    "ja": "「本放送を逃さず見る」— 放送時間に必ずリアルタイムで見ること",
+    "zh": "「死守直播」— 播出時間一到就準時收看",
+    "es": "“Verlo en directo” — no perderse ni un episodio cuando se emite",
+    "id": "'Nonton pas tayang' — nggak pernah ketinggalan episode saat live",
+    "vi": "'Xem đúng giờ phát sóng' — không bỏ lỡ tập nào khi lên sóng",
+    "ko": "“본방송 사수”의 줄임말 — 방송 시간에 꼭 본방으로 보는 것"
+   }
+  },
+  {
+   "id": "jeongjuhaeng",
+   "clip": "slang-jeongjuhaeng.mp3",
+   "cat": "food",
+   "theme": "s-violet",
+   "emoji": "🍿",
+   "ko": "정주행",
+   "easy": "juhng-joo-haeng",
+   "kana": "チョンジュヘン",
+   "zhPhon": "一口氣追完",
+   "tag": {
+    "en": "Binge-watch",
+    "ja": "一気見",
+    "zh": "一口氣追完",
+    "es": "Maratón de series",
+    "id": "Maraton nonton",
+    "vi": "Cày một mạch",
+    "ko": "몰아보기"
+   },
+   "meaning": {
+    "en": "'Direct run' — binge-watching a whole series from start to finish",
+    "ja": "「直行」— シリーズを最初から最後まで一気見すること",
+    "zh": "「一口氣追完」— 從頭到尾不間斷地看完整部劇",
+    "es": "“Maratón” — ver una serie entera de corrido",
+    "id": "'Nonton maraton' — nonton serial dari awal sampai akhir tanpa berhenti",
+    "vi": "'Cày trọn bộ' — xem liền một mạch từ tập đầu đến tập cuối",
+    "ko": "드라마를 처음부터 끝까지 몰아서 보는 것"
+   }
+  },
+  {
+   "id": "seupojuui",
+   "clip": "slang-seupojuui.mp3",
+   "cat": "food",
+   "theme": "s-pink",
+   "emoji": "⚠️",
+   "ko": "스포 주의",
+   "easy": "seu-poh joo-ee",
+   "kana": "スポ チュイ",
+   "zhPhon": "劇透注意",
+   "tag": {
+    "en": "Spoiler alert",
+    "ja": "ネタバレ注意",
+    "zh": "劇透注意",
+    "es": "Aviso de spoiler",
+    "id": "Awas spoiler",
+    "vi": "Cảnh báo spoiler",
+    "ko": "스포일러 주의"
+   },
+   "meaning": {
+    "en": "Spoiler alert — a warning before revealing a plot twist",
+    "ja": "「ネタバレ注意」— 展開を明かす前の警告",
+    "zh": "「劇透注意」— 要爆雷之前的提醒",
+    "es": "“Aviso de spoiler” — aviso antes de reventar la trama",
+    "id": "'Awas spoiler' — peringatan sebelum membongkar alur cerita",
+    "vi": "'Cảnh báo spoiler' — nhắc trước khi tiết lộ tình tiết",
+    "ko": "“스포일러 주의”의 줄임말 — 결말을 미리 알리기 전에 던지는 경고"
+   }
+  },
+  {
+   "id": "goguma",
+   "clip": "slang-goguma.mp3",
+   "cat": "food",
+   "theme": "s-coral",
+   "emoji": "🍠",
+   "ko": "고구마",
+   "easy": "goh-goo-mah",
+   "kana": "コグマ",
+   "zhPhon": "悶到不行的劇情",
+   "tag": {
+    "en": "Frustrating buildup",
+    "ja": "モヤモヤ展開",
+    "zh": "悶到不行",
+    "es": "Trama que frustra",
+    "id": "Alur bikin gemas",
+    "vi": "Cốt truyện bức bối",
+    "ko": "답답한 전개"
+   },
+   "meaning": {
+    "en": "A frustrating story buildup with no release — like swallowing dry sweet potato",
+    "ja": "「さつまいも」— 喉に詰まるように、もどかしくて答えが出ない展開",
+    "zh": "「地瓜」— 像哽在喉嚨一樣，讓人悶到不行的劇情",
+    "es": "“Batata” — una trama que atasca y no deja respirar",
+    "id": "'Ubi' — alur cerita yang bikin sesak dan nggak kelar-kelar",
+    "vi": "'Khoai lang' — mạch phim bức bối, nghẹn ngào không lối thoát",
+    "ko": "답답해서 속이 막히는 전개 — 목에 막힌 고구마처럼 시원하게 풀리지 않는 느낌"
+   }
+  },
+  {
+   "id": "geumson",
+   "clip": "slang-geumson.mp3",
+   "cat": "food",
+   "theme": "s-sand",
+   "emoji": "🪄",
+   "ko": "금손",
+   "easy": "geum-sohn",
+   "kana": "クムソン",
+   "zhPhon": "神手 巧手",
+   "tag": {
+    "en": "Golden hands",
+    "ja": "神の手",
+    "zh": "神手巧手",
+    "es": "Manos de oro",
+    "id": "Tangan emas",
+    "vi": "Bàn tay vàng",
+    "ko": "금손"
+   },
+   "meaning": {
+    "en": "'Golden hands' — someone whose hands make everything look amazing",
+    "ja": "「金の手」— 何を作っても上手な人",
+    "zh": "「神手」— 做什麼都好看、手很巧的人",
+    "es": "“Manos de oro” — alguien que hace todo con una habilidad increíble",
+    "id": "'Tangan emas' — orang yang serba bisa bikin sesuatu jadi bagus",
+    "vi": "'Bàn tay vàng' — người khéo léo làm gì cũng đẹp",
+    "ko": "만드는 것마다 잘하는 사람 — 손재주가 좋아 '금손'이라 부름"
+   }
+  },
+  {
+   "id": "ttongson",
+   "clip": "slang-ttongson.mp3",
+   "cat": "food",
+   "theme": "s-sky",
+   "emoji": "🤦",
+   "ko": "똥손",
+   "easy": "ttong-sohn",
+   "kana": "ットンソン",
+   "zhPhon": "手殘",
+   "tag": {
+    "en": "Clumsy hands",
+    "ja": "不器用な手",
+    "zh": "手殘",
+    "es": "Manos torpes",
+    "id": "Tangan kaku",
+    "vi": "Vụng về",
+    "ko": "똥손"
+   },
+   "meaning": {
+    "en": "'Poop hands' — playfully calling yourself hopeless with crafts or games",
+    "ja": "「うんこの手」— 工作やゲームが下手な自分をネタにする言葉",
+    "zh": "「手殘」— 自嘲手不巧、做什麼都做不好的俏皮說法",
+    "es": "“Manos de mantequilla” — autoburla cariñosa para quien es un desastre con las manos",
+    "id": "'Tangan bego' — candaan buat diri sendiri yang nggak jago bikin-bikin",
+    "vi": "'Bàn tay vụng' — tự trào mình vụng về, làm gì cũng hỏng",
+    "ko": "손재주가 없어 뭐든 서툰 사람을 놀리듯 이르는 말 — 금손의 반대"
+   }
+  },
+  {
+   "id": "manraep",
+   "clip": "slang-manraep.mp3",
+   "cat": "food",
+   "theme": "s-mint",
+   "emoji": "🎮",
+   "ko": "만랩",
+   "easy": "mahn-raep",
+   "kana": "マンレプ",
+   "zhPhon": "滿等 滿級",
+   "tag": {
+    "en": "Max level",
+    "ja": "カンスト",
+    "zh": "滿級",
+    "es": "Nivel máximo",
+    "id": "Level maksimal",
+    "vi": "Cấp tối đa",
+    "ko": "만렙"
+   },
+   "meaning": {
+    "en": "'Max level' — hitting the top level in a game, or being a pro at life",
+    "ja": "「レベルカンスト」— ゲームの最高レベル、または何かの達人",
+    "zh": "「滿等」— 遊戲練到最高等級，也形容某方面很強",
+    "es": "“Nivel máximo” — llegar al tope en un juego o ser un crack en algo",
+    "id": "'Level maks' — mentok level tertinggi di game, atau jago di bidang apa pun",
+    "vi": "'Cấp tối đa' — đạt cấp cao nhất trong game, hoặc giỏi hết mức",
+    "ko": "“만 레벨”의 줄임말 — 게임의 최고 레벨, 혹은 어떤 분야의 달인"
+   }
+  },
+  {
+   "id": "sseomtada",
+   "clip": "slang-sseomtada.mp3",
+   "cat": "mood",
+   "theme": "s-violet",
+   "emoji": "💌",
+   "ko": "썸 타다",
+   "easy": "sseom tah-dah",
+   "kana": "ッソム タダ",
+   "zhPhon": "曖昧中",
+   "tag": {
+    "en": "Flirty in-between",
+    "ja": "いい感じの曖昧期",
+    "zh": "曖昧期",
+    "es": "Coqueteo",
+    "id": "PDKT",
+    "vi": "Tán tỉnh mập mờ",
+    "ko": "썸 타는 중"
+   },
+   "meaning": {
+    "en": "Seeing someone in that flirty, not-yet-official stage",
+    "ja": "両想いっぽいけど、まだ付き合っていない曖昧な時期",
+    "zh": "彼此有好感，但還沒正式交往的曖昧階段",
+    "es": "Estar en esa etapa de coqueteo antes de ser pareja oficial",
+    "id": "Lagi PDKT — saling suka tapi belum resmi pacaran",
+    "vi": "Đang ở giai đoạn thả thính, chưa chính thức yêu nhau",
+    "ko": "“썸” + “타다” — 서로 좋아하는데 아직 사귀기 전인 단계"
+   }
+  },
+  {
+   "id": "seollempokbal",
+   "clip": "slang-seollempokbal.mp3",
+   "cat": "mood",
+   "theme": "s-pink",
+   "emoji": "💗",
+   "ko": "설렘 폭발",
+   "easy": "suhl-lem pohk-bahl",
+   "kana": "ソルレム ポクパル",
+   "zhPhon": "心動爆棚",
+   "tag": {
+    "en": "Heart explosion",
+    "ja": "ときめき爆発",
+    "zh": "心動爆棚",
+    "es": "Explosión de ilusión",
+    "id": "Deg-degan maksimal",
+    "vi": "Rung động bùng nổ",
+    "ko": "설렘 폭발"
+   },
+   "meaning": {
+    "en": "'Flutter explosion' — when your heart skips so hard it's about to burst",
+    "ja": "「ときめき爆発」— 胸が高鳴りすぎて爆発しそうな状態",
+    "zh": "「心動爆棚」— 心跳加速到快要爆炸",
+    "es": "“Explosión de ilusión” — cuando el corazón se acelera de más",
+    "id": "'Ledakan deg-degan' — jantung berdebar kencang sampai mau meledak",
+    "vi": "'Rung động bùng nổ' — tim đập nhanh đến mức muốn nổ tung",
+    "ko": "설레는 마음이 한계까지 치솟아 터질 듯한 상태"
+   }
+  },
+  {
+   "id": "gibunjjyeojyeo",
+   "clip": "slang-gibunjjyeojyeo.mp3",
+   "cat": "mood",
+   "theme": "s-coral",
+   "emoji": "😆",
+   "ko": "기분 째져",
+   "easy": "gi-boon jjae-jyuh",
+   "kana": "キブン ッチェジョ",
+   "zhPhon": "心情超爽",
+   "tag": {
+    "en": "Feeling amazing",
+    "ja": "最高の気分",
+    "zh": "心情超爽",
+    "es": "Feliz a tope",
+    "id": "Mood lagi bagus",
+    "vi": "Tâm trạng phơi phới",
+    "ko": "기분 최고"
+   },
+   "meaning": {
+    "en": "'Mood is shot up' — feeling absolutely on top of the world",
+    "ja": "「気分が最高に上がってる」— テンションぶち上げの状態",
+    "zh": "「心情超爽」— 整個人嗨到最高點",
+    "es": "“Modo euforia” — sentirte arriba, arriba, arriba",
+    "id": "'Mood melambung' — lagi seneng banget sampai lupa waktu",
+    "vi": "'Tâm trạng lên hương' — vui đến mức muốn bay lên",
+    "ko": "기분이 최고조로 좋아져서 어디로라도 날아갈 듯한 상태"
+   }
+  },
+  {
+   "id": "oneuldohwaiting",
+   "clip": "slang-oneuldohwaiting.mp3",
+   "cat": "mood",
+   "theme": "s-sand",
+   "emoji": "🌟",
+   "ko": "오늘도 화이팅!",
+   "easy": "oh-neul-doh hwah-ee-ting!",
+   "kana": "オヌルド ファイティン！",
+   "zhPhon": "今天也要加油！",
+   "tag": {
+    "en": "You got this today",
+    "ja": "今日も頑張って！",
+    "zh": "今天也加油！",
+    "es": "¡Ánimo hoy también!",
+    "id": "Semangat hari ini!",
+    "vi": "Hôm nay cũng cố lên!",
+    "ko": "오늘도 화이팅"
+   },
+   "meaning": {
+    "en": "'Fighting today too!' — classic all-day cheer to yourself or a friend",
+    "ja": "「今日もファイティン！」— 自分のためにも友達にも使う定番の応援",
+    "zh": "「今天也要加油！」— 給自己或朋友打氣的經典應援",
+    "es": "“¡Hoy también con todas las ganas!” — ánimo clásico del día a día",
+    "id": "'Semangat hari ini juga!' — sorakan klasik buat diri atau teman",
+    "vi": "'Hôm nay cũng cố lên nhé!' — câu cổ vũ quen thuộc mỗi ngày",
+    "ko": "“화이팅”의 한국식 발음 — 오늘 하루도 힘내자는 응원"
+   }
+  },
+  {
+   "id": "chwijon",
+   "clip": "slang-chwijon.mp3",
+   "cat": "mood",
+   "theme": "s-sky",
+   "emoji": "🫡",
+   "ko": "취존",
+   "easy": "chwee-john",
+   "kana": "チュィジョン",
+   "zhPhon": "尊重喜好",
+   "tag": {
+    "en": "Respect taste",
+    "ja": "好みを尊重",
+    "zh": "尊重喜好",
+    "es": "Respeto tu gusto",
+    "id": "Hormati selera",
+    "vi": "Tôn trọng sở thích",
+    "ko": "취향 존중"
+   },
+   "meaning": {
+    "en": "'Respect taste' — to each their own; respect everyone's preferences",
+    "ja": "「好みは人それぞれ」— 相手の趣味を尊重しようという言葉",
+    "zh": "「尊重喜好」— 每個人的品味不同，互相尊重",
+    "es": "“Cada quien sus gustos” — respeto por las preferencias de todos",
+    "id": "'Hormati selera' — tiap orang beda selera, saling hormati",
+    "vi": "'Tôn trọng sở thích' — mỗi người một gu, hãy tôn trọng nhau",
+    "ko": "“취향 존중”의 줄임말 — 남의 취향도 존중하자는 말"
+   }
+  },
+  {
+   "id": "chaeae",
+   "clip": "slang-chaeae.mp3",
+   "cat": "mood",
+   "theme": "s-mint",
+   "emoji": "💟",
+   "ko": "차애",
+   "easy": "chah-eh",
+   "kana": "チャエ",
+   "zhPhon": "第二本命",
+   "tag": {
+    "en": "Second bias",
+    "ja": "二推し",
+    "zh": "第二本命",
+    "es": "Segundo favorito",
+    "id": "Bias kedua",
+    "vi": "Thần tượng số hai",
+    "ko": "두 번째 최애"
+   },
+   "meaning": {
+    "en": "'Second favorite' — your backup bias after your number one",
+    "ja": "「二推し」— 一番の推しの次に好きな人",
+    "zh": "「第二本命」— 本命之外，第二喜歡的偶像",
+    "es": "“Segundo favorito” — tu favorito número dos después del primero",
+    "id": "'Bias kedua' — idola cadangan setelah bias utama",
+    "vi": "“Thần tượng số hai” — người bạn thích thứ hai sau thần tượng chính",
+    "ko": "“차선 + 최애”의 줄임말 — 두 번째로 좋아하는 아이돌"
+   }
+  },
+  {
+   "id": "hunnam",
+   "clip": "slang-hunnam.mp3",
+   "cat": "mood",
+   "theme": "s-violet",
+   "emoji": "👦",
+   "ko": "훈남",
+   "easy": "hoon-nahm",
+   "kana": "フンナム",
+   "zhPhon": "暖男帥哥",
+   "tag": {
+    "en": "Handsome sweetheart",
+    "ja": "イケメンで優しい",
+    "zh": "暖男帥哥",
+    "es": "Guapo y tierno",
+    "id": "Ganteng dan hangat",
+    "vi": "Soái ca ấm áp",
+    "ko": "훈훈한 남자"
+   },
+   "meaning": {
+    "en": "A guy who's handsome, warm and kind — not just good-looking",
+    "ja": "見た目だけでなく、優しくてあたたかいイケメン",
+    "zh": "不只帥，氣質又溫暖善良的男生",
+    "es": "Un chico guapo y además cálido y amable",
+    "id": "Cowok ganteng yang juga hangat dan baik hati",
+    "vi": "Chàng trai vừa đẹp trai vừa ấm áp, tốt bụng",
+    "ko": "“훈훈한 남자”의 줄임말 — 잘생기고 분위기까지 따뜻한 남성"
+   }
+  },
+  {
+   "id": "yeosin",
+   "clip": "slang-yeosin.mp3",
+   "cat": "mood",
+   "theme": "s-pink",
+   "emoji": "👸",
+   "ko": "여신",
+   "easy": "yuh-shin",
+   "kana": "ヨシン",
+   "zhPhon": "女神",
+   "tag": {
+    "en": "Goddess",
+    "ja": "女神",
+    "zh": "女神",
+    "es": "Diosa",
+    "id": "Dewi",
+    "vi": "Nữ thần",
+    "ko": "여신"
+   },
+   "meaning": {
+    "en": "'Goddess' — a woman so stunning she seems divine",
+    "ja": "「女神」— 美しすぎて神々しい女性",
+    "zh": "「女神」— 美到像女神一樣的女性",
+    "es": "“Diosa” — una mujer tan guapa que parece divina",
+    "id": "'Dewi' — cewek yang cantiknya kayak dewi",
+    "vi": "'Nữ thần' — cô gái đẹp như nữ thần",
+    "ko": "외모와 분위기가 압도적으로 아름다운 여성을 높여 부르는 말"
+   }
+  },
+  {
+   "id": "eomchina",
+   "clip": "slang-eomchina.mp3",
+   "cat": "mood",
+   "theme": "s-coral",
+   "emoji": "🎓",
+   "ko": "엄친아",
+   "easy": "uhm-chee-nah",
+   "kana": "オムチナ",
+   "zhPhon": "別人家的完美小孩",
+   "tag": {
+    "en": "Mom's friend's son",
+    "ja": "お母さんの友達の息子",
+    "zh": "別人家的完美小孩",
+    "es": "El hijo perfecto de la amiga de mamá",
+    "id": "Anak sempurna teman ibu",
+    "vi": "Con nhà người ta",
+    "ko": "엄마 친구의 아들"
+   },
+   "meaning": {
+    "en": "'Mom's friend's son' — the flawless overachiever every parent compares you to",
+    "ja": "「お母さんの友達の息子」— 親がよく比べてくる完璧な優等生",
+    "zh": "「媽媽朋友的兒子」— 父母口中那個什麼都好的完美小孩",
+    "es": "“El hijo de la amiga de mamá” — el modelo perfecto con el que te comparan",
+    "id": "'Anak teman ibu' — sosok serba sempurna yang sering dibandingkan sama orang tua",
+    "vi": "“Con nhà người ta” — nhân vật hoàn hảo mà bố mẹ hay so sánh",
+    "ko": "“엄마 친구 아들”의 줄임말 — 부모들이 자주 비교하는 완벽한 옆집 아이"
+   }
+  },
+  {
+   "id": "naeronambul",
+   "clip": "slang-naeronambul.mp3",
+   "cat": "mood",
+   "theme": "s-sand",
+   "emoji": "🪞",
+   "ko": "내로남불",
+   "easy": "nae-roh-nahm-bool",
+   "kana": "ネロナムブル",
+   "zhPhon": "雙標 嚴以律人寬以待己",
+   "tag": {
+    "en": "Double standards",
+    "ja": "ダブルスタンダード",
+    "zh": "雙標",
+    "es": "Doble moral",
+    "id": "Standar ganda",
+    "vi": "Tiêu chuẩn kép",
+    "ko": "내가 하면 로맨스"
+   },
+   "meaning": {
+    "en": "'If I do it it's romance, if you do it it's a problem' — classic double standard",
+    "ja": "「自分がやればロマンス、他人がやれば不倫」— 身勝手なダブルスタンダード",
+    "zh": "「我做就是浪漫，你做就是問題」— 雙重標準的縮寫",
+    "es": "“Si lo hago yo es romance, si lo haces tú es un problema” — doble moral",
+    "id": "'Kalau aku romantis, kalau kamu masalah' — standar ganda",
+    "vi": "“Mình làm là lãng mạn, người ta làm là vấn đề” — tiêu chuẩn kép",
+    "ko": "“내가 하면 로맨스, 남이 하면 불륜”의 줄임말 — 이중 잣대"
+   }
+  },
+  {
+   "id": "geupbaljin",
+   "clip": "slang-geupbaljin.mp3",
+   "cat": "omg",
+   "theme": "s-sky",
+   "emoji": "🚗",
+   "ko": "급발진",
+   "easy": "geup-bahl-jeen",
+   "kana": "クッパルジン",
+   "zhPhon": "突然爆走",
+   "tag": {
+    "en": "Sudden outburst",
+    "ja": "突然キレる",
+    "zh": "突然爆走",
+    "es": "Estallido repentino",
+    "id": "Tiba-tiba emosi",
+    "vi": "Nổi cơn đột ngột",
+    "ko": "갑자기 흥분"
+   },
+   "meaning": {
+    "en": "'Sudden acceleration' — snapping or blowing up out of nowhere",
+    "ja": "「急発進」— 突然カーッとなってキレること",
+    "zh": "「暴衝」— 突然情緒失控、爆走",
+    "es": "“Acelerada” — explotar o perder los estribos de repente",
+    "id": "'Ngebut tiba-tiba' — tiba-tiba naik emosi atau ngamuk",
+    "vi": "'Tăng tốc đột ngột' — tự nhiên nổi cơn, mất bình tĩnh",
+    "ko": "“급발진” 그대로 — 아무 예고 없이 갑자기 화를 내거나 흥분하는 것"
+   }
+  },
+  {
+   "id": "paekpok",
+   "clip": "slang-paekpok.mp3",
+   "cat": "omg",
+   "theme": "s-mint",
+   "emoji": "🎯",
+   "ko": "팩폭",
+   "easy": "paek-pok",
+   "kana": "ペクポク",
+   "zhPhon": "當頭棒喝 事實暴擊",
+   "tag": {
+    "en": "Brutal truth",
+    "ja": "痛い事実",
+    "zh": "事實暴擊",
+    "es": "Verdad que duele",
+    "id": "Fakta pedas",
+    "vi": "Sự thật phũ phàng",
+    "ko": "팩트 폭격"
+   },
+   "meaning": {
+    "en": "'Fact bombing' — hitting someone with a truth so blunt it hurts",
+    "ja": "「ファクト爆撃」— ぐうの音も出ない痛烈な事実を突きつけること",
+    "zh": "「事實暴擊」— 用殘酷的真相一針見血",
+    "es": "“Bombardeo de verdades” — soltar una verdad tan directa que duele",
+    "id": "'Bombardir fakta' — menyebut kenyataan dengan pedas tapi benar",
+    "vi": "'Dội bom sự thật' — nói thẳng sự thật phũ đến mức đau lòng",
+    "ko": "“팩트 폭격”의 줄임말 — 듣기 싫어도 맞는 말을 정면으로 찌르는 것"
+   }
+  },
+  {
+   "id": "ppyeomajasseo",
+   "clip": "slang-ppyeomajasseo.mp3",
+   "cat": "omg",
+   "theme": "s-violet",
+   "emoji": "🦴",
+   "ko": "뼈 맞았어",
+   "easy": "ppyuh mah-jah-ssuh",
+   "kana": "ッピョ マジャッソ",
+   "zhPhon": "被戳中痛處",
+   "tag": {
+    "en": "Got roasted",
+    "ja": "図星を突かれた",
+    "zh": "被戳中痛處",
+    "es": "Me dio en el hueso",
+    "id": "Kena tembak",
+    "vi": "Bị chọc trúng tim đen",
+    "ko": "뼈 때렸어"
+   },
+   "meaning": {
+    "en": "'Hit the bone' — got called out so accurately it stung",
+    "ja": "「骨に当たった」— 図星すぎて痛い一言を浴びた",
+    "zh": "「被打到骨頭」— 被說中要害，痛得不得了",
+    "es": "“Me dio en el hueso” — me lo dijo tan directo que me dolió",
+    "id": "'Kena tulang' — dibilangin sampai kena banget di hati",
+    "vi": "'Trúng xương' — bị nói trúng tim đen, đau điếng",
+    "ko": "“뼈를 맞았다”는 뜻 — 듣기 싫은 팩트에 정통으로 긁혔을 때"
+   }
+  },
+  {
+   "id": "banjeon",
+   "clip": "slang-banjeon.mp3",
+   "cat": "omg",
+   "theme": "s-pink",
+   "emoji": "🔄",
+   "ko": "반전",
+   "easy": "bahn-juhn",
+   "kana": "パンジョン",
+   "zhPhon": "反轉",
+   "tag": {
+    "en": "Plot twist",
+    "ja": "どんでん返し",
+    "zh": "反轉",
+    "es": "Giro inesperado",
+    "id": "Plot twist",
+    "vi": "Cú lật kèo",
+    "ko": "반전"
+   },
+   "meaning": {
+    "en": "'Twist' — when the story suddenly flips in a totally unexpected way",
+    "ja": "「どんでん返し」— 予想を裏切る展開",
+    "zh": "「反轉」— 劇情突然來個意想不到的大轉折",
+    "es": "“Giro inesperado” — cuando la historia da un vuelco total",
+    "id": "'Twist' — cerita tiba-tiba berbalik tak terduga",
+    "vi": "'Cú lật kèo' — câu chuyện đột ngột đảo chiều bất ngờ",
+    "ko": "예상과 전혀 다른 방향으로 상황이 뒤집히는 것"
+   }
+  },
+  {
+   "id": "noejeongji",
+   "clip": "slang-noejeongji.mp3",
+   "cat": "omg",
+   "theme": "s-coral",
+   "emoji": "😵",
+   "ko": "뇌정지",
+   "easy": "noe-juhng-jee",
+   "kana": "ネジョンジ",
+   "zhPhon": "大腦當機",
+   "tag": {
+    "en": "Brain freeze",
+    "ja": "脳停止",
+    "zh": "大腦當機",
+    "es": "Cerebro en pausa",
+    "id": "Otak nge-hang",
+    "vi": "Não đơ luôn",
+    "ko": "뇌 정지"
+   },
+   "meaning": {
+    "en": "'Brain stopped' — when you're so shocked or confused your mind goes blank",
+    "ja": "「脳停止」— 驚きすぎて頭が真っ白になること",
+    "zh": "「大腦當機」— 震驚到腦袋一片空白",
+    "es": "“Cerebro en pausa” — quedarte en blanco por la impresión",
+    "id": "'Otak hang' — bingung sampai pikiran jadi kosong",
+    "vi": "'Não đơ' — sốc đến mức đầu óc trống rỗng",
+    "ko": "너무 놀라거나 어이없어서 생각이 멈춰 버리는 상태"
+   }
+  },
+  {
+   "id": "mentalnagam",
+   "clip": "slang-mentalnagam.mp3",
+   "cat": "omg",
+   "theme": "s-sand",
+   "emoji": "🌪️",
+   "ko": "멘탈 나감",
+   "easy": "men-tahl nah-gahm",
+   "kana": "メンタル ナガム",
+   "zhPhon": "心態崩了",
+   "tag": {
+    "en": "Losing it",
+    "ja": "メンタル崩壊",
+    "zh": "心態崩了",
+    "es": "Perdiendo la cabeza",
+    "id": "Mental jebol",
+    "vi": "Tinh thần sụp đổ",
+    "ko": "멘탈 나감"
+   },
+   "meaning": {
+    "en": "'Mental is out' — when your composure breaks and you fall apart",
+    "ja": "「メンタルがやられた」— 心の平静が崩れてしまうこと",
+    "zh": "「心態崩了」— 情緒守不住、整個人裂開",
+    "es": "“Se me fue la cabeza” — cuando se te rompe la compostura",
+    "id": "'Mental ambyar' — kondisi batin yang langsung runtuh",
+    "vi": "'Tinh thần sụp' — khi bình tĩnh vỡ vụn hoàn toàn",
+    "ko": "멘탈이 버티지 못하고 무너져 내리는 것"
+   }
+  },
+  {
+   "id": "soreum",
+   "clip": "slang-soreum.mp3",
+   "cat": "omg",
+   "theme": "s-sky",
+   "emoji": "😲",
+   "ko": "소름",
+   "easy": "soh-reum",
+   "kana": "ソルム",
+   "zhPhon": "起雞皮疙瘩",
+   "tag": {
+    "en": "Chills",
+    "ja": "鳥肌",
+    "zh": "起雞皮疙瘩",
+    "es": "Escalofríos",
+    "id": "Merinding",
+    "vi": "Nổi da gà",
+    "ko": "소름"
+   },
+   "meaning": {
+    "en": "'Chills' — when something is so cool or creepy your skin crawls",
+    "ja": "「鳥肌」— 感動や怖さでぞわっとすること",
+    "zh": "「起雞皮疙瘩」— 太帥或太嚇人了",
+    "es": "“Escalofríos” — cuando algo es tan increíble o tétrico que te eriza la piel",
+    "id": "'Merinding' — keren atau serem sampai bulu kuduk berdiri",
+    "vi": "'Nổi da gà' — quá đỉnh hoặc quá rùng rợn",
+    "ko": "너무 멋지거나 무서워서 몸에 소름이 돋는 것"
+   }
+  },
+  {
+   "id": "jjangida",
+   "clip": "slang-jjangida.mp3",
+   "cat": "omg",
+   "theme": "s-mint",
+   "emoji": "🥇",
+   "ko": "짱이다",
+   "easy": "jjahng-ee-dah",
+   "kana": "ッチャンイダ",
+   "zhPhon": "最棒了",
+   "tag": {
+    "en": "The best!",
+    "ja": "最高！",
+    "zh": "最棒了",
+    "es": "¡Lo máximo!",
+    "id": "Top banget!",
+    "vi": "Đỉnh nhất!",
+    "ko": "짱이다"
+   },
+   "meaning": {
+    "en": "'It's the best!' — a classic, enthusiastic all-purpose cheer",
+    "ja": "「最高！」— なんでも褒める定番の賛辞",
+    "zh": "「最棒了！」— 經典又熱情的萬能稱讚",
+    "es": "“¡Lo máximo!” — el clásico y entusiasta piropo para todo",
+    "id": "'Top banget!' — pujian klasik yang antusias untuk apa saja",
+    "vi": "'Đỉnh nhất!' — lời khen kinh điển, nhiệt tình cho mọi thứ",
+    "ko": "뭐든 최고라고 열광적으로 칭찬할 때 쓰는 말"
+   }
+  },
+  {
+   "id": "choegoya",
+   "clip": "slang-choegoya.mp3",
+   "cat": "omg",
+   "theme": "s-violet",
+   "emoji": "⭐",
+   "ko": "최고야",
+   "easy": "chweh-goh-yah",
+   "kana": "チェゴヤ",
+   "zhPhon": "你最棒",
+   "tag": {
+    "en": "You're the best",
+    "ja": "最高だよ",
+    "zh": "你最棒",
+    "es": "Eres lo más",
+    "id": "Kamu terbaik",
+    "vi": "Em tuyệt nhất",
+    "ko": "최고야"
+   },
+   "meaning": {
+    "en": "'You're the best!' — warmest praise for a person, not just a thing",
+    "ja": "「最高だよ！」— 人やものを心から褒める言葉",
+    "zh": "「你最棒了！」— 打從心裡稱讚一個人或一件事",
+    "es": "“¡Eres lo más!” — el elogio más cálido para una persona",
+    "id": "'Kamu terbaik!' — pujian paling tulus untuk seseorang",
+    "vi": "'Em tuyệt nhất!' — lời khen ấm áp nhất dành cho một người",
+    "ko": "사람이나 결과물을 진심으로 인정하며 건네는 최고의 칭찬"
+   }
+  },
+  {
+   "id": "jinjjayo",
+   "clip": "slang-jinjjayo.mp3",
+   "cat": "omg",
+   "theme": "s-pink",
+   "emoji": "😮",
+   "ko": "진짜요?",
+   "easy": "jeen-jjah-yoh?",
+   "kana": "チンチャヨ？",
+   "zhPhon": "真的嗎？",
+   "tag": {
+    "en": "Really?",
+    "ja": "本当ですか？",
+    "zh": "真的嗎？",
+    "es": "¿En serio?",
+    "id": "Serius?",
+    "vi": "Thật á?",
+    "ko": "정말이에요?"
+   },
+   "meaning": {
+    "en": "'Really?' — polite surprise when you can't quite believe it",
+    "ja": "「本当ですか？」— ちょっと信じられないときの丁寧な驚き",
+    "zh": "「真的嗎？」— 有點不敢相信時，禮貌地反問",
+    "es": "“¿En serio?” — sorpresa educada cuando cuesta creerlo",
+    "id": "'Serius?' — kaget sopan saat agak susah percaya",
+    "vi": "'Thật á?' — ngạc nhiên lịch sự khi khó tin",
+    "ko": "“정말이에요?”의 줄임 — 믿기지 않을 때 정중하게 되묻는 말"
+   }
+  },
+  {
+   "id": "maldoandwae",
+   "clip": "slang-maldoandwae.mp3",
+   "cat": "omg",
+   "theme": "s-coral",
+   "emoji": "🙅",
+   "ko": "말도 안 돼",
+   "easy": "mahl-doh ahn dwae",
+   "kana": "マルド アン ドェ",
+   "zhPhon": "不可能！不會吧！",
+   "tag": {
+    "en": "No way!",
+    "ja": "ありえない！",
+    "zh": "不可能！不會吧！",
+    "es": "¡No puede ser!",
+    "id": "Nggak mungkin!",
+    "vi": "Không thể nào!",
+    "ko": "말도 안 돼"
+   },
+   "meaning": {
+    "en": "'That can't be!' — pure disbelief at something absurd or unfair",
+    "ja": "「ありえない！」— 信じられない出来事への驚き",
+    "zh": "「不可能！不會吧！」— 對荒謬或冤枉的事難以置信",
+    "es": "“¡No puede ser!” — incredulidad pura ante algo absurdo o injusto",
+    "id": "'Nggak mungkin!' — nggak percaya sama hal yang aneh atau nggak adil",
+    "vi": "'Không thể nào!' — hoàn toàn không tin nổi trước điều vô lý",
+    "ko": "어처구니없거나 억울한 일에 “그럴 리가 없다”고 내뱉는 말"
+   }
+  },
+  {
+   "id": "eoieopseo",
+   "clip": "slang-eoieopseo.mp3",
+   "cat": "omg",
+   "theme": "s-sand",
+   "emoji": "😑",
+   "ko": "어이없어",
+   "easy": "uh-ee-uhp-ssuh",
+   "kana": "オイオプソ",
+   "zhPhon": "無語了",
+   "tag": {
+    "en": "Speechless",
+    "ja": "呆れる",
+    "zh": "無語了",
+    "es": "Sin palabras",
+    "id": "Speechless",
+    "vi": "Bó tay",
+    "ko": "어이없어"
+   },
+   "meaning": {
+    "en": "'I'm speechless' — used when something is so ridiculous you're just done",
+    "ja": "「呆れてものも言えない」— あまりにひどくて笑うしかない",
+    "zh": "「無語了」— 荒謬到連話都不想說",
+    "es": "“Sin palabras” — cuando algo es tan ridículo que ya no sabes qué decir",
+    "id": "'Speechless' — situasi yang konyol banget sampai bingung mau bilang apa",
+    "vi": "'Bó tay' — tình huống vô lý đến mức không nói nên lời",
+    "ko": "황당해서 기가 차고 할 말을 잃었을 때 쓰는 말"
+   }
+  },
+  {
+   "id": "utpeuda",
+   "clip": "slang-utpeuda.mp3",
+   "cat": "omg",
+   "theme": "s-sky",
+   "emoji": "😂",
+   "ko": "웃프다",
+   "easy": "oot-peu-dah",
+   "kana": "ウップダ",
+   "zhPhon": "又好笑又心酸",
+   "tag": {
+    "en": "Bittersweet laugh",
+    "ja": "笑えるけど切ない",
+    "zh": "又好笑又心酸",
+    "es": "Risa agridulce",
+    "id": "Lucu tapi sedih",
+    "vi": "Cười mà chua xót",
+    "ko": "웃프다"
+   },
+   "meaning": {
+    "en": "'Funny + sad' — so pitiful it's hilarious, so hilarious it's sad",
+    "ja": "「笑える＋切ない」— おかしいのに泣けてくる、泣けるのにおかしい",
+    "zh": "「好笑＋心酸」— 可憐得好笑，好笑又讓人心酸",
+    "es": "“Gracioso + triste” — da risa y pena al mismo tiempo",
+    "id": "'Lucu + sedih' — bikin ketawa sekaligus bikin trenyuh",
+    "vi": "'Buồn cười + đau lòng' — vừa tội vừa buồn cười",
+    "ko": "“웃기다 + 슬프다”의 합성어 — 웃긴데 짠하고, 슬픈데 웃긴 상황"
+   }
+  },
+  {
+   "id": "jonye",
+   "clip": "slang-jonye.mp3",
+   "cat": "omg",
+   "theme": "s-mint",
+   "emoji": "😍",
+   "ko": "존예",
+   "easy": "jon-yeh",
+   "kana": "ジョンイェ",
+   "zhPhon": "超美 美翻天",
+   "tag": {
+    "en": "Gorgeous",
+    "ja": "超美人",
+    "zh": "美翻天",
+    "es": "Bellísima",
+    "id": "Cantik banget",
+    "vi": "Xinh hết nấc",
+    "ko": "존나 예뻐"
+   },
+   "meaning": {
+    "en": "'Insanely pretty' — short for '존나 예쁘다' (stay casual!)",
+    "ja": "「めちゃくちゃ美しい」— 「존나（超）＋예쁘다（美しい）」の略（くだけた表現）",
+    "zh": "「超美」— 「존나（超）＋예쁘다（漂亮）」的縮寫（較粗俗的用法）",
+    "es": "“Bellísima” — abreviatura de “존나 예쁘다” (nivel casual)",
+    "id": "'Cantik banget' — singkatan dari '존나 예쁘다' (bahasa gaul)",
+    "vi": "'Xinh hết nấc' — viết tắt của '존나 예쁘다' (cách nói thân mật)",
+    "ko": "“존나 예쁘다”의 줄임말 — 외모를 최고로 칭찬할 때 쓰는 속어"
+   }
+  },
+  {
+   "id": "gatgem",
+   "clip": "slang-gatgem.mp3",
+   "cat": "omg",
+   "theme": "s-violet",
+   "emoji": "🕹️",
+   "ko": "갓겜",
+   "easy": "gat-gem",
+   "kana": "カッケム",
+   "zhPhon": "神作遊戲",
+   "tag": {
+    "en": "God-tier game",
+    "ja": "神ゲー",
+    "zh": "神作遊戲",
+    "es": "Juego divino",
+    "id": "Game dewa",
+    "vi": "Game thần thánh",
+    "ko": "갓 + 게임"
+   },
+   "meaning": {
+    "en": "'God + game' — a game so good it feels blessed",
+    "ja": "「神ゲー」— 神すぎるほど面白いゲーム",
+    "zh": "「神作遊戲」— 好玩到像神作一樣的遊戲",
+    "es": "“Juego Dios” — un juego tan bueno que parece divino",
+    "id": "'Game dewa' — game yang saking bagusnya kayak punya dewa",
+    "vi": "'Game thần thánh' — tựa game hay đến mức như có phép",
+    "ko": "“갓 + 게임” — 완성도가 높아 감탄이 나오는 게임"
+   }
+  },
+  {
+   "id": "choeae",
+   "clip": "slang-choeae.mp3",
+   "cat": "trend",
+   "theme": "s-pink",
+   "emoji": "💝",
+   "ko": "최애",
+   "easy": "chweh-eh",
+   "kana": "チェエ",
+   "zhPhon": "本命 最愛",
+   "tag": {
+    "en": "Ultimate bias",
+    "ja": "最推し",
+    "zh": "本命",
+    "es": "Favorito absoluto",
+    "id": "Bias utama",
+    "vi": "Thần tượng ruột",
+    "ko": "최고로 사랑하는"
+   },
+   "meaning": {
+    "en": "'Top favorite' — your number-one idol or character, the one you love most",
+    "ja": "「最推し」— 一番大好きなアイドルやキャラクター",
+    "zh": "「本命」— 最喜歡的偶像或角色",
+    "es": "“Favorito absoluto” — tu ídolo o personaje número uno",
+    "id": "'Bias utama' — idola atau karakter nomor satu yang paling kamu suka",
+    "vi": "“Thần tượng ruột” — người bạn yêu thích nhất",
+    "ko": "“최고로 사랑하는”의 줄임말 — 가장 좋아하는 아이돌이나 캐릭터"
+   }
+  },
+  {
+   "id": "ipdeok",
+   "clip": "slang-ipdeok.mp3",
+   "cat": "trend",
+   "theme": "s-coral",
+   "emoji": "💫",
+   "ko": "입덕",
+   "easy": "eep-duhk",
+   "kana": "イプトク",
+   "zhPhon": "入坑",
+   "tag": {
+    "en": "Falling for a fandom",
+    "ja": "沼にハマる",
+    "zh": "入坑",
+    "es": "Caer en el fandom",
+    "id": "Masuk fandom",
+    "vi": "Sa vào fandom",
+    "ko": "입덕"
+   },
+   "meaning": {
+    "en": "'Entering + fandom' — falling hard for an idol or group and becoming a fan",
+    "ja": "「沼にハマる」— アイドルやグループにどハマりしてファンになること",
+    "zh": "「入坑」— 愛上某個偶像或團體，正式成為粉絲",
+    "es": "“Entrar al fandom” — enamorarte de un ídolo o grupo y volverte fan",
+    "id": "'Masuk fandom' — jatuh cinta sama idola atau grup dan jadi fans",
+    "vi": "'Sa vào fandom' — mê mệt một thần tượng hay nhóm nhạc và thành fan",
+    "ko": "“입문 + 덕질”의 줄임말 — 좋아하는 아이돌이나 그룹에 빠져드는 것"
+   }
+  },
+  {
+   "id": "taldeok",
+   "clip": "slang-taldeok.mp3",
+   "cat": "trend",
+   "theme": "s-sand",
+   "emoji": "💔",
+   "ko": "탈덕",
+   "easy": "tahl-duhk",
+   "kana": "タルトク",
+   "zhPhon": "脫粉 出坑",
+   "tag": {
+    "en": "Leaving the fandom",
+    "ja": "担降り",
+    "zh": "脫粉出坑",
+    "es": "Dejar el fandom",
+    "id": "Keluar dari fandom",
+    "vi": "Rời fandom",
+    "ko": "탈덕"
+   },
+   "meaning": {
+    "en": "'Exit + fandom' — stepping away from a fandom and stopping your devotion",
+    "ja": "「担降り」— ファンをやめて推しから離れること",
+    "zh": "「脫粉」— 不再追某個偶像，從坑裡出來",
+    "es": "“Salir del fandom” — dejar de seguir a tu ídolo y soltar la devoción",
+    "id": "'Keluar fandom' — berhenti jadi fans dan melepas idola",
+    "vi": "'Rời fandom' — dừng theo đuổi thần tượng và rời khỏi fandom",
+    "ko": "“탈출 + 덕질”의 줄임말 — 좋아하던 아이돌을 그만 두는 것"
+   }
   }
  ],
  "cinema": [
@@ -2331,6 +3781,876 @@ window.MALPOP_CATALOG = {
     "id": "Besok kamu bakal bisa tersenyum sedikit lebih banyak dari hari ini.",
     "vi": "Ngày mai em sẽ cười nhiều hơn hôm nay một chút.",
     "ko": "슬픈 날의 끝에 건네는 희망 한 줄 — 잔잔하게"
+   }
+  },
+  {
+   "id": "cinema31",
+   "clip": "cinema-31.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "💌",
+   "ko": "네 이름을 부르면, 이상하게 마음이 조용해져.",
+   "easy": "neh ee-reum-eul boo-reu-myuhn, ee-sahng-hah-geh mah-eum-ee joh-yong-hae-jyuh.",
+   "kana": "ネ イルムル プルミョン、イサンハゲ マウムイ チョヨンヘジョ。",
+   "zhPhon": "呼喚你的名字，心裡就莫名地安靜下來。",
+   "tag": {
+    "en": "Just Your Name",
+    "ja": "名前を呼ぶだけで",
+    "zh": "只是叫你的名字",
+    "es": "Solo tu nombre",
+    "id": "Cuma namamu",
+    "vi": "Chỉ gọi tên em",
+    "ko": "이름만 불러도"
+   },
+   "meaning": {
+    "en": "When I call your name, somehow my heart goes quiet.",
+    "ja": "あなたの名前を呼ぶと、不思議と心が静かになる。",
+    "zh": "呼喚你的名字，心裡就莫名地安靜下來。",
+    "es": "Cuando digo tu nombre, mi corazón se calma sin saber por qué.",
+    "id": "Waktu aku memanggil namamu, hatiku entah kenapa jadi tenang.",
+    "vi": "Khi gọi tên em, lòng tôi bỗng lặng yên lạ thường.",
+    "ko": "이름을 부르는 것만으로 마음이 가라앉는 설렘 한 줄 — 나직하게"
+   }
+  },
+  {
+   "id": "cinema32",
+   "clip": "cinema-32.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "🌤️",
+   "ko": "오늘은 네가 웃는 날이었으면 좋겠어. 그거면 나는 충분해.",
+   "easy": "oh-neu-reun neh-gah oot-neun nahl-ee-uh-ssuh-myuhn joh-kkeh-ssuh. geu-guh-myuhn nah-neun choong-boon-hae.",
+   "kana": "オヌルン ネガ ウンヌン ナリオッソミョン チョッケッソ。クゴミョン ナヌン チュンブンヘ。",
+   "zhPhon": "希望今天是你的笑容日，那樣我就足夠了。",
+   "tag": {
+    "en": "Your Smile Today",
+    "ja": "今日は笑って",
+    "zh": "今天要笑喔",
+    "es": "Sonríe hoy",
+    "id": "Senyum hari ini",
+    "vi": "Hôm nay hãy cười nhé",
+    "ko": "오늘은 웃는 날"
+   },
+   "meaning": {
+    "en": "I hope today is a day you smile. That alone is enough for me.",
+    "ja": "今日はあなたが笑う日でありますように。それだけで私は十分。",
+    "zh": "希望今天是你的笑容日，那樣我就足夠了。",
+    "es": "Ojalá que hoy sea un día en que sonrías. Con eso me basta.",
+    "id": "Semoga hari ini adalah hari di mana kamu tersenyum. Itu saja cukup buatku.",
+    "vi": "Mong hôm nay là một ngày em cười. Chỉ vậy thôi là đủ với tôi.",
+    "ko": "웃는 얼굴만 보고 싶은 로맨스 한 줄 — 포근하게, 미소 띠며"
+   }
+  },
+  {
+   "id": "cinema33",
+   "clip": "cinema-33.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "🔮",
+   "ko": "우리, 어쩌면 오래전부터 아는 사이였을지도 몰라.",
+   "easy": "oo-ree, uh-jjuh-myun oh-rae-juhn-boo-tuh ah-neun sah-ee-yuh-ssul-jee-doh mol-lah.",
+   "kana": "ウリ、オッチョミョン オレジョンブト アヌン サイヨッスルジド モルラ。",
+   "zhPhon": "我們，說不定早就認識了。",
+   "tag": {
+    "en": "Maybe We've Met Before",
+    "ja": "昔からの知り合いみたい",
+    "zh": "好像早就認識",
+    "es": "Quizá ya nos conocíamos",
+    "id": "Mungkin kita dulu pernah kenal",
+    "vi": "Có khi nào đã quen từ lâu",
+    "ko": "오래전부터 아는 사이"
+   },
+   "meaning": {
+    "en": "Maybe we've known each other for a long, long time already.",
+    "ja": "私達、もしかしたらずっと前から知り合いだったのかもしれない。",
+    "zh": "我們，說不定早就認識了。",
+    "es": "Quizá tú y yo ya nos conocíamos desde hace mucho.",
+    "id": "Mungkin kita sudah saling kenal sejak lama sekali.",
+    "vi": "Biết đâu đấy, từ lâu lắm rồi chúng ta đã quen nhau.",
+    "ko": "운명을 암시하는 첫 만남의 한 줄 — 신비롭게, 눈을 마주치며"
+   }
+  },
+  {
+   "id": "cinema34",
+   "clip": "cinema-34.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "🛤️",
+   "ko": "네가 손을 잡아 주면, 나는 어디든 갈 수 있어.",
+   "easy": "neh-gah sohn-eul jah-bah joo-myuhn, nah-neun uh-dee-deun gahl soo ee-ssuh.",
+   "kana": "ネガ ソヌル チャバ ジュミョン、ナヌン オディドン カル ス イッソ。",
+   "zhPhon": "只要你牽我的手，哪裡我都能去。",
+   "tag": {
+    "en": "Anywhere With You",
+    "ja": "手をつないでどこまでも",
+    "zh": "牽著手去哪裡",
+    "es": "A cualquier parte contigo",
+    "id": "Ke mana saja bersamamu",
+    "vi": "Đi đâu cũng được cùng em",
+    "ko": "손 잡으면 어디든"
+   },
+   "meaning": {
+    "en": "If you hold my hand, I can go anywhere.",
+    "ja": "あなたが手を握ってくれるなら、どこへでも行ける。",
+    "zh": "只要你牽我的手，哪裡我都能去。",
+    "es": "Si me tomas de la mano, puedo ir a cualquier parte.",
+    "id": "Kalau kamu genggam tanganku, aku bisa pergi ke mana saja.",
+    "vi": "Nếu em nắm tay tôi, tôi có thể đi đến bất cứ đâu.",
+    "ko": "손만 잡아 주면 어디든 갈 수 있다는 고백 — 힘 있게, 다정하게"
+   }
+  },
+  {
+   "id": "cinema35",
+   "clip": "cinema-35.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "💬",
+   "ko": "좋아한다는 말, 아껴 뒀어. 이제 말해도 돼?",
+   "easy": "joh-ah-hahn-dah-neun mahl, ah-kkyuh dwuh-ssuh. ee-jeh mahl-hae-doh dwae?",
+   "kana": "チョアハンダヌン マル、アッキョ ドゥォッソ。イジェ マレド ドェ？",
+   "zhPhon": "「喜歡你」這句話我留了很久，現在可以說了嗎？",
+   "tag": {
+    "en": "Can I Say It Now?",
+    "ja": "もう言ってもいい？",
+    "zh": "現在可以說嗎？",
+    "es": "¿Ya puedo decirlo?",
+    "id": "Boleh aku bilang sekarang?",
+    "vi": "Giờ tôi nói được chưa?",
+    "ko": "이제 말해도 돼?"
+   },
+   "meaning": {
+    "en": "I've been saving the words 'I like you.' Can I say them now?",
+    "ja": "「好き」って言葉、ずっとしまってた。もう言ってもいい？",
+    "zh": "「喜歡你」這句話我留了很久，現在可以說了嗎？",
+    "es": "Llevaba tiempo guardando las palabras «me gustas». ¿Ya puedo decirlas?",
+    "id": "Kata 'aku suka kamu' udah lama aku simpan. Sekarang boleh aku ucapkan?",
+    "vi": "Ba câu 'tôi thích em', tôi giữ mãi. Giờ nói ra được chưa?",
+    "ko": "고백의 타이밍을 묻는 떨리는 한 줄 — 조심스럽게, 숨을 고르며"
+   }
+  },
+  {
+   "id": "cinema36",
+   "clip": "cinema-36.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "☔",
+   "ko": "비가 와도 좋아. 우산 하나로 네 옆을 걸을 수 있으니까.",
+   "easy": "bee-gah wah-doh joh-ah. oo-sahn hah-nah-roh neh yuh-peul guh-reul soo ee-ssuh-nee-kkah.",
+   "kana": "ピガ ワド チョア。ウサン ハナロ ネ ヨプル コルル ス イッソニッカ。",
+   "zhPhon": "下雨也無所謂，因為能和你共撐一把傘。",
+   "tag": {
+    "en": "Rainy Day Walk",
+    "ja": "雨の日も悪くない",
+    "zh": "下雨天也很好",
+    "es": "Un paseo bajo la lluvia",
+    "id": "Jalan kaki saat hujan",
+    "vi": "Đi dạo dưới mưa",
+    "ko": "비 오는 날 산책"
+   },
+   "meaning": {
+    "en": "I don't mind the rain. I get to walk beside you under one umbrella.",
+    "ja": "雨が降ってもいい。ひとつの傘で隣を歩けるから。",
+    "zh": "下雨也無所謂，因為能和你共撐一把傘。",
+    "es": "No me importa que llueva. Puedo caminar a tu lado bajo un solo paraguas.",
+    "id": "Nggak masalah kalau hujan. Aku bisa jalan di sampingmu dengan satu payung.",
+    "vi": "Mưa cũng chẳng sao. Vì tôi được đi cạnh em dưới một chiếc ô.",
+    "ko": "한 우산 아래 나란히 걷는 낭만 — 빗소리에 맞춰 잔잔하게"
+   }
+  },
+  {
+   "id": "cinema37",
+   "clip": "cinema-37.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "⏰",
+   "ko": "너와 있는 시간만, 시계가 느리게 가.",
+   "easy": "nuh-wah ee-ssuh-neun shee-gahn-mahn, shee-gyeh-gah neu-ree-geh gah.",
+   "kana": "ノワ イッソヌン シガンマン、シゲガ ヌリゲ ガ。",
+   "zhPhon": "只有和你在一起的時間，時鐘走得特別慢。",
+   "tag": {
+    "en": "Time Slows Down",
+    "ja": "君と居ると時間が遅い",
+    "zh": "時間慢了下來",
+    "es": "El tiempo va lento",
+    "id": "Waktu jalan pelan",
+    "vi": "Thời gian trôi chậm",
+    "ko": "너와 있으면 느리게"
+   },
+   "meaning": {
+    "en": "Only the time I spend with you feels like the clock slows down.",
+    "ja": "あなたと一緒にいる時間だけ、時計がゆっくり進む。",
+    "zh": "只有和你在一起的時間，時鐘走得特別慢。",
+    "es": "Solo cuando estoy contigo siento que el reloj va más lento.",
+    "id": "Cuma waktu bareng kamu, jam terasa berjalan pelan.",
+    "vi": "Chỉ riêng khoảng thời gian bên em, kim đồng hồ mới chậm lại.",
+    "ko": "함께 있는 순간만 시간이 길어지는 것 같은 설렘 — 부드럽게"
+   }
+  },
+  {
+   "id": "cinema38",
+   "clip": "cinema-38.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "❄️",
+   "ko": "첫눈이 오면, 제일 먼저 네게 전화할게.",
+   "easy": "chuht-noon-ee oh-myuhn, jeh-eel muhn-juh neh-geh juhn-hwah-hahl-kkeh.",
+   "kana": "チョッヌニ オミョン、チェイル モンジョ ネゲ チョヌァハルケ。",
+   "zhPhon": "初雪落下的時候，我會第一個打給你。",
+   "tag": {
+    "en": "First Snow Call",
+    "ja": "初雪が降ったら一番に",
+    "zh": "初雪第一個打給你",
+    "es": "Llamada con la primera nieve",
+    "id": "Telepon saat salju pertama",
+    "vi": "Gọi ngay khi có tuyết đầu mùa",
+    "ko": "첫눈 오면 제일 먼저"
+   },
+   "meaning": {
+    "en": "When the first snow falls, you're the first person I'll call.",
+    "ja": "初雪が降ったら、真っ先にあなたに電話するね。",
+    "zh": "初雪落下的時候，我會第一個打給你。",
+    "es": "Cuando caiga la primera nieve, te llamaré a ti primero.",
+    "id": "Saat salju pertama turun, kamu yang pertama aku telepon.",
+    "vi": "Khi tuyết đầu mùa rơi, tôi sẽ gọi cho em đầu tiên.",
+    "ko": "첫눈이 오면 제일 먼저 생각날 사람이 너라는 약속 — 두근거리게"
+   }
+  },
+  {
+   "id": "cinema39",
+   "clip": "cinema-39.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "🌅",
+   "ko": "네가 내 이름을 부를 때마다, 하루가 다시 시작되는 기분이야.",
+   "easy": "neh-gah nae ee-reum-eul boo-reul ddae-mah-dah, hah-roo-gah dah-shee shee-jahk-dweh-neun gi-boon-ee-yah.",
+   "kana": "ネガ ネ イルムル プルル ッテマダ、ハルガ タシ シジャクトェヌン キブニヤ。",
+   "zhPhon": "每次你叫我的名字，都覺得一天重新開始了。",
+   "tag": {
+    "en": "Say My Name",
+    "ja": "名前を呼ばれるたび",
+    "zh": "你叫我的名字",
+    "es": "Cada vez que dices mi nombre",
+    "id": "Tiap kamu panggil namaku",
+    "vi": "Mỗi lần em gọi tên tôi",
+    "ko": "이름을 부를 때마다"
+   },
+   "meaning": {
+    "en": "Every time you say my name, it feels like my day starts all over again.",
+    "ja": "あなたが私の名前を呼ぶたび、一日がまた始まる気がする。",
+    "zh": "每次你叫我的名字，都覺得一天重新開始了。",
+    "es": "Cada vez que dices mi nombre, siento que mi día empieza de nuevo.",
+    "id": "Tiap kali kamu memanggil namaku, rasanya hariku mulai lagi dari awal.",
+    "vi": "Mỗi lần em gọi tên tôi, tôi thấy như một ngày mới lại bắt đầu.",
+    "ko": "이름 한 번에 하루가 새로워지는 사랑 — 아침 햇살처럼 따뜻하게"
+   }
+  },
+  {
+   "id": "cinema40",
+   "clip": "cinema-40.mp3",
+   "cat": "romance",
+   "theme": "s-ink",
+   "emoji": "🕰️",
+   "ko": "우리 처음 만난 날, 나는 이미 오래된 사람을 만난 것 같았어.",
+   "easy": "oo-ree chuh-eum mahn-nahn nahl, nah-neun ee-mee oh-rae-dwen sah-ram-eul mahn-nahn guht gah-tah-ssuh.",
+   "kana": "ウリ チョウム マンナン ナル、ナヌン イミ オレドェン サラムル マンナン ゴッ カタッソ。",
+   "zhPhon": "我們初次見面那天，我好像早就認識你很久了。",
+   "tag": {
+    "en": "Like an Old Friend",
+    "ja": "初めてなのに昔から知ってる",
+    "zh": "初次見面卻像認識很久",
+    "es": "Como si nos conociéramos de antes",
+    "id": "Kayak udah kenal lama",
+    "vi": "Như đã quen từ lâu",
+    "ko": "처음인데 오래된 사람"
+   },
+   "meaning": {
+    "en": "On the day we first met, it felt like I was meeting someone I'd known for years.",
+    "ja": "初めて会った日、ずっと前から知っている人に会った気がした。",
+    "zh": "我們初次見面那天，我好像早就認識你很久了。",
+    "es": "El día que nos conocimos, sentí como si conociera a esa persona desde hacía años.",
+    "id": "Di hari pertama kita ketemu, rasanya seperti bertemu orang yang sudah lama kukenal.",
+    "vi": "Ngày đầu gặp nhau, tôi thấy như mình đã quen em từ rất lâu rồi.",
+    "ko": "첫 만남인데 오래된 인연 같았던 순간 — 잔잔하게, 눈을 보며"
+   }
+  },
+  {
+   "id": "cinema41",
+   "clip": "cinema-41.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "🗣️",
+   "ko": "거짓말은 이제 그만. 우리, 처음부터 다시 이야기하자.",
+   "easy": "guh-jit-mah-reun ee-jeh geu-mahn. oo-ree, chuh-eum-boo-tuh dah-shee ee-yah-gi-hah-jah.",
+   "kana": "コジンマルン イジェ クマン。ウリ、チョウムブト タシ イヤギハジャ。",
+   "zhPhon": "別再瞞了，我們從頭好好談一次。",
+   "tag": {
+    "en": "Enough Lies",
+    "ja": "嘘はもう終わり",
+    "zh": "別再瞞了",
+    "es": "Se acabaron las mentiras",
+    "id": "Cukup bohongnya",
+    "vi": "Đừng nói dối nữa",
+    "ko": "이제 거짓말은 그만"
+   },
+   "meaning": {
+    "en": "Enough lying. Let's talk it out again from the very beginning.",
+    "ja": "嘘はもう終わり。最初からもう一度話し合おう。",
+    "zh": "別再瞞了，我們從頭好好談一次。",
+    "es": "Se acabaron las mentiras. Hablemos otra vez desde el principio.",
+    "id": "Cukup bohongnya. Kita ngobrol ulang dari awal.",
+    "vi": "Đừng nói dối nữa. Mình nói chuyện lại từ đầu đi.",
+    "ko": "숨긴 진실을 마주하고 처음부터 다시 시작하려는 대사 — 또박또박, 단호하게"
+   }
+  },
+  {
+   "id": "cinema42",
+   "clip": "cinema-42.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "🔚",
+   "ko": "네가 숨긴 것도, 내가 모른 척한 것도, 오늘로 끝내자.",
+   "easy": "neh-gah soom-gin guht-doh, nae-gah moh-reun chuhk-hahn guht-doh, oh-neu-roh geuht-neh-jah.",
+   "kana": "ネガ スムギン ゴッド、ネガ モルン チョカン ゴッド、オヌロ クッネジャ。",
+   "zhPhon": "你藏著的事、我裝作不知道的事，今天一起結束吧。",
+   "tag": {
+    "en": "End It Today",
+    "ja": "今日で終わりにしよう",
+    "zh": "今天做個了結",
+    "es": "Terminemos hoy",
+    "id": "Akhiri hari ini",
+    "vi": "Kết thúc hôm nay đi",
+    "ko": "오늘로 끝내자"
+   },
+   "meaning": {
+    "en": "What you hid and what I pretended not to see — let's end all of it today.",
+    "ja": "あなたが隠したことも、私が知らないふりをしたことも、今日で終わりにしよう。",
+    "zh": "你藏著的事、我裝作不知道的事，今天一起結束吧。",
+    "es": "Lo que escondiste y lo que hice como que no veía: terminemos todo hoy.",
+    "id": "Yang kamu sembunyikan dan yang pura-pura nggak kulihat, kita akhiri hari ini.",
+    "vi": "Điều em giấu, điều tôi giả vờ không biết — hôm nay kết thúc tất cả đi.",
+    "ko": "서로 숨긴 진실을 더는 참지 않겠다는 선언 — 낮게, 서늘하게"
+   }
+  },
+  {
+   "id": "cinema43",
+   "clip": "cinema-43.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "⚖️",
+   "ko": "한 사람을 지키는 건, 말이 아니라 선택이야.",
+   "easy": "hahn sah-ram-eul jee-kee-neun guhn, mahl-ee ah-nee-rah suhn-tahk-ee-yah.",
+   "kana": "ハン サラムル チキヌン ゴン、マリ アニラ ソンテギヤ。",
+   "zhPhon": "守護一個人，不是靠說，而是選擇。",
+   "tag": {
+    "en": "A Choice, Not Words",
+    "ja": "言葉ではなく選択",
+    "zh": "不是一句話，是選擇",
+    "es": "Es una elección",
+    "id": "Itu pilihan",
+    "vi": "Là lựa chọn",
+    "ko": "말이 아니라 선택"
+   },
+   "meaning": {
+    "en": "Protecting someone is not words — it's a choice.",
+    "ja": "一人を守るのは言葉じゃない、選択だ。",
+    "zh": "守護一個人，不是靠說，而是選擇。",
+    "es": "Proteger a alguien no es cuestión de palabras, sino de elección.",
+    "id": "Melindungi seseorang bukan soal kata-kata, tapi pilihan.",
+    "vi": "Bảo vệ một người không phải bằng lời nói, mà bằng lựa chọn.",
+    "ko": "무게감 있는 한 줄 — 천천히, 눈을 똑바로 보며"
+   }
+  },
+  {
+   "id": "cinema44",
+   "clip": "cinema-44.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "🚪",
+   "ko": "떠날 거면 떠나. 대신 뒤에서 후회는 하지 마.",
+   "easy": "dduh-nahl guh-myuhn dduh-nah. dae-shin dwi-eh-suh hoo-hweh-neun hah-jee mah.",
+   "kana": "ットナル ゴミョン ットナ。テシン トィエソ フフェヌン ハジ マ。",
+   "zhPhon": "要走就走，但別在背後後悔。",
+   "tag": {
+    "en": "Walk Away",
+    "ja": "行くなら行け",
+    "zh": "要走就走",
+    "es": "Vete si quieres",
+    "id": "Kalau mau pergi, pergi",
+    "vi": "Muốn đi thì đi",
+    "ko": "떠날 거면 떠나"
+   },
+   "meaning": {
+    "en": "If you're leaving, then go. Just don't regret it later.",
+    "ja": "去るなら去れ。ただし後で後悔はするな。",
+    "zh": "要走就走，但別在背後後悔。",
+    "es": "Si te vas a ir, vete. Pero no te arrepientas después.",
+    "id": "Kalau mau pergi, pergi. Tapi jangan menyesal belakangan.",
+    "vi": "Muốn đi thì đi. Nhưng đừng có hối hận về sau.",
+    "ko": "냉정하게 등을 돌리는 대사 — 차갑게, 짧게 끊어서"
+   }
+  },
+  {
+   "id": "cinema45",
+   "clip": "cinema-45.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "♟️",
+   "ko": "나는 지는 게 익숙하지 않아. 그리고 오늘도 지지 않을 거야.",
+   "easy": "nah-neun jee-neun geh eek-sook-hah-jee ah-nah. geu-ree-goh oh-neul-doh jee-jee ah-neul guh-yah.",
+   "kana": "ナヌン チヌン ゲ イクスカジ アナ。クリゴ オヌルド チジ アヌル ゴヤ。",
+   "zhPhon": "我不習慣輸，今天也一樣不會輸。",
+   "tag": {
+    "en": "I Don't Lose",
+    "ja": "負け慣れてない",
+    "zh": "我不習慣輸",
+    "es": "No sé perder",
+    "id": "Aku nggak biasa kalah",
+    "vi": "Tôi không quen thua",
+    "ko": "지는 게 익숙하지 않아"
+   },
+   "meaning": {
+    "en": "I'm not used to losing. And today I won't lose either.",
+    "ja": "負けるのは慣れていない。今日も負けない。",
+    "zh": "我不習慣輸，今天也一樣不會輸。",
+    "es": "No estoy acostumbrado a perder. Y hoy tampoco perderé.",
+    "id": "Aku nggak biasa kalah. Dan hari ini juga aku nggak akan kalah.",
+    "vi": "Tôi không quen thua. Và hôm nay cũng sẽ không thua.",
+    "ko": "주인공의 오만한 자신감 — 낮게, 씩 웃으며"
+   }
+  },
+  {
+   "id": "cinema46",
+   "clip": "cinema-46.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "📁",
+   "ko": "증거는 말하지 않아. 하지만 결국 다 말하게 되어 있어.",
+   "easy": "jeung-guh-neun mahl-hah-jee ah-nah. hah-jee-mahn gyuhl-kook dahl mahl-hah-geh dweh-uh ee-ssuh.",
+   "kana": "チュンゴヌン マラジ アナ。ハジマン キョルグッ タ マラゲ ドェオ イッソ。",
+   "zhPhon": "證據不會說話，但最後一定會全部說出來。",
+   "tag": {
+    "en": "Evidence Speaks",
+    "ja": "証拠は語る",
+    "zh": "證據會說話",
+    "es": "La prueba habla",
+    "id": "Bukti akan bicara",
+    "vi": "Bằng chứng sẽ lên tiếng",
+    "ko": "증거는 말한다"
+   },
+   "meaning": {
+    "en": "Evidence says nothing. But in the end, it always tells everything.",
+    "ja": "証拠は語らない。でも、最後には必ずすべてを語る。",
+    "zh": "證據不會說話，但最後一定會全部說出來。",
+    "es": "Las pruebas no hablan. Pero al final siempre lo dicen todo.",
+    "id": "Bukti nggak bicara. Tapi pada akhirnya selalu mengatakan segalanya.",
+    "vi": "Bằng chứng không nói gì. Nhưng cuối cùng nó luôn nói ra tất cả.",
+    "ko": "추적극의 으름장 한 줄 — 나직하게, 의미심장하게"
+   }
+  },
+  {
+   "id": "cinema47",
+   "clip": "cinema-47.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "🕵️",
+   "ko": "네가 아무리 숨겨도, 진실은 한 번 말하면 끝까지 따라가.",
+   "easy": "neh-gah ah-moo-ree soom-gyuh-doh, jeen-shee-reun hahn buhn mahl-hah-myuhn guht-kkah-jee dduh-rah-gah.",
+   "kana": "ネガ アムリ スムギョド、チンシルン ハン ボン マラミョン クッカジ ッタラガ。",
+   "zhPhon": "你再怎麼藏，真相一旦開口就會追到底。",
+   "tag": {
+    "en": "Truth Follows",
+    "ja": "真実は追いかける",
+    "zh": "真相追到底",
+    "es": "La verdad te sigue",
+    "id": "Kebenaran mengejar",
+    "vi": "Sự thật sẽ đuổi theo",
+    "ko": "진실은 따라간다"
+   },
+   "meaning": {
+    "en": "No matter how well you hide it, once the truth speaks it follows you to the end.",
+    "ja": "どんなに隠しても、真実は一度口を開けば最後まで追いかけてくる。",
+    "zh": "你再怎麼藏，真相一旦開口就會追到底。",
+    "es": "Por mucho que lo escondas, cuando la verdad habla te sigue hasta el final.",
+    "id": "Sebaik apa pun kamu menyembunyikannya, begitu kebenaran bicara, dia akan mengejar sampai akhir.",
+    "vi": "Em giấu kỹ đến đâu, một khi sự thật đã cất tiếng, nó sẽ theo đến cùng.",
+    "ko": "진실을 추궁하는 대사 — 서늘하게, 또박또박"
+   }
+  },
+  {
+   "id": "cinema48",
+   "clip": "cinema-48.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "🕊️",
+   "ko": "용서는 할 수 있어. 하지만 잊지는 않을 거야.",
+   "easy": "yong-suh-neun hahl soo ee-ssuh. hah-jee-mahn eet-jee-neun ah-neul guh-yah.",
+   "kana": "ヨンソヌン ハル ス イッソ。ハジマン イッチヌン アヌル ゴヤ。",
+   "zhPhon": "我可以原諒，但不會忘記。",
+   "tag": {
+    "en": "Forgive, Not Forget",
+    "ja": "許しても忘れない",
+    "zh": "原諒，但不忘記",
+    "es": "Perdonar, no olvidar",
+    "id": "Maafkan, tapi tak lupa",
+    "vi": "Tha thứ, chứ không quên",
+    "ko": "용서는 해도 잊지는 않아"
+   },
+   "meaning": {
+    "en": "I can forgive. But I won't forget.",
+    "ja": "許すことはできる。でも、忘れはしない。",
+    "zh": "我可以原諒，但不會忘記。",
+    "es": "Puedo perdonar. Pero no lo olvidaré.",
+    "id": "Aku bisa memaafkan. Tapi nggak akan melupakan.",
+    "vi": "Tôi có thể tha thứ. Nhưng sẽ không quên.",
+    "ko": "묵직한 결심 한 줄 — 차분하게, 눈빛만으로"
+   }
+  },
+  {
+   "id": "cinema49",
+   "clip": "cinema-49.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "🎤",
+   "ko": "오늘 이 자리에서, 내 이름을 걸고 말하겠어.",
+   "easy": "oh-neul ee jah-ree-eh-suh, nae ee-reum-eul guhl-goh mahl-hah-kkeh-ssuh.",
+   "kana": "オヌル イ ジャリエソ、ネ イルムル コルゴ マラケッソ。",
+   "zhPhon": "今天就在這裡，我以自己的名字擔保。",
+   "tag": {
+    "en": "On My Name",
+    "ja": "名前をかけて言う",
+    "zh": "以名字擔保",
+    "es": "Lo digo con mi nombre",
+    "id": "Kujamin pakai namaku",
+    "vi": "Lấy danh dự tôi ra bảo đảm",
+    "ko": "내 이름을 걸고"
+   },
+   "meaning": {
+    "en": "Here and now, I'll stake my name on what I say.",
+    "ja": "今日この場で、自分の名にかけて言う。",
+    "zh": "今天就在這裡，我以自己的名字擔保。",
+    "es": "Hoy, aquí mismo, lo digo poniendo mi nombre en juego.",
+    "id": "Hari ini di sini, aku bicara dengan mempertaruhkan namaku.",
+    "vi": "Hôm nay, tại đây, tôi lấy tên mình ra mà nói.",
+    "ko": "결연한 다짐 한 줄 — 당당하게, 목소리를 높여"
+   }
+  },
+  {
+   "id": "cinema50",
+   "clip": "cinema-50.mp3",
+   "cat": "drama",
+   "theme": "s-ink",
+   "emoji": "➡️",
+   "ko": "이제 돌아갈 수 없어. 그래서 앞으로만 갈 거야.",
+   "easy": "ee-jeh doh-rah-gahl soo uhb-ssuh. geu-rae-suh ah-peu-roh-mahn gahl guh-yah.",
+   "kana": "イジェ トラガル ス オプソ。クレソ アプロマン カル ゴヤ。",
+   "zhPhon": "已經回不去了，所以只往前走。",
+   "tag": {
+    "en": "No Way Back",
+    "ja": "もう戻れない",
+    "zh": "回不去了",
+    "es": "Ya no hay vuelta atrás",
+    "id": "Tak bisa kembali",
+    "vi": "Không thể quay lại",
+    "ko": "돌아갈 수 없어"
+   },
+   "meaning": {
+    "en": "There's no going back now. So I'll only move forward.",
+    "ja": "もう戻れない。だから前だけ進む。",
+    "zh": "已經回不去了，所以只往前走。",
+    "es": "Ya no puedo volver atrás. Por eso solo iré hacia adelante.",
+    "id": "Sekarang nggak bisa kembali. Jadi aku akan jalan ke depan saja.",
+    "vi": "Giờ không thể quay lại nữa. Nên tôi sẽ chỉ đi về phía trước.",
+    "ko": "돌아설 수 없는 결단 — 힘 있게, 앞을 보며"
+   }
+  },
+  {
+   "id": "cinema51",
+   "clip": "cinema-51.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🌙",
+   "ko": "오늘 하루도 버텨냈어. 그거면 정말 대단한 거야.",
+   "easy": "oh-neul hah-roo-doh buh-tyuh-nae-ssuh. geu-guh-myuhn juhng-mahl dae-dahn-hahn guh-yah.",
+   "kana": "オヌル ハルド ポテョネッソ。クゴミョン チョンマル テダンハン ゴヤ。",
+   "zhPhon": "今天你也撐過來了，這樣就很了不起了。",
+   "tag": {
+    "en": "You Made It Today",
+    "ja": "今日も乗り切ったね",
+    "zh": "今天也撐過來了",
+    "es": "Hoy también lo lograste",
+    "id": "Hari ini pun kamu berhasil",
+    "vi": "Hôm nay em đã trụ được rồi",
+    "ko": "오늘 하루도 버텨냈어"
+   },
+   "meaning": {
+    "en": "You made it through today too. That alone is truly amazing.",
+    "ja": "今日も一日乗り切ったね。それだけで本当にすごいよ。",
+    "zh": "今天你也撐過來了，這樣就很了不起了。",
+    "es": "También sobreviviste a hoy. Con eso ya es increíble.",
+    "id": "Kamu berhasil melewati hari ini juga. Itu saja sudah luar biasa.",
+    "vi": "Hôm nay em cũng đã trụ qua được rồi. Chỉ thế thôi đã quá giỏi.",
+    "ko": "하루를 무사히 건너낸 것만으로 충분하다는 위로 — 다정하고 느리게"
+   }
+  },
+  {
+   "id": "cinema52",
+   "clip": "cinema-52.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🌱",
+   "ko": "남들 속도에 맞추지 않아도 돼. 너는 너의 계절대로 피면 돼.",
+   "easy": "nahm-deul sohk-doh-eh mahd-choo-jee ah-nah-doh dwae. nuh-neun nuh-eh gyeh-jehl-dae-roh pee-myuhn dwae.",
+   "kana": "ナムドゥル ソクトエ マッチュジ アナド ドェ。ノヌン ノエ ケジョルテロ ピミョン ドェ。",
+   "zhPhon": "不用追上別人的速度，照你自己的季節開花就好。",
+   "tag": {
+    "en": "Your Own Season",
+    "ja": "自分の季節に咲けばいい",
+    "zh": "按自己的季節開花",
+    "es": "A tu propio ritmo",
+    "id": "Sesuai musimmu sendiri",
+    "vi": "Nở theo mùa của riêng em",
+    "ko": "너의 계절대로"
+   },
+   "meaning": {
+    "en": "You don't have to keep up with everyone else. Just bloom in your own season.",
+    "ja": "周りのスピードに合わせなくていい。あなたはあなたの季節に咲けばいい。",
+    "zh": "不用追上別人的速度，照你自己的季節開花就好。",
+    "es": "No tienes que seguir el ritmo de los demás. Florece en tu propia estación.",
+    "id": "Nggak harus ikut kecepatan orang lain. Mekar saja sesuai musimmu sendiri.",
+    "vi": "Không cần chạy theo tốc độ của người khác. Cứ nở theo mùa của riêng em.",
+    "ko": "각자 꽃피는 시기가 다르다는 위로 — 잔잔하게, 따뜻하게"
+   }
+  },
+  {
+   "id": "cinema53",
+   "clip": "cinema-53.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "💧",
+   "ko": "울어도 괜찮아. 눈물이 마음을 씻어 주는 거니까.",
+   "easy": "oo-ruh-doh gwen-chah-nah. noon-mool-ee mah-eum-eul shee-ssuh joo-neun guh-nee-kkah.",
+   "kana": "ウロド クェンチャナ。ヌンムリ マウムル シッソ ジュヌン ゴニッカ。",
+   "zhPhon": "哭也沒關係，淚水會替你洗淨心裡。",
+   "tag": {
+    "en": "It's Okay to Cry",
+    "ja": "泣いてもいいよ",
+    "zh": "哭也沒關係",
+    "es": "Está bien llorar",
+    "id": "Nangis nggak apa-apa",
+    "vi": "Khóc cũng được",
+    "ko": "울어도 괜찮아"
+   },
+   "meaning": {
+    "en": "It's okay to cry. Tears are just rinsing your heart clean.",
+    "ja": "泣いてもいいんだよ。涙は心を洗い流してくれるから。",
+    "zh": "哭也沒關係，淚水會替你洗淨心裡。",
+    "es": "Está bien llorar. Las lágrimas te limpian el corazón.",
+    "id": "Nangis nggak apa-apa. Air mata membasuh hatimu.",
+    "vi": "Khóc cũng chẳng sao. Nước mắt đang rửa sạch lòng em đấy.",
+    "ko": "눈물을 참지 않아도 된다는 위로 — 포근하게, 조용히"
+   }
+  },
+  {
+   "id": "cinema54",
+   "clip": "cinema-54.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🏅",
+   "ko": "잘했어. 아무도 몰라도, 나는 알고 있어.",
+   "easy": "jahl-hae-ssuh. ah-moo-doh mol-lah-doh, nah-neun ahl-goh ee-ssuh.",
+   "kana": "チャルヘッソ。アムド モルラド、ナヌン アルゴ イッソ。",
+   "zhPhon": "你做得很好。就算沒人知道，我知道。",
+   "tag": {
+    "en": "I Know You Did Well",
+    "ja": "ちゃんと知ってるよ",
+    "zh": "我都知道",
+    "es": "Yo lo sé",
+    "id": "Aku tahu",
+    "vi": "Tôi biết mà",
+    "ko": "나도 알아"
+   },
+   "meaning": {
+    "en": "You did well. Even if nobody else knows it, I do.",
+    "ja": "よくやったね。誰も知らなくても、私は知ってるよ。",
+    "zh": "你做得很好。就算沒人知道，我知道。",
+    "es": "Lo hiciste bien. Aunque nadie lo sepa, yo sí.",
+    "id": "Kamu sudah melakukannya dengan baik. Biarpun nggak ada yang tahu, aku tahu.",
+    "vi": "Em làm tốt lắm. Dù không ai biết, tôi biết.",
+    "ko": "누구에게도 인정받지 못해도 괜찮다는 위로 — 단단하게, 다정하게"
+   }
+  },
+  {
+   "id": "cinema55",
+   "clip": "cinema-55.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🛏️",
+   "ko": "가끔은 아무것도 안 해도 돼. 쉬는 것도 오늘의 할 일이야.",
+   "easy": "gah-kkeum-eun ah-moo-guht-doh ahn hae-doh dwae. swee-neun guht-doh oh-neul-eh hahl eel-ee-yah.",
+   "kana": "カックムン アムゴット アン ヘド ドェ。スィヌン ゴッド オヌレ ハル イリヤ。",
+   "zhPhon": "偶爾什麼都不做也可以，休息也是今天的待辦事項。",
+   "tag": {
+    "en": "Resting Is Today's Task",
+    "ja": "休むのも今日の仕事",
+    "zh": "休息也是今天的功課",
+    "es": "Descansar es la tarea de hoy",
+    "id": "Istirahat tugas hari ini",
+    "vi": "Nghỉ ngơi là việc hôm nay",
+    "ko": "쉬는 것도 오늘의 할 일"
+   },
+   "meaning": {
+    "en": "Sometimes you don't have to do anything. Resting is today's task too.",
+    "ja": "たまには何もしなくていい。休むことも今日のやるべきことだよ。",
+    "zh": "偶爾什麼都不做也可以，休息也是今天的待辦事項。",
+    "es": "A veces no tienes que hacer nada. Descansar también es la tarea de hoy.",
+    "id": "Kadang nggak perlu ngapa-ngapain. Istirahat juga tugas hari ini.",
+    "vi": "Đôi khi chẳng cần làm gì cả. Nghỉ ngơi cũng là việc của hôm nay.",
+    "ko": "쉬어도 된다는 허락 같은 위로 — 나긋나긋하게"
+   }
+  },
+  {
+   "id": "cinema56",
+   "clip": "cinema-56.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🏞️",
+   "ko": "네가 걸어온 길이, 생각보다 훨씬 멀고 멋져.",
+   "easy": "neh-gah guh-ruh-ohn geel-ee, saeng-gahk-boh-dah hwuhl-ssheen muhl-goh muht-jyuh.",
+   "kana": "ネガ コルロオン キリ、センガクボダ フルッシン モルゴ モッジョ。",
+   "zhPhon": "你走過的路，比你想的更長、更帥氣。",
+   "tag": {
+    "en": "Look How Far You've Come",
+    "ja": "ここまで歩いてきた道",
+    "zh": "你走過的路",
+    "es": "El camino recorrido",
+    "id": "Jalan yang sudah dilalui",
+    "vi": "Con đường em đã đi",
+    "ko": "걸어온 길이 멀다"
+   },
+   "meaning": {
+    "en": "The road you've walked is far longer and cooler than you think.",
+    "ja": "あなたが歩いてきた道は、思っているよりずっと遠くてかっこいい。",
+    "zh": "你走過的路，比你想的更長、更帥氣。",
+    "es": "El camino que has recorrido es mucho más largo y admirable de lo que crees.",
+    "id": "Jalan yang sudah kamu lewati jauh lebih panjang dan keren dari yang kamu kira.",
+    "vi": "Con đường em đã đi dài và đẹp hơn em tưởng rất nhiều.",
+    "ko": "스스로를 자랑스러워해도 된다는 위로 — 힘 있게, 따뜻하게"
+   }
+  },
+  {
+   "id": "cinema57",
+   "clip": "cinema-57.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "👣",
+   "ko": "어제의 나보다 오늘의 네가 한 걸음만 더 나아가면 충분해.",
+   "easy": "uh-jeh-eh nah-boh-dah oh-neul-eh neh-gah hahn guh-reum-mahn duh nah-ah-gah-myuhn choong-boon-hae.",
+   "kana": "オジェエ ナボダ オヌレ ネガ ハン コルムマン ト ナアガミョン チュンブンヘ。",
+   "zhPhon": "今天的你只要比昨天的你多走一步就夠了。",
+   "tag": {
+    "en": "One Step Is Enough",
+    "ja": "一歩だけでいい",
+    "zh": "多走一步就夠了",
+    "es": "Un paso basta",
+    "id": "Satu langkah cukup",
+    "vi": "Một bước là đủ",
+    "ko": "한 걸음이면 충분해"
+   },
+   "meaning": {
+    "en": "You just need to move one step further than yesterday's you — that's enough.",
+    "ja": "昨日の自分より今日のあなたが一歩だけ前に進めば、それで十分。",
+    "zh": "今天的你只要比昨天的你多走一步就夠了。",
+    "es": "Basta con que hoy avances un solo paso más que ayer.",
+    "id": "Cukup kalau hari ini kamu melangkah satu langkah lebih jauh dari dirimu kemarin.",
+    "vi": "Chỉ cần hôm nay em tiến thêm một bước so với em của hôm qua là đủ.",
+    "ko": "작은 발전도 충분하다는 위로 — 잔잔하게, 미소를 띠며"
+   }
+  },
+  {
+   "id": "cinema58",
+   "clip": "cinema-58.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🎒",
+   "ko": "마음이 무거울 땐 내려놓아도 돼. 내가 잠시 들어 줄게.",
+   "easy": "mah-eum-ee moo-guh-ool ddaen nae-ryuh-noh-ah-doh dwae. nae-gah jahm-shee deu-ruh jool-kkeh.",
+   "kana": "マウムイ ムゴウル ッテン ネリョノアド ドェ。ネガ チャムシ トゥロ ジュルケ。",
+   "zhPhon": "心裡沉重的時候可以放下，我幫你拿一會兒。",
+   "tag": {
+    "en": "Let Me Carry It",
+    "ja": "ちょっと持っててあげる",
+    "zh": "我幫你拿一會兒",
+    "es": "Te ayudo a cargarlo",
+    "id": "Biar aku bantu bawa",
+    "vi": "Để tôi cầm giúp một lát",
+    "ko": "내가 잠시 들어 줄게"
+   },
+   "meaning": {
+    "en": "When your heart feels heavy, you can put it down. I'll carry it for a while.",
+    "ja": "心が重いときは下ろしていいよ。しばらく私が持っててあげる。",
+    "zh": "心裡沉重的時候可以放下，我幫你拿一會兒。",
+    "es": "Cuando tu corazón pese, puedes soltarlo. Yo te lo sostengo un rato.",
+    "id": "Kalau hatimu berat, boleh diletakkan. Sebentar aku bantu bawa.",
+    "vi": "Khi lòng em nặng trĩu, cứ đặt xuống. Tôi cầm giúp em một lát.",
+    "ko": "짐을 대신 들어 주겠다는 다정한 위로 — 낮게, 천천히"
+   }
+  },
+  {
+   "id": "cinema59",
+   "clip": "cinema-59.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🏮",
+   "ko": "너는 혼자가 아니야. 돌아보면 내가 여기 서 있어.",
+   "easy": "nuh-neun hohn-jah-gah ah-nee-yah. doh-rah-boh-myuhn nae-gah yuh-gi suh ee-ssuh.",
+   "kana": "ノヌン ホンジャガ アニヤ。トラボミョン ネガ ヨギ ソ イッソ。",
+   "zhPhon": "你不是一個人。回頭看，我就在這裡。",
+   "tag": {
+    "en": "You're Not Alone",
+    "ja": "ひとりじゃない",
+    "zh": "你不是一個人",
+    "es": "No estás solo",
+    "id": "Kamu nggak sendiri",
+    "vi": "Em không một mình đâu",
+    "ko": "너는 혼자가 아니야"
+   },
+   "meaning": {
+    "en": "You're not alone. Turn around — I'm standing right here.",
+    "ja": "一人じゃないよ。振り返れば、私がここに立ってる。",
+    "zh": "你不是一個人。回頭看，我就在這裡。",
+    "es": "No estás solo. Mira atrás, estoy aquí de pie.",
+    "id": "Kamu nggak sendirian. Tengok ke belakang, aku berdiri di sini.",
+    "vi": "Em không hề một mình đâu. Ngoảnh lại đi, tôi đang đứng đây.",
+    "ko": "뒤에 내가 있다는 든든한 위로 — 조용하지만 힘 있게"
+   }
+  },
+  {
+   "id": "cinema60",
+   "clip": "cinema-60.mp3",
+   "cat": "comfort",
+   "theme": "s-ink",
+   "emoji": "🤍",
+   "ko": "내일의 너에게, 오늘의 너를 조금만 더 안아 주라고 전해 줄게.",
+   "easy": "nae-ee-reh nuh-eh-geh, oh-neul-eh nuh-reul joh-geum-mahn duh ahn-ah joo-rah-goh juhn-hae jool-kkeh.",
+   "kana": "ネイレ ノエゲ、オヌレ ノルル チョグムマン ト アナ ジュラゴ チョンヘ ジュルケ。",
+   "zhPhon": "我會轉告明天的你，請多抱一抱今天的自己。",
+   "tag": {
+    "en": "A Message to Tomorrow's You",
+    "ja": "明日の自分へ",
+    "zh": "給明天的你",
+    "es": "Para el tú de mañana",
+    "id": "Untuk kamu besok",
+    "vi": "Gửi em của ngày mai",
+    "ko": "내일의 너에게"
+   },
+   "meaning": {
+    "en": "I'll tell tomorrow's you to hug today's you a little longer.",
+    "ja": "明日のあなたに、今日のあなたをもう少し抱きしめてあげてと伝えるね。",
+    "zh": "我會轉告明天的你，請多抱一抱今天的自己。",
+    "es": "Le diré a tu yo de mañana que abrace un poco más a tu yo de hoy.",
+    "id": "Aku akan bilang ke kamu yang besok supaya lebih lama memeluk kamu yang hari ini.",
+    "vi": "Tôi sẽ nhắn với em của ngày mai hãy ôm em của hôm nay thêm một chút nữa.",
+    "ko": "하루의 끝에 건네는 마지막 위로 — 아주 천천히, 다정하게"
    }
   }
  ],

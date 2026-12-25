@@ -1,7 +1,7 @@
 /* MalPop Korean — prototype app logic (EN | 日本語 | 中文)
    Data: data-dialects.js (100 expressions, 5 regions, 20 compare sets)
          data-survival.js (50 survival expressions, 5 categories, 3 free + 7 pro)
-         ../catalog-data.js (50 viral slang + 30 original K-cinema lines, 80 bundled MP3s in ../assets/audio/)
+         ../catalog-data.js (100 viral slang + 60 original K-cinema lines, 160 bundled MP3s in ../assets/audio/)
 */
 (function () {
   'use strict';
@@ -21,14 +21,14 @@
     en: {
       docTitle: 'MalPop Korean — Learn Real Korean & Regional Dialects',
       heroTitle: 'Speak real Korean,<br>one pop at a time.',
-      heroSub: '100 regional dialects · 50 survival phrases · 50 slang · 30 K-cinema',
+      heroSub: '100 regional dialects · 50 survival phrases · 100 slang · 60 K-cinema',
       phonTitle: 'Easy Phonetic',
       phonSample: '“bop moot-nah?” style',
       tabDialects: 'Real Dialects (100)',
       tabSurvival: 'Survival Korean (50)',
       tabCompare: 'Compare Regions',
-      tabSlang: 'Slang (50)',
-      tabCinema: 'Cinema (30)',
+      tabSlang: 'Slang (100)',
+      tabCinema: 'Cinema (60)',
       metaHintDialect: 'Tap 🔊 to hear it',
       metaHintSurvival: 'First 3 free in every category',
       metaHintSlang: 'Tap ▶ to hear it · 1.0x / 0.75x',
@@ -36,12 +36,12 @@
       emptyDialect: 'No expressions match those filters.',
       emptySlang: 'No slang matches that filter.',
       emptyCinema: 'No cinema lines match that mood.',
-      slAll: 'All (50)',
+      slAll: 'All (100)',
       slOmg: 'OMG',
       slFood: 'Food & Fun',
       slMood: 'Mood',
       slTrend: 'Trend',
-      cnAll: 'All (30)',
+      cnAll: 'All (60)',
       cnRomance: 'Romance',
       cnDrama: 'Drama',
       cnComfort: 'Comfort',
@@ -114,14 +114,14 @@
     ja: {
       docTitle: 'MalPop Korean — 本物の韓国語と方言をひとくちずつ',
       heroTitle: '本物の韓国語を、<br>ひとくちずつ。',
-      heroSub: '地域の方言 100 · サバイバル韓国語 50 · スラング 50 · Kシネマ 30',
+      heroSub: '地域の方言 100 · サバイバル韓国語 50 · スラング 100 · Kシネマ 60',
       phonTitle: 'かんたん発音',
       phonSample: '「パプ ムンナ？」みたいに',
       tabDialects: 'リアル方言 (100)',
       tabSurvival: 'サバイバル韓国語 (50)',
       tabCompare: '地域くらべ',
-      tabSlang: 'スラング (50)',
-      tabCinema: 'Kシネマ (30)',
+      tabSlang: 'スラング (100)',
+      tabCinema: 'Kシネマ (60)',
       metaHintDialect: '🔊 をタップして聞く',
       metaHintSurvival: '各カテゴリ最初の3つは無料',
       metaHintSlang: '▶ をタップして聞く · 1.0x / 0.75x',
@@ -129,12 +129,12 @@
       emptyDialect: '条件に合うフレーズがありません。',
       emptySlang: '条件に合うスラングがありません。',
       emptyCinema: 'その気分に合うセリフがありません。',
-      slAll: 'すべて (50)',
+      slAll: 'すべて (100)',
       slOmg: 'OMG',
       slFood: 'グルメ・遊び',
       slMood: '気分',
       slTrend: 'トレンド',
-      cnAll: 'すべて (30)',
+      cnAll: 'すべて (60)',
       cnRomance: 'ロマンス',
       cnDrama: 'ドラマ',
       cnComfort: '癒し',
@@ -207,14 +207,14 @@
     zh: {
       docTitle: 'MalPop Korean — 學會真正的韓語與方言',
       heroTitle: '說出真正的韓語，<br>一口一口學會。',
-      heroSub: '100 句地方方言 · 50 句生存韓語 · 50 句流行語 · 30 句 K-Cinema',
+      heroSub: '100 句地方方言 · 50 句生存韓語 · 100 句流行語 · 60 句 K-Cinema',
       phonTitle: '注音發音',
       phonSample: '像「帕普 莫勾搜喲？」這樣',
       tabDialects: '真實方言 (100)',
       tabSurvival: '生存韓語 (50)',
       tabCompare: '地區對比',
-      tabSlang: '流行語 (50)',
-      tabCinema: 'K-Cinema (30)',
+      tabSlang: '流行語 (100)',
+      tabCinema: 'K-Cinema (60)',
       metaHintDialect: '點 🔊 聆聽發音',
       metaHintSurvival: '每類前 3 句免費',
       metaHintSlang: '點 ▶ 聆聽 · 1.0x / 0.75x',
@@ -222,12 +222,12 @@
       emptyDialect: '沒有符合條件的句子。',
       emptySlang: '沒有符合條件的流行語。',
       emptyCinema: '沒有符合這個心情的台詞。',
-      slAll: '全部 (50)',
+      slAll: '全部 (100)',
       slOmg: 'OMG',
       slFood: '美食・玩樂',
       slMood: '心情',
       slTrend: '潮流',
-      cnAll: '全部 (30)',
+      cnAll: '全部 (60)',
       cnRomance: '浪漫',
       cnDrama: '戲劇',
       cnComfort: '療癒',
@@ -529,7 +529,7 @@
     $('#compareList').innerHTML = html;
   }
 
-  /* ───────── Slang (50) & Cinema (30) packs — ../catalog-data.js + bundled MP3s ───────── */
+  /* ───────── Slang (100) & Cinema (60) packs — ../catalog-data.js + bundled MP3s ───────── */
   var CAT_SLANG = (CAT && CAT.slang) || [];
   var CAT_CINEMA = (CAT && CAT.cinema) || [];
   var PACK_AUDIO_BASE = '../assets/audio/';
