@@ -1,4 +1,4 @@
-/* MalPop unified hub — 11-language switcher (EN/JA/ZH/ES/ID/VI/KO/TH/PT/FR/DE) + 370-line catalog (200 slang · 150 K-cinema · 4×5 dialect clips) */
+/* MalPop unified hub — 11-language switcher (EN/JA/ZH/ES/ID/VI/KO/TH/PT/FR/DE) + 470-line catalog (200 slang · 150 K-cinema · 100 K-Pop · 4×5 dialect clips) + 4-track K-Pop sing-along */
 (function () {
   'use strict';
 
@@ -9,7 +9,7 @@
   var I18N = {
     en: {
       docTitle: "MalPop — Real Korean in 10 Languages & 말팝 10-Language Talk in 1 Minute a Day",
-      docDesc: "MalPop — two flagship apps, one hub. MalPop Korean: 100 regional dialects, 150 travel survival phrases, 300 core patterns, 20 regional comparison sets, 200 slang + 150 original K-cinema lines, in 10 learner languages. 말팝 (MalPop): 4,330 situation & conversation lines, 1,000 global flirting lines, 510 core patterns (1,020 examples), 10 interactive 1-minute real chats and 13 AI tutors in 10 learning languages. Free web demo — no install, no sign-up.",
+      docDesc: "MalPop — two flagship apps, one hub. MalPop Korean: 100 regional dialects, 150 travel survival phrases, 300 core patterns, 20 regional comparison sets, 200 slang + 150 original K-cinema lines + 100 K-Pop fan & concert lines (470 clips), in 10 learner languages. 말팝 (MalPop): 4,330 situation & conversation lines, 1,000 global flirting lines, 510 core patterns (1,020 examples), 10 interactive 1-minute real chats and 13 AI tutors in 10 learning languages. Free web demo — no install, no sign-up.",
       heroEyebrow: "NEW · Two flagship apps, one MalPop — live web demos, no install",
       heroH1: "One MalPop, Two Apps —<br><span class=\"hl\">Korean in 10 Languages,</span><br>10 Languages in 1 Minute a Day",
       heroSub: "MalPop Korean: 100 dialects · 150 survival · 300 patterns in 10 languages. 말팝: 4,330 lines · 13 AI tutors. Both free in your browser.",
@@ -40,7 +40,7 @@
       cinemaTitle: "K-Cinema Vibes — 150 Original Lines",
       cinemaSub: "One hundred fifty original lines with big K-drama energy (not from any real movie). Tap and deliver them with your best main-character voice.",
       randomTitle: "Feeling lucky? Roll a Korean line.",
-      randomSub: "One tap picks from all 370 lines — 200 slang, 150 K-cinema & 20 dialect clips — and plays it out loud.",
+      randomSub: "One tap picks from all 470 lines — 200 slang, 150 K-cinema, 100 K-Pop & 20 dialect clips — and plays it out loud.",
       randomBtn: "Surprise me!",
       slFilterAll: "All (200)",
       slFilterOmg: "OMG",
@@ -94,7 +94,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "말팝 Privacy",
       footContact: "Contact · onviatrading365@gmail.com",
-      c1F5: "200 slang + 150 original K-cinema lines (web live pack)",
+      c1F5: "200 slang + 150 original K-cinema + 100 K-Pop fan & concert lines (web live pack)",
       c1Langs: "10 learner languages · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 languages",
       c1Stat2: "100 dialects",
@@ -113,7 +113,7 @@
     },
     ja: {
       docTitle: "MalPop — 10言語で学ぶ本物の韓国語と、말팝の10言語・1日1分会話",
-      docDesc: "MalPop — 2つの主力アプリをひとつの入り口で。MalPop Korean：地域方言100・旅の生存フレーズ150・コアパターン300・地域比較20・スラング200・Kシネマ150を10言語で。말팝：場面別・会話フレーズ4,330・フラート1,000・コアパターン510（例文1,020）・実戦会話10種・AIチューター13人を10言語で。無料Webデモ、インストール不要。",
+      docDesc: "MalPop — 2つの主力アプリをひとつの入り口で。MalPop Korean：地域方言100・旅の生存フレーズ150・コアパターン300・地域比較20・スラング200・Kシネマ150・K-POPファン表現100（音声470本）を10言語で。말팝：場面別・会話フレーズ4,330・フラート1,000・コアパターン510（例文1,020）・実戦会話10種・AIチューター13人を10言語で。無料Webデモ、インストール不要。",
       heroEyebrow: "NEW · 2つの主力アプリ、ひとつのMalPop — Webデモ公開中、インストール不要",
       heroH1: "2つのアプリ、ひとつのMalPop —<br><span class=\"hl\">韓国語を10言語で、</span><br>10言語の会話を1日1分で",
       heroSub: "MalPop Korean：10言語で地域方言100・旅の生存フレーズ150・コアパターン300。말팝：場面別フレーズ4,330・AIチューター13人。どちらもブラウザで無料ですぐ試せます。",
@@ -144,7 +144,7 @@
       cinemaTitle: "Kシネマ・バイブス — オリジナル150セリフ",
       cinemaSub: "Kドラマの空気をまとったオリジナル150セリフ（実際の映画の引用ではありません）。カードを押して、主役っぽく言ってみよう。",
       randomTitle: "今日の運だめし？韓国語ワンフレーズを引いてみよう。",
-      randomSub: "1タップで全370フレーズ（スラング200・Kシネマ150・方言20）から一枚選んで、そのまま読み上げます。",
+      randomSub: "1タップで全470フレーズ（スラング200・Kシネマ150・K-POP 100・方言20）から一枚選んで、そのまま読み上げます。",
       randomBtn: "おまかせ！",
       slFilterAll: "すべて (200)",
       slFilterOmg: "OMG",
@@ -198,7 +198,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "말팝 プライバシー",
       footContact: "お問い合わせ · onviatrading365@gmail.com",
-      c1F5: "スラング200 + オリジナルKシネマ150（Webライブパック）",
+      c1F5: "スラング200 + オリジナルKシネマ150 + K-POPファン表現100（Webライブパック）",
       c1Langs: "学べる言語10 · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10言語",
       c1Stat2: "方言100",
@@ -217,7 +217,7 @@
     },
     zh: {
       docTitle: "MalPop — 用 10 種語言學真實韓語，與 말팝 的 10 種語言每天 1 分鐘會話",
-      docDesc: "MalPop — 兩款主力 App 一個入口。MalPop Korean：100 句地域方言、150 句旅遊生存韓語、300 個核心句型、20 組地區比較、200 句流行語 + 150 句原創 K 電影台詞，支援 10 種學習語言。말팝：4,330 句情境會話、1,000 句全球曖昧撩人金句、510 個核心句型（1,020 個例句）、10 種互動式 1 分鐘實戰對話、13 位 AI 家教，共 10 種學習語言。免費網頁版，免安裝。",
+      docDesc: "MalPop — 兩款主力 App 一個入口。MalPop Korean：100 句地域方言、150 句旅遊生存韓語、300 個核心句型、20 組地區比較、200 句流行語 + 150 句原創 K 電影台詞 + 100 句 K-POP 粉絲用語（470 段音檔），支援 10 種學習語言。말팝：4,330 句情境會話、1,000 句全球曖昧撩人金句、510 個核心句型（1,020 個例句）、10 種互動式 1 分鐘實戰對話、13 位 AI 家教，共 10 種學習語言。免費網頁版，免安裝。",
       heroEyebrow: "NEW · 兩款主力 App，同一個 MalPop — 網頁版上線，免安裝",
       heroH1: "兩個 App，一個 MalPop —<br><span class=\"hl\">用 10 種語言學韓語，</span><br>10 種語言會話每天 1 分鐘",
       heroSub: "MalPop Korean：用 10 種語言學 100 句地域方言、150 句旅遊生存、300 個核心句型。말팝：4,330 句會話、13 位 AI 家教。兩個都能在瀏覽器免費立即體驗。",
@@ -248,7 +248,7 @@
       cinemaTitle: "K-Cinema Vibes — 150 句原創台詞",
       cinemaSub: "一百五十句充滿韓劇感的原創台詞（不是真實電影台詞）。點一下，用主角的語氣說出來。",
       randomTitle: "今天手氣如何？抽一句韓語試試看。",
-      randomSub: "點一下，從全部 370 句中（流行語 200・K電影台詞 150・方言 20）隨機抽一句，立刻唸給你聽。",
+      randomSub: "點一下，從全部 470 句中（流行語 200・K電影台詞 150・K-POP 100・方言 20）隨機抽一句，立刻唸給你聽。",
       randomBtn: "隨機抽一句！",
       slFilterAll: "全部 (200)",
       slFilterOmg: "OMG",
@@ -302,7 +302,7 @@
       footMalpop: "말팝 (MalPop) — 網頁版",
       footPrivacyMalpop: "말팝 隱私權",
       footContact: "聯絡我們 · onviatrading365@gmail.com",
-      c1F5: "200 句流行語 + 150 句原創 K 電影台詞（網頁即時包）",
+      c1F5: "200 句流行語 + 150 句原創 K 電影台詞 + 100 句 K-POP 粉絲用語（網頁即時包）",
       c1Langs: "學習語言 10 種 · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 種語言",
       c1Stat2: "方言 100",
@@ -321,7 +321,7 @@
     },
     es: {
       docTitle: "MalPop — coreano real en 10 idiomas y 말팝: 10 idiomas en 1 minuto al día",
-      docDesc: "MalPop — dos apps estrella en un solo lugar. MalPop Korean: 100 dialectos regionales, 150 frases de supervivencia para viajar, 300 patrones clave, 20 comparaciones regionales, 200 de jerga + 150 de K-cine, en 10 idiomas de estudio. 말팝: 4.330 frases de situación y conversación, 1.000 de coqueteo, 510 patrones clave (1.020 ejemplos), 10 charlas reales interactivas de 1 minuto y 13 tutores de IA en 10 idiomas. Web demo gratis — sin instalar ni registrarte.",
+      docDesc: "MalPop — dos apps estrella en un solo lugar. MalPop Korean: 100 dialectos regionales, 150 frases de supervivencia para viajar, 300 patrones clave, 20 comparaciones regionales, 200 de jerga + 150 de K-cine + 100 de K-Pop (470 clips), en 10 idiomas de estudio. 말팝: 4.330 frases de situación y conversación, 1.000 de coqueteo, 510 patrones clave (1.020 ejemplos), 10 charlas reales interactivas de 1 minuto y 13 tutores de IA en 10 idiomas. Web demo gratis — sin instalar ni registrarte.",
       heroEyebrow: "NUEVO · Dos apps estrella, un solo MalPop — web demos en vivo, sin instalar",
       heroH1: "Un MalPop, dos apps —<br><span class=\"hl\">coreano en 10 idiomas,</span><br>10 idiomas en 1 minuto al día",
       heroSub: "MalPop Korean: 100 dialectos, 150 frases de supervivencia y 300 patrones en 10 idiomas. 말팝: 4.330 frases y 13 tutores de IA. Prueba ambas gratis en tu navegador.",
@@ -352,7 +352,7 @@
       cinemaTitle: "Vibra de K-cine — 150 frases originales",
       cinemaSub: "Ciento cincuenta frases originales con mucha energía de K-drama (no son de ninguna película real). Tócalas y suéltalas con tu mejor voz de protagonista.",
       randomTitle: "¿Te sientes con suerte? Saca una frase en coreano.",
-      randomSub: "Un toque elige entre las 370 frases — 200 de slang, 150 de K-cine y 20 clips de dialecto — y la reproduce en voz alta.",
+      randomSub: "Un toque elige entre las 470 frases — 200 de slang, 150 de K-cine, 100 de K-Pop y 20 clips de dialecto — y la reproduce en voz alta.",
       randomBtn: "¡Sorpréndeme!",
       slFilterAll: "Todo (200)",
       slFilterOmg: "OMG",
@@ -406,7 +406,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Privacidad de 말팝",
       footContact: "Contacto · onviatrading365@gmail.com",
-      c1F5: "200 de jerga + 150 líneas originales de K-cine (pack web en vivo)",
+      c1F5: "200 de jerga + 150 líneas originales de K-cine + 100 de K-Pop (pack web en vivo)",
       c1Langs: "10 idiomas de estudio · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 idiomas",
       c1Stat2: "100 dialectos",
@@ -425,7 +425,7 @@
     },
     id: {
       docTitle: "MalPop — Bahasa Korea Asli dalam 10 Bahasa & 말팝 10 Bahasa dalam 1 Menit Sehari",
-      docDesc: "MalPop — dua aplikasi unggulan dalam satu pintu. MalPop Korean: 100 dialek daerah, 150 frasa penting buat jalan-jalan, 300 pola inti, 20 perbandingan daerah, 200 slang + 150 K-cinema orisinal dalam 10 bahasa belajar. 말팝: 4.330 kalimat situasi & percakapan, 1.000 kalimat gombal, 510 pola inti (1.020 contoh), 10 obrolan nyata interaktif 1 menit, dan 13 tutor AI dalam 10 bahasa belajar. Web demo gratis — tanpa instal, tanpa daftar.",
+      docDesc: "MalPop — dua aplikasi unggulan dalam satu pintu. MalPop Korean: 100 dialek daerah, 150 frasa penting buat jalan-jalan, 300 pola inti, 20 perbandingan daerah, 200 slang + 150 K-cinema orisinal + 100 ungkapan fan K-Pop (470 klip) dalam 10 bahasa belajar. 말팝: 4.330 kalimat situasi & percakapan, 1.000 kalimat gombal, 510 pola inti (1.020 contoh), 10 obrolan nyata interaktif 1 menit, dan 13 tutor AI dalam 10 bahasa belajar. Web demo gratis — tanpa instal, tanpa daftar.",
       heroEyebrow: "BARU · Dua aplikasi unggulan, satu MalPop — web demo langsung, tanpa instal",
       heroH1: "Satu MalPop, Dua Aplikasi —<br><span class=\"hl\">Bahasa Korea dalam 10 Bahasa,</span><br>10 Bahasa dalam 1 Menit Sehari",
       heroSub: "MalPop Korean: 100 dialek, 150 frasa penting, 300 pola inti dalam 10 bahasa. 말팝: 4.330 kalimat dan 13 tutor AI. Coba keduanya gratis di browser.",
@@ -456,7 +456,7 @@
       cinemaTitle: "Vibe K-Cinema — 150 Kalimat Orisinil",
       cinemaSub: "Seratus lima puluh kalimat orisinal penuh energi K-drama (bukan dari film beneran). Ketuk dan ucapkan dengan suara tokoh utama terbaikmu.",
       randomTitle: "Lagi hoki? Coba cabut satu kalimat Korea.",
-      randomSub: "Sekali ketuk memilih dari semua 370 kalimat — 200 slang, 150 K-cinema & 20 klip dialek — lalu langsung dibacakan.",
+      randomSub: "Sekali ketuk memilih dari semua 470 kalimat — 200 slang, 150 K-cinema, 100 K-Pop & 20 klip dialek — lalu langsung dibacakan.",
       randomBtn: "Kejutkan aku!",
       slFilterAll: "Semua (200)",
       slFilterOmg: "OMG",
@@ -510,7 +510,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Privasi 말팝",
       footContact: "Kontak · onviatrading365@gmail.com",
-      c1F5: "200 slang + 150 lini orisinal K-cinema (paket live web)",
+      c1F5: "200 slang + 150 lini orisinal K-cinema + 100 ungkapan fan K-Pop (paket live web)",
       c1Langs: "10 bahasa belajar · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 bahasa",
       c1Stat2: "100 dialek",
@@ -529,7 +529,7 @@
     },
     vi: {
       docTitle: "MalPop — Tiếng Hàn thật bằng 10 ngôn ngữ & 말팝: 10 ngôn ngữ mỗi ngày 1 phút",
-      docDesc: "MalPop — hai ứng dụng chủ lực trong một nơi. MalPop Korean: 100 phương ngữ vùng miền, 150 câu sinh tồn khi du lịch, 300 mẫu câu cốt lõi, 20 bộ so sánh vùng miền, 200 tiếng lóng + 150 lời thoại K-cinema trong 10 ngôn ngữ học. 말팝: 4.330 câu tình huống & hội thoại, 1.000 câu thả thính, 510 mẫu câu cốt lõi (1.020 ví dụ), 10 cuộc hội thoại thực tế 1 phút và 13 gia sư AI trong 10 ngôn ngữ học. Web demo miễn phí — không cần cài đặt, không cần đăng ký.",
+      docDesc: "MalPop — hai ứng dụng chủ lực trong một nơi. MalPop Korean: 100 phương ngữ vùng miền, 150 câu sinh tồn khi du lịch, 300 mẫu câu cốt lõi, 20 bộ so sánh vùng miền, 200 tiếng lóng + 150 lời thoại K-cinema + 100 câu fan K-Pop (470 clip) trong 10 ngôn ngữ học. 말팝: 4.330 câu tình huống & hội thoại, 1.000 câu thả thính, 510 mẫu câu cốt lõi (1.020 ví dụ), 10 cuộc hội thoại thực tế 1 phút và 13 gia sư AI trong 10 ngôn ngữ học. Web demo miễn phí — không cần cài đặt, không cần đăng ký.",
       heroEyebrow: "MỚI · Hai ứng dụng chủ lực, một MalPop — web demo trực tiếp, không cần cài đặt",
       heroH1: "Một MalPop, hai ứng dụng —<br><span class=\"hl\">Tiếng Hàn bằng 10 ngôn ngữ,</span><br>10 ngôn ngữ mỗi ngày 1 phút",
       heroSub: "MalPop Korean: 100 phương ngữ, 150 câu sinh tồn, 300 mẫu câu trong 10 ngôn ngữ. 말팝: 4.330 câu hội thoại và 13 gia sư AI. Dùng thử cả hai miễn phí trên trình duyệt.",
@@ -560,7 +560,7 @@
       cinemaTitle: "Chất K-Cinema — 150 câu thoại gốc",
       cinemaSub: "Một trăm năm mươi câu thoại gốc đậm chất K-drama (không lấy từ phim thật nào). Chạm và thả hồn với giọng nhân vật chính đỉnh nhất của bạn.",
       randomTitle: "Hôm nay gặp may? Bốc thăm một câu tiếng Hàn nào.",
-      randomSub: "Một chạm chọn từ tất cả 370 câu — 200 tiếng lóng, 150 lời thoại K-cinema & 20 đoạn phương ngữ — và đọc to lên.",
+      randomSub: "Một chạm chọn từ tất cả 470 câu — 200 tiếng lóng, 150 lời thoại K-cinema, 100 câu fan K-Pop & 20 đoạn phương ngữ — và đọc to lên.",
       randomBtn: "Cho tôi bất ngờ!",
       slFilterAll: "Tất cả (200)",
       slFilterOmg: "OMG",
@@ -614,7 +614,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Quyền riêng tư 말팝",
       footContact: "Liên hệ · onviatrading365@gmail.com",
-      c1F5: "200 tiếng lóng + 150 lời thoại K-cinema gốc (gói web trực tiếp)",
+      c1F5: "200 tiếng lóng + 150 lời thoại K-cinema gốc + 100 câu fan K-Pop (gói web trực tiếp)",
       c1Langs: "10 ngôn ngữ học · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 ngôn ngữ",
       c1Stat2: "100 phương ngữ",
@@ -633,7 +633,7 @@
     },
     ko: {
       docTitle: "MalPop — 10개 언어로 배우는 진짜 한국어와 말팝 10개 언어 회화, 하루 1분",
-      docDesc: "MalPop — 두 대표 앱을 한 곳에서. MalPop Korean: 지역 사투리 100, 여행 생존 150문장, 핵심 패턴 300, 지역 비교 20세트, 신조어 200 + K-시네마 150을 10개 언어로. 말팝: 상황·회화 4,330문장, 플러팅 1,000, 핵심 패턴 510(예문 1,020), 실전 대화 10종, AI 튜터 13명을 10개 언어로. 무료 웹 데모, 설치 없음.",
+      docDesc: "MalPop — 두 대표 앱을 한 곳에서. MalPop Korean: 지역 사투리 100, 여행 생존 150문장, 핵심 패턴 300, 지역 비교 20세트, 신조어 200 + K-시네마 150 + K-POP 덕질·콘서트 100(음성 470개)을 10개 언어로. 말팝: 상황·회화 4,330문장, 플러팅 1,000, 핵심 패턴 510(예문 1,020), 실전 대화 10종, AI 튜터 13명을 10개 언어로. 무료 웹 데모, 설치 없음.",
       heroEyebrow: "NEW · 두 대표 앱, 하나의 말팝 — 웹 데모 공개, 설치 없이 바로",
       heroH1: "두 앱, 하나의 말팝 —<br><span class=\"hl\">한국어는 10개 언어로,</span><br>10개 언어 회화는 하루 1분",
       heroSub: "MalPop Korean: 10개 언어로 배우는 사투리 100 · 여행 회화 150 · 핵심 패턴 300. 말팝: 회화 4,330문장 · AI 튜터 13명. 둘 다 브라우저에서 무료로 바로 체험하세요.",
@@ -664,7 +664,7 @@
       cinemaTitle: "K-시네마 바이브 — 오리지널 150선",
       cinemaSub: "실제 영화 대사가 아닌, K드라마 감성의 오리지널 150문장. 카드를 눌러 주인공처럼 말해 보세요.",
       randomTitle: "오늘의 한마디, 랜덤으로 뽑아 볼까요?",
-      randomSub: "한 번 누르면 전체 370줄 — 신조어 200 · K-시네마 150 · 지역 사투리 20 — 중 하나를 골라 바로 들려줘요.",
+      randomSub: "한 번 누르면 전체 470줄 — 신조어 200 · K-시네마 150 · K-POP 덕질 100 · 지역 사투리 20 — 중 하나를 골라 바로 들려줘요.",
       randomBtn: "랜덤 한마디 뽑기",
       slFilterAll: "전체 (200)",
       slFilterOmg: "OMG",
@@ -718,7 +718,7 @@
       footMalpop: "말팝 (MalPop) — 웹",
       footPrivacyMalpop: "말팝 개인정보",
       footContact: "문의 · onviatrading365@gmail.com",
-      c1F5: "신조어 200 + 오리지널 K-시네마 150문장 (웹 라이브 팩)",
+      c1F5: "신조어 200 + 오리지널 K-시네마 150문장 + K-POP 덕질 100문장 (웹 라이브 팩)",
       c1Langs: "배우는 언어 10개 · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10개 언어",
       c1Stat2: "사투리 100",
@@ -737,7 +737,7 @@
     },
     th: {
       docTitle: "MalPop — ภาษาเกาหลีจริงใน 10 ภาษา และ 말팝: 10 ภาษา วันละ 1 นาที",
-      docDesc: "MalPop — สองแอปหลักในที่เดียว MalPop Korean: สำเนียงท้องถิ่น 100, ประโยคเอาตัวรอดสำหรับเที่ยว 150, แพตเทิร์นหลัก 300, ชุดเปรียบเทียบภูมิภาค 20, สแลง 200 + K-Cinema 150 ใน 10 ภาษาที่เรียนได้ 말팝: 4,330 ประโยคตามสถานการณ์และการสนทนา, ประโยคจีบ 1,000, แพตเทิร์นหลัก 510 (1,020 ตัวอย่าง), บทสนทนาจริงโต้ตอบ 10 แบบ และ AI ติวเตอร์ 13 คน ใน 10 ภาษาที่เรียนได้ เว็บเดโมฟรี ไม่ต้องติดตั้ง ไม่ต้องสมัคร",
+      docDesc: "MalPop — สองแอปหลักในที่เดียว MalPop Korean: สำเนียงท้องถิ่น 100, ประโยคเอาตัวรอดสำหรับเที่ยว 150, แพตเทิร์นหลัก 300, ชุดเปรียบเทียบภูมิภาค 20, สแลง 200 + K-Cinema 150 + K-Pop แฟนคลับ 100 (470 คลิปเสียง) ใน 10 ภาษาที่เรียนได้ 말팝: 4,330 ประโยคตามสถานการณ์และการสนทนา, ประโยคจีบ 1,000, แพตเทิร์นหลัก 510 (1,020 ตัวอย่าง), บทสนทนาจริงโต้ตอบ 10 แบบ และ AI ติวเตอร์ 13 คน ใน 10 ภาษาที่เรียนได้ เว็บเดโมฟรี ไม่ต้องติดตั้ง ไม่ต้องสมัคร",
       heroEyebrow: "ใหม่ · สองแอปหลัก MalPop เดียว — เว็บเดโมสด ไม่ต้องติดตั้ง",
       heroH1: "MalPop เดียว สองแอป —<br><span class=\"hl\">เกาหลีใน 10 ภาษา</span><br>และ 10 ภาษา วันละ 1 นาที",
       heroSub: "MalPop Korean: 100 สำเนียง · 150 ประโยคเอาตัวรอด · 300 แพตเทิร์น ใน 10 ภาษา. 말팝: 4,330 ประโยค · AI ติวเตอร์ 13 คน ลองฟรีได้ในเบราว์เซอร์",
@@ -768,7 +768,7 @@
       cinemaTitle: "อารมณ์ K-Cinema — 150 บทออริจินัล",
       cinemaSub: "150 บทออริจินัลที่เต็มไปด้วยพลังแบบ K-Drama (ไม่ใช่บทจากภาพยนตร์จริง) แตะแล้วพูดด้วยเสียงพระเอกนางเอกของคุณ",
       randomTitle: "วันนี้ดวงดีไหม? สุ่มประโยคเกาหลีกัน",
-      randomSub: "แตะครั้งเดียวสุ่มจากทั้งหมด 370 บรรทัด — สแลง 200 · K-Cinema 150 · สำเนียงท้องถิ่น 20 — แล้วเล่นให้ฟัง",
+      randomSub: "แตะครั้งเดียวสุ่มจากทั้งหมด 470 บรรทัด — สแลง 200 · K-Cinema 150 · K-Pop 100 · สำเนียงท้องถิ่น 20 — แล้วเล่นให้ฟัง",
       randomBtn: "เซอร์ไพรส์ฉัน!",
       slFilterAll: "ทั้งหมด (200)",
       slFilterOmg: "OMG",
@@ -822,7 +822,7 @@
       footMalpop: "말팝 (MalPop) — เว็บ",
       footPrivacyMalpop: "ความเป็นส่วนตัว 말팝",
       footContact: "ติดต่อ · onviatrading365@gmail.com",
-      c1F5: "สแลง 200 + บทพูด K-Cinema ต้นฉบับ 150 (แพ็กเว็บสด)",
+      c1F5: "สแลง 200 + บทพูด K-Cinema ต้นฉบับ 150 + K-Pop แฟนคลับ 100 (แพ็กเว็บสด)",
       c1Langs: "10 ภาษาที่เรียนได้ · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 ภาษา",
       c1Stat2: "สำเนียง 100",
@@ -841,7 +841,7 @@
     },
     pt: {
       docTitle: "MalPop — coreano de verdade em 10 idiomas e 말팝: 10 idiomas em 1 minuto por dia",
-      docDesc: "MalPop — dois apps principais num só lugar. MalPop Korean: 100 dialetos regionais, 150 frases de sobrevivência para viagem, 300 padrões essenciais, 20 comparações regionais, 200 gírias + 150 falas de K-cinema em 10 idiomas de estudo. 말팝: 4.330 frases de situação e conversação, 1.000 de paquera, 510 padrões essenciais (1.020 exemplos), 10 conversas reais interativas de 1 minuto e 13 tutores de IA em 10 idiomas. Web demo grátis — sem instalar, sem cadastro.",
+      docDesc: "MalPop — dois apps principais num só lugar. MalPop Korean: 100 dialetos regionais, 150 frases de sobrevivência para viagem, 300 padrões essenciais, 20 comparações regionais, 200 gírias + 150 falas de K-cinema + 100 frases de fã K-Pop (470 clipes) em 10 idiomas de estudo. 말팝: 4.330 frases de situação e conversação, 1.000 de paquera, 510 padrões essenciais (1.020 exemplos), 10 conversas reais interativas de 1 minuto e 13 tutores de IA em 10 idiomas. Web demo grátis — sem instalar, sem cadastro.",
       heroEyebrow: "NOVO · Dois apps principais, um só MalPop — web demos ao vivo, sem instalar",
       heroH1: "Um MalPop, dois apps —<br><span class=\"hl\">coreano em 10 idiomas,</span><br>10 idiomas em 1 minuto por dia",
       heroSub: "MalPop Korean: 100 dialetos, 150 frases de sobrevivência e 300 padrões em 10 idiomas. 말팝: 4.330 frases e 13 tutores de IA. Teste os dois grátis no navegador.",
@@ -872,7 +872,7 @@
       cinemaTitle: "Clima de K-cinema — 150 falas originais",
       cinemaSub: "Cento e cinquenta falas originais com muita energia de K-drama (não são de nenhum filme real). Toque e solte tudo com a sua melhor voz de protagonista.",
       randomTitle: "Se sentindo com sorte? Sorteie uma frase em coreano.",
-      randomSub: "Um toque escolhe entre as 370 falas — 200 de gíria, 150 de K-cinema e 20 clipes de dialeto — e toca em voz alta.",
+      randomSub: "Um toque escolhe entre as 470 falas — 200 de gíria, 150 de K-cinema, 100 de K-Pop e 20 clipes de dialeto — e toca em voz alta.",
       randomBtn: "Me surpreenda!",
       slFilterAll: "Tudo (200)",
       slFilterOmg: "OMG",
@@ -926,7 +926,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Privacidade do 말팝",
       footContact: "Contato · onviatrading365@gmail.com",
-      c1F5: "200 gírias + 150 falas originais de K-cinema (pacote web ao vivo)",
+      c1F5: "200 gírias + 150 falas originais de K-cinema + 100 de K-Pop (pacote web ao vivo)",
       c1Langs: "10 idiomas de estudo · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 idiomas",
       c1Stat2: "100 dialetos",
@@ -945,7 +945,7 @@
     },
     fr: {
       docTitle: "MalPop — le vrai coréen en 10 langues et 말팝 : 10 langues en 1 minute par jour",
-      docDesc: "MalPop — deux applis phares en un seul endroit. MalPop Korean : 100 dialectes régionaux, 150 phrases de survie en voyage, 300 structures clés, 20 comparaisons régionales, 200 argots + 150 répliques de K-cinéma en 10 langues d'apprentissage. 말팝 : 4 330 phrases de situation et de conversation, 1 000 de drague, 510 structures clés (1 020 exemples), 10 discussions réelles interactives d'1 minute et 13 tuteurs IA en 10 langues d'apprentissage. Web démo gratuite — sans installation ni inscription.",
+      docDesc: "MalPop — deux applis phares en un seul endroit. MalPop Korean : 100 dialectes régionaux, 150 phrases de survie en voyage, 300 structures clés, 20 comparaisons régionales, 200 argots + 150 répliques de K-cinéma + 100 phrases de fans K-Pop (470 clips) en 10 langues d'apprentissage. 말팝 : 4 330 phrases de situation et de conversation, 1 000 de drague, 510 structures clés (1 020 exemples), 10 discussions réelles interactives d'1 minute et 13 tuteurs IA en 10 langues d'apprentissage. Web démo gratuite — sans installation ni inscription.",
       heroEyebrow: "NOUVEAU · Deux applis phares, un seul MalPop — web démos en direct, rien à installer",
       heroH1: "Un seul MalPop, deux applis —<br><span class=\"hl\">le coréen en 10 langues,</span><br>10 langues en 1 minute par jour",
       heroSub: "MalPop Korean : 100 dialectes, 150 phrases de survie et 300 structures en 10 langues. 말팝 : 4 330 phrases et 13 tuteurs IA. Essayez les deux gratuitement dans votre navigateur.",
@@ -976,7 +976,7 @@
       cinemaTitle: "Ambiance K-cinéma — 150 répliques originales",
       cinemaSub: "Cent cinquante répliques originales avec une grosse énergie de K-drama (elles ne viennent d'aucun vrai film). Touchez et lancez-les avec votre meilleure voix de héros.",
       randomTitle: "Vous vous sentez chanceux ? Tirez une phrase en coréen.",
-      randomSub: "Un tap choisit parmi les 370 phrases — 200 de slang, 150 de K-cinéma et 20 clips de dialecte — et les lit à voix haute.",
+      randomSub: "Un tap choisit parmi les 470 phrases — 200 de slang, 150 de K-cinéma, 100 de K-Pop et 20 clips de dialecte — et les lit à voix haute.",
       randomBtn: "Surprise-moi !",
       slFilterAll: "Tout (200)",
       slFilterOmg: "OMG",
@@ -1030,7 +1030,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "Confidentialité 말팝",
       footContact: "Contact · onviatrading365@gmail.com",
-      c1F5: "200 argots + 150 répliques originales de K-cinéma (pack web en direct)",
+      c1F5: "200 argots + 150 répliques originales de K-cinéma + 100 de fans K-Pop (pack web en direct)",
       c1Langs: "10 langues d'apprentissage · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 langues",
       c1Stat2: "100 dialectes",
@@ -1049,7 +1049,7 @@
     },
     de: {
       docTitle: "MalPop — echtes Koreanisch in 10 Sprachen & 말팝: 10 Sprachen in 1 Minute am Tag",
-      docDesc: "MalPop — zwei Flaggschiff-Apps an einem Ort. MalPop Korean: 100 regionale Dialekte, 150 Reise-Survival-Sätze, 300 Kernmuster, 20 regionale Vergleiche, 200 Slang + 150 K-Kino-Zeilen in 10 Lernsprachen. 말팝: 4.330 Situations- und Gesprächssätze, 1.000 Flirt-Sprüche, 510 Kernmuster (1.020 Beispiele), 10 interaktive 1-Minuten-Echtchats und 13 KI-Tutoren in 10 Lernsprachen. Kostenlose Web-Demo — ohne Installation, ohne Registrierung.",
+      docDesc: "MalPop — zwei Flaggschiff-Apps an einem Ort. MalPop Korean: 100 regionale Dialekte, 150 Reise-Survival-Sätze, 300 Kernmuster, 20 regionale Vergleiche, 200 Slang + 150 K-Kino-Zeilen + 100 K-Pop-Fan-Zeilen (470 Clips) in 10 Lernsprachen. 말팝: 4.330 Situations- und Gesprächssätze, 1.000 Flirt-Sprüche, 510 Kernmuster (1.020 Beispiele), 10 interaktive 1-Minuten-Echtchats und 13 KI-Tutoren in 10 Lernsprachen. Kostenlose Web-Demo — ohne Installation, ohne Registrierung.",
       heroEyebrow: "NEU · Zwei Flaggschiff-Apps, ein MalPop — Live-Web-Demos, keine Installation",
       heroH1: "Ein MalPop, zwei Apps —<br><span class=\"hl\">Koreanisch in 10 Sprachen,</span><br>10 Sprachen in 1 Minute am Tag",
       heroSub: "MalPop Korean: 100 Dialekte, 150 Survival-Sätze und 300 Muster in 10 Sprachen. 말팝: 4.330 Sätze und 13 KI-Tutoren. Beide gratis im Browser testen.",
@@ -1080,7 +1080,7 @@
       cinemaTitle: "K-Cinema-Feeling — 150 originale Zeilen",
       cinemaSub: "Einhundertfünfzig originale Zeilen mit viel K-Drama-Energie (keine aus echten Filmen). Tippen und mit deiner besten Hauptdarsteller-Stimme vortragen.",
       randomTitle: "Lust auf Glück? Zieh eine koreanische Zeile.",
-      randomSub: "Ein Tipp wählt aus allen 370 Zeilen — 200 Slang, 150 K-Cinema und 20 Dialekt-Clips — und spielt sie laut ab.",
+      randomSub: "Ein Tipp wählt aus allen 470 Zeilen — 200 Slang, 150 K-Cinema, 100 K-Pop und 20 Dialekt-Clips — und spielt sie laut ab.",
       randomBtn: "Überrasch mich!",
       slFilterAll: "Alle (200)",
       slFilterOmg: "OMG",
@@ -1134,7 +1134,7 @@
       footMalpop: "말팝 (MalPop) — Web",
       footPrivacyMalpop: "말팝 Datenschutz",
       footContact: "Kontakt · onviatrading365@gmail.com",
-      c1F5: "200 Slang + 150 eigene K-Kino-Zeilen (Web-Live-Paket)",
+      c1F5: "200 Slang + 150 eigene K-Kino-Zeilen + 100 K-Pop-Fan-Zeilen (Web-Live-Paket)",
       c1Langs: "10 Lernsprachen · EN, 日本語, 中文, ES, ID, VI, TH, PT, FR, DE",
       c1Stat1: "10 Sprachen",
       c1Stat2: "100 Dialekte",
@@ -1152,6 +1152,367 @@
       c2Stat6: "13 KI-Tutoren",
     }
   };
+
+  /* ───────── 🎤 K-Pop Fan & Concert Korean (100) + 4-track sing-along — i18n (11 languages) ───────── */
+  var KPOP_I18N = {
+    "en": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "Tap ▶ to hear it · 1.0x / 0.75x",
+      "emptyKpop": "No K-Pop lines match that filter.",
+      "kpAll": "All (100)",
+      "kpBias": "Bias & Stan",
+      "kpConcert": "Concert",
+      "kpStage": "Stage & Fancam",
+      "kpTalk": "Fan Talk",
+      "kpopNote": "Original fan lines — no artist names or song lyrics",
+      "songKicker": "🎤 SING-ALONG · FREE",
+      "songTitle": "K-Pop Korean Sing-Along",
+      "songSub": "Four short original, copyright-free songs — pick a track and sing along!",
+      "songPlay": "Play",
+      "songPause": "Pause",
+      "songLyrics": "Sing-along lyrics",
+      "songNote": "Original songs made for MalPop — 100% copyright-free",
+      "songTrackLabel": "Track",
+      "songT1": "Say Hi & React!",
+      "songT1s": "Greetings · reactions",
+      "songT2": "Cafe & Shopping!",
+      "songT2s": "Ordering · paying",
+      "songT3": "Concert & Love!",
+      "songT3s": "Cheering · love",
+      "songT4": "5-Region Dialect Rap!",
+      "songT4s": "Seoul · Busan · Jeolla · Chungcheong · Jeju",
+      "kpopKicker": "🎤 K-POP FAN & CONCERT KOREAN · TAP TO HEAR",
+      "kpopTitle": "🎤 K-Pop Fan & Concert Korean (100)",
+      "kpopSub": "100 original fandom & concert lines — biases, ticketing, encores, fancams and fan talk. Pick a card and hear it in real Korean — 1.0x or 0.75x slow.",
+      "showAllKpop": "Show all 100 ↓",
+      "spotKindKpop": "K-Pop Fan Line"
+    },
+    "ja": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "▶ をタップして聞く · 1.0x / 0.75x",
+      "emptyKpop": "条件に合うK-POPフレーズがありません。",
+      "kpAll": "すべて (100)",
+      "kpBias": "推し・ファン生活",
+      "kpConcert": "コンサート",
+      "kpStage": "ステージ・直カム",
+      "kpTalk": "ファンからひとこと",
+      "kpopNote": "オリジナルのファン表現 — アーティスト名・歌詞の引用はありません",
+      "songKicker": "🎤 一緒に歌おう · 無料",
+      "songTitle": "K-POP韓国語 歌って覚えるミニプレイリスト",
+      "songSub": "著作権フリーのオリジナル曲が4曲。トラックを選んで一緒に歌おう！",
+      "songPlay": "再生",
+      "songPause": "一時停止",
+      "songLyrics": "歌詞（一緒に歌おう）",
+      "songNote": "MalPopのためのオリジナル曲 — 著作権フリー",
+      "songTrackLabel": "トラック",
+      "songT1": "あいさつ＆リアクション！",
+      "songT1s": "あいさつ・リアクション",
+      "songT2": "カフェ＆ショッピング！",
+      "songT2s": "注文・支払い",
+      "songT3": "コンサート＆ラブ！",
+      "songT3s": "応援・愛",
+      "songT4": "5地域方言ラップ！",
+      "songT4s": "ソウル・釜山・全羅・忠清・済州",
+      "kpopKicker": "🎤 K-POPファン＆コンサート韓国語 · 押して聴く",
+      "kpopTitle": "🎤 K-POPファン＆コンサート韓国語 (100)",
+      "kpopSub": "オリジナルのファン・コンサート表現100選 — 推し、チケット争奪戦、アンコール、直カム、ファンの言葉。カードを押して本物の韓国語で聴こう。",
+      "showAllKpop": "100件すべて表示 ↓",
+      "spotKindKpop": "K-POPファンの一言"
+    },
+    "zh": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "點 ▶ 聆聽 · 1.0x / 0.75x",
+      "emptyKpop": "沒有符合條件的 K-POP 句子。",
+      "kpAll": "全部 (100)",
+      "kpBias": "本命・追星",
+      "kpConcert": "演唱會",
+      "kpStage": "舞台・直拍",
+      "kpTalk": "粉絲的話",
+      "kpopNote": "原創粉絲表達 — 不含藝人名與歌詞",
+      "songKicker": "🎤 跟唱 · 免費",
+      "songTitle": "K-POP 韓語跟唱小歌單",
+      "songSub": "4 首原創、無版權問題的短歌 — 選一首一起唱！",
+      "songPlay": "播放",
+      "songPause": "暫停",
+      "songLyrics": "跟唱歌詞",
+      "songNote": "MalPop 原創歌曲 — 100% 無版權",
+      "songTrackLabel": "曲目",
+      "songT1": "打招呼＆反應！",
+      "songT1s": "問候・反應",
+      "songT2": "咖啡廳＆購物！",
+      "songT2s": "點餐・付款",
+      "songT3": "演唱會＆愛！",
+      "songT3s": "應援・愛",
+      "songT4": "五地區方言饒舌！",
+      "songT4s": "首爾・釜山・全羅・忠清・濟州",
+      "kpopKicker": "🎤 K-POP 粉絲＆演唱會韓語 · 點擊聆聽",
+      "kpopTitle": "🎤 K-POP 粉絲＆演唱會韓語 (100)",
+      "kpopSub": "100 句原創粉絲＆演唱會用語 — 本命、搶票、安可、直拍、粉絲心聲。點一張卡片，用真實韓語聽聽看。",
+      "showAllKpop": "顯示全部 100 句 ↓",
+      "spotKindKpop": "K-POP 粉絲用語"
+    },
+    "es": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "Toca ▶ para oírlo · 1.0x / 0.75x",
+      "emptyKpop": "Ninguna frase K-Pop coincide con ese filtro.",
+      "kpAll": "Todos (100)",
+      "kpBias": "Bias y fan",
+      "kpConcert": "Concierto",
+      "kpStage": "Escenario y fancam",
+      "kpTalk": "Palabras de fan",
+      "kpopNote": "Frases originales de fan — sin nombres de artistas ni letras de canciones",
+      "songKicker": "🎤 CANTA CON NOSOTROS · GRATIS",
+      "songTitle": "K-Pop Coreano: canta y aprende",
+      "songSub": "Cuatro canciones originales cortas y libres de derechos — ¡elige una y canta!",
+      "songPlay": "Reproducir",
+      "songPause": "Pausa",
+      "songLyrics": "Letra para cantar",
+      "songNote": "Canciones originales creadas para MalPop — 100 % libres de derechos",
+      "songTrackLabel": "Pista",
+      "songT1": "¡Saluda y reacciona!",
+      "songT1s": "Saludos · reacciones",
+      "songT2": "¡Café y compras!",
+      "songT2s": "Pedir · pagar",
+      "songT3": "¡Concierto y amor!",
+      "songT3s": "Ánimo · amor",
+      "songT4": "¡Rap de dialectos de 5 regiones!",
+      "songT4s": "Seúl · Busan · Jeolla · Chungcheong · Jeju",
+      "kpopKicker": "🎤 COREANO DE FAN Y CONCIERTO K-POP · TOCA PARA OÍR",
+      "kpopTitle": "🎤 Coreano de fan y concierto K-Pop (100)",
+      "kpopSub": "100 frases originales de fandom y conciertos — bias, entradas, encores, fancams y palabras de fan. Toca una tarjeta y escucha coreano real.",
+      "showAllKpop": "Mostrar las 100 ↓",
+      "spotKindKpop": "Frase de fan K-Pop"
+    },
+    "id": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "Ketuk ▶ untuk mendengar · 1.0x / 0.75x",
+      "emptyKpop": "Tidak ada frasa K-Pop yang cocok dengan filter itu.",
+      "kpAll": "Semua (100)",
+      "kpBias": "Bias & Stan",
+      "kpConcert": "Konser",
+      "kpStage": "Panggung & Fancam",
+      "kpTalk": "Kata Fan",
+      "kpopNote": "Ungkapan fan orisinal — tanpa nama artis atau lirik lagu",
+      "songKicker": "🎤 NYANYI BARENG · GRATIS",
+      "songTitle": "Nyanyi Bareng K-Pop Korea",
+      "songSub": "Empat lagu orisinal pendek bebas hak cipta — pilih trek dan nyanyi bareng!",
+      "songPlay": "Putar",
+      "songPause": "Jeda",
+      "songLyrics": "Lirik untuk bernyanyi",
+      "songNote": "Lagu orisinal untuk MalPop — 100% bebas hak cipta",
+      "songTrackLabel": "Trek",
+      "songT1": "Sapa & Reaksi!",
+      "songT1s": "Sapaan · reaksi",
+      "songT2": "Kafe & Belanja!",
+      "songT2s": "Pesan · bayar",
+      "songT3": "Konser & Cinta!",
+      "songT3s": "Sorak · cinta",
+      "songT4": "Rap Dialek 5 Daerah!",
+      "songT4s": "Seoul · Busan · Jeolla · Chungcheong · Jeju",
+      "kpopKicker": "🎤 BAHASA KOREA FAN & KONSER K-POP · KETUK UNTUK DENGAR",
+      "kpopTitle": "🎤 Bahasa Korea Fan & Konser K-Pop (100)",
+      "kpopSub": "100 ungkapan orisinal fandom & konser — bias, tiket, encore, fancam, dan kata fan. Ketuk kartu dan dengar bahasa Korea asli.",
+      "showAllKpop": "Tampilkan semua 100 ↓",
+      "spotKindKpop": "Frasa Fan K-Pop"
+    },
+    "vi": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "Nhấn ▶ để nghe · 1.0x / 0.75x",
+      "emptyKpop": "Không có câu K-Pop nào khớp bộ lọc.",
+      "kpAll": "Tất cả (100)",
+      "kpBias": "Bias & Fan",
+      "kpConcert": "Buổi concert",
+      "kpStage": "Sân khấu & Fancam",
+      "kpTalk": "Lời fan nói",
+      "kpopNote": "Lời fan nguyên bản — không có tên nghệ sĩ hay lời bài hát",
+      "songKicker": "🎤 HÁT CÙNG · MIỄN PHÍ",
+      "songTitle": "Hát cùng K-Pop tiếng Hàn",
+      "songSub": "Bốn bài hát ngắn nguyên bản, không bản quyền — chọn bài và hát cùng nhé!",
+      "songPlay": "Phát",
+      "songPause": "Tạm dừng",
+      "songLyrics": "Lời hát cùng",
+      "songNote": "Bài hát nguyên bản làm cho MalPop — 100% không bản quyền",
+      "songTrackLabel": "Bài hát",
+      "songT1": "Chào & Phản ứng!",
+      "songT1s": "Chào hỏi · phản ứng",
+      "songT2": "Cà phê & Mua sắm!",
+      "songT2s": "Gọi món · thanh toán",
+      "songT3": "Concert & Tình yêu!",
+      "songT3s": "Cổ vũ · yêu thương",
+      "songT4": "Rap phương ngữ 5 vùng!",
+      "songT4s": "Seoul · Busan · Jeolla · Chungcheong · Jeju",
+      "kpopKicker": "🎤 TIẾNG HÀN FAN & CONCERT K-POP · NHẤN ĐỂ NGHE",
+      "kpopTitle": "🎤 Tiếng Hàn Fan & Concert K-Pop (100)",
+      "kpopSub": "100 câu nguyên bản về fandom & concert — bias, săn vé, encore, fancam và lời fan. Chạm vào thẻ và nghe tiếng Hàn thật.",
+      "showAllKpop": "Xem tất cả 100 ↓",
+      "spotKindKpop": "Câu fan K-Pop"
+    },
+    "ko": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "▶를 눌러 듣기 · 1.0x / 0.75x",
+      "emptyKpop": "조건에 맞는 K-POP 문장이 없어요.",
+      "kpAll": "전체 (100)",
+      "kpBias": "최애·덕질",
+      "kpConcert": "콘서트",
+      "kpStage": "무대·직캠",
+      "kpTalk": "팬 마음",
+      "kpopNote": "오리지널 팬 표현 — 실재 아티스트명·가사 인용 없음",
+      "songKicker": "🎤 같이 부르기 · 무료",
+      "songTitle": "K-POP 한국어 따라 부르기",
+      "songSub": "짧은 오리지널 무저작권 노래 4곡 — 트랙을 골라 같이 불러 보세요!",
+      "songPlay": "재생",
+      "songPause": "일시정지",
+      "songLyrics": "따라 부르기 가사",
+      "songNote": "MalPop을 위해 만든 오리지널 곡 — 100% 저작권 프리",
+      "songTrackLabel": "트랙",
+      "songT1": "인사 & 리액션!",
+      "songT1s": "인사 · 리액션",
+      "songT2": "카페 & 쇼핑!",
+      "songT2s": "주문 · 결제",
+      "songT3": "콘서트 & 사랑!",
+      "songT3s": "응원 · 사랑",
+      "songT4": "5지역 사투리 랩!",
+      "songT4s": "서울 · 부산 · 전라 · 충청 · 제주",
+      "kpopKicker": "🎤 K-POP 덕질·콘서트 한국어 · 눌러서 듣기",
+      "kpopTitle": "🎤 K-Pop 덕질・콘서트 한국어 (100)",
+      "kpopSub": "덕질·콘서트에서 쓰는 오리지널 100문장 — 최애, 티켓팅, 앙코르, 직캠, 팬 마음까지. 카드를 눌러 진짜 한국어로 들어 보세요.",
+      "showAllKpop": "100개 모두 보기 ↓",
+      "spotKindKpop": "K-POP 덕질 한마디"
+    },
+    "th": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "แตะ ▶ เพื่อฟัง · 1.0x / 0.75x",
+      "emptyKpop": "ไม่มีประโยค K-Pop ที่ตรงกับตัวกรอง",
+      "kpAll": "ทั้งหมด (100)",
+      "kpBias": "ไบแอส & แฟนคลับ",
+      "kpConcert": "คอนเสิร์ต",
+      "kpStage": "เวที & แฟนแคม",
+      "kpTalk": "คำจากแฟน",
+      "kpopNote": "คำสแลงแฟนคลับออริจินัล — ไม่มีชื่อศิลปินหรือเนื้อเพลง",
+      "songKicker": "🎤 ร้องตาม · ฟรี",
+      "songTitle": "ร้องเพลงเกาหลีสไตล์ K-Pop",
+      "songSub": "เพลงสั้นออริจินัล 4 เพลง ไม่มีลิขสิทธิ์ — เลือกแทร็กแล้วร้องตามได้เลย!",
+      "songPlay": "เล่น",
+      "songPause": "หยุด",
+      "songLyrics": "เนื้อเพลงร้องตาม",
+      "songNote": "เพลงออริจินัลสำหรับ MalPop — ไม่มีลิขสิทธิ์ 100%",
+      "songTrackLabel": "แทร็ก",
+      "songT1": "ทักทาย & รีแอ็ก!",
+      "songT1s": "ทักทาย · รีแอ็ก",
+      "songT2": "คาเฟ่ & ช้อปปิง!",
+      "songT2s": "สั่ง · จ่ายเงิน",
+      "songT3": "คอนเสิร์ต & ความรัก!",
+      "songT3s": "เชียร์ · ความรัก",
+      "songT4": "แร็ปภาษาถิ่น 5 ภาค!",
+      "songT4s": "โซล · ปูซาน · ชอลลา · ชุงชอง · เชจู",
+      "kpopKicker": "🎤 ภาษาเกาหลีแฟนคลับ & คอนเสิร์ต K-POP · แตะเพื่อฟัง",
+      "kpopTitle": "🎤 ภาษาเกาหลีแฟนคลับ & คอนเสิร์ต K-Pop (100)",
+      "kpopSub": "100 ประโยคออริจินัลของแฟนคลับและคอนเสิร์ต — ไบแอส จองตั๋ว อังกอร์ แฟนแคม และคำจากแฟน แตะการ์ดเพื่อฟังภาษาเกาหลีจริง",
+      "showAllKpop": "แสดงทั้งหมด 100 ↓",
+      "spotKindKpop": "ประโยคแฟน K-Pop"
+    },
+    "pt": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "Toque ▶ para ouvir · 1.0x / 0.75x",
+      "emptyKpop": "Nenhuma frase K-Pop corresponde a esse filtro.",
+      "kpAll": "Todos (100)",
+      "kpBias": "Bias & Fã",
+      "kpConcert": "Show",
+      "kpStage": "Palco & Fancam",
+      "kpTalk": "Recado de fã",
+      "kpopNote": "Frases originais de fã — sem nomes de artistas nem letras de músicas",
+      "songKicker": "🎤 CANTO JUNTOS · GRÁTIS",
+      "songTitle": "K-Pop Coreano para Cantar",
+      "songSub": "Quatro músicas originais curtas e livres de direitos — escolha uma e cante junto!",
+      "songPlay": "Tocar",
+      "songPause": "Pausar",
+      "songLyrics": "Letra para cantar junto",
+      "songNote": "Músicas originais feitas para o MalPop — 100% livres de direitos",
+      "songTrackLabel": "Faixa",
+      "songT1": "Oi & Reaja!",
+      "songT1s": "Saudações · reações",
+      "songT2": "Café & Compras!",
+      "songT2s": "Pedir · pagar",
+      "songT3": "Show & Amor!",
+      "songT3s": "Torcida · amor",
+      "songT4": "Rap de dialetos das 5 regiões!",
+      "songT4s": "Seul · Busan · Jeolla · Chungcheong · Jeju",
+      "kpopKicker": "🎤 COREANO DE FÃ E SHOW K-POP · TOQUE PARA OUVIR",
+      "kpopTitle": "🎤 Coreano de fã e show K-Pop (100)",
+      "kpopSub": "100 frases originais de fandom e shows — bias, ingressos, encore, fancams e recados de fã. Toque num card e ouça coreano de verdade.",
+      "showAllKpop": "Mostrar todos os 100 ↓",
+      "spotKindKpop": "Frase de fã K-Pop"
+    },
+    "fr": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "Appuyez sur ▶ pour écouter · 1.0x / 0.75x",
+      "emptyKpop": "Aucune phrase K-Pop ne correspond à ce filtre.",
+      "kpAll": "Tout (100)",
+      "kpBias": "Bias & Fan",
+      "kpConcert": "Concert",
+      "kpStage": "Scène & Fancam",
+      "kpTalk": "Paroles de fan",
+      "kpopNote": "Expressions de fan originales — sans noms d'artistes ni paroles de chansons",
+      "songKicker": "🎤 CHANTONS ENSEMBLE · GRATUIT",
+      "songTitle": "K-Pop coréen à chanter",
+      "songSub": "Quatre chansons originales courtes et libres de droits — choisissez une piste et chantez !",
+      "songPlay": "Lire",
+      "songPause": "Pause",
+      "songLyrics": "Paroles à chanter",
+      "songNote": "Chansons originales créées pour MalPop — 100 % libres de droits",
+      "songTrackLabel": "Piste",
+      "songT1": "Salut & Réaction !",
+      "songT1s": "Salutations · réactions",
+      "songT2": "Café & Shopping !",
+      "songT2s": "Commander · payer",
+      "songT3": "Concert & Amour !",
+      "songT3s": "Encouragement · amour",
+      "songT4": "Rap des 5 dialectes régionaux !",
+      "songT4s": "Séoul · Busan · Jeolla · Chungcheong · Jeju",
+      "kpopKicker": "🎤 CORÉEN DES FANS & CONCERTS K-POP · TOUCHEZ POUR ÉCOUTER",
+      "kpopTitle": "🎤 Coréen des fans & concerts K-Pop (100)",
+      "kpopSub": "100 phrases originales de fandom et de concerts — bias, billetterie, encore, fancams et paroles de fans. Touchez une carte et écoutez du vrai coréen.",
+      "showAllKpop": "Afficher toutes les 100 ↓",
+      "spotKindKpop": "Phrase de fan K-Pop"
+    },
+    "de": {
+      "tabKpop": "K-Pop (100)",
+      "metaHintKpop": "Tippe ▶ zum Anhören · 1.0x / 0.75x",
+      "emptyKpop": "Keine K-Pop-Zeile passt zu diesem Filter.",
+      "kpAll": "Alle (100)",
+      "kpBias": "Bias & Fan",
+      "kpConcert": "Konzert",
+      "kpStage": "Bühne & Fancam",
+      "kpTalk": "Fan-Worte",
+      "kpopNote": "Eigene Fan-Zeilen – keine Künstlernamen oder Songtexte",
+      "songKicker": "🎤 MITSINGEN · GRATIS",
+      "songTitle": "K-Pop-Koreanisch zum Mitsingen",
+      "songSub": "Vier kurze eigene, rechtefreie Lieder – wähle einen Track und sing mit!",
+      "songPlay": "Abspielen",
+      "songPause": "Pause",
+      "songLyrics": "Mitsing-Text",
+      "songNote": "Eigene Lieder für MalPop – 100 % rechtefrei",
+      "songTrackLabel": "Track",
+      "songT1": "Hallo & Reaktion!",
+      "songT1s": "Begrüßung · Reaktion",
+      "songT2": "Café & Shopping!",
+      "songT2s": "Bestellen · zahlen",
+      "songT3": "Konzert & Liebe!",
+      "songT3s": "Anfeuern · Liebe",
+      "songT4": "Dialekt-Rap aus 5 Regionen!",
+      "songT4s": "Seoul · Busan · Jeolla · Chungcheong · Jeju",
+      "kpopKicker": "🎤 K-POP-FAN- & KONZERT-KOREANISCH · TIPPEN ZUM ANHÖREN",
+      "kpopTitle": "🎤 K-Pop-Fan- & Konzert-Koreanisch (100)",
+      "kpopSub": "100 eigene Fandom- & Konzert-Sätze — Bias, Ticketing, Encore, Fancams und Fan-Worte. Tipp eine Karte an und hör echtes Koreanisch.",
+      "showAllKpop": "Alle 100 anzeigen ↓",
+      "spotKindKpop": "K-Pop-Fan-Zeile"
+    }
+  };
+  Object.keys(KPOP_I18N).forEach(function (code) {
+    if (!I18N[code]) return;
+    Object.keys(KPOP_I18N[code]).forEach(function (key) { I18N[code][key] = KPOP_I18N[code][key]; });
+  });
+  ['en', 'ja', 'zh', 'es', 'id', 'vi', 'ko', 'th', 'pt', 'fr', 'de'].forEach(function (code) { if (I18N[code]) I18N[code].c1Stat7 = '100 K-Pop'; });
 
   var HTML_LANG = { en: 'en', ja: 'ja', zh: 'zh-Hant', es: 'es', id: 'id', vi: 'vi', ko: 'ko', th: 'th', pt: 'pt-BR', fr: 'fr', de: 'de' };
 
@@ -1185,8 +1546,8 @@
     }
   };
 
-  /* ───────── 370-line catalog (catalog-data.js): 200 slang + 150 K-cinema + 4 phrases × 5 regions ───────── */
-  var CATALOG = window.MALPOP_CATALOG || { previewCount: 6, slang: [], cinema: [], phrases: [] };
+  /* ───────── 470-line catalog (catalog-data.js): 200 slang + 150 K-cinema + 100 K-Pop + 4 phrases × 5 regions ───────── */
+  var CATALOG = window.MALPOP_CATALOG || { previewCount: 6, slang: [], cinema: [], kpop: [], phrases: [] };
   var PHRASES = CATALOG.phrases || [];
   var PREVIEW_COUNT = CATALOG.previewCount || 6;
 
@@ -1202,7 +1563,7 @@
   var pendingFallback = null;
   var spotItem = null;
   var lastPickKey = null;
-  var filters = { slang: { cat: 'all', expanded: false }, cinema: { cat: 'all', expanded: false } };
+  var filters = { slang: { cat: 'all', expanded: false }, cinema: { cat: 'all', expanded: false }, kpop: { cat: 'all', expanded: false } };
 
   function $(sel) { return document.querySelector(sel); }
   function $$(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
@@ -1245,10 +1606,12 @@
     if (sg) sg.innerHTML = (CATALOG.slang || []).map(function (it) { return itemCardHTML(it, false); }).join('');
     var cn = $('#cinemaGrid');
     if (cn) cn.innerHTML = (CATALOG.cinema || []).map(function (it) { return itemCardHTML(it, true); }).join('');
+    var kg = $('#kpopGrid');
+    if (kg) kg.innerHTML = (CATALOG.kpop || []).map(function (it) { return itemCardHTML(it, false); }).join('');
   }
 
   function renderCatalogTexts() {
-    ['slang', 'cinema'].forEach(function (sec) {
+    ['slang', 'cinema', 'kpop'].forEach(function (sec) {
       var items = CATALOG[sec] || [];
       cardsOf(sec).forEach(function (card, i) {
         var it = items[i];
@@ -1261,6 +1624,114 @@
         if (phonEl) phonEl.textContent = cardPhon(it);
       });
     });
+  }
+
+  /* ───────── 🎤 K-Pop sing-along mini-player — 4 original, copyright-free tracks ─────────
+     assets/audio/kpop-song-01.mp3 (0:28), -02.mp3 (0:49), -03.mp3 (0:29), -04-dialects.mp3 (0:33) */
+  var SONG_TRACKS = [
+    { clip: 'kpop-song-01.mp3', dur: 28 },
+    { clip: 'kpop-song-02.mp3', dur: 49 },
+    { clip: 'kpop-song-03.mp3', dur: 29 },
+    { clip: 'kpop-song-04-dialects.mp3', dur: 33 }
+  ];
+  var songEl = null;
+  var songTrackIdx = 0;
+  var songBound = false;
+
+  function songFmt(sec) {
+    sec = Math.max(0, Math.floor(Number(sec) || 0));
+    return Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+  }
+  function songDuration() {
+    if (songEl && isFinite(songEl.duration) && songEl.duration > 0) return songEl.duration;
+    return SONG_TRACKS[songTrackIdx].dur;
+  }
+  function songPaintProgress() {
+    var cur = songEl ? songEl.currentTime : 0;
+    var dur = songDuration();
+    var pct = dur > 0 ? Math.min(100, (cur / dur) * 100) : 0;
+    var fill = $('#songProgFill');
+    if (fill) fill.style.width = pct + '%';
+    var bar = $('#songProg');
+    if (bar) {
+      bar.setAttribute('aria-valuemax', String(Math.round(dur)));
+      bar.setAttribute('aria-valuenow', String(Math.round(cur)));
+      bar.setAttribute('aria-valuetext', songFmt(cur) + ' / ' + songFmt(dur));
+    }
+    var tm = $('#songTime');
+    if (tm) tm.textContent = songFmt(cur) + ' / ' + songFmt(dur);
+  }
+  function songPaintButton() {
+    var btn = $('#songPlay');
+    if (!btn) return;
+    var playing = !!(songEl && !songEl.paused && !songEl.ended);
+    btn.classList.toggle('is-playing', playing);
+    var ico = btn.querySelector('.song-play-ico');
+    if (ico) ico.textContent = playing ? '❚❚' : '▶';
+    var lbl = btn.querySelector('.song-play-lbl');
+    if (lbl) lbl.textContent = playing ? t('songPause') : t('songPlay');
+    btn.setAttribute('aria-label', (playing ? t('songPause') : t('songPlay')) + ': ' + t('songT' + (songTrackIdx + 1)));
+  }
+  function songPaintTrack() {
+    $$('.song-track').forEach(function (b) {
+      var on = Number(b.getAttribute('data-song-track')) === songTrackIdx;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $$('[data-song-lyrics]').forEach(function (el) {
+      el.hidden = Number(el.getAttribute('data-song-lyrics')) !== songTrackIdx;
+    });
+    var now = $('#songNowTitle');
+    if (now) { now.setAttribute('data-i18n', 'songT' + (songTrackIdx + 1)); now.textContent = t('songT' + (songTrackIdx + 1)); }
+    var tr = $('#songTracks');
+    if (tr) tr.setAttribute('aria-label', t('songTrackLabel'));
+  }
+  function initSongPlayer() {
+    songEl = $('#songAudio');
+    if (!songEl || songBound) return;
+    songBound = true;
+    songEl.addEventListener('timeupdate', songPaintProgress);
+    songEl.addEventListener('loadedmetadata', songPaintProgress);
+    songEl.addEventListener('play', songPaintButton);
+    songEl.addEventListener('pause', songPaintButton);
+    songEl.addEventListener('ended', function () { songPaintButton(); songPaintProgress(); });
+    songEl.addEventListener('error', function () { songPaintButton(); });
+    songPaintTrack();
+    songPaintProgress();
+    songPaintButton();
+  }
+  function stopSong() {
+    if (songEl && !songEl.paused) { try { songEl.pause(); } catch (e) { /* ignore */ } }
+    songPaintButton();
+  }
+  function toggleSong() {
+    if (!songEl) songEl = $('#songAudio');
+    if (!songEl) return;
+    if (!songEl.paused && !songEl.ended) { try { songEl.pause(); } catch (e) { /* ignore */ } songPaintButton(); return; }
+    stopPlayback();
+    try { songEl.currentTime = 0; } catch (e) { /* ignore */ }
+    var p = null;
+    try { p = songEl.play(); } catch (e) { return; }
+    if (p && typeof p.then === 'function') p.catch(function () { songPaintButton(); });
+  }
+  function selectSongTrack(idx) {
+    if (!songEl) songEl = $('#songAudio');
+    if (!songEl) return;
+    idx = Math.max(0, Math.min(SONG_TRACKS.length - 1, idx || 0));
+    var wasPlaying = !songEl.paused && !songEl.ended;
+    songTrackIdx = idx;
+    songEl.src = AUDIO_BASE + SONG_TRACKS[idx].clip;
+    try { songEl.load(); } catch (e) { /* ignore */ }
+    songPaintTrack();
+    songPaintProgress();
+    if (wasPlaying) {
+      stopPlayback();
+      var p = null;
+      try { p = songEl.play(); } catch (e) { /* ignore */ }
+      if (p && typeof p.then === 'function') p.catch(function () { songPaintButton(); });
+    } else {
+      songPaintButton();
+    }
   }
 
   function toast(msg) {
@@ -1410,6 +1881,7 @@
 
   function playAudio(src, text, rate, btn) {
     stopPlayback();
+    stopSong();
     var a = getAudio();
     if (!a) { speakWebSpeech(text, rate, btn); return; }
 
@@ -1500,12 +1972,17 @@
   }
 
   /* ───────── Slang / K-cinema filters, show-all & random spotlight ───────── */
+  var GRID_ID = { slang: 'slangGrid', cinema: 'cinemaGrid', kpop: 'kpopGrid' };
+  var FILTER_ID = { slang: 'slangFilters', cinema: 'cinemaFilters', kpop: 'kpopFilters' };
+  var MORE_ID = { slang: 'slangMore', cinema: 'cinemaMore', kpop: 'kpopMore' };
+  var MORE_TEXT_KEY = { slang: 'showAllSlang', cinema: 'showAllCinema', kpop: 'showAllKpop' };
+
   function cardsOf(sec) {
-    return $$('#' + (sec === 'slang' ? 'slangGrid' : 'cinemaGrid') + ' .slang-card');
+    return $$('#' + (GRID_ID[sec] || 'cinemaGrid') + ' .slang-card');
   }
 
   function paintPills(sec) {
-    var row = $('#' + (sec === 'slang' ? 'slangFilters' : 'cinemaFilters'));
+    var row = $('#' + (FILTER_ID[sec] || 'cinemaFilters'));
     if (!row) return;
     $$('#' + row.id + ' .f-pill').forEach(function (b) {
       var on = b.getAttribute('data-filter') === filters[sec].cat;
@@ -1529,17 +2006,18 @@
       c.classList.toggle('is-hidden', !show);
     });
     paintPills(sec);
-    var more = $('#' + (sec === 'slang' ? 'slangMore' : 'cinemaMore'));
+    var more = $('#' + (MORE_ID[sec] || 'cinemaMore'));
     if (more) {
       more.hidden = matching <= PREVIEW_COUNT;
       more.setAttribute('aria-expanded', st.expanded ? 'true' : 'false');
-      more.textContent = st.expanded ? t('showLess') : t(sec === 'slang' ? 'showAllSlang' : 'showAllCinema');
+      more.textContent = st.expanded ? t('showLess') : t(MORE_TEXT_KEY[sec] || 'showAllCinema');
     }
   }
 
   function applyFilters() {
     applyFilter('slang');
     applyFilter('cinema');
+    applyFilter('kpop');
   }
 
   function spotDialectParts(spot) {
@@ -1568,7 +2046,7 @@
     $('#spotHangul').textContent = parts.ko || '';
     $('#spotPhon').textContent = parts.phon || '';
     $('#spotMeaning').textContent = parts.meaning || '';
-    $('#spotKind').textContent = t(spotItem.kind === 'cinema' ? 'spotKindCinema' : (spotItem.kind === 'dialect' ? 'spotKindDialect' : 'spotKindSlang'));
+    $('#spotKind').textContent = t(spotItem.kind === 'cinema' ? 'spotKindCinema' : (spotItem.kind === 'dialect' ? 'spotKindDialect' : (spotItem.kind === 'kpop' ? 'spotKindKpop' : 'spotKindSlang')));
   }
 
   var spotOpener = null;
@@ -1611,6 +2089,9 @@
     });
     (CATALOG.cinema || []).forEach(function (it, i) {
       pool.push({ kind: 'cinema', idx: i, clip: it.clip, ko: it.ko, key: 'cinema:' + it.id });
+    });
+    (CATALOG.kpop || []).forEach(function (it, i) {
+      pool.push({ kind: 'kpop', idx: i, clip: it.clip, ko: it.ko, key: 'kpop:' + it.id });
     });
     PHRASES.forEach(function (ph, pi) {
       REGION_ORDER.forEach(function (rid) {
@@ -1690,6 +2171,8 @@
     renderCatalogTexts();
     applyFilters();
     syncSpot();
+    songPaintTrack();
+    songPaintButton();
     if (speaking && activeBtn) setSpeaking(true, activeBtn);
     try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
   }
@@ -1740,8 +2223,8 @@
       playAudio(AUDIO_BASE + card.getAttribute('data-clip'), card.getAttribute('data-ko'), rate, b);
     });
 
-    ['slang', 'cinema'].forEach(function (sec) {
-      var row = $('#' + (sec === 'slang' ? 'slangFilters' : 'cinemaFilters'));
+    ['slang', 'cinema', 'kpop'].forEach(function (sec) {
+      var row = $('#' + (FILTER_ID[sec] || 'cinemaFilters'));
       if (row) row.addEventListener('click', function (e) {
         var b = e.target && e.target.closest ? e.target.closest('.f-pill') : null;
         if (!b) return;
@@ -1752,12 +2235,19 @@
         stopPlayback();
         applyFilter(sec);
       });
-      var more = $('#' + (sec === 'slang' ? 'slangMore' : 'cinemaMore'));
+      var more = $('#' + (MORE_ID[sec] || 'cinemaMore'));
       if (more) more.addEventListener('click', function () {
         filters[sec].expanded = !filters[sec].expanded;
         applyFilter(sec);
       });
     });
+
+    var songPlayBtn = $('#songPlay');
+    if (songPlayBtn) songPlayBtn.addEventListener('click', toggleSong);
+    $$('.song-track').forEach(function (b) {
+      b.addEventListener('click', function () { selectSongTrack(Number(b.getAttribute('data-song-track')) || 0); });
+    });
+    initSongPlayer();
 
     var rand = $('#randomBtn');
     if (rand) rand.addEventListener('click', randomPick);

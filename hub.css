@@ -413,3 +413,53 @@ body.spot-open { overflow: hidden; }
   .sound-card.is-speaking .sc-wave, .slang-card.is-speaking .sl-wave { opacity: 1; }
   .sound-card.is-speaking .sc-wave i, .slang-card.is-speaking .sl-wave i { animation: none !important; height: 14px; }
 }
+
+/* ───────── 🎤 K-Pop Fan & Concert Korean (100) + 4-track sing-along mini-player ───────── */
+.kpop-sec { padding-top: 8px; }
+.song-card { position: relative; z-index: 1; margin-top: 20px; padding: 18px 20px 16px; border-radius: 22px; border: 1px solid #F4D0E0; background: linear-gradient(135deg, #FFF7FB 0%, #FDEBF3 100%); box-shadow: var(--shadow); }
+.song-head { display: flex; flex-direction: column; gap: 4px; }
+.song-kicker { align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 800; letter-spacing: .05em; color: #8A1B4E; background: #fff; padding: 4px 10px; border-radius: 999px; line-height: 1.1; }
+.song-title { font-size: clamp(19px, 2.4vw, 24px); font-weight: 800; letter-spacing: -.025em; line-height: 1.25; color: var(--ink); }
+.song-sub { font-size: 13.5px; font-weight: 600; color: var(--ink-2); line-height: 1.5; }
+.song-player { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.song-play { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 10px 18px; border-radius: 999px; background: #A81F62; color: #fff; font-size: 13.5px; font-weight: 800; letter-spacing: -.01em; box-shadow: 0 8px 16px -10px rgba(168,31,98,.9); transition: transform .12s, background .15s; }
+.song-play:active { transform: scale(.97); }
+.song-play.is-playing { background: var(--ink); }
+.song-play .song-play-ico { font-size: 11px; line-height: 1; }
+.song-now { flex: 1; min-width: 0; }
+.song-now-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.song-now-title { font-size: 14px; font-weight: 800; color: var(--ink); line-height: 1.25; min-width: 0; }
+.song-time { flex: none; font-size: 12.5px; font-weight: 800; color: #7A1A48; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.song-bar { margin-top: 7px; height: 8px; border-radius: 999px; background: #F3D5E4; overflow: hidden; }
+.song-bar-fill { display: block; height: 100%; width: 0%; border-radius: 999px; background: #A81F62; transition: width .2s linear; }
+.song-tracks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
+.song-track { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 9px 10px; border-radius: 16px; background: #fff; border: 1.5px solid #F2C9DC; text-align: left; transition: border-color .15s, box-shadow .15s; }
+.song-track:hover { border-color: #A81F62; }
+.song-track .st-num { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #FBE1EE; color: #8A1B4E; font-size: 12px; font-weight: 800; display: grid; place-items: center; line-height: 1; }
+.song-track .st-txt { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 1px; }
+.song-track .st-txt b { font-size: 12.5px; font-weight: 800; color: var(--ink); line-height: 1.25; overflow-wrap: anywhere; }
+.song-track .st-txt small { font-size: 11.5px; font-weight: 700; color: var(--ink-2); line-height: 1.3; overflow-wrap: anywhere; }
+.song-track .st-dur { flex: none; font-size: 12px; font-weight: 800; color: var(--ink-3); }
+.song-track.is-active { border-color: #A81F62; box-shadow: 0 8px 18px -14px rgba(168,31,98,.9); }
+.song-track.is-active .st-num { background: #A81F62; color: #fff; }
+.song-lyrics-box { margin-top: 12px; border-radius: 16px; background: #fff; border: 1.5px solid #F2C9DC; }
+.song-lyrics-box summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 10px 14px; font-size: 13px; font-weight: 800; color: #8A1B4E; }
+.song-lyrics-box summary::-webkit-details-marker { display: none; }
+.song-lyrics-box summary::after { content: '▾'; font-size: 12px; color: #8A1B4E; transition: transform .2s; }
+.song-lyrics-box[open] summary::after { transform: rotate(180deg); }
+.song-lyrics { padding: 2px 14px 14px; }
+.song-ly-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; }
+.song-ly-list li { display: flex; flex-direction: column; gap: 1px; padding: 6px 10px; border-radius: 10px; background: #FFF5FA; }
+.ly-ko { font-size: 14.5px; font-weight: 800; color: var(--ink); line-height: 1.35; }
+.ly-ro { font-size: 12.5px; font-weight: 700; color: #8A1B4E; line-height: 1.35; }
+.song-note { margin-top: 10px; font-size: 12px; font-weight: 700; color: var(--ink-3); line-height: 1.4; }
+@media (max-width: 860px) {
+  .song-tracks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .song-card { padding: 15px 15px 13px; border-radius: 18px; margin-top: 16px; }
+  .song-tracks { gap: 6px; }
+  .song-track { min-height: 48px; padding: 8px 8px; border-radius: 14px; }
+  .song-ly-list { grid-template-columns: 1fr; }
+  .song-title { font-size: 19px; }
+}
