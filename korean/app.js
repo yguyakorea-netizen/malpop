@@ -1,12 +1,14 @@
-/* MalPop Korean — prototype app logic (EN | 日本語)
+/* MalPop Korean — prototype app logic (EN | 日本語 | 中文)
    Data: data-dialects.js (100 expressions, 5 regions, 20 compare sets)
          data-survival.js (50 survival expressions, 5 categories, 3 free + 7 pro)
+         ../catalog-data.js (50 viral slang + 30 original K-cinema lines, 80 bundled MP3s in ../assets/audio/)
 */
 (function () {
   'use strict';
 
   var D = window.MALPOP_KR_DIALECTS;
   var S = window.MALPOP_KR_SURVIVAL;
+  var CAT = window.MALPOP_CATALOG || null;
   if (!D || !S) { console.error('MalPop Korean: data files failed to load'); return; }
 
   var LS_PHON = 'malpop_kr_phon_v1';
@@ -19,15 +21,32 @@
     en: {
       docTitle: 'MalPop Korean — Learn Real Korean & Regional Dialects',
       heroTitle: 'Speak real Korean,<br>one pop at a time.',
-      heroSub: '100 regional dialects · 50 survival phrases',
+      heroSub: '100 regional dialects · 50 survival phrases · 50 slang · 30 K-cinema',
       phonTitle: 'Easy Phonetic',
       phonSample: '“bop moot-nah?” style',
       tabDialects: 'Real Dialects (100)',
       tabSurvival: 'Survival Korean (50)',
       tabCompare: 'Compare Regions',
+      tabSlang: 'Slang (50)',
+      tabCinema: 'Cinema (30)',
       metaHintDialect: 'Tap 🔊 to hear it',
       metaHintSurvival: 'First 3 free in every category',
+      metaHintSlang: 'Tap ▶ to hear it · 1.0x / 0.75x',
+      metaHintCinema: 'Tap ▶ to hear it · 1.0x / 0.75x',
       emptyDialect: 'No expressions match those filters.',
+      emptySlang: 'No slang matches that filter.',
+      emptyCinema: 'No cinema lines match that mood.',
+      slAll: 'All (50)',
+      slOmg: 'OMG',
+      slFood: 'Food & Fun',
+      slMood: 'Mood',
+      slTrend: 'Trend',
+      cnAll: 'All (30)',
+      cnRomance: 'Romance',
+      cnDrama: 'Drama',
+      cnComfort: 'Comfort',
+      cinemaNote: 'Original lines — not from any real movie',
+      toastPackFail: 'Audio didn’t play — tap again.',
       compareTitle: 'Same phrase, five flavors',
       compareIntro: 'Tap any phrase to see how <b>Seoul · Busan · Jeolla · Chungcheong · Jeju</b> say the exact same thing.',
       footNote: 'MalPop Korean · Prototype preview — no real payments',
@@ -95,15 +114,32 @@
     ja: {
       docTitle: 'MalPop Korean — 本物の韓国語と方言をひとくちずつ',
       heroTitle: '本物の韓国語を、<br>ひとくちずつ。',
-      heroSub: '地域の方言 100 · サバイバル韓国語 50',
+      heroSub: '地域の方言 100 · サバイバル韓国語 50 · スラング 50 · Kシネマ 30',
       phonTitle: 'かんたん発音',
       phonSample: '「パプ ムンナ？」みたいに',
       tabDialects: 'リアル方言 (100)',
       tabSurvival: 'サバイバル韓国語 (50)',
       tabCompare: '地域くらべ',
+      tabSlang: 'スラング (50)',
+      tabCinema: 'Kシネマ (30)',
       metaHintDialect: '🔊 をタップして聞く',
       metaHintSurvival: '各カテゴリ最初の3つは無料',
+      metaHintSlang: '▶ をタップして聞く · 1.0x / 0.75x',
+      metaHintCinema: '▶ をタップして聞く · 1.0x / 0.75x',
       emptyDialect: '条件に合うフレーズがありません。',
+      emptySlang: '条件に合うスラングがありません。',
+      emptyCinema: 'その気分に合うセリフがありません。',
+      slAll: 'すべて (50)',
+      slOmg: 'OMG',
+      slFood: 'グルメ・遊び',
+      slMood: '気分',
+      slTrend: 'トレンド',
+      cnAll: 'すべて (30)',
+      cnRomance: 'ロマンス',
+      cnDrama: 'ドラマ',
+      cnComfort: '癒し',
+      cinemaNote: 'オリジナル台詞 — 実際の映画の引用ではありません',
+      toastPackFail: '音声を再生できませんでした — もう一度タップしてね。',
       compareTitle: '同じ意味、5つの味',
       compareIntro: 'フレーズをタップすると、<b>ソウル・釜山・全羅道・忠清道・済州島</b>での言い方を並べて比べられます。',
       footNote: 'MalPop Korean · プロトタイプ — 実際の決済はありません',
@@ -171,15 +207,32 @@
     zh: {
       docTitle: 'MalPop Korean — 學會真正的韓語與方言',
       heroTitle: '說出真正的韓語，<br>一口一口學會。',
-      heroSub: '100 句地方方言 · 50 句生存韓語',
+      heroSub: '100 句地方方言 · 50 句生存韓語 · 50 句流行語 · 30 句 K-Cinema',
       phonTitle: '注音發音',
       phonSample: '像「帕普 莫勾搜喲？」這樣',
       tabDialects: '真實方言 (100)',
       tabSurvival: '生存韓語 (50)',
       tabCompare: '地區對比',
+      tabSlang: '流行語 (50)',
+      tabCinema: 'K-Cinema (30)',
       metaHintDialect: '點 🔊 聆聽發音',
       metaHintSurvival: '每類前 3 句免費',
+      metaHintSlang: '點 ▶ 聆聽 · 1.0x / 0.75x',
+      metaHintCinema: '點 ▶ 聆聽 · 1.0x / 0.75x',
       emptyDialect: '沒有符合條件的句子。',
+      emptySlang: '沒有符合條件的流行語。',
+      emptyCinema: '沒有符合這個心情的台詞。',
+      slAll: '全部 (50)',
+      slOmg: 'OMG',
+      slFood: '美食・玩樂',
+      slMood: '心情',
+      slTrend: '潮流',
+      cnAll: '全部 (30)',
+      cnRomance: '浪漫',
+      cnDrama: '戲劇',
+      cnComfort: '療癒',
+      cinemaNote: '原創台詞 — 不是任何真實電影的台詞',
+      toastPackFail: '語音沒有播放 — 再點一次試試。',
       compareTitle: '同一句話，五種味道',
       compareIntro: '點選任一句子，看看<b>首爾 · 釜山 · 全羅道 · 忠清道 · 濟州島</b>各自怎麼說。',
       footNote: 'MalPop Korean · 原型預覽 — 不會真的收費',
@@ -476,6 +529,141 @@
     $('#compareList').innerHTML = html;
   }
 
+  /* ───────── Slang (50) & Cinema (30) packs — ../catalog-data.js + bundled MP3s ───────── */
+  var CAT_SLANG = (CAT && CAT.slang) || [];
+  var CAT_CINEMA = (CAT && CAT.cinema) || [];
+  var PACK_AUDIO_BASE = '../assets/audio/';
+  var slangFilter = 'all';
+  var cinemaFilter = 'all';
+  var packAudio = null;
+  var packBtn = null;
+  var packCard = null;
+  var packToken = 0;
+
+  function packTag(it) { return (it.tag && (it.tag[lang] || it.tag.en)) || ''; }
+  function packMeaning(it) { return (it.meaning && (it.meaning[lang] || it.meaning.en)) || ''; }
+  function packPhon(it) { return lang === 'ja' ? it.kana : lang === 'zh' ? it.zhPhon : it.easy; }
+
+  function packCardHTML(it, kind) {
+    var isCinema = kind === 'cinema';
+    var theme = it.theme || (isCinema ? 's-ink' : 's-coral');
+    return '<article class="card pack-card' + (isCinema ? ' pack-cinema' : '') + ' ' + esc(theme) + '" data-pack="' + kind + '" data-id="' + esc(it.id) + '" data-clip="' + esc(it.clip) + '" data-cat="' + esc(it.cat) + '">' +
+      '<div class="card-top">' +
+        '<span class="chip pack-tag notranslate" translate="no"><span class="pack-emoji" aria-hidden="true">' + esc(it.emoji) + '</span>' + esc(packTag(it)) + '</span>' +
+        '<span class="pack-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>' +
+      '</div>' +
+      '<div class="ko-row">' +
+        '<h3 class="hangul notranslate" lang="ko" translate="no">' + esc(it.ko) + '</h3>' +
+        '<button class="speak-big pack-play" type="button" data-rate="1" aria-label="' + esc(t('listen')) + ': ' + esc(it.ko) + '">🔊</button>' +
+      '</div>' +
+      '<p class="phonetic notranslate" translate="no">' + esc(packPhon(it)) + '</p>' +
+      '<p class="meaning notranslate" translate="no">' + esc(packMeaning(it)) + '</p>' +
+      '<div class="actions">' +
+        '<button class="act act-primary pack-play" type="button" data-rate="1">' + esc(t('actListen')) + '</button>' +
+        '<button class="act act-soft pack-play" type="button" data-rate="0.75">' + esc(t('actSlow')) + '</button>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function packPillsHTML(kind) {
+    var cur = kind === 'slang' ? slangFilter : cinemaFilter;
+    var defs = kind === 'slang'
+      ? [['all', t('slAll')], ['omg', t('slOmg')], ['food', t('slFood')], ['mood', t('slMood')], ['trend', t('slTrend')]]
+      : [['all', t('cnAll')], ['romance', t('cnRomance')], ['drama', t('cnDrama')], ['comfort', t('cnComfort')]];
+    return defs.map(function (d) {
+      var on = cur === d[0];
+      return '<button class="pill' + (on ? ' is-active' : '') + '" type="button" data-pack-cat="' + d[0] + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(d[1]) + '</button>';
+    }).join('');
+  }
+
+  function renderSlang() {
+    var items = CAT_SLANG.filter(function (it) { return slangFilter === 'all' || it.cat === slangFilter; });
+    $('#slangPills').innerHTML = packPillsHTML('slang');
+    $('#slangList').innerHTML = items.map(function (it) { return packCardHTML(it, 'slang'); }).join('');
+    $('#slangCount').textContent = tFn('countExpr', items.length);
+    $('#slangEmpty').hidden = items.length > 0;
+  }
+
+  function renderCinema() {
+    var items = CAT_CINEMA.filter(function (it) { return cinemaFilter === 'all' || it.cat === cinemaFilter; });
+    $('#cinemaPills').innerHTML = packPillsHTML('cinema');
+    $('#cinemaList').innerHTML = items.map(function (it) { return packCardHTML(it, 'cinema'); }).join('');
+    $('#cinemaCount').textContent = tFn('countExpr', items.length);
+    $('#cinemaEmpty').hidden = items.length > 0;
+  }
+
+  /* Pack cards play the real bundled MP3s (../assets/audio/*.mp3) at 1.0x or 0.75x. */
+  function clearPackUI() {
+    if (packBtn) packBtn.classList.remove('is-playing');
+    if (packCard) packCard.classList.remove('is-playing');
+    packBtn = null;
+    packCard = null;
+  }
+
+  function stopPackAudio() {
+    packToken++;
+    if (packAudio) {
+      try { packAudio.pause(); } catch (e) { /* ignore */ }
+    }
+    clearPackUI();
+  }
+
+  function stopSpeech() {
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* ignore */ }
+    if (playingBtn) { playingBtn.classList.remove('is-playing'); playingBtn = null; }
+    playToken++;
+  }
+
+  function getPackAudio() {
+    if (packAudio) return packAudio;
+    if (typeof window.Audio === 'undefined') return null;
+    packAudio = new window.Audio();
+    packAudio.preload = 'auto';
+    packAudio.addEventListener('ended', function () { clearPackUI(); });
+    packAudio.addEventListener('error', function () {
+      if (packBtn) { clearPackUI(); showToast(t('toastPackFail')); }
+    });
+    return packAudio;
+  }
+
+  function playPack(btn) {
+    var card = btn.closest('.pack-card');
+    if (!card) return;
+    var clip = card.getAttribute('data-clip');
+    var rate = parseFloat(btn.getAttribute('data-rate') || '1') || 1;
+    stopSpeech();
+    stopPackAudio();
+    var a = getPackAudio();
+    if (!a) { showToast(t('toastPackFail')); return; }
+    var token = ++packToken;
+    try { a.pause(); } catch (e) { /* ignore */ }
+    a.src = PACK_AUDIO_BASE + clip;
+    a.defaultPlaybackRate = rate;
+    a.playbackRate = rate;
+    try {
+      a.preservesPitch = true;
+      a.mozPreservesPitch = true;
+      a.webkitPreservesPitch = true;
+    } catch (e) { /* ignore */ }
+    try { a.currentTime = 0; } catch (e) { /* ignore */ }
+    packBtn = btn;
+    packCard = card;
+    btn.classList.add('is-playing');
+    card.classList.add('is-playing');
+    var p = null;
+    var threw = false;
+    try { p = a.play(); } catch (e) { threw = true; }
+    if (threw) { clearPackUI(); showToast(t('toastPackFail')); return; }
+    if (p && typeof p.then === 'function') {
+      p.catch(function (err) {
+        if (token !== packToken) return;
+        if (err && (err.name === 'AbortError' || err.name === 'NotAllowedError')) { clearPackUI(); return; }
+        clearPackUI();
+        showToast(t('toastPackFail'));
+      });
+    }
+  }
+
   function toggleCompare(n) {
     openSet = (openSet === n) ? null : n;
     $$('#compareList .cmp-card').forEach(function (card) {
@@ -489,15 +677,18 @@
   }
 
   /* ───────── Tabs & language ───────── */
+  var TABS = ['dialects', 'survival', 'compare', 'slang', 'cinema'];
   function setTab(tab) {
-    if (tab !== 'dialects' && tab !== 'survival' && tab !== 'compare') return;
+    if (TABS.indexOf(tab) === -1) return;
     activeTab = tab;
+    stopPackAudio();
+    stopSpeech();
     $$('.mode-tab').forEach(function (b) {
       var on = b.getAttribute('data-tab') === tab;
       b.classList.toggle('is-active', on);
       b.setAttribute('aria-selected', on ? 'true' : 'false');
     });
-    ['dialects', 'survival', 'compare'].forEach(function (id) {
+    TABS.forEach(function (id) {
       $('#panel-' + id).hidden = (id !== tab);
     });
     window.scrollTo(0, 0);
@@ -506,6 +697,8 @@
   function setLang(next) {
     lang = (next === 'ja' || next === 'zh') ? next : 'en';
     store.set(LS_LANG, lang);
+    stopPackAudio();
+    stopSpeech();
     applyStaticI18n();
     renderRegionPills();
     renderSitPills();
@@ -513,6 +706,8 @@
     renderCatPills();
     renderSurvival();
     renderCompare();
+    renderSlang();
+    renderCinema();
     updateStreakBadge();
     if (!$('#repeatModal').hidden) renderRepeat();
   }
@@ -567,6 +762,7 @@
 
   function speak(text, rate, onEnd) {
     rate = rate || 1;
+    stopPackAudio();
     var done = false;
     function finish() {
       if (done) return;
@@ -958,6 +1154,18 @@
     var cmpToggle = tgt.closest('[data-cmp-toggle]');
     if (cmpToggle) { toggleCompare(Number(cmpToggle.getAttribute('data-cmp-toggle'))); return; }
 
+    var packCatPill = tgt.closest('#slangPills .pill, #cinemaPills .pill');
+    if (packCatPill) {
+      var packCat = packCatPill.getAttribute('data-pack-cat') || 'all';
+      stopPackAudio();
+      if (tgt.closest('#slangPills')) { slangFilter = packCat; renderSlang(); }
+      else { cinemaFilter = packCat; renderCinema(); }
+      return;
+    }
+
+    var packPlayBtn = tgt.closest('.pack-play');
+    if (packPlayBtn) { playPack(packPlayBtn); return; }
+
     var repAgain = tgt.closest('[data-rep-again]');
     if (repAgain) { rep.complete = false; rep.step = 1; renderRepeat(); return; }
 
@@ -1013,6 +1221,8 @@
     renderCatPills();
     renderSurvival();
     renderCompare();
+    renderSlang();
+    renderCinema();
     updateStreakBadge();
     updateRepCount();
   }
@@ -1058,6 +1268,18 @@
     openRepeat: openRepeat,
     openPro: openPro,
     closeModal: closeModal,
+    getPack: function () {
+      return {
+        slang: CAT_SLANG.length,
+        cinema: CAT_CINEMA.length,
+        slangFilter: slangFilter,
+        cinemaFilter: cinemaFilter,
+        src: packAudio ? packAudio.src : '',
+        rate: packAudio ? packAudio.playbackRate : null,
+        paused: packAudio ? packAudio.paused : true,
+        playing: !!packBtn
+      };
+    },
     ADMOB_BANNER_ID: ADMOB_BANNER_ID,
     initAdMob: initAdMob
   };
