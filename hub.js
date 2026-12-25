@@ -1,4 +1,4 @@
-/* MalPop unified hub — 4-way language switcher + live Seoul/Busan/Jeju sound teaser */
+/* MalPop unified hub — 4-way language switcher + live 5-region Korean audio teaser (bundled MP3) */
 (function () {
   'use strict';
 
@@ -19,16 +19,18 @@
       cta2Sub: '한국인용 · EN · 中文 · 日本語',
       heroTrust: 'Free web preview · No sign-up · Works on iPhone & Android browsers',
       artCaption: 'Seoul Hanok café · real-life Korean, one sip at a time',
-      artChip: '🎧 Tap to hear Seoul vs Busan vs Jeju ↓',
+      artChip: '🎧 Tap to hear 5 Korean regions ↓',
       teaserKicker: 'TRY IT NOW · NO INSTALL',
-      teaserTitle: 'Seoul vs Busan vs Jeju!',
-      teaserSub: 'Same phrase, three flavors. Pick a phrase, tap a region, and press play — real Korean speech right in your browser.',
+      teaserTitle: 'Seoul vs Busan vs Jeolla vs Chungcheong vs Jeju!',
+      teaserSub: 'Same phrase, five flavors. Pick a phrase, tap a region, and press play — real Korean audio plays in every browser, even in-app.',
       teaserPick1: '1 · Pick a phrase',
       teaserPick2: '2 · Pick a region',
-      ttsNote: "Audio uses your browser's built-in Korean voice (Web Speech).",
+      ttsNote: 'Real Korean audio clips — plays in every browser, even inside in-app browsers.',
       play1x: '1.0x Listen',
       playSlow: '0.75x Slow',
-      ttsUnsupported: "This browser can't play speech — read the phonetic out loud!",
+      playing: 'Playing…',
+      tapAgain: 'Tap again to play audio',
+      ttsUnsupported: "This browser can't play audio — read the phonetic out loud!",
       appsKicker: 'TWO APPS · ONE HOME',
       appsTitle: 'Pick the MalPop that fits you',
       appsSub: 'Both are in Google Play review right now — the full web demos are open to everyone today.',
@@ -75,15 +77,17 @@
       cta2Sub: '韓国語話者向け · EN · 中文 · 日本語',
       heroTrust: '無料Webプレビュー · 登録不要 · iPhone・Androidのブラウザで動作',
       artCaption: 'ソウルの韓屋カフェ · ひと口ごとにリアル韓国語',
-      artChip: '🎧 ソウル vs 釜山 vs 済州を聴いてみる ↓',
+      artChip: '🎧 5地域の韓国語を聴いてみる ↓',
       teaserKicker: '今すぐ体験 · インストール不要',
-      teaserTitle: 'ソウル vs 釜山 vs 済州！',
-      teaserSub: '同じ意味でも、3つの味わい。フレーズを選んで地域をタップし、再生ボタンを押すだけ — ブラウザで本物の韓国語が鳴ります。',
+      teaserTitle: 'ソウル vs 釜山 vs 全羅道 vs 忠清道 vs 済州！',
+      teaserSub: '同じ意味でも、5つの味わい。フレーズを選んで地域をタップし、再生ボタンを押すだけ — アプリ内ブラウザでも本物の韓国語が鳴ります。',
       teaserPick1: '1 · フレーズを選ぶ',
       teaserPick2: '2 · 地域を選ぶ',
-      ttsNote: '音声はブラウザ内蔵の韓国語音声（Web Speech）を使用します。',
+      ttsNote: '本物の韓国語音声クリップ — アプリ内ブラウザでも再生できます。',
       play1x: '1.0x 再生',
       playSlow: '0.75x スロー',
+      playing: '再生中…',
+      tapAgain: 'もう一度タップして音声を再生',
       ttsUnsupported: 'このブラウザは音声再生に対応していません — 発音を見ながら声に出してみましょう！',
       appsKicker: '2つのアプリ · ひとつの入り口',
       appsTitle: 'あなたに合う MalPop を',
@@ -131,15 +135,17 @@
       cta2Sub: '韓語使用者 · EN · 中文 · 日本語',
       heroTrust: '免費網頁預覽 · 免註冊 · iPhone 與 Android 瀏覽器都能用',
       artCaption: '首爾韓屋咖啡館 · 一口一句真實韓語',
-      artChip: '🎧 聽聽首爾 vs 釜山 vs 濟州 ↓',
+      artChip: '🎧 聽聽 5 個地區的韓語 ↓',
       teaserKicker: '立即試聽 · 免安裝',
-      teaserTitle: '首爾 vs 釜山 vs 濟州！',
-      teaserSub: '同一句話，三種口音。選一句、點地區、按播放 — 瀏覽器直接播放真實韓語。',
+      teaserTitle: '首爾 vs 釜山 vs 全羅道 vs 忠清道 vs 濟州！',
+      teaserSub: '同一句話，五種口音。選一句、點地區、按播放 — 在 App 內建瀏覽器也能播放真實韓語語音。',
       teaserPick1: '1 · 選一句',
       teaserPick2: '2 · 選地區',
-      ttsNote: '語音使用瀏覽器內建的韓語語音（Web Speech）。',
+      ttsNote: '真實韓語語音檔 — 在 App 內建瀏覽器也能播放。',
       play1x: '1.0x 播放',
       playSlow: '0.75x 慢速',
+      playing: '播放中…',
+      tapAgain: '再點一次即可播放語音',
       ttsUnsupported: '此瀏覽器不支援語音播放 — 看著拼音大聲唸出來吧！',
       appsKicker: '兩個 App · 同一個入口',
       appsTitle: '選擇適合你的 MalPop',
@@ -177,7 +183,7 @@
     },
     ko: {
       docTitle: 'MalPop — 하루 1분, 진짜 한국어와 영·중·일',
-      docDesc: 'MalPop — 서울·부산·제주 실제 사투리 100개와 여행 생존 한국어 50문장, 그리고 말팝(3,000문장·300패턴·AI 튜터 6명)을 브라우저에서 바로 체험. 무료 웹 데모, 설치 없음.',
+      docDesc: 'MalPop — 서울·부산·전라·충청·제주 실제 사투리 100개와 여행 생존 한국어 50문장, 그리고 말팝(3,000문장·300패턴·AI 튜터 6명)을 브라우저에서 바로 체험. 무료 웹 데모, 설치 없음.',
       heroEyebrow: 'NEW · 웹 데모 공개 — 설치 없이 바로',
       heroH1: '하루 1분, <span class="hl">진짜 한국어</span> —<br>그리고 영·중·일까지',
       heroSub: '서울·부산·전라·충청·제주 실제 사투리 100개, 여행 생존 한국어 50문장, 그리고 한국인을 위한 영·중·일 상황 표현 3,000개. 두 앱 모두 설치 없이 지금 브라우저에서 바로 체험해 보세요.',
@@ -187,15 +193,17 @@
       cta2Sub: '한국인용 · EN · 中文 · 日本語',
       heroTrust: '무료 웹 미리보기 · 가입 없음 · 아이폰·안드로이드 브라우저에서 동작',
       artCaption: '서울 한옥 카페 · 한 모금에 한마디',
-      artChip: '🎧 서울 vs 부산 vs 제주 들어보기 ↓',
+      artChip: '🎧 5개 지역 한국어 들어보기 ↓',
       teaserKicker: '지금 바로 · 설치 없이',
-      teaserTitle: '서울 vs 부산 vs 제주!',
-      teaserSub: '같은 말도 지역마다 다른 맛. 문장을 고르고 지역을 누른 뒤 재생만 누르면, 브라우저에서 바로 한국어 음성이 나옵니다.',
+      teaserTitle: '서울 vs 부산 vs 전라 vs 충청 vs 제주!',
+      teaserSub: '같은 말도 지역마다 다섯 가지 맛. 문장을 고르고 지역을 누른 뒤 재생만 누르면, 인앱 브라우저에서도 바로 한국어 음성이 나옵니다.',
       teaserPick1: '1 · 문장 고르기',
       teaserPick2: '2 · 지역 고르기',
-      ttsNote: '음성은 브라우저 내장 한국어 음성(Web Speech)을 사용해요.',
+      ttsNote: '진짜 한국어 음성 파일 — 인앱 브라우저에서도 바로 재생돼요.',
       play1x: '1.0x 듣기',
       playSlow: '0.75x 천천히',
+      playing: '재생 중…',
+      tapAgain: '한 번 더 누르면 소리가 나요',
       ttsUnsupported: '이 브라우저는 음성 재생을 지원하지 않아요 — 발음을 소리 내어 읽어 보세요!',
       appsKicker: '두 앱 · 한 곳에서',
       appsTitle: '내게 맞는 MalPop 고르기',
@@ -236,7 +244,7 @@
   var HTML_LANG = { en: 'en', ja: 'ja', zh: 'zh-Hant', ko: 'ko' };
 
   /* ───────── Teaser data — verbatim from play-apps/malpop-korean/www/data-dialects.js ───────── */
-  var REGION_ORDER = ['seoul', 'gyeongsang', 'jeju'];
+  var REGION_ORDER = ['seoul', 'gyeongsang', 'jeolla', 'chungcheong', 'jeju'];
   var REGIONS = {
     seoul: {
       cls: 'r-seoul', flag: '🏙️',
@@ -248,6 +256,16 @@
       name: { en: 'Busan · Gyeongsang', ja: '釜山・慶尚道', zh: '釜山・慶尚道', ko: '부산 · 경상도' },
       vibe: { en: 'Bold & warm-hearted', ja: '直球で心は熱い', zh: '直率又熱情', ko: '시원하고 정 많은 말투' }
     },
+    jeolla: {
+      cls: 'r-jeolla', flag: '🌾',
+      name: { en: 'Jeolla', ja: '全羅道', zh: '全羅道', ko: '전라도' },
+      vibe: { en: 'Melodic & affectionate', ja: 'おだやかで情が深い', zh: '柔和又深情', ko: '정겹고 구수한 전라도 말투' }
+    },
+    chungcheong: {
+      cls: 'r-chungcheong', flag: '🍃',
+      name: { en: 'Chungcheong', ja: '忠清道', zh: '忠清道', ko: '충청도' },
+      vibe: { en: 'Slow & easygoing', ja: 'のんびりマイペース', zh: '慢悠悠又從容', ko: '느긋하고 여유로운 충청도 말투' }
+    },
     jeju: {
       cls: 'r-jeju', flag: '🍊',
       name: { en: 'Jeju', ja: '済州島', zh: '濟州島', ko: '제주' },
@@ -257,29 +275,35 @@
 
   var PHRASES = [
     {
-      emoji: '🍚',
+      emoji: '🍚', clip: 'set1',
       label: { en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', ko: '밥 먹었어요?' },
       items: {
         seoul: { ko: '밥 먹었어요?', easy: 'bop mug-uh-ssuh-yo?', kana: 'パプ モゴッソヨ？', zhPhon: '帕普 莫勾搜喲？', roman: 'bap meogeosseoyo?', en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', standard: '밥 먹었어요?' },
         gyeongsang: { ko: '밥 뭇나?', easy: 'bop moot-nah?', kana: 'パプ ムンナ？', zhPhon: '帕普 穆納？', roman: 'bap mutna?', en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', standard: '밥 먹었어요?' },
+        jeolla: { ko: '밥 묵었어?', easy: 'bop mug-uh-suh?', kana: 'パプ ムゴッソ？', zhPhon: '帕普 穆勾搜？', roman: 'bap mugeosseo?', en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', standard: '밥 먹었어요?' },
+        chungcheong: { ko: '밥 먹었슈?', easy: 'bop mug-uh-ssyoo?', kana: 'パプ モゴッシュ？', zhPhon: '帕普 莫勾修？', roman: 'bap meogeossyu?', en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', standard: '밥 먹었어요?' },
         jeju: { ko: '밥 먹었수과?', easy: 'bop mug-uh-ssu-gwah?', kana: 'パプ モゴッスグァ？', zhPhon: '帕普 莫勾蘇瓜？', roman: 'bap meogeotsugwa?', en: 'Have you eaten?', ja: 'ご飯食べた？', zh: '吃飯了嗎？', standard: '밥 먹었어요?' }
       }
     },
     {
-      emoji: '😱',
+      emoji: '😱', clip: 'set2',
       label: { en: 'Really? No way!', ja: '本当？ありえない！', zh: '真的？不可能！', ko: '진짜? 말도 안 돼!' },
       items: {
         seoul: { ko: '진짜예요? 말도 안 돼!', easy: 'jeen-jjah-yeh-yo? mahl-doh ahn dwel!', kana: 'チンチャエヨ？ マルト アン トゥェ！', zhPhon: '金佳耶喲？ 馬爾多 安 德韋！', roman: 'jinjjayeyo? maldo an dwae!', en: 'Really? No way!', ja: '本当？ありえない！', zh: '真的？不可能！', standard: '진짜예요? 말도 안 돼!' },
         gyeongsang: { ko: '뭐라노? 말도 안 된다!', easy: 'mwuh-rah-noh? mahl-doh ahn dwen-dah!', kana: 'ムォラノ？ マルト アン トゥェンダ！', zhPhon: '穆沃拉諾？ 馬爾多 安 德溫達！', roman: 'mworano? maldo an doenda!', en: 'Really? No way!', ja: '何て？ありえない！', zh: '什麼？不可能！', standard: '진짜예요? 말도 안 돼!' },
+        jeolla: { ko: '뭐시여? 말도 안 된당!', easy: 'mwuh-shee-yuh? mahl-doh ahn dwen-dahng!', kana: 'ムォシヨ？ マルト アン トェンダン！', zhPhon: '穆沃西耶？ 馬爾多 安 德溫當！', roman: 'mwosiyo? maldo an doendang!', en: 'Really? No way!', ja: '何それ？ありえない！', zh: '什麼？不可能！', standard: '진짜예요? 말도 안 돼!' },
+        chungcheong: { ko: '진짜여유? 말도 안 되네유.', easy: 'jeen-jjah-yuh-yoo? mahl-doh ahn dweh-neh-yoo.', kana: 'チンチャヨユ？ マルト アン トェネユ。', zhPhon: '金佳耶尤？ 馬爾多 安 德韋內尤。', roman: 'jinjjayeoyu? maldo an doineyu.', en: 'Really? No way!', ja: '本当？ありえないね。', zh: '真的？真不敢相信。', standard: '진짜예요? 말도 안 돼!' },
         jeju: { ko: '진짜꽈? 말도 안 되수다.', easy: 'jeen-jjah-kkwah? mahl-doh ahn dweh-soo-dah.', kana: 'チンチャッカ？ マルト アン トゥェスダ。', zhPhon: '金佳瓜？ 馬爾多 安 德韋蘇達。', roman: 'jinjjakkwa? maldo an doesuda.', en: 'Really? No way!', ja: '本当？ありえないです。', zh: '真的？太扯了吧。', standard: '진짜예요? 말도 안 돼!' }
       }
     },
     {
-      emoji: '🤔',
+      emoji: '🤔', clip: 'set3',
       label: { en: 'What are you doing?', ja: '今何してるの？', zh: '你現在在幹嘛？', ko: '지금 뭐 해요?' },
       items: {
         seoul: { ko: '지금 뭐 하는 거예요?', easy: 'jee-geum mwuh hah-neun guh-yeh-yo?', kana: 'チグム ムォ ハヌン コエヨ？', zhPhon: '吉根 穆沃 哈嫩 勾耶喲？', roman: 'jigeum mwo haneun geoyeyo?', en: 'What are you doing right now?', ja: '今何してるの？', zh: '你現在在幹嘛？', standard: '지금 뭐 하는 거예요?' },
         gyeongsang: { ko: '지금 뭐하노?', easy: 'jee-geum mwuh-hah-noh?', kana: 'チグム ムォハノ？', zhPhon: '吉根 穆沃哈諾？', roman: 'jigeum mwohano?', en: 'What are you doing right now?', ja: '今何してるの？', zh: '現在在幹嘛？', standard: '지금 뭐 하는 거예요?' },
+        jeolla: { ko: '지금 뭐하시여?', easy: 'jee-geum mwuh-hah-shee-yuh?', kana: 'チグム ムォハシヨ？', zhPhon: '吉根 穆沃哈西耶？', roman: 'jigeum mwohasyeo?', en: 'What are you doing right now?', ja: '今何してるの？', zh: '現在在幹嘛？', standard: '지금 뭐 하는 거예요?' },
+        chungcheong: { ko: '지금 뭐하슈?', easy: 'jee-geum mwuh-hah-syoo?', kana: 'チグム ムォハシュ？', zhPhon: '吉根 穆沃哈修？', roman: 'jigeum mwohasyu?', en: 'What are you doing right now?', ja: '今何してるの？', zh: '現在在幹嘛？', standard: '지금 뭐 하는 거예요?' },
         jeju: { ko: '지금 뭐하우꽈?', easy: 'jee-geum mwuh-hah-oo-kkwah?', kana: 'チグム ムォハウッカ？', zhPhon: '吉根 穆沃哈烏瓜？', roman: 'jigeum mwohaukkwa?', en: 'What are you doing right now?', ja: '今何してるの？', zh: '現在在幹嘛？', standard: '지금 뭐 하는 거예요?' }
       }
     }
@@ -291,6 +315,10 @@
   var regionId = 'seoul';
   var speaking = false;
   var speakTimer = null;
+  var activeBtn = null;
+  var audioEl = null;
+  var audioRate = 1;
+  var pendingFallback = null;
 
   function $(sel) { return document.querySelector(sel); }
   function $$(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
@@ -346,7 +374,7 @@
     var item = PHRASES[phraseIdx].items[regionId];
     var reg = REGIONS[regionId];
     var card = $('#soundCard');
-    card.classList.remove('r-seoul', 'r-busan', 'r-jeju');
+    card.classList.remove('r-seoul', 'r-busan', 'r-jeolla', 'r-chungcheong', 'r-jeju');
     card.classList.add(reg.cls);
     $('#scRegion').textContent = reg.flag + ' ' + (reg.name[lang] || reg.name.en);
     $('#scHangul').textContent = item.ko;
@@ -361,22 +389,127 @@
     renderCard();
   }
 
-  /* ───────── Speech (Web Speech API, ko-KR) ───────── */
+  /* ───────── Audio: bundled MP3 clips (works in in-app browsers) ───────── */
+  var AUDIO_BASE = 'assets/audio/';
+  var REGION_AUDIO = { seoul: 'seoul', gyeongsang: 'busan', jeolla: 'jeolla', chungcheong: 'chungcheong', jeju: 'jeju' };
+
+  function clipUrl(pi, rid) {
+    return AUDIO_BASE + PHRASES[pi].clip + '-' + REGION_AUDIO[rid] + '.mp3';
+  }
+
   function setSpeaking(on, btn) {
-    speaking = on;
     var card = $('#soundCard');
     if (card) card.classList.toggle('is-speaking', on);
-    $$('.play-btn').forEach(function (b) { b.classList.toggle('is-playing', on && b === btn); });
-    if (!on) {
+    $$('.play-btn').forEach(function (b) {
+      var isActive = on && b === btn;
+      b.classList.toggle('is-playing', isActive);
+      var ico = b.querySelector('.pb-ico');
+      if (ico) ico.textContent = isActive ? '🔊' : '▶';
+      var lbl = b.querySelector('[data-i18n]');
+      if (lbl) lbl.textContent = isActive ? t('playing') : t(lbl.getAttribute('data-i18n'));
+    });
+    speaking = on;
+    if (on) {
+      activeBtn = btn || null;
+    } else {
+      activeBtn = null;
       window.clearTimeout(speakTimer);
       speakTimer = null;
     }
   }
 
-  function speak(text, rate, btn) {
+  function stopPlayback() {
+    pendingFallback = null;
+    if (audioEl) {
+      try { audioEl.pause(); audioEl.currentTime = 0; } catch (e) { /* ignore */ }
+    }
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* ignore */ }
+    if (speaking || activeBtn) setSpeaking(false, null);
+  }
+
+  function getAudio() {
+    if (audioEl) return audioEl;
+    if (typeof window.Audio === 'undefined') return null;
+    audioEl = new window.Audio();
+    audioEl.preload = 'auto';
+    audioEl.addEventListener('loadedmetadata', function () {
+      try { audioEl.defaultPlaybackRate = audioRate; audioEl.playbackRate = audioRate; } catch (e) { /* ignore */ }
+    });
+    audioEl.addEventListener('playing', function () {
+      try { audioEl.playbackRate = audioRate; } catch (e) { /* ignore */ }
+    });
+    audioEl.addEventListener('ended', function () {
+      pendingFallback = null;
+      if (speaking) setSpeaking(false, null);
+    });
+    audioEl.addEventListener('error', function () {
+      if (pendingFallback) audioFailed();
+    });
+    return audioEl;
+  }
+
+  function audioFailed() {
+    var fb = pendingFallback;
+    pendingFallback = null;
+    if (speaking) setSpeaking(false, null);
+    if (fb) {
+      speakWebSpeech(fb.text, fb.rate, fb.btn);
+    } else {
+      toast(t('ttsUnsupported'));
+    }
+  }
+
+  function playClip(rate, btn) {
+    stopPlayback();
+    var text = PHRASES[phraseIdx].items[regionId].ko;
+    var a = getAudio();
+    if (!a) { speakWebSpeech(text, rate, btn); return; }
+
+    var fb = { text: text, rate: rate, btn: btn };
+    pendingFallback = fb;
+    audioRate = rate;
+
+    try { a.pause(); } catch (e) { /* ignore */ }
+    a.src = clipUrl(phraseIdx, regionId);
+    a.defaultPlaybackRate = rate;
+    a.playbackRate = rate;
+    try {
+      a.preservesPitch = true;
+      a.mozPreservesPitch = true;
+      a.webkitPreservesPitch = true;
+    } catch (e) { /* ignore */ }
+    try { a.currentTime = 0; } catch (e) { /* ignore */ }
+
+    setSpeaking(true, btn);
+
+    var p = null;
+    var threw = false;
+    try { p = a.play(); } catch (e) { threw = true; }
+    if (threw) { audioFailed(); return; }
+
+    if (p && typeof p.then === 'function') {
+      p.then(function () {
+        if (pendingFallback === fb) pendingFallback = null;
+      }).catch(function (err) {
+        if (pendingFallback !== fb) return; // a newer tap already took over
+        var name = (err && err.name) || '';
+        if (name === 'NotAllowedError') { // autoplay policy blocked it — ask for another tap
+          pendingFallback = null;
+          setSpeaking(false, null);
+          toast(t('tapAgain'));
+        } else if (name !== 'AbortError') { // missing/corrupt clip → Web Speech fallback
+          audioFailed();
+        }
+      });
+    }
+  }
+
+  /* ───────── Speech fallback (Web Speech API, ko-KR) — only if the MP3 fails ───────── */
+  function speakWebSpeech(text, rate, btn) {
     var synth = window.speechSynthesis;
     var Utter = window.SpeechSynthesisUtterance;
     if (!synth || typeof Utter === 'undefined') {
+      setSpeaking(false, null);
       toast(t('ttsUnsupported'));
       return;
     }
@@ -400,7 +533,7 @@
     function done() {
       if (finished) return;
       finished = true;
-      setSpeaking(false, btn);
+      if (speaking) setSpeaking(false, null);
     }
     u.onend = done;
     u.onerror = done;
@@ -444,6 +577,7 @@
     });
 
     renderTeaser();
+    if (speaking && activeBtn) setSpeaking(true, activeBtn);
     try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
   }
 
@@ -458,6 +592,7 @@
     });
     $$('#phraseChips .ph-chip').forEach(function (b) {
       b.addEventListener('click', function () {
+        stopPlayback();
         phraseIdx = Number(b.getAttribute('data-phrase')) || 0;
         renderChips();
         renderCard();
@@ -465,16 +600,17 @@
     });
     $$('#regionPills .reg-pill').forEach(function (b) {
       b.addEventListener('click', function () {
+        stopPlayback();
         regionId = b.getAttribute('data-region');
         renderRegionPills();
         renderCard();
       });
     });
     $('#play1x').addEventListener('click', function () {
-      speak(PHRASES[phraseIdx].items[regionId].ko, 1.0, this);
+      playClip(1.0, this);
     });
     $('#playSlow').addEventListener('click', function () {
-      speak(PHRASES[phraseIdx].items[regionId].ko, 0.75, this);
+      playClip(0.75, this);
     });
 
     // Warm up voices list (some browsers populate it asynchronously).
