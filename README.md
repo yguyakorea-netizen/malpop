@@ -2,9 +2,9 @@
 
 One clean home for the **MalPop (말팝)** apps — live in your browser, no install needed.
 
-- **Hub** → https://yguyakorea-netizen.github.io/malpop/
-- **MalPop Korean** (global learners · EN · 日本語 · 繁體中文) → https://yguyakorea-netizen.github.io/malpop/korean/
-- **말팝 (MalPop)** (Korean speakers · EN · 中文 · 日本語) → https://yguyakorea-netizen.github.io/malpop/app/
+- **Hub** → https://malpop.com/
+- **MalPop Korean** (global learners · EN · 日本語 · 繁體中文) → https://malpop.com/korean/
+- **말팝 (MalPop)** (Korean speakers · EN · 中文 · 日本語) → https://malpop.com/app/
 
 ## What's here
 
