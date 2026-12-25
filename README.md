@@ -12,8 +12,8 @@ Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `hub.css`, `hub.js` | Brand hub: 11-way language switch (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE, `localStorage: malpop_hub_lang_v1`), live Seoul vs Busan vs Jeolla vs Chungcheong vs Jeju sound teaser (4 phrases × 5 regions = 20 bundled MP3 clips, 1.0x / 0.75x), 180-line catalog — 100 slang + 60 original K-cinema cards + 20 dialect clips — with filter pills, show-all toggle and a random spotlight over all 180 lines, two app cards, honest status, footer |
-| `catalog-data.js` | The 180-line catalog data (100 slang · 60 original K-cinema lines · 4 dialect phrases × 5 regions), each entry translated across all 11 languages (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE). Rendered into `index.html` by `hub.js` so the HTML stays light. |
+| `index.html`, `hub.css`, `hub.js` | Brand hub: 11-way language switch (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE, `localStorage: malpop_hub_lang_v1`), live Seoul vs Busan vs Jeolla vs Chungcheong vs Jeju sound teaser (4 phrases × 5 regions = 20 bundled MP3 clips, 1.0x / 0.75x), 270-line catalog — 100 slang + 150 original K-cinema cards + 20 dialect clips — with filter pills, show-all toggle and a random spotlight over all 270 lines, two app cards, honest status, footer |
+| `catalog-data.js` | The 270-line catalog data (100 slang · 150 original K-cinema lines · 4 dialect phrases × 5 regions), each entry translated across all 11 languages (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE). Rendered into `index.html` by `hub.js` so the HTML stays light. |
 | `korean/` | Legacy path — MalPop Korean v1.4 web app (now standalone at https://korean.malpop.com/) |
 | `app/` | Legacy path — 말팝 v1.3.0 web app (now standalone at https://kr.malpop.com/, v1.4.0) |
 | `assets/` | Logo, mascot, wordmark, Hanok café photo, 1200×630 OpenGraph image (`og-hanok.png`) |
