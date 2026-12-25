@@ -35,7 +35,7 @@
       sPlaySlow: '0.75x',
       slangKicker: 'K-DRAMA VIRAL SLANG · TAP TO HEAR',
       slangTitle: 'Viral K-Drama & Slang Reactions',
-      slangSub: 'The 6 reactions that blow up every K-drama and Reel. Tap a card and hear real Korean — 1.0x or 0.75x slow.',
+      slangSub: 'The 18 reactions that blow up every K-drama and Reel. Tap a card and hear real Korean — 1.0x or 0.75x slow.',
       sg1Tag: 'OMG · Shock',
       sg1Meaning: 'OMG, for real?!',
       sg2Tag: 'All-purpose',
@@ -50,7 +50,7 @@
       sg6Meaning: 'Actually, I love that! (Plot twist energy)',
       cinemaKicker: 'K-CINEMA VIBES · ORIGINAL LINES',
       cinemaTitle: 'K-Cinema Vibes — Movie-Line Energy',
-      cinemaSub: 'Four original lines with big K-drama energy (not from any real movie). Tap and deliver them with your best main-character voice.',
+      cinemaSub: 'Twelve original lines with big K-drama energy (not from any real movie). Tap and deliver them with your best main-character voice.',
       cn1Tag: 'Cinema Line #1',
       cn1Meaning: "Don't go. I still have something to say.",
       cn2Tag: 'Cinema Line #2',
@@ -59,6 +59,67 @@
       cn3Meaning: "You're the best plot twist of my life.",
       cn4Tag: 'Cinema Line #4',
       cn4Meaning: "If we meet again, I won't let you go.",
+      randomTitle: 'Feeling lucky? Roll a Korean line.',
+      randomSub: 'One tap picks a slang or K-cinema line and plays it out loud.',
+      randomBtn: 'Surprise me!',
+      slFilterAll: 'All (18)',
+      slFilterOmg: 'OMG',
+      slFilterFood: 'Food & Fun',
+      slFilterMood: 'Mood',
+      slFilterTrend: 'Trend',
+      cnFilterAll: 'All (12)',
+      cnFilterRomance: 'Romance',
+      cnFilterDrama: 'Drama',
+      cnFilterComfort: 'Comfort',
+      showAllSlang: 'Show all 18 ↓',
+      showAllCinema: 'Show all 12 ↓',
+      showLess: 'Show less ↑',
+      spotKicker: '🎲 Random pick',
+      spotKindSlang: 'Viral Slang',
+      spotKindCinema: 'K-Cinema Vibe',
+      spotAgain: 'Try another',
+      spotPlay1x: '1.0x Listen',
+      spotPlaySlow: '0.75x Slow',
+      sg7Tag: 'Food · Delicious',
+      sg7Meaning: 'JMT — ridiculously delicious! (friendly casual slang)',
+      sg8Tag: 'Fun · Addictive',
+      sg8Meaning: 'So fun / addictively good!',
+      sg9Tag: 'Boring',
+      sg9Meaning: 'Super boring / not funny',
+      sg10Tag: 'Facts · Agree',
+      sg10Meaning: 'Facts! Totally agree!',
+      sg11Tag: 'Awkward silence',
+      sg11Meaning: 'Sudden awkward silence!',
+      sg12Tag: 'Reality check',
+      sg12Meaning: 'Reality check hit me hard',
+      sg13Tag: 'Read the room',
+      sg13Meaning: 'Read the room!',
+      sg14Tag: 'Shook · Brain melt',
+      sg14Meaning: 'Total brain melt / shook!',
+      sg15Tag: 'Productive life',
+      sg15Meaning: 'Living my best productive life',
+      sg16Tag: 'Peak form',
+      sg16Meaning: 'On fire / peak form!',
+      sg17Tag: 'Honest review',
+      sg17Meaning: 'Bought with my own money — honest review',
+      sg18Tag: 'Main-character luck',
+      sg18Meaning: 'Turning bad luck into main-character luck!',
+      cn5Tag: 'Thriller',
+      cn5Meaning: 'Once you walk out, never look back.',
+      cn6Tag: 'Romance',
+      cn6Meaning: 'Just for tonight, can I stay by your side?',
+      cn7Tag: 'Plot Twist',
+      cn7Meaning: "I knew everything. I just pretended I didn't.",
+      cn8Tag: 'Comfort',
+      cn8Meaning: "Cry if you need to. Nobody's watching.",
+      cn9Tag: 'Comeback',
+      cn9Meaning: "Kept you waiting? It's my turn now.",
+      cn10Tag: 'Friendship',
+      cn10Meaning: "No matter what happens, I'm on your side.",
+      cn11Tag: 'Comedy',
+      cn11Meaning: 'Wait a second — this is way off the plan!',
+      cn12Tag: 'Farewell',
+      cn12Meaning: "Take care of yourself. Don't worry about me.",
       appsKicker: 'TWO APPS · ONE HOME',
       appsTitle: 'Pick the MalPop that fits you',
       appsSub: 'Both are in Google Play review right now — the full web demos are open to everyone today.',
@@ -121,7 +182,7 @@
       sPlaySlow: '0.75x',
       slangKicker: 'Kドラマでバズる韓国語リアクション · 押して聴く',
       slangTitle: 'Kドラマでバズるスラング・リアクション',
-      slangSub: 'Kドラマやリールで毎回見かけるリアクション6選。カードを押して、本物の韓国語を1.0x／0.75xスローで聴いてみよう。',
+      slangSub: 'Kドラマやリールで毎回見かけるリアクション18選。カードを押して、本物の韓国語を1.0x／0.75xスローで聴いてみよう。',
       sg1Tag: 'えっ · 衝撃',
       sg1Meaning: 'えっ、マジ？！',
       sg2Tag: '万能リアクション',
@@ -136,7 +197,7 @@
       sg6Meaning: 'むしろ最高！（逆転のノリ）',
       cinemaKicker: 'Kシネマの空気 · オリジナルセリフ',
       cinemaTitle: 'Kシネマ・バイブス — 映画級の名セリフ風',
-      cinemaSub: 'Kドラマの空気をまとったオリジナル4セリフ（実際の映画の引用ではありません）。カードを押して、主役っぽく言ってみよう。',
+      cinemaSub: 'Kドラマの空気をまとったオリジナル12セリフ（実際の映画の引用ではありません）。カードを押して、主役っぽく言ってみよう。',
       cn1Tag: '映画級セリフ #1',
       cn1Meaning: '行かないで。まだ言いたいことがあるの。',
       cn2Tag: '映画級セリフ #2',
@@ -145,6 +206,67 @@
       cn3Meaning: 'あなたは私の人生最高のどんでん返し。',
       cn4Tag: '映画級セリフ #4',
       cn4Meaning: 'また会えたら、その時はもう離さない。',
+      randomTitle: '今日の運だめし？韓国語ワンフレーズを引いてみよう。',
+      randomSub: '1タップでスラングかKシネマのセリフを一枚選んで、そのまま読み上げます。',
+      randomBtn: 'おまかせ！',
+      slFilterAll: 'すべて (18)',
+      slFilterOmg: 'OMG',
+      slFilterFood: 'グルメ・遊び',
+      slFilterMood: '気分',
+      slFilterTrend: 'トレンド',
+      cnFilterAll: 'すべて (12)',
+      cnFilterRomance: 'ロマンス',
+      cnFilterDrama: 'ドラマ',
+      cnFilterComfort: '癒し',
+      showAllSlang: '18枚すべて見る ↓',
+      showAllCinema: '12枚すべて見る ↓',
+      showLess: '折りたたむ ↑',
+      spotKicker: '🎲 おまかせ一枚',
+      spotKindSlang: 'バズるスラング',
+      spotKindCinema: 'Kシネマの空気',
+      spotAgain: 'もう一枚引く',
+      spotPlay1x: '1.0x 再生',
+      spotPlaySlow: '0.75x スロー',
+      sg7Tag: 'グルメ · 激うま',
+      sg7Meaning: 'JMT（존맛탱）— めちゃくちゃうまい！の若者スラング（親しい間柄で）',
+      sg8Tag: '楽しい · 沼',
+      sg8Meaning: '超楽しい／ハマる面白さ！',
+      sg9Tag: 'つまらない',
+      sg9Meaning: '全然つまらない／笑えない',
+      sg10Tag: 'それな · 同意',
+      sg10Meaning: 'それな！完全同意！',
+      sg11Tag: '突然の気まずさ',
+      sg11Meaning: '急に気まずい空気…！',
+      sg12Tag: '現実を突きつけられた',
+      sg12Meaning: '現実を見せられて我に返った…',
+      sg13Tag: '空気を読む',
+      sg13Meaning: '空気を読みなよ！',
+      sg14Tag: '頭が真っ白',
+      sg14Meaning: '頭が真っ白になるほど動揺した…！',
+      sg15Tag: '神ライフ',
+      sg15Meaning: '「갓생」＝神みたいに充実した毎日を送る！',
+      sg16Tag: '絶好調',
+      sg16Meaning: '絶好調！ノリに乗りまくってる！',
+      sg17Tag: '自腹レビュー',
+      sg17Meaning: '自分のお金で買った、忖度なしの正直レビュー',
+      sg18Tag: '主役級の運気',
+      sg18Meaning: '最悪なことも「ラッキー」に変える主役級の運気！',
+      cn5Tag: 'スリラー',
+      cn5Meaning: 'ここを出たら、絶対に振り返らないで。',
+      cn6Tag: 'ロマンス',
+      cn6Meaning: '今夜だけ、あなたのそばにいてもいい？',
+      cn7Tag: 'どんでん返し',
+      cn7Meaning: '全部知ってた。知らないふりをしてただけ。',
+      cn8Tag: '癒し',
+      cn8Meaning: '泣きたいなら泣けばいい。誰も見てないよ。',
+      cn9Tag: '逆襲',
+      cn9Meaning: '待たせたね？今度は僕の番だ。',
+      cn10Tag: '友情',
+      cn10Meaning: '何が起きても、私は絶対あなたの味方だよ。',
+      cn11Tag: 'コメディ',
+      cn11Meaning: 'ちょっと待って、これ元の計画と違いすぎない？',
+      cn12Tag: '別れ',
+      cn12Meaning: '元気でね。私の心配はしなくていいから。',
       appsKicker: '2つのアプリ · ひとつの入り口',
       appsTitle: 'あなたに合う MalPop を',
       appsSub: 'どちらも現在 Google Play の審査中 — フルの Web デモは今日から誰でも体験できます。',
@@ -207,7 +329,7 @@
       sPlaySlow: '0.75x',
       slangKicker: '韓劇爆紅反應詞 · 點一下聽',
       slangTitle: '韓劇爆紅反應詞 & 流行語',
-      slangSub: '每部韓劇和 Reels 都會出現的 6 句反應。點卡片，用 1.0x 或 0.75x 慢速聽真實韓語。',
+      slangSub: '每部韓劇和 Reels 都會出現的 18 句反應。點卡片，用 1.0x 或 0.75x 慢速聽真實韓語。',
       sg1Tag: 'OMG · 驚訝',
       sg1Meaning: '天啊，真的假的？！',
       sg2Tag: '萬用',
@@ -222,7 +344,7 @@
       sg6Meaning: '反而更好！（劇情反轉的能量）',
       cinemaKicker: '韓電影氛圍 · 原創台詞',
       cinemaTitle: 'K-Cinema Vibes — 電影名台詞的感覺',
-      cinemaSub: '四句充滿韓劇感的原創台詞（不是真實電影台詞）。點一下，用主角的語氣說出來。',
+      cinemaSub: '十二句充滿韓劇感的原創台詞（不是真實電影台詞）。點一下，用主角的語氣說出來。',
       cn1Tag: '電影級台詞 #1',
       cn1Meaning: '別走，我還有話要說。',
       cn2Tag: '電影級台詞 #2',
@@ -231,6 +353,67 @@
       cn3Meaning: '你是我人生中最棒的反轉。',
       cn4Tag: '電影級台詞 #4',
       cn4Meaning: '下次再見面，這次我不會放開了。',
+      randomTitle: '今天手氣如何？抽一句韓語試試看。',
+      randomSub: '點一下，隨機抽一句流行語或韓電影氛圍台詞，立刻唸給你聽。',
+      randomBtn: '隨機抽一句！',
+      slFilterAll: '全部 (18)',
+      slFilterOmg: 'OMG',
+      slFilterFood: '美食・玩樂',
+      slFilterMood: '心情',
+      slFilterTrend: '潮流',
+      cnFilterAll: '全部 (12)',
+      cnFilterRomance: '浪漫',
+      cnFilterDrama: '戲劇',
+      cnFilterComfort: '療癒',
+      showAllSlang: '展開全部 18 句 ↓',
+      showAllCinema: '展開全部 12 句 ↓',
+      showLess: '收合 ↑',
+      spotKicker: '🎲 隨機抽一句',
+      spotKindSlang: '爆紅流行語',
+      spotKindCinema: '韓電影氛圍',
+      spotAgain: '再抽一句',
+      spotPlay1x: '1.0x 播放',
+      spotPlaySlow: '0.75x 慢速',
+      sg7Tag: '美食 · 超好吃',
+      sg7Meaning: 'JMT（존맛탱）— 好吃到不行！年輕人的隨性說法（熟人之間）',
+      sg8Tag: '超有趣 · 上癮',
+      sg8Meaning: '超好玩／超好看，一追就停不下來！',
+      sg9Tag: '好無聊',
+      sg9Meaning: '超無聊／一點也不好笑',
+      sg10Tag: '認同 · 沒錯',
+      sg10Meaning: '沒錯！完全同意！',
+      sg11Tag: '突然冷場',
+      sg11Meaning: '突然一陣尷尬的沉默…！',
+      sg12Tag: '被現實打醒',
+      sg12Meaning: '突然被現實感狠狠敲了一下',
+      sg13Tag: '看場合',
+      sg13Meaning: '識相一點，看一下氣氛！',
+      sg14Tag: '腦袋當機',
+      sg14Meaning: '整個腦袋當機、徹底崩潰…！',
+      sg15Tag: '自律人生',
+      sg15Meaning: '「갓생」＝像神一樣自律又充實地過生活！',
+      sg16Tag: '狀態爆棚',
+      sg16Meaning: '狀態好到炸裂！',
+      sg17Tag: '自費開箱',
+      sg17Meaning: '自己花錢買的，真心不騙的誠實心得',
+      sg18Tag: '主角好運',
+      sg18Meaning: '把壞事都變成「我超幸運」的主角體質！',
+      cn5Tag: '驚悚',
+      cn5Meaning: '從這裡走出去之後，絕對不要回頭。',
+      cn6Tag: '浪漫',
+      cn6Meaning: '只有今晚，我可以待在你身邊嗎？',
+      cn7Tag: '反轉',
+      cn7Meaning: '我全都知道。只是裝作不知道而已。',
+      cn8Tag: '療癒',
+      cn8Meaning: '想哭就哭吧，沒有人看著你。',
+      cn9Tag: '逆襲',
+      cn9Meaning: '等很久了吧？現在輪到我了。',
+      cn10Tag: '友情',
+      cn10Meaning: '不管發生什麼事，我都一定站在你這邊。',
+      cn11Tag: '喜劇',
+      cn11Meaning: '等一下，這跟原本的計畫差太多了吧？',
+      cn12Tag: '告別',
+      cn12Meaning: '好好保重，別擔心我。',
       appsKicker: '兩個 App · 同一個入口',
       appsTitle: '選擇適合你的 MalPop',
       appsSub: '兩款都正在 Google Play 審核中 — 完整網頁版今天就能免費體驗。',
@@ -292,8 +475,8 @@
       sPlay1x: '1.0x',
       sPlaySlow: '0.75x',
       slangKicker: 'K드라마·밈 리액션 · 눌러서 듣기',
-      slangTitle: 'K드라마·신조어 리액션 6종',
-      slangSub: 'K드라마와 릴스에서 매번 보이는 리액션 6종. 카드를 눌러 1.0x 또는 0.75x로 들어 보세요.',
+      slangTitle: 'K드라마·신조어 리액션 18종',
+      slangSub: 'K드라마와 릴스에서 매번 보이는 리액션 18종. 카드를 눌러 1.0x 또는 0.75x로 들어 보세요.',
       sg1Tag: '황당 · 충격',
       sg1Meaning: '황당할 때 튀어나오는 감탄사 — “어머, 진짜?”의 가벼운 버전',
       sg2Tag: '만능 감탄사',
@@ -308,7 +491,7 @@
       sg6Meaning: '뜻밖의 전개를 쿨하게 받아치는 반전 에너지',
       cinemaKicker: 'K-시네마 바이브 · 오리지널 대사',
       cinemaTitle: 'K-시네마 바이브 — 영화 명대사 느낌',
-      cinemaSub: '실제 영화 대사가 아닌, K드라마 감성의 오리지널 4문장. 카드를 눌러 주인공처럼 말해 보세요.',
+      cinemaSub: '실제 영화 대사가 아닌, K드라마 감성의 오리지널 12문장. 카드를 눌러 주인공처럼 말해 보세요.',
       cn1Tag: '영화급 대사 #1',
       cn1Meaning: '떠나려는 사람을 붙잡는 대표 대사 — 살짝 애절하게',
       cn2Tag: '영화급 대사 #2',
@@ -317,6 +500,67 @@
       cn3Meaning: '상대를 인생 최고의 반전으로 부르는 고백 — 눈을 보며',
       cn4Tag: '영화급 대사 #4',
       cn4Meaning: '재회를 약속하는 여운 있는 마무리 — 천천히',
+      randomTitle: '오늘의 한마디, 랜덤으로 뽑아 볼까요?',
+      randomSub: '한 번 누르면 신조어나 K-시네마 한 줄을 골라 바로 들려줘요.',
+      randomBtn: '랜덤 한마디 뽑기',
+      slFilterAll: '전체 (18)',
+      slFilterOmg: 'OMG',
+      slFilterFood: '먹방·놀거리',
+      slFilterMood: '기분',
+      slFilterTrend: '트렌드',
+      cnFilterAll: '전체 (12)',
+      cnFilterRomance: '로맨스',
+      cnFilterDrama: '드라마',
+      cnFilterComfort: '위로',
+      showAllSlang: '18개 모두 보기 ↓',
+      showAllCinema: '12개 모두 보기 ↓',
+      showLess: '접기 ↑',
+      spotKicker: '🎲 랜덤 한마디',
+      spotKindSlang: '신조어 리액션',
+      spotKindCinema: 'K-시네마 바이브',
+      spotAgain: '다른 거 뽑기',
+      spotPlay1x: '1.0x 듣기',
+      spotPlaySlow: '0.75x 느리게',
+      sg7Tag: '음식 · 존맛',
+      sg7Meaning: '“존나 맛있다”를 줄인 말 — 친한 사이에서 쓰는 캐주얼한 표현',
+      sg8Tag: '꿀잼 · 재미',
+      sg8Meaning: '“꿀”만큼 달콤하게 재밌다는 뜻 — 드라마·예능·게임 다 통용',
+      sg9Tag: '노잼 · 무료',
+      sg9Meaning: '재미없다는 뜻 — “노(no)” + “잼(재미)”의 합성어',
+      sg10Tag: '공감 · 인정',
+      sg10Meaning: '상대 말에 “맞아, 그렇지”라고 동의할 때 쓰는 한마디',
+      sg11Tag: '갑분싸 · 정적',
+      sg11Meaning: '“갑자기 분위기 싸해짐”의 줄임말 — 어색한 침묵이 흐를 때',
+      sg12Tag: '현타 · 허무',
+      sg12Meaning: '“현자타임 왔다”의 줄임말 — 현실을 깨닫고 허무해질 때',
+      sg13Tag: '눈치 · 분위기',
+      sg13Meaning: '“분위기 좀 살펴라”는 뜻 — 눈치를 챙기라는 말',
+      sg14Tag: '멘붕 · 패닉',
+      sg14Meaning: '“멘탈 붕괴”의 줄임말 — 정신이 번쩍 무너질 만큼 당황했을 때',
+      sg15Tag: '갓생 · 루틴',
+      sg15Meaning: '“갓(God) + 인생” — 자기관리·루틴을 알차게 챙기는 삶',
+      sg16Tag: '폼 · 절정',
+      sg16Meaning: '“폼”은 컨디션·기량 — 지금 완전히 절정이라는 뜻',
+      sg17Tag: '자비 구매 후기',
+      sg17Meaning: '“내 돈 내고 산” — 광고가 아닌 솔직한 후기라는 표시',
+      sg18Tag: '긍정 · 행운',
+      sg18Meaning: '“럭키(lucky) + 비키(Vicky)” — 안 좋은 일도 행운으로 바꾸는 긍정 에너지',
+      cn5Tag: '스릴러',
+      cn5Meaning: '떠나는 순간 미련을 버리라는 스릴러 한 줄 — 차갑게',
+      cn6Tag: '로맨스',
+      cn6Meaning: '조심스럽게 마음을 여는 로맨스 한 줄 — 낮게, 살짝 떨리게',
+      cn7Tag: '반전',
+      cn7Meaning: '반전을 고백하는 순간 — 담담하게, 눈을 보며',
+      cn8Tag: '위로',
+      cn8Meaning: '지친 친구를 다독이는 위로 한 줄 — 부드럽게',
+      cn9Tag: '컴백',
+      cn9Meaning: '재기하는 주인공의 등장 — 자신만만하게',
+      cn10Tag: '우정',
+      cn10Meaning: '의리의 우정 한 줄 — 힘 있게, 가슴을 펴고',
+      cn11Tag: '코미디',
+      cn11Meaning: '진지한 장면을 깨는 코미디 한 줄 — 당황해서 빠르게',
+      cn12Tag: '작별',
+      cn12Meaning: '작별의 마지막 한마디 — 담담하게, 살짝 미소와 함께',
       appsKicker: '두 가지 앱 · 한 곳에서',
       appsTitle: '나에게 맞는 말팝 고르기',
       appsSub: '두 앱 모두 지금 Google Play 심사 중 — 전체 웹 데모는 오늘부터 누구나 무료로 써볼 수 있어요.',
@@ -431,6 +675,10 @@
   var audioEl = null;
   var audioRate = 1;
   var pendingFallback = null;
+  var spotCard = null;
+  var lastPick = null;
+  var PREVIEW_COUNT = 6;
+  var filters = { slang: { cat: 'all', expanded: false }, cinema: { cat: 'all', expanded: false } };
 
   function $(sel) { return document.querySelector(sel); }
   function $$(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
@@ -684,6 +932,100 @@
     });
   }
 
+  /* ───────── Slang / K-cinema filters, show-all & random spotlight ───────── */
+  function cardsOf(sec) {
+    return $$('#' + (sec === 'slang' ? 'slangGrid' : 'cinemaGrid') + ' .slang-card');
+  }
+
+  function paintPills(sec) {
+    var row = $('#' + (sec === 'slang' ? 'slangFilters' : 'cinemaFilters'));
+    if (!row) return;
+    $$('#' + row.id + ' .f-pill').forEach(function (b) {
+      var on = b.getAttribute('data-filter') === filters[sec].cat;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function applyFilter(sec) {
+    var st = filters[sec];
+    var cards = cardsOf(sec);
+    var matching = 0;
+    cards.forEach(function (c) {
+      if (st.cat === 'all' || c.getAttribute('data-cat') === st.cat) matching++;
+    });
+    var shown = 0;
+    cards.forEach(function (c) {
+      var match = st.cat === 'all' || c.getAttribute('data-cat') === st.cat;
+      var show = match && (st.expanded || shown < PREVIEW_COUNT);
+      if (show) shown++;
+      c.classList.toggle('is-hidden', !show);
+    });
+    paintPills(sec);
+    var more = $('#' + (sec === 'slang' ? 'slangMore' : 'cinemaMore'));
+    if (more) {
+      more.hidden = matching <= PREVIEW_COUNT;
+      more.setAttribute('aria-expanded', st.expanded ? 'true' : 'false');
+      more.textContent = st.expanded ? t('showLess') : t(sec === 'slang' ? 'showAllSlang' : 'showAllCinema');
+    }
+  }
+
+  function applyFilters() {
+    applyFilter('slang');
+    applyFilter('cinema');
+  }
+
+  function syncSpot() {
+    var box = $('#spotlight');
+    if (!box || box.hidden || !spotCard) return;
+    var tagEl = spotCard.querySelector('.sl-tag');
+    var hangulEl = spotCard.querySelector('.sl-hangul');
+    var phonEl = spotCard.querySelector('.sl-phon');
+    var meanEl = spotCard.querySelector('.sl-meaning');
+    var isCinema = !!spotCard.closest('#cinemaGrid');
+    $('#spotTag').textContent = tagEl ? tagEl.textContent : '';
+    $('#spotHangul').textContent = hangulEl ? hangulEl.textContent : '';
+    $('#spotPhon').textContent = phonEl ? phonEl.textContent : '';
+    $('#spotMeaning').textContent = meanEl ? meanEl.textContent : '';
+    $('#spotKind').textContent = t(isCinema ? 'spotKindCinema' : 'spotKindSlang');
+  }
+
+  function openSpot() {
+    var box = $('#spotlight');
+    if (!box || !spotCard) return;
+    box.hidden = false;
+    document.body.classList.add('spot-open');
+    syncSpot();
+    var play = box.querySelector('.sl-play[data-rate="1.0"]');
+    if (play && play.focus) { try { play.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+  }
+
+  function closeSpot() {
+    var box = $('#spotlight');
+    if (!box || box.hidden) return;
+    box.hidden = true;
+    document.body.classList.remove('spot-open');
+    stopPlayback();
+  }
+
+  function randomPick() {
+    var all = cardsOf('slang').concat(cardsOf('cinema'));
+    if (!all.length) return;
+    var pool = all.filter(function (c) { return c !== lastPick; });
+    spotCard = pool[Math.floor(Math.random() * pool.length)] || all[0];
+    lastPick = spotCard;
+    var sec = spotCard.closest('#cinemaGrid') ? 'cinema' : 'slang';
+    var st = filters[sec];
+    if (st.cat !== 'all' && spotCard.getAttribute('data-cat') !== st.cat) st.cat = 'all';
+    st.expanded = true;
+    applyFilter(sec);
+    all.forEach(function (c) { c.classList.toggle('is-picked', c === spotCard); });
+    openSpot();
+    try { spotCard.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { /* ignore */ }
+    var btn = $('#spotlight .sl-play[data-rate="1.0"]');
+    playAudio(AUDIO_BASE + spotCard.getAttribute('data-clip'), spotCard.getAttribute('data-ko'), 1.0, btn);
+  }
+
   /* ───────── Language switching ───────── */
   function applyLang(next) {
     if (LANGS.indexOf(next) === -1) next = 'en';
@@ -711,6 +1053,8 @@
 
     renderTeaser();
     renderSlangPhon();
+    applyFilters();
+    syncSpot();
     if (speaking && activeBtn) setSpeaking(true, activeBtn);
     try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
   }
@@ -746,14 +1090,44 @@
     $('#playSlow').addEventListener('click', function () {
       playClip(0.75, this);
     });
-    $$('.sl-play').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var card = b.closest ? b.closest('.slang-card') : null;
-        if (!card) return;
-        var rate = parseFloat(b.getAttribute('data-rate')) || 1.0;
-        playAudio(AUDIO_BASE + card.getAttribute('data-clip'), card.getAttribute('data-ko'), rate, b);
+    document.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('.sl-play') : null;
+      if (!b) return;
+      var card = b.closest('#spotlight') ? spotCard : (b.closest('.slang-card') || null);
+      if (!card) return;
+      var rate = parseFloat(b.getAttribute('data-rate')) || 1.0;
+      playAudio(AUDIO_BASE + card.getAttribute('data-clip'), card.getAttribute('data-ko'), rate, b);
+    });
+
+    ['slang', 'cinema'].forEach(function (sec) {
+      var row = $('#' + (sec === 'slang' ? 'slangFilters' : 'cinemaFilters'));
+      if (row) row.addEventListener('click', function (e) {
+        var b = e.target && e.target.closest ? e.target.closest('.f-pill') : null;
+        if (!b) return;
+        var cat = b.getAttribute('data-filter') || 'all';
+        if (filters[sec].cat === cat) return;
+        filters[sec].cat = cat;
+        filters[sec].expanded = false;
+        stopPlayback();
+        applyFilter(sec);
+      });
+      var more = $('#' + (sec === 'slang' ? 'slangMore' : 'cinemaMore'));
+      if (more) more.addEventListener('click', function () {
+        filters[sec].expanded = !filters[sec].expanded;
+        applyFilter(sec);
       });
     });
+
+    var rand = $('#randomBtn');
+    if (rand) rand.addEventListener('click', randomPick);
+    var again = $('#spotAgain');
+    if (again) again.addEventListener('click', randomPick);
+    $$('[data-spot-close]').forEach(function (el) { el.addEventListener('click', closeSpot); });
+    document.addEventListener('keydown', function (e) {
+      var sp = $('#spotlight');
+      if (sp && !sp.hidden && (e.key === 'Escape' || e.key === 'Esc')) closeSpot();
+    });
+    applyFilters();
 
     // Warm up voices list (some browsers populate it asynchronously).
     try {

@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#FBF5EA">
 <title>MalPop — Speak Real Korean &amp; EN/ZH/JA in 1 Minute a Day</title>
 <meta name="description" content="MalPop — try real Korean (100 regional dialects, 50 survival phrases) and 말팝 (3,000 situation lines, 300 patterns, 6 AI tutors) live in your browser. Free web demo — no install, no sign-up.">
-<meta name="keywords" content="MalPop, 말팝, learn Korean, Korean dialects, Busan dialect, Jeju dialect, survival Korean, Korean phrases, Korean slang, K-drama Korean, 헐 진짜, 대박, 미쳤다, 킹받네, 찐이다, 오히려 좋아, English conversation, AI tutor, 한국어 배우기, 영어회화">
+<meta name="keywords" content="MalPop, 말팝, learn Korean, Korean dialects, Busan dialect, Jeju dialect, survival Korean, Korean phrases, Korean slang, K-drama Korean, 헐 진짜, 대박, 미쳤다, 킹받네, 찐이다, 오히려 좋아, 존맛탱, 꿀잼, 노잼, 인정, 갑분싸, 현타, 눈치 챙겨, 멘붕, 갓생, 폼 미쳤다, 내돈내산, 럭키비키, English conversation, AI tutor, 한국어 배우기, 영어회화">
 <link rel="canonical" href="https://malpop.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MalPop">
@@ -154,6 +154,22 @@
     </div>
   </section>
 
+  <!-- ─────────── 🎲 RANDOM LINE PICKER ─────────── -->
+  <section class="random-sec" id="random">
+    <div class="wrap">
+      <div class="random-bar">
+        <div class="rb-copy">
+          <span class="rb-ico" aria-hidden="true">🎲</span>
+          <div class="rb-text">
+            <b class="rb-title" data-i18n="randomTitle">Feeling lucky? Roll a Korean line.</b>
+            <span class="rb-sub" data-i18n="randomSub">One tap picks a slang or K-cinema line and plays it out loud.</span>
+          </div>
+        </div>
+        <button class="random-btn notranslate" type="button" id="randomBtn" translate="no"><span class="rb-dice" aria-hidden="true">🎲</span> <span data-i18n="randomBtn">Surprise me!</span></button>
+      </div>
+    </div>
+  </section>
+
   <!-- ─────────── VIRAL K-DRAMA & SLANG REACTIONS ─────────── -->
   <section class="slang-sec" id="slang">
     <div class="wrap">
@@ -161,11 +177,19 @@
         <div class="slang-head">
           <span class="kicker" data-i18n="slangKicker">K-DRAMA VIRAL SLANG · TAP TO HEAR</span>
           <h2 data-i18n="slangTitle">Viral K-Drama &amp; Slang Reactions</h2>
-          <p class="slang-sub" data-i18n="slangSub">The 6 reactions that blow up every K-drama and Reel. Tap a card and hear real Korean — 1.0x or 0.75x slow.</p>
+          <p class="slang-sub" data-i18n="slangSub">The 18 reactions that blow up every K-drama and Reel. Tap a card and hear real Korean — 1.0x or 0.75x slow.</p>
+        </div>
+
+        <div class="filter-row notranslate" id="slangFilters" role="group" aria-label="Filter slang" translate="no">
+          <button class="f-pill is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="slFilterAll">All (18)</button>
+          <button class="f-pill" type="button" data-filter="omg" aria-pressed="false" data-i18n="slFilterOmg">OMG</button>
+          <button class="f-pill" type="button" data-filter="food" aria-pressed="false" data-i18n="slFilterFood">Food &amp; Fun</button>
+          <button class="f-pill" type="button" data-filter="mood" aria-pressed="false" data-i18n="slFilterMood">Mood</button>
+          <button class="f-pill" type="button" data-filter="trend" aria-pressed="false" data-i18n="slFilterTrend">Trend</button>
         </div>
 
         <div class="slang-grid notranslate" id="slangGrid" translate="no">
-          <article class="slang-card s-coral" data-slang="heol" data-clip="slang-heol.mp3" data-ko="헐, 진짜?!" data-easy="huhl, jin-jjah?!" data-kana="ホル、チンチャ？" data-zh="赫，真的嗎？！">
+          <article class="slang-card s-coral" data-slang="heol" data-clip="slang-heol.mp3" data-cat="omg" data-ko="헐, 진짜?!" data-easy="huhl, jin-jjah?!" data-kana="ホル、チンチャ？" data-zh="赫，真的嗎？！">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">😱</span><span class="sl-tag" data-i18n="sg1Tag">OMG · Shock</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">헐, 진짜?!</div>
             <div class="sl-phon notranslate" translate="no">huhl, jin-jjah?!</div>
@@ -176,7 +200,7 @@
             </div>
           </article>
 
-          <article class="slang-card s-sand" data-slang="daebak" data-clip="slang-daebak.mp3" data-ko="대박!" data-easy="dae-bahk!" data-kana="テバク！" data-zh="大發！太厲害了！">
+          <article class="slang-card s-sand" data-slang="daebak" data-clip="slang-daebak.mp3" data-cat="omg" data-ko="대박!" data-easy="dae-bahk!" data-kana="テバク！" data-zh="大發！太厲害了！">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🎉</span><span class="sl-tag" data-i18n="sg2Tag">All-purpose</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">대박!</div>
             <div class="sl-phon notranslate" translate="no">dae-bahk!</div>
@@ -187,7 +211,7 @@
             </div>
           </article>
 
-          <article class="slang-card s-sky" data-slang="michyeotda" data-clip="slang-michyeotda.mp3" data-ko="미쳤다…" data-easy="mee-chuht-dah..." data-kana="ミチョッタ…" data-zh="瘋了…太扯了">
+          <article class="slang-card s-sky" data-slang="michyeotda" data-clip="slang-michyeotda.mp3" data-cat="omg" data-ko="미쳤다…" data-easy="mee-chuht-dah..." data-kana="ミチョッタ…" data-zh="瘋了…太扯了">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🔥</span><span class="sl-tag" data-i18n="sg3Tag">Insane</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">미쳤다…</div>
             <div class="sl-phon notranslate" translate="no">mee-chuht-dah...</div>
@@ -198,7 +222,7 @@
             </div>
           </article>
 
-          <article class="slang-card s-mint" data-slang="kingbatne" data-clip="slang-kingbatne.mp3" data-ko="킹받네" data-easy="king-baht-neh" data-kana="キンパンネ" data-zh="氣死但又好笑">
+          <article class="slang-card s-mint" data-slang="kingbatne" data-clip="slang-kingbatne.mp3" data-cat="mood" data-ko="킹받네" data-easy="king-baht-neh" data-kana="キンパンネ" data-zh="氣死但又好笑">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">😤</span><span class="sl-tag" data-i18n="sg4Tag">Gen-Z meme</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">킹받네</div>
             <div class="sl-phon notranslate" translate="no">king-baht-neh</div>
@@ -209,18 +233,18 @@
             </div>
           </article>
 
-          <article class="slang-card s-violet" data-slang="jjin" data-clip="slang-jjin.mp3" data-ko="찐이다" data-easy="jjin-ee-dah" data-kana="ッチニダ" data-zh="是真的！真貨！">
+          <article class="slang-card s-violet" data-slang="jjin" data-clip="slang-jjin.mp3" data-cat="trend" data-ko="찐이다" data-easy="jjin-ee-dah" data-kana="ッチニダ" data-zh="是真的！真貨！">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">💯</span><span class="sl-tag" data-i18n="sg5Tag">For real</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">찐이다</div>
             <div class="sl-phon notranslate" translate="no">jjin-ee-dah</div>
-            <div class="sl-meaning" data-i18n="sg5Meaning" translate="no">It's the real deal / Legit!</div>
+            <div class="sl-meaning" data-i18n="sg5Meaning" translate="no">It&#x27;s the real deal / Legit!</div>
             <div class="sl-controls">
               <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
               <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
             </div>
           </article>
 
-          <article class="slang-card s-pink" data-slang="ohiryeo" data-clip="slang-ohiryeo.mp3" data-ko="오히려 좋아" data-easy="oh-hee-ryuh joh-ah" data-kana="オヒリョ チョア" data-zh="反而更好">
+          <article class="slang-card s-pink" data-slang="ohiryeo" data-clip="slang-ohiryeo.mp3" data-cat="mood" data-ko="오히려 좋아" data-easy="oh-hee-ryuh joh-ah" data-kana="オヒリョ チョア" data-zh="反而更好">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">😎</span><span class="sl-tag" data-i18n="sg6Tag">Plot twist</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">오히려 좋아</div>
             <div class="sl-phon notranslate" translate="no">oh-hee-ryuh joh-ah</div>
@@ -230,7 +254,140 @@
               <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
             </div>
           </article>
+
+          <article class="slang-card s-coral" data-slang="jmt" data-clip="slang-jmt.mp3" data-cat="food" data-ko="존맛탱!" data-easy="jon-mat-taeng!" data-kana="ジョンマッテン！" data-zh="尊美味的梗！超好吃！">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🤤</span><span class="sl-tag" data-i18n="sg7Tag">Food · Delicious</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">존맛탱!</div>
+            <div class="sl-phon notranslate" translate="no">jon-mat-taeng!</div>
+            <div class="sl-meaning" data-i18n="sg7Meaning" translate="no">JMT — ridiculously delicious! (friendly casual slang)</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-sand" data-slang="kkuljaem" data-clip="slang-kkuljaem.mp3" data-cat="food" data-ko="꿀잼!" data-easy="kkul-jaem!" data-kana="クルジェム！" data-zh="蜂蜜趣味！超好看！">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🍯</span><span class="sl-tag" data-i18n="sg8Tag">Fun · Addictive</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">꿀잼!</div>
+            <div class="sl-phon notranslate" translate="no">kkul-jaem!</div>
+            <div class="sl-meaning" data-i18n="sg8Meaning" translate="no">So fun / addictively good!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-sky" data-slang="nojaem" data-clip="slang-nojaem.mp3" data-cat="food" data-ko="노잼…" data-easy="no-jaem..." data-kana="ノジェム…" data-zh="無趣味…好無聊">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🥱</span><span class="sl-tag" data-i18n="sg9Tag">Boring</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">노잼…</div>
+            <div class="sl-phon notranslate" translate="no">no-jaem...</div>
+            <div class="sl-meaning" data-i18n="sg9Meaning" translate="no">Super boring / not funny</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-mint" data-slang="injeong" data-clip="slang-injeong.mp3" data-cat="trend" data-ko="인정!" data-easy="in-jeong!" data-kana="インジョン！" data-zh="認證！同意！">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🙌</span><span class="sl-tag" data-i18n="sg10Tag">Facts · Agree</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">인정!</div>
+            <div class="sl-phon notranslate" translate="no">in-jeong!</div>
+            <div class="sl-meaning" data-i18n="sg10Meaning" translate="no">Facts! Totally agree!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-violet" data-slang="gapbunssa" data-clip="slang-gapbunssa.mp3" data-cat="mood" data-ko="갑분싸…" data-easy="gap-boon-ssa..." data-kana="カップンサ…" data-zh="突然冷場…">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🥶</span><span class="sl-tag" data-i18n="sg11Tag">Awkward silence</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">갑분싸…</div>
+            <div class="sl-phon notranslate" translate="no">gap-boon-ssa...</div>
+            <div class="sl-meaning" data-i18n="sg11Meaning" translate="no">Sudden awkward silence!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-pink" data-slang="hyeonta" data-clip="slang-hyeonta.mp3" data-cat="mood" data-ko="현타 왔어" data-easy="hyeon-ta wah-ssuh" data-kana="ヒョンタ ワッソ" data-zh="現實感襲來">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🫠</span><span class="sl-tag" data-i18n="sg12Tag">Reality check</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">현타 왔어</div>
+            <div class="sl-phon notranslate" translate="no">hyeon-ta wah-ssuh</div>
+            <div class="sl-meaning" data-i18n="sg12Meaning" translate="no">Reality check hit me hard</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-coral" data-slang="nunchi" data-clip="slang-nunchi.mp3" data-cat="trend" data-ko="눈치 챙겨!" data-easy="noon-chee chaeng-gyuh!" data-kana="ヌンチ チェンギョ！" data-zh="看眼力！識相點！">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">👀</span><span class="sl-tag" data-i18n="sg13Tag">Read the room</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">눈치 챙겨!</div>
+            <div class="sl-phon notranslate" translate="no">noon-chee chaeng-gyuh!</div>
+            <div class="sl-meaning" data-i18n="sg13Meaning" translate="no">Read the room!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-sky" data-slang="menbung" data-clip="slang-menbung.mp3" data-cat="mood" data-ko="멘붕 왔어…" data-easy="men-boong wah-ssuh..." data-kana="メンブン ワッソ…" data-zh="精神崩潰了…">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🤯</span><span class="sl-tag" data-i18n="sg14Tag">Shook · Brain melt</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">멘붕 왔어…</div>
+            <div class="sl-phon notranslate" translate="no">men-boong wah-ssuh...</div>
+            <div class="sl-meaning" data-i18n="sg14Meaning" translate="no">Total brain melt / shook!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-mint" data-slang="gatsaeng" data-clip="slang-gatsaeng.mp3" data-cat="trend" data-ko="갓생 살기!" data-easy="gat-saeng sal-gi!" data-kana="カッセン サルギ！" data-zh="過神級人生！">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🌱</span><span class="sl-tag" data-i18n="sg15Tag">Productive life</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">갓생 살기!</div>
+            <div class="sl-phon notranslate" translate="no">gat-saeng sal-gi!</div>
+            <div class="sl-meaning" data-i18n="sg15Meaning" translate="no">Living my best productive life</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-sand" data-slang="form" data-clip="slang-form.mp3" data-cat="trend" data-ko="폼 미쳤다!" data-easy="pom mee-chuht-dah!" data-kana="ポム ミチョッタ！" data-zh="狀態炸裂！">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🔥</span><span class="sl-tag" data-i18n="sg16Tag">Peak form</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">폼 미쳤다!</div>
+            <div class="sl-phon notranslate" translate="no">pom mee-chuht-dah!</div>
+            <div class="sl-meaning" data-i18n="sg16Meaning" translate="no">On fire / peak form!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-violet" data-slang="naedon" data-clip="slang-naedon.mp3" data-cat="food" data-ko="내돈내산" data-easy="nae-don-nae-san" data-kana="ネドンネサン" data-zh="自己掏錢買的">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🧾</span><span class="sl-tag" data-i18n="sg17Tag">Honest review</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">내돈내산</div>
+            <div class="sl-phon notranslate" translate="no">nae-don-nae-san</div>
+            <div class="sl-meaning" data-i18n="sg17Meaning" translate="no">Bought with my own money — honest review</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card s-pink" data-slang="luckyvicky" data-clip="slang-luckyvicky.mp3" data-cat="trend" data-ko="럭키비키!" data-easy="luck-ee-vee-kee!" data-kana="ラッキービキ！" data-zh="Lucky Vicky！好運降臨！">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🍀</span><span class="sl-tag" data-i18n="sg18Tag">Main-character luck</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">럭키비키!</div>
+            <div class="sl-phon notranslate" translate="no">luck-ee-vee-kee!</div>
+            <div class="sl-meaning" data-i18n="sg18Meaning" translate="no">Turning bad luck into main-character luck!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
         </div>
+        <div class="more-row"><button class="more-btn" type="button" id="slangMore" aria-expanded="false" data-i18n="showAllSlang">Show all 18 ↓</button></div>
       </div>
     </div>
   </section>
@@ -242,54 +399,150 @@
         <div class="slang-head">
           <span class="kicker" data-i18n="cinemaKicker">K-CINEMA VIBES · ORIGINAL LINES</span>
           <h2 data-i18n="cinemaTitle">K-Cinema Vibes — Movie-Line Energy</h2>
-          <p class="slang-sub" data-i18n="cinemaSub">Four original lines with big K-drama energy (not from any real movie). Tap and deliver them with your best main-character voice.</p>
+          <p class="slang-sub" data-i18n="cinemaSub">Twelve original lines with big K-drama energy (not from any real movie). Tap and deliver them with your best main-character voice.</p>
+        </div>
+
+        <div class="filter-row notranslate" id="cinemaFilters" role="group" aria-label="Filter cinema lines" translate="no">
+          <button class="f-pill is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="cnFilterAll">All (12)</button>
+          <button class="f-pill" type="button" data-filter="romance" aria-pressed="false" data-i18n="cnFilterRomance">Romance</button>
+          <button class="f-pill" type="button" data-filter="drama" aria-pressed="false" data-i18n="cnFilterDrama">Drama</button>
+          <button class="f-pill" type="button" data-filter="comfort" aria-pressed="false" data-i18n="cnFilterComfort">Comfort</button>
         </div>
 
         <div class="slang-grid cinema-grid notranslate" id="cinemaGrid" translate="no">
-          <article class="slang-card cinema-card s-ink" data-slang="cinema1" data-clip="cinema-1.mp3" data-ko="가지 마. 아직 할 말 있어." data-easy="gah-jee mah. ah-jik hahl mahl ee-ssuh." data-kana="カジ マ。アジク ハル マル イッソ。" data-zh="別走，我還有話要說。">
+          <article class="slang-card cinema-card s-ink" data-slang="cinema1" data-clip="cinema-1.mp3" data-cat="romance" data-ko="가지 마. 아직 할 말 있어." data-easy="gah-jee mah. ah-jik hahl mahl ee-ssuh." data-kana="カジ マ。アジク ハル マル イッソ。" data-zh="別走，我還有話要說。">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🎬</span><span class="sl-tag" data-i18n="cn1Tag">Cinema Line #1</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">가지 마. 아직 할 말 있어.</div>
             <div class="sl-phon notranslate" translate="no">gah-jee mah. ah-jik hahl mahl ee-ssuh.</div>
-            <div class="sl-meaning" data-i18n="cn1Meaning" translate="no">Don't go. I still have something to say.</div>
+            <div class="sl-meaning" data-i18n="cn1Meaning" translate="no">Don&#x27;t go. I still have something to say.</div>
             <div class="sl-controls">
               <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
               <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
             </div>
           </article>
 
-          <article class="slang-card cinema-card s-ink" data-slang="cinema2" data-clip="cinema-2.mp3" data-ko="지금부터 내가 하는 말, 잘 들어." data-easy="jee-geum-boo-tuh neh-gah hah-neun mahl, jahl deu-ruh." data-kana="チグムブト ネガ ハヌン マル、チャル トゥロ。" data-zh="從現在起，仔細聽我接下來的話。">
+          <article class="slang-card cinema-card s-ink" data-slang="cinema2" data-clip="cinema-2.mp3" data-cat="drama" data-ko="지금부터 내가 하는 말, 잘 들어." data-easy="jee-geum-boo-tuh neh-gah hah-neun mahl, jahl deu-ruh." data-kana="チグムブト ネガ ハヌン マル、チャル トゥロ。" data-zh="從現在起，仔細聽我接下來的話。">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🎬</span><span class="sl-tag" data-i18n="cn2Tag">Cinema Line #2</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">지금부터 내가 하는 말, 잘 들어.</div>
             <div class="sl-phon notranslate" translate="no">jee-geum-boo-tuh neh-gah hah-neun mahl, jahl deu-ruh.</div>
-            <div class="sl-meaning" data-i18n="cn2Meaning" translate="no">Listen carefully to what I'm about to say.</div>
+            <div class="sl-meaning" data-i18n="cn2Meaning" translate="no">Listen carefully to what I&#x27;m about to say.</div>
             <div class="sl-controls">
               <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
               <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
             </div>
           </article>
 
-          <article class="slang-card cinema-card s-ink" data-slang="cinema3" data-clip="cinema-3.mp3" data-ko="넌 내 인생 최고의 반전이야." data-easy="nuhn neh in-saeng chweh-goh-eh bahn-juhn-ee-yah." data-kana="ノン ネ インセン チェゴエ パンジョニヤ。" data-zh="你是我人生中最棒的反轉。">
+          <article class="slang-card cinema-card s-ink" data-slang="cinema3" data-clip="cinema-3.mp3" data-cat="romance" data-ko="넌 내 인생 최고의 반전이야." data-easy="nuhn neh in-saeng chweh-goh-eh bahn-juhn-ee-yah." data-kana="ノン ネ インセン チェゴエ パンジョニヤ。" data-zh="你是我人生中最棒的反轉。">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🎬</span><span class="sl-tag" data-i18n="cn3Tag">Cinema Line #3</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">넌 내 인생 최고의 반전이야.</div>
             <div class="sl-phon notranslate" translate="no">nuhn neh in-saeng chweh-goh-eh bahn-juhn-ee-yah.</div>
-            <div class="sl-meaning" data-i18n="cn3Meaning" translate="no">You're the best plot twist of my life.</div>
+            <div class="sl-meaning" data-i18n="cn3Meaning" translate="no">You&#x27;re the best plot twist of my life.</div>
             <div class="sl-controls">
               <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
               <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
             </div>
           </article>
 
-          <article class="slang-card cinema-card s-ink" data-slang="cinema4" data-clip="cinema-4.mp3" data-ko="다음에 또 만나면, 그땐 놓치지 않을게." data-easy="dah-eum-eh ddoh mahn-nah-myuhn, geu-ddaen noh-chee-jee ah-neul-geh." data-kana="タウメ ト マンナミョン、クッテン ノチジ アヌルケ。" data-zh="下次再見面，這次我不會放開了。">
+          <article class="slang-card cinema-card s-ink" data-slang="cinema4" data-clip="cinema-4.mp3" data-cat="romance" data-ko="다음에 또 만나면, 그땐 놓치지 않을게." data-easy="dah-eum-eh ddoh mahn-nah-myuhn, geu-ddaen noh-chee-jee ah-neul-geh." data-kana="タウメ ト マンナミョン、クッテン ノチジ アヌルケ。" data-zh="下次再見面，這次我不會放開了。">
             <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🎬</span><span class="sl-tag" data-i18n="cn4Tag">Cinema Line #4</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sl-hangul notranslate" lang="ko" translate="no">다음에 또 만나면, 그땐 놓치지 않을게.</div>
             <div class="sl-phon notranslate" translate="no">dah-eum-eh ddoh mahn-nah-myuhn, geu-ddaen noh-chee-jee ah-neul-geh.</div>
-            <div class="sl-meaning" data-i18n="cn4Meaning" translate="no">If we meet again, I won't let you go.</div>
+            <div class="sl-meaning" data-i18n="cn4Meaning" translate="no">If we meet again, I won&#x27;t let you go.</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema5" data-clip="cinema-5.mp3" data-cat="drama" data-ko="여기서 나가면, 절대 뒤돌아보지 마." data-easy="yuh-gi-suh nah-gah-myuhn, jeol-dae dwi-dol-ah-bo-jee mah." data-kana="ヨギソ ナガミョン、チョルデ トィドラボジ マ。" data-zh="從這裡走出去，就絕不回頭。">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🎬</span><span class="sl-tag" data-i18n="cn5Tag">Thriller</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">여기서 나가면, 절대 뒤돌아보지 마.</div>
+            <div class="sl-phon notranslate" translate="no">yuh-gi-suh nah-gah-myuhn, jeol-dae dwi-dol-ah-bo-jee mah.</div>
+            <div class="sl-meaning" data-i18n="cn5Meaning" translate="no">Once you walk out, never look back.</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema6" data-clip="cinema-6.mp3" data-cat="romance" data-ko="오늘 밤만, 네 옆에 있어도 될까?" data-easy="oh-neul bahm-mahn, neh yuh-peh ee-ssuh-doh dwel-kkah?" data-kana="オヌル パムマン、ネ ヨペ イッソド ドェルッカ？" data-zh="只有今晚，我可以待在你身邊嗎？">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🌙</span><span class="sl-tag" data-i18n="cn6Tag">Romance</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">오늘 밤만, 네 옆에 있어도 될까?</div>
+            <div class="sl-phon notranslate" translate="no">oh-neul bahm-mahn, neh yuh-peh ee-ssuh-doh dwel-kkah?</div>
+            <div class="sl-meaning" data-i18n="cn6Meaning" translate="no">Just for tonight, can I stay by your side?</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema7" data-clip="cinema-7.mp3" data-cat="drama" data-ko="다 알고 있었어. 모른 척했을 뿐이야." data-easy="dah ahl-goh ee-ssuh-ssuh. moh-reun chuhk-hae-ssul bbwoon-ee-yah." data-kana="タ アルゴ イッソッソ。モルン チョケッスル プニヤ。" data-zh="我全都知道。只是裝作不知道而已。">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🎭</span><span class="sl-tag" data-i18n="cn7Tag">Plot Twist</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">다 알고 있었어. 모른 척했을 뿐이야.</div>
+            <div class="sl-phon notranslate" translate="no">dah ahl-goh ee-ssuh-ssuh. moh-reun chuhk-hae-ssul bbwoon-ee-yah.</div>
+            <div class="sl-meaning" data-i18n="cn7Meaning" translate="no">I knew everything. I just pretended I didn&#x27;t.</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema8" data-clip="cinema-8.mp3" data-cat="comfort" data-ko="울고 싶으면 울어. 아무도 안 봐." data-easy="ool-goh shee-puh-myuhn wuh-ruh. ah-moo-doh ahn bwah." data-kana="ウルゴ シブミョン ウロ。アムド アン ブヮ。" data-zh="想哭就哭吧，沒有人看著你。">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">☕</span><span class="sl-tag" data-i18n="cn8Tag">Comfort</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">울고 싶으면 울어. 아무도 안 봐.</div>
+            <div class="sl-phon notranslate" translate="no">ool-goh shee-puh-myuhn wuh-ruh. ah-moo-doh ahn bwah.</div>
+            <div class="sl-meaning" data-i18n="cn8Meaning" translate="no">Cry if you need to. Nobody&#x27;s watching.</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema9" data-clip="cinema-9.mp3" data-cat="drama" data-ko="기다렸어? 이제 내 차례야." data-easy="gi-dah-ryuh-ssuh? ee-jeh nae chah-ryeh-yah." data-kana="キダリョッソ？イジェ ネ チャリェヤ。" data-zh="等很久了吧？現在輪到我了。">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🔥</span><span class="sl-tag" data-i18n="cn9Tag">Comeback</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">기다렸어? 이제 내 차례야.</div>
+            <div class="sl-phon notranslate" translate="no">gi-dah-ryuh-ssuh? ee-jeh nae chah-ryeh-yah.</div>
+            <div class="sl-meaning" data-i18n="cn9Meaning" translate="no">Kept you waiting? It&#x27;s my turn now.</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema10" data-clip="cinema-10.mp3" data-cat="comfort" data-ko="무슨 일 생겨도, 난 무조건 네 편이야." data-easy="moo-seun eel saeng-gyuh-doh, nahn moo-joh-guhn neh pyuhn-ee-yah." data-kana="ムスン イル センギョド、ナン ムジョゴン ネ ピョニヤ。" data-zh="不管發生什麼事，我都一定站在你這邊。">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">🤝</span><span class="sl-tag" data-i18n="cn10Tag">Friendship</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">무슨 일 생겨도, 난 무조건 네 편이야.</div>
+            <div class="sl-phon notranslate" translate="no">moo-seun eel saeng-gyuh-doh, nahn moo-joh-guhn neh pyuhn-ee-yah.</div>
+            <div class="sl-meaning" data-i18n="cn10Meaning" translate="no">No matter what happens, I&#x27;m on your side.</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema11" data-clip="cinema-11.mp3" data-cat="drama" data-ko="잠깐만, 이거 원래 계획이랑 너무 다른데?" data-easy="jahm-kkahn-mahn, ee-guh wuhn-rae gyeh-hwek-ee-rahng neh-moo dah-reun-deh?" data-kana="チャムッカンマン、イゴ ウォンレ ケフェギラン ノム タルンデ？" data-zh="等一下，這跟原本的計畫差太多了吧？">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">😅</span><span class="sl-tag" data-i18n="cn11Tag">Comedy</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">잠깐만, 이거 원래 계획이랑 너무 다른데?</div>
+            <div class="sl-phon notranslate" translate="no">jahm-kkahn-mahn, ee-guh wuhn-rae gyeh-hwek-ee-rahng neh-moo dah-reun-deh?</div>
+            <div class="sl-meaning" data-i18n="cn11Meaning" translate="no">Wait a second — this is way off the plan!</div>
+            <div class="sl-controls">
+              <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
+              <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
+            </div>
+          </article>
+
+          <article class="slang-card cinema-card s-ink" data-slang="cinema12" data-clip="cinema-12.mp3" data-cat="comfort" data-ko="잘 지내. 내 걱정은 하지 말고." data-easy="jahl jee-nae. nae guhk-juhng-eun hah-jee mahl-goh." data-kana="チャル ジネ。ネ ゴクチョンウン ハジ マルゴ。" data-zh="好好保重，別擔心我。">
+            <div class="sl-top"><span class="sl-emoji" aria-hidden="true">👋</span><span class="sl-tag" data-i18n="cn12Tag">Farewell</span><span class="sl-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sl-hangul notranslate" lang="ko" translate="no">잘 지내. 내 걱정은 하지 말고.</div>
+            <div class="sl-phon notranslate" translate="no">jahl jee-nae. nae guhk-juhng-eun hah-jee mahl-goh.</div>
+            <div class="sl-meaning" data-i18n="cn12Meaning" translate="no">Take care of yourself. Don&#x27;t worry about me.</div>
             <div class="sl-controls">
               <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlay1x">1.0x</span></button>
               <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="sPlaySlow">0.75x</span></button>
             </div>
           </article>
         </div>
+        <div class="more-row"><button class="more-btn" type="button" id="cinemaMore" aria-expanded="false" data-i18n="showAllCinema">Show all 12 ↓</button></div>
       </div>
     </div>
   </section>
@@ -409,6 +662,24 @@
     <a class="foot-mail" href="mailto:yguyakorea@gmail.com" data-i18n="footContact">Contact · yguyakorea@gmail.com</a>
   </div>
 </footer>
+
+<!-- ─────────── 🎲 RANDOM SPOTLIGHT ─────────── -->
+<div class="spot" id="spotlight" hidden>
+  <div class="spot-backdrop" data-spot-close></div>
+  <div class="spot-card notranslate" role="dialog" aria-modal="true" aria-labelledby="spotHangul" translate="no">
+    <button class="spot-x" type="button" data-spot-close aria-label="Close">✕</button>
+    <div class="spot-kicker"><span data-i18n="spotKicker">🎲 Random pick</span><span class="spot-dot" aria-hidden="true">·</span><span id="spotKind"></span></div>
+    <div class="spot-tag" id="spotTag"></div>
+    <div class="spot-hangul notranslate" id="spotHangul" lang="ko" translate="no"></div>
+    <div class="spot-phon notranslate" id="spotPhon" translate="no"></div>
+    <div class="spot-meaning" id="spotMeaning" translate="no"></div>
+    <div class="spot-controls">
+      <button class="play-btn play-main sl-play" type="button" data-rate="1.0"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="spotPlay1x">1.0x Listen</span></button>
+      <button class="play-btn play-slow sl-play" type="button" data-rate="0.75"><span class="pb-ico" aria-hidden="true">▶</span> <span data-i18n="spotPlaySlow">0.75x Slow</span></button>
+      <button class="play-btn spot-again" type="button" id="spotAgain"><span aria-hidden="true">🎲</span> <span data-i18n="spotAgain">Try another</span></button>
+    </div>
+  </div>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
