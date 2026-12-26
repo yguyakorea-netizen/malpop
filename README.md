@@ -20,6 +20,8 @@ Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝
 
 Both demos show a slim "Web preview — Google Play Closed Beta coming soon" banner with a back link to the hub.
 
+The **MalPop Korean** app card carries a 📘 **2027 Real Korean Workbook** CTA strip (`$9.99` · 98p PDF + 50 Flashcards → https://malpopkorean.gumroad.com/l/2027-real-korean-workbook, new tab, `rel="noopener"`, 11-language i18n `wbTitle`·`wbSub`·`wbCta` in `WB_I18N`). It is shown only inside the MalPop Korean (global learners) card — never in the Korean-speaker 말팝 card.
+
 ## Deploy
 
 GitHub Pages, branch `main`, root folder (`/`). Everything is static — no build step, no external requests.

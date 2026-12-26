@@ -1514,6 +1514,26 @@
   });
   ['en', 'ja', 'zh', 'es', 'id', 'vi', 'ko', 'th', 'pt', 'fr', 'de'].forEach(function (code) { if (I18N[code]) I18N[code].c1Stat7 = '100 K-Pop'; });
 
+  /* ───────── 📘 2027 Real Korean Workbook — optional $9.99 Gumroad bundle (MalPop Korean card only) · 11 languages ─────────
+     The product name stays English (it is the title printed on the PDF cover); the detail line and the CTA are localized. */
+  var WB_I18N = {
+    en: { wbTitle: '2027 Real Korean Workbook', wbSub: '(98p PDF + 50 Flashcards) — $9.99', wbCta: 'Get the Workbook →' },
+    ja: { wbTitle: '2027 Real Korean Workbook', wbSub: '（98ページ PDF + フラッシュカード50枚）— $9.99', wbCta: 'ワークブックを入手 →' },
+    zh: { wbTitle: '2027 Real Korean Workbook', wbSub: '（98 頁 PDF + 50 張字卡）— $9.99', wbCta: '取得工作簿 →' },
+    es: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF de 98 págs. + 50 tarjetas de memoria) — $9.99', wbCta: 'Consigue el Workbook →' },
+    id: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF 98 hlm + 50 kartu flash) — $9.99', wbCta: 'Dapatkan Workbook →' },
+    vi: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF 98 trang + 50 thẻ ghi nhớ) — $9.99', wbCta: 'Nhận Workbook →' },
+    ko: { wbTitle: '2027 Real Korean Workbook', wbSub: '(98쪽 PDF + 50장 플래시카드) — $9.99', wbCta: '워크북 받기 →' },
+    th: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF 98 หน้า + แฟลชการ์ด 50 ใบ) — $9.99', wbCta: 'รับสมุดแบบฝึกหัด →' },
+    pt: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF de 98 pág. + 50 cartões de memória) — $9.99', wbCta: 'Obter o Workbook →' },
+    fr: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF de 98 p. + 50 cartes mémo) — $9.99', wbCta: 'Obtenir le Workbook →' },
+    de: { wbTitle: '2027 Real Korean Workbook', wbSub: '(98-Seiten-PDF + 50 Lernkarten) — $9.99', wbCta: 'Workbook holen →' }
+  };
+  Object.keys(WB_I18N).forEach(function (code) {
+    if (!I18N[code]) return;
+    Object.keys(WB_I18N[code]).forEach(function (key) { I18N[code][key] = WB_I18N[code][key]; });
+  });
+
   var HTML_LANG = { en: 'en', ja: 'ja', zh: 'zh-Hant', es: 'es', id: 'id', vi: 'vi', ko: 'ko', th: 'th', pt: 'pt-BR', fr: 'fr', de: 'de' };
 
   /* ───────── Teaser data — verbatim from play-apps/malpop-korean/www/data-dialects.js ───────── */

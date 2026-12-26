@@ -253,6 +253,22 @@ html[lang="zh-Hant"] .hero h1 { font-size: clamp(32px, 3.56vw, 45px); }
 .ac-privacy:hover { color: var(--coral-d); }
 .ac-note { flex: 1 1 100%; font-size: 12px; color: var(--ink-3); line-height: 1.5; font-weight: 600; }
 
+/* ───────── 📘 2027 Real Korean Workbook — optional $9.99 Gumroad bundle (MalPop Korean card only) ───────── */
+.ac-wb { margin: 2px 0 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 12px 12px 14px; border-radius: 18px; text-decoration: none; color: #FFF4E8; background-color: #15243F; background-image: linear-gradient(120deg, #15243F 0%, #22345A 62%, #3A2C4E 100%); border: 1px solid rgba(255,255,255,.10); box-shadow: 0 1px 2px rgba(21,36,63,.08), 0 16px 30px -20px rgba(21,36,63,.65); transition: transform .15s ease, box-shadow .15s ease; }
+.ac-wb:hover { transform: translateY(-1px); box-shadow: 0 2px 4px rgba(21,36,63,.10), 0 20px 34px -20px rgba(21,36,63,.70); }
+.ac-wb:active { transform: scale(.995); }
+.ac-wb:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+.ac-wb .wb-ico { flex: none; width: 36px; height: 36px; border-radius: 12px; background: rgba(255,255,255,.12); display: grid; place-items: center; font-size: 19px; line-height: 1; }
+.ac-wb .wb-txt { flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ac-wb .wb-title { font-size: 14.5px; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; color: #FFF7EE; }
+.ac-wb .wb-sub { font-size: 12px; font-weight: 600; color: rgba(255,244,232,.84); line-height: 1.35; }
+.ac-wb .wb-cta { flex: 1 1 100%; text-align: center; font-size: 12.5px; font-weight: 800; color: #fff; background: var(--coral-cta); padding: 10px 14px; border-radius: 999px; line-height: 1.15; white-space: nowrap; box-shadow: 0 10px 18px -12px rgba(201,62,41,.95); }
+@media (min-width: 1100px) {
+  .ac-wb { flex-wrap: nowrap; }
+  .ac-wb .wb-txt { flex: 1 1 auto; }
+  .ac-wb .wb-cta { flex: none; margin-left: auto; padding: 10px 16px; }
+}
+
 /* ───────── Honest status ───────── */
 .status-sec { padding: 52px 0 8px; }
 .status-grid { margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
