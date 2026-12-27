@@ -3,8 +3,8 @@
 One clean home for the **MalPop (말팝)** apps — live in your browser, no install needed.
 
 - **Hub** → https://malpop.com/
-- **MalPop Korean** (global learners · 10 languages · 1,000 dialects · 800 survival · 1,000 core patterns / 2,000 examples · 200 regional comparisons · 2,000 essential words · 500 slang · 600 K-cinema · 100 K-Pop fan lines · 60-song K-Pop mini-album · 1,500 cultural tips · Korea Survival Kit) → https://korean.malpop.com/
-- **말팝 (MalPop)** (Korean speakers · 10 learning languages · 13,000 situation lines · 3,000 patterns / 6,000 examples · 2,000 words · 100 culture & humor packs · 30 rhythm songs · 10 real chats · 13 AI tutors) → https://kr.malpop.com/
+- **MalPop Korean** (global learners · 10 languages · 1,000 dialects · 800 survival · 1,000 core patterns / 2,000 examples · 200 regional comparisons · 2,000 essential words · 500 slang · 600 K-cinema · 100 K-Pop fan lines · 100-song K-Pop mini-album Vol. 1–3 · 100-set Nunchi Tone Slider · Korea Top 20 Places · K-Food 20 · 1,500 cultural tips · Korea Survival Kit) → https://korean.malpop.com/
+- **말팝 (MalPop)** (Korean speakers · 10 learning languages · 13,000 situation lines · 3,000 patterns / 6,000 examples · 2,000 words · 100 culture & humor packs · 200 Konglish & literal-translation corrections · Overseas Travel Survival Kit 10 countries · 140 workplace & business packs · 100 Nunchi Tone Slider sets · 30 rhythm songs · 10 real chats · 70-question quiz · 13 AI tutors) → https://kr.malpop.com/
 
 Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝 v1.3.0) still work.
 
