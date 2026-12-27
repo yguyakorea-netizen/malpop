@@ -16,7 +16,7 @@ Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝
 | `catalog-data.js` | The 1,220-line catalog data (500 slang · 600 original K-cinema lines · 100 K-Pop fan & concert lines · 4 dialect phrases × 5 regions), each entry translated across all 11 languages (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE). Rendered into `index.html` by `hub.js` so the HTML stays light. Bundled MP3s cover slang #001–#200 & cinema #1–#300 (620 clips with the 100 K-Pop lines and 20 dialect clips); slang 201–500 and cinema 301–600 play through the browser's Korean TTS voice (Web Speech ko-KR) — no 404 request. |
 | `korean/` | Legacy path — MalPop Korean v1.4 web app (now standalone at https://korean.malpop.com/) |
 | `app/` | Legacy path — 말팝 v1.3.0 web app (now standalone at https://kr.malpop.com/) |
-| `assets/` | Logo, mascot, wordmark, Hanok café photo, 1200×630 OpenGraph image (`og-hanok.png`), `assets/audio/` 624 bundled MP3s |
+| `assets/` | 3D **말팝이** mascot set (official character, added 2026-12-27): `malpop-3d-global-512.webp` (hero badge · orange + Korean flag) · `malpop-3d-global-256.webp` (MalPop Korean card icon) · `malpop-3d-kr-256.webp` (말팝 card icon · navy + 10 flags) · `malpop-3d-avatar-256.webp` (header/footer brand icon) · `favicon-3d-32x32.png` + `favicon-3d-64x64.png` + `apple-touch-icon-3d-180.png` · 1200×630 OpenGraph image `og-malpop-3d.jpg`; plus Hanok café photo, wordmark, legacy 2D `malpop-logo-v2.png` / `malpop-mascot.png` / `og-hanok.png` (kept for external caches), `assets/audio/` 624 bundled MP3s |
 
 Both demos show a slim "Web preview — Google Play Closed Beta coming soon" banner with a back link to the hub.
 
