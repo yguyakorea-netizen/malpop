@@ -3,8 +3,8 @@
 One clean home for the **MalPop (말팝)** apps — live in your browser, no install needed.
 
 - **Hub** → https://malpop.com/
-- **MalPop Korean** (global learners · 10 languages · 1,000 core patterns / 2,000 examples · 50 regional comparisons) → https://korean.malpop.com/
-- **말팝 (MalPop)** (Korean speakers · 10 learning languages) → https://kr.malpop.com/
+- **MalPop Korean** (global learners · 10 languages · 1,000 dialects · 800 survival · 1,000 core patterns / 2,000 examples · 200 regional comparisons · 2,000 essential words · 500 slang · 600 K-cinema · 100 K-Pop fan lines · 60-song K-Pop mini-album · 1,500 cultural tips · Korea Survival Kit) → https://korean.malpop.com/
+- **말팝 (MalPop)** (Korean speakers · 10 learning languages · 13,000 situation lines · 3,000 patterns / 6,000 examples · 2,000 words · 100 culture & humor packs · 30 rhythm songs · 10 real chats · 13 AI tutors) → https://kr.malpop.com/
 
 Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝 v1.3.0) still work.
 
@@ -12,11 +12,11 @@ Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `hub.css`, `hub.js` | Brand hub: 11-way language switch (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE, `localStorage: malpop_hub_lang_v1`), live Seoul vs Busan vs Jeolla vs Chungcheong vs Jeju sound teaser (4 phrases × 5 regions = 20 bundled MP3 clips, 1.0x / 0.75x), 470-line catalog — 200 slang + 150 original K-cinema cards + 100 K-Pop fan & concert cards + 20 dialect clips — with filter pills, show-all toggle, a random spotlight over all 470 lines, and a 4-track K-Pop sing-along mini-player (`assets/audio/kpop-song-01..04-dialects.mp3`), two app cards, honest status, footer |
-| `catalog-data.js` | The 470-line catalog data (200 slang · 150 original K-cinema lines · 100 K-Pop fan & concert lines · 4 dialect phrases × 5 regions), each entry translated across all 11 languages (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE). Rendered into `index.html` by `hub.js` so the HTML stays light. |
+| `index.html`, `hub.css`, `hub.js` | Brand hub: 11-way language switch (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE, `localStorage: malpop_hub_lang_v1`), live Seoul vs Busan vs Jeolla vs Chungcheong vs Jeju sound teaser (4 phrases × 5 regions = 20 bundled MP3 clips, 1.0x / 0.75x), 1,220-line catalog — 500 slang + 600 original K-cinema cards + 100 K-Pop fan & concert cards + 20 dialect clips — with filter pills, show-all toggle, a random spotlight over all 1,220 lines, and a 4-track K-Pop sing-along mini-player (`assets/audio/kpop-song-01..04-dialects.mp3`), two app cards, honest status, footer |
+| `catalog-data.js` | The 1,220-line catalog data (500 slang · 600 original K-cinema lines · 100 K-Pop fan & concert lines · 4 dialect phrases × 5 regions), each entry translated across all 11 languages (EN / 日本語 / 中文 / ES / ID / VI / 한국어 / TH / PT / FR / DE). Rendered into `index.html` by `hub.js` so the HTML stays light. Bundled MP3s cover slang #001–#200 & cinema #1–#300 (620 clips with the 100 K-Pop lines and 20 dialect clips); slang 201–500 and cinema 301–600 play through the browser's Korean TTS voice (Web Speech ko-KR) — no 404 request. |
 | `korean/` | Legacy path — MalPop Korean v1.4 web app (now standalone at https://korean.malpop.com/) |
-| `app/` | Legacy path — 말팝 v1.3.0 web app (now standalone at https://kr.malpop.com/, v1.4.0) |
-| `assets/` | Logo, mascot, wordmark, Hanok café photo, 1200×630 OpenGraph image (`og-hanok.png`) |
+| `app/` | Legacy path — 말팝 v1.3.0 web app (now standalone at https://kr.malpop.com/) |
+| `assets/` | Logo, mascot, wordmark, Hanok café photo, 1200×630 OpenGraph image (`og-hanok.png`), `assets/audio/` 624 bundled MP3s |
 
 Both demos show a slim "Web preview — Google Play Closed Beta coming soon" banner with a back link to the hub.
 
