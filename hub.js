@@ -3855,7 +3855,11 @@
       if (Math.abs(delta) > 1) langStrip.scrollLeft = Math.max(0, langStrip.scrollLeft + delta);
     }
 
+    if (cmpPlaying) cmpStopAll();
     renderTeaser();
+    renderCmpChips();
+    renderCmpCards();
+    cmpHideShare();
     renderCatalogTexts();
     applyFilters();
     syncSpot();
@@ -3863,6 +3867,1040 @@
     songPaintButton();
     if (speaking && activeBtn) setSpeaking(true, activeBtn);
     try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
+  }
+
+
+  /* ───────── ⚡ 5-Country Compare Card — Play All 5 (15 situations × 5 countries × 2 variants) · 11 languages ─────────
+     Client-side only: Web Speech API TTS + <canvas> 1080×1920 share card. No external requests, zero upkeep. */
+  var CMP_I18N = {
+    en: {
+      cmpKicker: "⚡ NEW · One tap plays all 5",
+      cmpTitle: "⚡ 5-Country Compare Card — Play All 5!",
+      cmpSub: "One phrase, five languages at once. Pick a situation, hit Play All 5, and hear Korean → English → Japanese → Chinese → Spanish back-to-back — each with local flavor: Seoul & Busan, Casual slang, Tokyo & Osaka, Mandarin & Cantonese, Spanish & Latin.",
+      cmpPlayAll: "Play All 5",
+      cmpStop: "Stop",
+      cmpShare: "Share Card (9:16)",
+      cmpNote: "Uses your browser's built-in voices (Web Speech API) — sound varies by device. No install, no sign-up.",
+      cmpShareHead: "5 countries · 1 phrase",
+      cmpShareReady: "Your 9:16 share card is ready · 1080×1920 PNG",
+      cmpShareHint: "Save it, or share it straight to Instagram Stories or TikTok.",
+      cmpShareNative: "Share…",
+      cmpShareDl: "Download PNG",
+      cmpShareClose: "Close",
+      cmpShareFail: "Couldn't create the card on this browser.",
+      cmpKr: "Korean",
+      cmpEn: "English",
+      cmpJa: "Japanese",
+      cmpZh: "Chinese",
+      cmpEs: "Spanish",
+      cmpKrS: "Seoul · Standard",
+      cmpKrD: "Busan · Dialect",
+      cmpEnS: "Standard",
+      cmpEnD: "Casual · Slang",
+      cmpJaS: "Tokyo · Standard",
+      cmpJaD: "Osaka · Kansai",
+      cmpZhS: "Mandarin",
+      cmpZhD: "Cantonese",
+      cmpEsS: "Español · Standard",
+      cmpEsD: "Latin · Casual",
+      cmpS1: "Have you eaten?",
+      cmpS2: "Really?",
+      cmpS3: "How much is this?",
+      cmpS4: "I love you",
+      cmpS5: "Excuse me!",
+      cmpS6: "Sorry",
+      cmpS7: "Thank you",
+      cmpS8: "Goodbye",
+      cmpS9: "Where's the bathroom?",
+      cmpS10: "Delicious!",
+      cmpS11: "It's okay",
+      cmpS12: "Awesome!",
+      cmpS13: "I'm sleepy",
+      cmpS14: "Text me",
+      cmpS15: "Cheers!"
+    },
+    ja: {
+      cmpKicker: "⚡ NEW · ワンタップで5カ国を連続再生",
+      cmpTitle: "⚡ 5カ国同時比較カード — Play All 5!",
+      cmpSub: "同じ一言を、韓国語・英語・日本語・中国語・スペイン語の5カ国語で。場面を選んで Play All 5 を押すと、ソウル・釜山、カジュアル、東京・大阪、普通話・広東語、スペイン語・ラテンの5枚のカードが順に再生されます。",
+      cmpPlayAll: "5カ国を連続再生",
+      cmpStop: "停止",
+      cmpShare: "共有カード (9:16)",
+      cmpNote: "ブラウザ内蔵の音声（Web Speech API）を使用。音声は端末によって異なります。インストール・登録不要。",
+      cmpShareHead: "5カ国 · ひとつの一言",
+      cmpShareReady: "9:16 共有カードが完成 · 1080×1920 PNG",
+      cmpShareHint: "保存したり、InstagramストーリーズやTikTokにそのまま投稿できます。",
+      cmpShareNative: "共有…",
+      cmpShareDl: "PNGをダウンロード",
+      cmpShareClose: "閉じる",
+      cmpShareFail: "このブラウザではカードを作成できませんでした。",
+      cmpKr: "韓国語",
+      cmpEn: "英語",
+      cmpJa: "日本語",
+      cmpZh: "中国語",
+      cmpEs: "スペイン語",
+      cmpKrS: "ソウル · 標準語",
+      cmpKrD: "釜山 · 方言",
+      cmpEnS: "標準",
+      cmpEnD: "カジュアル · スラング",
+      cmpJaS: "東京 · 標準語",
+      cmpJaD: "大阪 · 関西弁",
+      cmpZhS: "普通話",
+      cmpZhD: "広東語",
+      cmpEsS: "スペイン語 · 標準",
+      cmpEsD: "ラテン · カジュアル",
+      cmpS1: "ご飯食べた？",
+      cmpS2: "本当？",
+      cmpS3: "これいくら？",
+      cmpS4: "愛してる",
+      cmpS5: "すみません！",
+      cmpS6: "ごめんね",
+      cmpS7: "ありがとう",
+      cmpS8: "またね",
+      cmpS9: "トイレはどこ？",
+      cmpS10: "おいしい！",
+      cmpS11: "大丈夫",
+      cmpS12: "すごい！",
+      cmpS13: "眠い",
+      cmpS14: "連絡して",
+      cmpS15: "乾杯！"
+    },
+    zh: {
+      cmpKicker: "⚡ NEW · 一鍵連播 5 國",
+      cmpTitle: "⚡ 5 國同步比較卡 — Play All 5!",
+      cmpSub: "同一句話，五種語言一次聽。選好情境、按下 Play All 5，韓語 → 英語 → 日語 → 中文 → 西班牙語 5 張卡片接力播放 — 首爾與釜山、口語俚語、東京與大阪、普通話與廣東話、西班牙與拉丁腔。",
+      cmpPlayAll: "5 國連播",
+      cmpStop: "停止",
+      cmpShare: "分享卡 (9:16)",
+      cmpNote: "使用瀏覽器內建語音（Web Speech API）— 聲音會因裝置而異。免安裝、免註冊。",
+      cmpShareHead: "5 國 · 一句話",
+      cmpShareReady: "9:16 分享卡已完成 · 1080×1920 PNG",
+      cmpShareHint: "存下來，或直接分享到 Instagram 限時動態、TikTok。",
+      cmpShareNative: "分享…",
+      cmpShareDl: "下載 PNG",
+      cmpShareClose: "關閉",
+      cmpShareFail: "此瀏覽器無法產生卡片。",
+      cmpKr: "韓語",
+      cmpEn: "英語",
+      cmpJa: "日語",
+      cmpZh: "中文",
+      cmpEs: "西班牙語",
+      cmpKrS: "首爾 · 標準語",
+      cmpKrD: "釜山 · 方言",
+      cmpEnS: "標準",
+      cmpEnD: "口語 · 俚語",
+      cmpJaS: "東京 · 標準語",
+      cmpJaD: "大阪 · 關西腔",
+      cmpZhS: "普通話",
+      cmpZhD: "廣東話",
+      cmpEsS: "西班牙語 · 標準",
+      cmpEsD: "拉丁 · 口語",
+      cmpS1: "吃飯了嗎？",
+      cmpS2: "真的嗎？",
+      cmpS3: "這個多少錢？",
+      cmpS4: "我愛你",
+      cmpS5: "不好意思！",
+      cmpS6: "對不起",
+      cmpS7: "謝謝",
+      cmpS8: "再見",
+      cmpS9: "洗手間在哪裡？",
+      cmpS10: "好吃！",
+      cmpS11: "沒關係",
+      cmpS12: "太棒了！",
+      cmpS13: "好睏",
+      cmpS14: "聯絡我",
+      cmpS15: "乾杯！"
+    },
+    es: {
+      cmpKicker: "⚡ NUEVO · Un toque reproduce los 5",
+      cmpTitle: "⚡ Tarjeta comparativa de 5 países — ¡Play All 5!",
+      cmpSub: "Una frase, cinco idiomas a la vez. Elige una situación, pulsa Play All 5 y escucha coreano → inglés → japonés → chino → español seguidos, con su toque local: Seúl y Busan, slang casual, Tokio y Osaka, mandarín y cantonés, español y latino.",
+      cmpPlayAll: "Reproducir los 5",
+      cmpStop: "Parar",
+      cmpShare: "Tarjeta para compartir (9:16)",
+      cmpNote: "Usa las voces integradas del navegador (Web Speech API): el sonido varía según el dispositivo. Sin instalar ni registrarte.",
+      cmpShareHead: "5 países · 1 frase",
+      cmpShareReady: "Tu tarjeta 9:16 está lista · PNG de 1080×1920",
+      cmpShareHint: "Guárdala o compártela directo en Instagram Stories o TikTok.",
+      cmpShareNative: "Compartir…",
+      cmpShareDl: "Descargar PNG",
+      cmpShareClose: "Cerrar",
+      cmpShareFail: "No se pudo crear la tarjeta en este navegador.",
+      cmpKr: "Coreano",
+      cmpEn: "Inglés",
+      cmpJa: "Japonés",
+      cmpZh: "Chino",
+      cmpEs: "Español",
+      cmpKrS: "Seúl · Estándar",
+      cmpKrD: "Busan · Dialecto",
+      cmpEnS: "Estándar",
+      cmpEnD: "Casual · Slang",
+      cmpJaS: "Tokio · Estándar",
+      cmpJaD: "Osaka · Kansai",
+      cmpZhS: "Mandarín",
+      cmpZhD: "Cantonés",
+      cmpEsS: "Español · Estándar",
+      cmpEsD: "Latino · Casual",
+      cmpS1: "¿Has comido?",
+      cmpS2: "¿En serio?",
+      cmpS3: "¿Cuánto cuesta?",
+      cmpS4: "Te quiero",
+      cmpS5: "¡Disculpe!",
+      cmpS6: "Lo siento",
+      cmpS7: "Gracias",
+      cmpS8: "Adiós",
+      cmpS9: "¿Dónde está el baño?",
+      cmpS10: "¡Delicioso!",
+      cmpS11: "Está bien",
+      cmpS12: "¡Increíble!",
+      cmpS13: "Tengo sueño",
+      cmpS14: "Escríbeme",
+      cmpS15: "¡Salud!"
+    },
+    id: {
+      cmpKicker: "⚡ BARU · Sekali ketuk, 5 negara diputar",
+      cmpTitle: "⚡ Kartu Banding 5 Negara — Play All 5!",
+      cmpSub: "Satu kalimat, lima bahasa sekaligus. Pilih situasi, tekan Play All 5, lalu dengar Korea → Inggris → Jepang → Mandarin → Spanyol berurutan — masing-masing dengan cita rasa lokalnya: Seoul & Busan, gaul kasual, Tokyo & Osaka, Mandarin & Kanton, Spanyol & Latin.",
+      cmpPlayAll: "Putar Semua 5",
+      cmpStop: "Berhenti",
+      cmpShare: "Kartu Bagikan (9:16)",
+      cmpNote: "Memakai suara bawaan browser (Web Speech API) — suaranya berbeda tiap perangkat. Tanpa instal, tanpa daftar.",
+      cmpShareHead: "5 negara · 1 kalimat",
+      cmpShareReady: "Kartu bagikan 9:16 siap · PNG 1080×1920",
+      cmpShareHint: "Simpan, atau bagikan langsung ke Instagram Stories atau TikTok.",
+      cmpShareNative: "Bagikan…",
+      cmpShareDl: "Unduh PNG",
+      cmpShareClose: "Tutup",
+      cmpShareFail: "Kartu tidak bisa dibuat di browser ini.",
+      cmpKr: "Korea",
+      cmpEn: "Inggris",
+      cmpJa: "Jepang",
+      cmpZh: "China",
+      cmpEs: "Spanyol",
+      cmpKrS: "Seoul · Standar",
+      cmpKrD: "Busan · Dialek",
+      cmpEnS: "Standar",
+      cmpEnD: "Santai · Slang",
+      cmpJaS: "Tokyo · Standar",
+      cmpJaD: "Osaka · Kansai",
+      cmpZhS: "Mandarin",
+      cmpZhD: "Kanton",
+      cmpEsS: "Spanyol · Standar",
+      cmpEsD: "Latin · Santai",
+      cmpS1: "Sudah makan?",
+      cmpS2: "Serius?",
+      cmpS3: "Ini berapa?",
+      cmpS4: "Aku cinta kamu",
+      cmpS5: "Permisi!",
+      cmpS6: "Maaf",
+      cmpS7: "Terima kasih",
+      cmpS8: "Dadah",
+      cmpS9: "Di mana toilet?",
+      cmpS10: "Enak!",
+      cmpS11: "Tidak apa-apa",
+      cmpS12: "Keren!",
+      cmpS13: "Ngantuk",
+      cmpS14: "Hubungi aku",
+      cmpS15: "Bersulang!"
+    },
+    vi: {
+      cmpKicker: "⚡ MỚI · Chạm một lần, phát cả 5 nước",
+      cmpTitle: "⚡ Thẻ so sánh 5 quốc gia — Play All 5!",
+      cmpSub: "Một câu, năm thứ tiếng cùng lúc. Chọn tình huống, nhấn Play All 5 để nghe Hàn → Anh → Nhật → Trung → Tây Ban Nha nối tiếp — mỗi ngôn ngữ kèm chất địa phương: Seoul & Busan, tiếng lóng đời thường, Tokyo & Osaka, phổ thông & Quảng Đông, Tây Ban Nha & Mỹ Latinh.",
+      cmpPlayAll: "Phát cả 5",
+      cmpStop: "Dừng",
+      cmpShare: "Thẻ chia sẻ (9:16)",
+      cmpNote: "Dùng giọng đọc có sẵn của trình duyệt (Web Speech API) — âm thanh khác nhau tùy thiết bị. Không cần cài hay đăng ký.",
+      cmpShareHead: "5 quốc gia · 1 câu",
+      cmpShareReady: "Thẻ chia sẻ 9:16 đã xong · PNG 1080×1920",
+      cmpShareHint: "Lưu lại, hoặc chia sẻ thẳng lên Instagram Stories hay TikTok.",
+      cmpShareNative: "Chia sẻ…",
+      cmpShareDl: "Tải PNG",
+      cmpShareClose: "Đóng",
+      cmpShareFail: "Trình duyệt này không tạo được thẻ.",
+      cmpKr: "Tiếng Hàn",
+      cmpEn: "Tiếng Anh",
+      cmpJa: "Tiếng Nhật",
+      cmpZh: "Tiếng Trung",
+      cmpEs: "Tiếng Tây Ban Nha",
+      cmpKrS: "Seoul · Chuẩn",
+      cmpKrD: "Busan · Phương ngữ",
+      cmpEnS: "Chuẩn",
+      cmpEnD: "Đời thường · Lóng",
+      cmpJaS: "Tokyo · Chuẩn",
+      cmpJaD: "Osaka · Kansai",
+      cmpZhS: "Phổ thông",
+      cmpZhD: "Quảng Đông",
+      cmpEsS: "Tây Ban Nha · Chuẩn",
+      cmpEsD: "Mỹ Latinh · Đời thường",
+      cmpS1: "Ăn cơm chưa?",
+      cmpS2: "Thật hả?",
+      cmpS3: "Cái này bao nhiêu?",
+      cmpS4: "Anh yêu em",
+      cmpS5: "Em ơi!",
+      cmpS6: "Xin lỗi",
+      cmpS7: "Cảm ơn",
+      cmpS8: "Tạm biệt",
+      cmpS9: "Nhà vệ sinh ở đâu?",
+      cmpS10: "Ngon quá!",
+      cmpS11: "Không sao đâu",
+      cmpS12: "Tuyệt quá!",
+      cmpS13: "Buồn ngủ quá",
+      cmpS14: "Nhắn tin cho tôi",
+      cmpS15: "Cạn ly!"
+    },
+    ko: {
+      cmpKicker: "⚡ NEW · 한 번 누르면 5개국 동시 재생",
+      cmpTitle: "⚡ 5개국 동시 비교 카드 — Play All 5!",
+      cmpSub: "같은 상황을 한국어·영어·일본어·중국어·스페인어 5개국 말로 동시에. 상황을 고르고 Play All 5를 누르면 서울·부산, 캐주얼, 도쿄·오사카, 표준어·광둥어, 스페인어·라틴까지 5장 카드가 차례로 재생됩니다.",
+      cmpPlayAll: "5개국 동시 재생",
+      cmpStop: "멈추기",
+      cmpShare: "공유 카드 (9:16)",
+      cmpNote: "브라우저에 내장된 음성(Web Speech API)을 사용해 기기마다 목소리가 다를 수 있습니다. 설치·가입 없음.",
+      cmpShareHead: "5개국 · 한 문장",
+      cmpShareReady: "9:16 공유 카드 완성 · 1080×1920 PNG",
+      cmpShareHint: "저장하거나 인스타그램 스토리·틱톡에 바로 올려 보세요.",
+      cmpShareNative: "공유…",
+      cmpShareDl: "PNG 다운로드",
+      cmpShareClose: "닫기",
+      cmpShareFail: "이 브라우저에서는 카드를 만들 수 없습니다.",
+      cmpKr: "한국어",
+      cmpEn: "영어",
+      cmpJa: "일본어",
+      cmpZh: "중국어",
+      cmpEs: "스페인어",
+      cmpKrS: "서울 · 표준어",
+      cmpKrD: "부산 · 사투리",
+      cmpEnS: "표준",
+      cmpEnD: "캐주얼 · 슬랭",
+      cmpJaS: "도쿄 · 표준어",
+      cmpJaD: "오사카 · 간사이벤",
+      cmpZhS: "표준어 (푸퉁화)",
+      cmpZhD: "광둥어",
+      cmpEsS: "표준 스페인어",
+      cmpEsD: "라틴 · 캐주얼",
+      cmpS1: "밥 먹었어?",
+      cmpS2: "진짜야?",
+      cmpS3: "이거 얼마예요?",
+      cmpS4: "사랑해",
+      cmpS5: "여기요!",
+      cmpS6: "미안해",
+      cmpS7: "고마워",
+      cmpS8: "잘 가",
+      cmpS9: "화장실 어디예요?",
+      cmpS10: "맛있다!",
+      cmpS11: "괜찮아",
+      cmpS12: "대박!",
+      cmpS13: "졸려",
+      cmpS14: "연락해",
+      cmpS15: "건배!"
+    },
+    th: {
+      cmpKicker: "⚡ ใหม่ · แตะครั้งเดียว เล่นครบ 5 ประเทศ",
+      cmpTitle: "⚡ การ์ดเทียบ 5 ประเทศ — Play All 5!",
+      cmpSub: "ประโยคเดียว ห้าภาษาพร้อมกัน เลือกสถานการณ์ กด Play All 5 แล้วฟังเกาหลี → อังกฤษ → ญี่ปุ่น → จีน → สเปน ต่อเนื่องกัน — แต่ละภาษามีกลิ่นท้องถิ่น: โซล & ปูซาน, ภาษาพูดสแลง, โตเกียว & โอซาก้า, จีนกลาง & กวางตุ้ง, สเปน & ลาติน",
+      cmpPlayAll: "เล่นทั้ง 5",
+      cmpStop: "หยุด",
+      cmpShare: "การ์ดแชร์ (9:16)",
+      cmpNote: "ใช้เสียงในเบราว์เซอร์ (Web Speech API) — เสียงต่างกันตามอุปกรณ์ ไม่ต้องติดตั้ง ไม่ต้องสมัคร",
+      cmpShareHead: "5 ประเทศ · 1 ประโยค",
+      cmpShareReady: "การ์ดแชร์ 9:16 พร้อมแล้ว · PNG 1080×1920",
+      cmpShareHint: "บันทึกไว้ หรือแชร์ตรงไปที่ Instagram Stories หรือ TikTok",
+      cmpShareNative: "แชร์…",
+      cmpShareDl: "ดาวน์โหลด PNG",
+      cmpShareClose: "ปิด",
+      cmpShareFail: "เบราว์เซอร์นี้สร้างการ์ดไม่ได้",
+      cmpKr: "เกาหลี",
+      cmpEn: "อังกฤษ",
+      cmpJa: "ญี่ปุ่น",
+      cmpZh: "จีน",
+      cmpEs: "สเปน",
+      cmpKrS: "โซล · ภาษากลาง",
+      cmpKrD: "ปูซาน · ภาษาถิ่น",
+      cmpEnS: "มาตรฐาน",
+      cmpEnD: "กันเอง · สแลง",
+      cmpJaS: "โตเกียว · ภาษากลาง",
+      cmpJaD: "โอซาก้า · คันไซ",
+      cmpZhS: "จีนกลาง",
+      cmpZhD: "กวางตุ้ง",
+      cmpEsS: "สเปน · มาตรฐาน",
+      cmpEsD: "ละติน · กันเอง",
+      cmpS1: "กินข้าวรึยัง?",
+      cmpS2: "จริงเหรอ?",
+      cmpS3: "อันนี้เท่าไหร่?",
+      cmpS4: "รักนะ",
+      cmpS5: "น้องครับ!",
+      cmpS6: "ขอโทษ",
+      cmpS7: "ขอบคุณ",
+      cmpS8: "ลาก่อน",
+      cmpS9: "ห้องน้ำอยู่ไหน?",
+      cmpS10: "อร่อยมาก!",
+      cmpS11: "ไม่เป็นไร",
+      cmpS12: "สุดยอด!",
+      cmpS13: "ง่วงนอน",
+      cmpS14: "ทักมาหน่อย",
+      cmpS15: "ชนแก้ว!"
+    },
+    pt: {
+      cmpKicker: "⚡ NOVO · Um toque toca os 5",
+      cmpTitle: "⚡ Cartão comparativo de 5 países — Play All 5!",
+      cmpSub: "Uma frase, cinco idiomas de uma vez. Escolha a situação, toque em Play All 5 e ouça coreano → inglês → japonês → chinês → espanhol em sequência — cada um com seu sotaque local: Seul e Busan, gíria casual, Tóquio e Osaka, mandarim e cantonês, espanhol e latino.",
+      cmpPlayAll: "Tocar os 5",
+      cmpStop: "Parar",
+      cmpShare: "Cartão para compartilhar (9:16)",
+      cmpNote: "Usa as vozes integradas do navegador (Web Speech API) — o som varia conforme o aparelho. Sem instalar, sem cadastro.",
+      cmpShareHead: "5 países · 1 frase",
+      cmpShareReady: "Seu cartão 9:16 está pronto · PNG 1080×1920",
+      cmpShareHint: "Salve ou compartilhe direto no Instagram Stories ou TikTok.",
+      cmpShareNative: "Compartilhar…",
+      cmpShareDl: "Baixar PNG",
+      cmpShareClose: "Fechar",
+      cmpShareFail: "Não foi possível criar o cartão neste navegador.",
+      cmpKr: "Coreano",
+      cmpEn: "Inglês",
+      cmpJa: "Japonês",
+      cmpZh: "Chinês",
+      cmpEs: "Espanhol",
+      cmpKrS: "Seul · Padrão",
+      cmpKrD: "Busan · Dialeto",
+      cmpEnS: "Padrão",
+      cmpEnD: "Casual · Gíria",
+      cmpJaS: "Tóquio · Padrão",
+      cmpJaD: "Osaka · Kansai",
+      cmpZhS: "Mandarim",
+      cmpZhD: "Cantonês",
+      cmpEsS: "Espanhol · Padrão",
+      cmpEsD: "Latino · Casual",
+      cmpS1: "Já comeu?",
+      cmpS2: "Sério?",
+      cmpS3: "Quanto custa?",
+      cmpS4: "Eu te amo",
+      cmpS5: "Com licença!",
+      cmpS6: "Desculpa",
+      cmpS7: "Obrigado",
+      cmpS8: "Tchau",
+      cmpS9: "Onde fica o banheiro?",
+      cmpS10: "Delicioso!",
+      cmpS11: "Tá tudo bem",
+      cmpS12: "Incrível!",
+      cmpS13: "Tô com sono",
+      cmpS14: "Me chama",
+      cmpS15: "Saúde!"
+    },
+    fr: {
+      cmpKicker: "⚡ NOUVEAU · Un appui, les 5 pays",
+      cmpTitle: "⚡ Carte comparée 5 pays — Play All 5 !",
+      cmpSub: "Une phrase, cinq langues d'un coup. Choisissez une situation, appuyez sur Play All 5 et écoutez coréen → anglais → japonais → chinois → espagnol à la suite — chacun avec sa saveur locale : Séoul & Busan, argot décontracté, Tokyo & Osaka, mandarin & cantonais, espagnol & latino.",
+      cmpPlayAll: "Lire les 5",
+      cmpStop: "Arrêter",
+      cmpShare: "Carte à partager (9:16)",
+      cmpNote: "Utilise les voix intégrées du navigateur (Web Speech API) — le son varie selon l'appareil. Sans installation ni inscription.",
+      cmpShareHead: "5 pays · 1 phrase",
+      cmpShareReady: "Votre carte 9:16 est prête · PNG 1080×1920",
+      cmpShareHint: "Enregistrez-la ou partagez-la direct sur Instagram Stories ou TikTok.",
+      cmpShareNative: "Partager…",
+      cmpShareDl: "Télécharger le PNG",
+      cmpShareClose: "Fermer",
+      cmpShareFail: "Impossible de créer la carte sur ce navigateur.",
+      cmpKr: "Coréen",
+      cmpEn: "Anglais",
+      cmpJa: "Japonais",
+      cmpZh: "Chinois",
+      cmpEs: "Espagnol",
+      cmpKrS: "Séoul · Standard",
+      cmpKrD: "Busan · Dialecte",
+      cmpEnS: "Standard",
+      cmpEnD: "Familier · Argot",
+      cmpJaS: "Tokyo · Standard",
+      cmpJaD: "Osaka · Kansai",
+      cmpZhS: "Mandarin",
+      cmpZhD: "Cantonais",
+      cmpEsS: "Espagnol · Standard",
+      cmpEsD: "Latino · Familier",
+      cmpS1: "Tu as mangé ?",
+      cmpS2: "Sérieux ?",
+      cmpS3: "C'est combien ?",
+      cmpS4: "Je t'aime",
+      cmpS5: "Excusez-moi !",
+      cmpS6: "Désolé",
+      cmpS7: "Merci",
+      cmpS8: "Au revoir",
+      cmpS9: "Où sont les toilettes ?",
+      cmpS10: "Délicieux !",
+      cmpS11: "Ça va",
+      cmpS12: "Génial !",
+      cmpS13: "J'ai sommeil",
+      cmpS14: "Écris-moi",
+      cmpS15: "Santé !"
+    },
+    de: {
+      cmpKicker: "⚡ NEU · Ein Tipp spielt alle 5",
+      cmpTitle: "⚡ 5-Länder-Vergleichskarte — Play All 5!",
+      cmpSub: "Ein Satz, fünf Sprachen auf einmal. Wähl eine Situation, tippe auf Play All 5 und hör Koreanisch → Englisch → Japanisch → Chinesisch → Spanisch nacheinander — jede mit lokalem Einschlag: Seoul & Busan, lockerer Slang, Tokio & Osaka, Mandarin & Kantonesisch, Spanisch & Lateinamerika.",
+      cmpPlayAll: "Alle 5 abspielen",
+      cmpStop: "Stopp",
+      cmpShare: "Teilkarte (9:16)",
+      cmpNote: "Nutzt die integrierten Browser-Stimmen (Web Speech API) — der Klang hängt vom Gerät ab. Keine Installation, keine Anmeldung.",
+      cmpShareHead: "5 Länder · 1 Satz",
+      cmpShareReady: "Deine 9:16-Teilkarte ist fertig · PNG 1080×1920",
+      cmpShareHint: "Speichern oder direkt in Instagram Stories oder TikTok teilen.",
+      cmpShareNative: "Teilen…",
+      cmpShareDl: "PNG herunterladen",
+      cmpShareClose: "Schließen",
+      cmpShareFail: "Die Karte konnte in diesem Browser nicht erstellt werden.",
+      cmpKr: "Koreanisch",
+      cmpEn: "Englisch",
+      cmpJa: "Japanisch",
+      cmpZh: "Chinesisch",
+      cmpEs: "Spanisch",
+      cmpKrS: "Seoul · Standard",
+      cmpKrD: "Busan · Dialekt",
+      cmpEnS: "Standard",
+      cmpEnD: "Locker · Slang",
+      cmpJaS: "Tokio · Standard",
+      cmpJaD: "Osaka · Kansai",
+      cmpZhS: "Mandarin",
+      cmpZhD: "Kantonesisch",
+      cmpEsS: "Spanisch · Standard",
+      cmpEsD: "Latein · Locker",
+      cmpS1: "Hast du gegessen?",
+      cmpS2: "Echt?",
+      cmpS3: "Was kostet das?",
+      cmpS4: "Ich liebe dich",
+      cmpS5: "Entschuldigung!",
+      cmpS6: "Tut mir leid",
+      cmpS7: "Danke",
+      cmpS8: "Tschüss",
+      cmpS9: "Wo ist die Toilette?",
+      cmpS10: "Lecker!",
+      cmpS11: "Passt schon",
+      cmpS12: "Super!",
+      cmpS13: "Ich bin müde",
+      cmpS14: "Schreib mir",
+      cmpS15: "Prost!"
+    }
+  };
+  Object.keys(CMP_I18N).forEach(function (code) {
+    if (!I18N[code]) return;
+    Object.keys(CMP_I18N[code]).forEach(function (key) { I18N[code][key] = CMP_I18N[code][key]; });
+  });
+
+  var CMP_EMOJI = ["🍚", "😲", "💸", "❤️", "🙋", "🙇", "🙏", "👋", "🚻", "😋", "😅", "🔥", "🥱", "📱", "🍻"];
+
+  var CMP_COUNTRIES = [
+    {"id": "kr", "cls": "c-kr", "flag": "🇰🇷", "code": "KR", "img": "assets/malpop-3d-handflag-korean-256.webp", "accent": "#B83620", "accentBright": "#FF6B57", "accentSoft": "#FFE8E2", "lang": "ko-KR", "dialLang": "ko-KR", "nameKey": "cmpKr", "stdKey": "cmpKrS", "dialKey": "cmpKrD"},
+    {"id": "en", "cls": "c-en", "flag": "🇺🇸", "code": "US", "img": "assets/malpop-3d-handflag-english-256.webp", "accent": "#1F5FA8", "accentBright": "#4C8DD9", "accentSoft": "#E5EFFB", "lang": "en-US", "dialLang": "en-US", "nameKey": "cmpEn", "stdKey": "cmpEnS", "dialKey": "cmpEnD"},
+    {"id": "ja", "cls": "c-ja", "flag": "🇯🇵", "code": "JP", "img": "assets/malpop-3d-handflag-jp-256.webp", "accent": "#B2266A", "accentBright": "#F062A4", "accentSoft": "#FFE4EF", "lang": "ja-JP", "dialLang": "ja-JP", "nameKey": "cmpJa", "stdKey": "cmpJaS", "dialKey": "cmpJaD"},
+    {"id": "zh", "cls": "c-zh", "flag": "🇨🇳", "code": "CN", "img": "assets/malpop-3d-handflag-china-256.webp", "accent": "#94570B", "accentBright": "#E5A13A", "accentSoft": "#FFF1D4", "lang": "zh-CN", "dialLang": "zh-HK", "nameKey": "cmpZh", "stdKey": "cmpZhS", "dialKey": "cmpZhD"},
+    {"id": "es", "cls": "c-es", "flag": "🇪🇸", "code": "ES", "img": "assets/malpop-3d-handflag-es-256.webp", "accent": "#6137A6", "accentBright": "#9B6AD6", "accentSoft": "#EFE7FB", "lang": "es-ES", "dialLang": "es-MX", "nameKey": "cmpEs", "stdKey": "cmpEsS", "dialKey": "cmpEsD"}
+  ];
+
+  var CMP_DATA = [
+    {"kr": ["밥 먹었어요?", "밥 뭇나?"], "en": ["Have you eaten?", "Did you eat yet?"], "ja": ["ご飯食べた？", "ご飯食べたん？"], "zh": ["你吃饭了吗？", "你食咗飯未呀？"], "es": ["¿Has comido?", "¿Ya comiste?"]},  // 1 🍚
+    {"kr": ["진짜야?", "진짜가?"], "en": ["Really?", "For real?"], "ja": ["本当？", "ほんま？"], "zh": ["真的吗？", "真係㗎？"], "es": ["¿De verdad?", "¿En serio?"]},  // 2 😲
+    {"kr": ["이거 얼마예요?", "이거 얼매요?"], "en": ["How much is this?", "How much for this?"], "ja": ["これいくらですか？", "これなんぼ？"], "zh": ["这个多少钱？", "呢個幾錢呀？"], "es": ["¿Cuánto cuesta esto?", "¿Cuánto sale esto?"]},  // 3 💸
+    {"kr": ["사랑해", "사랑해예"], "en": ["I love you", "Love ya"], "ja": ["愛してる", "好きやで"], "zh": ["我爱你", "我鍾意你"], "es": ["Te amo", "Te quiero"]},  // 4 ❤️
+    {"kr": ["여기요!", "이기요!"], "en": ["Excuse me!", "Hey, over here!"], "ja": ["すみません！", "すんません！"], "zh": ["服务员！", "唔該！"], "es": ["¡Disculpe!", "¡Oiga!"]},  // 5 🙋
+    {"kr": ["미안해요", "미안합니더"], "en": ["I'm sorry", "My bad"], "ja": ["ごめんなさい", "かんにんして"], "zh": ["对不起", "对唔住"], "es": ["Lo siento", "Perdón"]},  // 6 🙇
+    {"kr": ["고마워요", "고맙데이"], "en": ["Thank you", "Thanks a lot!"], "ja": ["ありがとう", "おおきに"], "zh": ["谢谢", "多謝"], "es": ["Gracias", "¡Mil gracias!"]},  // 7 🙏
+    {"kr": ["잘 가요", "잘 가이소"], "en": ["Goodbye", "See ya!"], "ja": ["さようなら", "ほなね"], "zh": ["再见", "拜拜"], "es": ["Adiós", "¡Nos vemos!"]},  // 8 👋
+    {"kr": ["화장실 어디예요?", "화장실 어디 있노?"], "en": ["Where's the bathroom?", "Where's the restroom?"], "ja": ["トイレはどこですか？", "トイレどこ？"], "zh": ["洗手间在哪里？", "洗手間喺邊度？"], "es": ["¿Dónde está el baño?", "¿Dónde hay un baño?"]},  // 9 🚻
+    {"kr": ["맛있어요!", "맛나데이!"], "en": ["It's delicious!", "So good!"], "ja": ["おいしい！", "めっちゃうまい！"], "zh": ["好吃！", "好好食！"], "es": ["¡Está delicioso!", "¡Qué rico!"]},  // 10 😋
+    {"kr": ["괜찮아요", "괜찮아예"], "en": ["It's okay", "No worries!"], "ja": ["大丈夫だよ", "かまへんで"], "zh": ["没关系", "冇問題"], "es": ["Está bien", "¡No pasa nada!"]},  // 11 😅
+    {"kr": ["대박!", "대박 아이가!"], "en": ["Awesome!", "That's sick!"], "ja": ["すごい！", "めっちゃすごい！"], "zh": ["太棒了！", "好犀利！"], "es": ["¡Increíble!", "¡Qué pasada!"]},  // 12 🔥
+    {"kr": ["졸려요", "졸리데이"], "en": ["I'm sleepy", "I'm beat"], "ja": ["眠い", "ねむいねん"], "zh": ["好困", "好眼瞓"], "es": ["Tengo sueño", "Estoy cansadísimo"]},  // 13 🥱
+    {"kr": ["연락해요", "연락하이소"], "en": ["Text me", "Hit me up!"], "ja": ["連絡してね", "連絡してや"], "zh": ["联系我", "搵我呀"], "es": ["Escríbeme", "Mándame un mensaje"]},  // 14 📱
+    {"kr": ["건배!", "한잔 묵고 가이소!"], "en": ["Cheers!", "Bottoms up!"], "ja": ["乾杯！", "乾杯や！"], "zh": ["干杯！", "飲勝！"], "es": ["¡Salud!", "¡Arriba!"]}  // 15 🍻
+  ];
+
+  var CMP_BY_ID = {};
+  CMP_COUNTRIES.forEach(function (c) { CMP_BY_ID[c.id] = c; });
+
+  var cmpSitIdx = 0;
+  var cmpSeq = 0;
+  var cmpTimer = null;
+  var cmpPlaying = false;
+  var cmpShareUrl = '';
+  var cmpShareFile = null;
+  var cmpShareName = 'malpop-compare-card.png';
+  var cmpImgCache = {};
+  var CMP_FONT = '"Pretendard", "Noto Sans KR", "Noto Sans CJK KR", "Noto Sans JP", "Noto Sans TC", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", system-ui, sans-serif, "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji"';
+
+  /* ── Compare card: render ── */
+  function renderCmpChips() {
+    var box = $('#cmpChips');
+    if (!box) return;
+    if (!box.children.length) {
+      box.innerHTML = CMP_DATA.map(function (_, i) {
+        return '<button class="cmp-chip" type="button" role="tab" data-sit="' + i + '" aria-selected="false">' +
+          '<span class="cmp-chip-emoji" aria-hidden="true">' + CMP_EMOJI[i] + '</span><span class="cmp-chip-txt"></span></button>';
+      }).join('');
+    }
+    Array.prototype.forEach.call(box.children, function (b) {
+      var i = Number(b.getAttribute('data-sit')) || 0;
+      var active = i === cmpSitIdx;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-selected', active ? 'true' : 'false');
+      var txt = b.querySelector('.cmp-chip-txt');
+      if (txt) txt.textContent = t('cmpS' + (i + 1));
+    });
+  }
+
+  function renderCmpCards() {
+    var grid = $('#cmpGrid');
+    if (!grid) return;
+    if (!grid.children.length) {
+      grid.innerHTML = CMP_COUNTRIES.map(function (c, ci) {
+        return '<article class="cmp-card ' + c.cls + '" data-country="' + c.id + '">' +
+          '<div class="cmp-card-top">' +
+            '<img class="cmp-mascot" src="' + c.img + '" alt="" width="46" height="46" decoding="async">' +
+            '<h3 class="cmp-lang"><span class="cmp-lang-txt"></span></h3>' +
+            '<span class="cmp-step" aria-hidden="true">' + (ci + 1) + '</span>' +
+          '</div>' +
+          '<button class="cmp-variant cmp-std" type="button" data-country="' + c.id + '" data-variant="0">' +
+            '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-wave" aria-hidden="true"><i></i><i></i><i></i></span></span>' +
+            '<span class="cmp-phrase"></span>' +
+          '</button>' +
+          '<button class="cmp-variant cmp-dial" type="button" data-country="' + c.id + '" data-variant="1">' +
+            '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-wave" aria-hidden="true"><i></i><i></i><i></i></span></span>' +
+            '<span class="cmp-phrase"></span>' +
+          '</button>' +
+        '</article>';
+      }).join('');
+    }
+    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    Array.prototype.forEach.call(grid.querySelectorAll('.cmp-card'), function (card) {
+      var c = CMP_BY_ID[card.getAttribute('data-country')];
+      if (!c) return;
+      var nm = card.querySelector('.cmp-lang-txt');
+      if (nm) nm.textContent = t(c.nameKey);
+      var std = card.querySelector('.cmp-std');
+      var dial = card.querySelector('.cmp-dial');
+      if (std) {
+        std.querySelector('.cmp-badge-txt').textContent = t(c.stdKey);
+        std.querySelector('.cmp-phrase').textContent = row[c.id][0];
+      }
+      if (dial) {
+        dial.querySelector('.cmp-badge-txt').textContent = t(c.dialKey);
+        dial.querySelector('.cmp-phrase').textContent = row[c.id][1];
+      }
+    });
+  }
+
+  /* ── Compare card: Web Speech TTS (5 languages, one card at a time) ── */
+  function cmpPickVoice(langCode) {
+    try {
+      var synth = window.speechSynthesis;
+      if (!synth) return null;
+      var voices = synth.getVoices() || [];
+      var want = String(langCode || '').toLowerCase().replace('_', '-');
+      var base = want.split('-')[0];
+      var exact = null, loose = null;
+      for (var i = 0; i < voices.length; i++) {
+        var vl = String(voices[i].lang || '').toLowerCase().replace('_', '-');
+        if (!vl) continue;
+        if (vl === want) { if (!exact) exact = voices[i]; }
+        else if (vl.split('-')[0] === base) { if (!loose) loose = voices[i]; }
+      }
+      return exact || loose || null;
+    } catch (e) { return null; }
+  }
+
+  function cmpClearActive() {
+    $$('.cmp-card.is-playing').forEach(function (c) { c.classList.remove('is-playing'); });
+    $$('.cmp-variant.is-speaking').forEach(function (b) { b.classList.remove('is-speaking'); });
+  }
+
+  function cmpHighlight(countryId, variantIdx) {
+    cmpClearActive();
+    var card = document.querySelector('.cmp-card[data-country="' + countryId + '"]');
+    if (!card) return;
+    card.classList.add('is-playing');
+    var btn = card.querySelector('.cmp-variant[data-variant="' + (variantIdx === 1 ? 1 : 0) + '"]');
+    if (btn) btn.classList.add('is-speaking');
+  }
+
+  function cmpUiPlaying(on) {
+    var stopBtn = $('#cmpStop');
+    var playBtn = $('#cmpPlayAll');
+    if (stopBtn) stopBtn.hidden = !on;
+    if (playBtn) {
+      playBtn.classList.toggle('is-playing', !!on);
+      playBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+
+  function cmpStopAll() {
+    cmpSeq++;
+    cmpPlaying = false;
+    if (cmpTimer) { window.clearTimeout(cmpTimer); cmpTimer = null; }
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* ignore */ }
+    cmpClearActive();
+    cmpUiPlaying(false);
+    var status = $('#cmpStatus');
+    if (status) status.textContent = '';
+    return cmpSeq;
+  }
+
+  function cmpSpeak(text, langCode, done) {
+    var synth = window.speechSynthesis;
+    var Utter = window.SpeechSynthesisUtterance;
+    var finished = false;
+    var failsafe = null;
+    function finish() {
+      if (finished) return;
+      finished = true;
+      if (failsafe) { window.clearTimeout(failsafe); failsafe = null; }
+      if (done) done();
+    }
+    if (!synth || typeof Utter === 'undefined') {
+      failsafe = window.setTimeout(finish, 800);
+      return;
+    }
+    var u = new Utter(text);
+    u.lang = langCode;
+    u.rate = 0.92;
+    u.pitch = 1;
+    var v = cmpPickVoice(langCode);
+    if (v) { try { u.voice = v; } catch (e) { /* ignore */ } }
+    u.onend = finish;
+    u.onerror = finish;
+    // Failsafe: never stall the sequence if a voice is missing or silent on this device.
+    failsafe = window.setTimeout(finish, Math.max(2200, Math.min(5200, 1300 + String(text).length * 120)));
+    try {
+      synth.speak(u);
+    } catch (e) { finish(); }
+  }
+
+  function cmpPlayOne(countryId, variantIdx) {
+    var c = CMP_BY_ID[countryId];
+    if (!c) return;
+    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    var variant = variantIdx === 1 ? 1 : 0;
+    var text = row[c.id][variant];
+    var langCode = variant === 0 ? c.lang : c.dialLang;
+    stopPlayback();
+    stopSong();
+    var token = cmpStopAll();
+    cmpPlaying = true;
+    cmpUiPlaying(true);
+    cmpHighlight(c.id, variant);
+    var status = $('#cmpStatus');
+    if (status) status.textContent = c.flag + ' ' + t(c.nameKey) + ' · ' + t(variant === 0 ? c.stdKey : c.dialKey);
+    cmpSpeak(text, langCode, function () {
+      if (token !== cmpSeq) return;
+      cmpPlaying = false;
+      cmpClearActive();
+      cmpUiPlaying(false);
+    });
+  }
+
+  function cmpPlayAll() {
+    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    stopPlayback();
+    stopSong();
+    var token = cmpStopAll();
+    cmpPlaying = true;
+    cmpUiPlaying(true);
+    var status = $('#cmpStatus');
+    var i = 0;
+    function step() {
+      if (token !== cmpSeq) return;
+      if (i >= CMP_COUNTRIES.length) {
+        cmpPlaying = false;
+        cmpClearActive();
+        cmpUiPlaying(false);
+        if (status) status.textContent = '';
+        return;
+      }
+      var c = CMP_COUNTRIES[i];
+      var num = i + 1;
+      i++;
+      cmpHighlight(c.id, 0);
+      if (status) status.textContent = num + '/5 · ' + c.flag + ' ' + t(c.nameKey) + ' — ' + t(c.stdKey);
+      cmpSpeak(row[c.id][0], c.lang, function () {
+        if (token !== cmpSeq) return;
+        cmpTimer = window.setTimeout(step, 240);
+      });
+    }
+    step();
+  }
+
+  /* ── Compare card: 9:16 share card (1080×1920 PNG) via <canvas> ── */
+  function cmpLoadImg(src) {
+    if (cmpImgCache[src]) return cmpImgCache[src];
+    var p = new Promise(function (resolve) {
+      if (typeof Image === 'undefined') { resolve(null); return; }
+      var im = new Image();
+      im.onload = function () { resolve(im); };
+      im.onerror = function () { resolve(null); };
+      im.src = src;
+    });
+    cmpImgCache[src] = p;
+    return p;
+  }
+
+  function cmpRR(g, x, y, w, h, r) {
+    var rr = Math.min(r, w / 2, h / 2);
+    g.beginPath();
+    g.moveTo(x + rr, y);
+    g.arcTo(x + w, y, x + w, y + h, rr);
+    g.arcTo(x + w, y + h, x, y + h, rr);
+    g.arcTo(x, y + h, x, y, rr);
+    g.arcTo(x, y, x + w, y, rr);
+    g.closePath();
+  }
+
+  function cmpFitFont(g, text, weight, size, maxW) {
+    var s = size;
+    for (;;) {
+      g.font = weight + ' ' + s + 'px ' + CMP_FONT;
+      if (g.measureText(text).width <= maxW || s <= 18) break;
+      s -= 2;
+    }
+    return s;
+  }
+
+  function cmpBuildShareCard() {
+    var W = 1080, H = 1920;
+    var cv = document.createElement('canvas');
+    cv.width = W; cv.height = H;
+    var g = cv.getContext('2d');
+    var sitLabel = CMP_EMOJI[cmpSitIdx] + ' ' + t('cmpS' + (cmpSitIdx + 1));
+    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    var srcs = ['assets/malpop-3d-world-flags-512.webp'].concat(CMP_COUNTRIES.map(function (c) { return c.img; }));
+    return Promise.all(srcs.map(cmpLoadImg)).then(function (imgs) {
+      var logo = imgs[0];
+      var mascots = imgs.slice(1);
+      var INK = '#15243F', INK2 = '#4E5B73', INK3 = '#646C7E', CORAL = '#C93E29', CORAL_D = '#B83620', CORAL_SOFT = '#FFE8E2', LINE = '#EFE5D3', WHITE = '#FFFFFF';
+
+      // background — warm cream with soft coral / mint glows (matches malpop.com)
+      g.fillStyle = '#FBF5EA';
+      g.fillRect(0, 0, W, H);
+      var rg = g.createRadialGradient(1010, 90, 40, 1010, 90, 860);
+      rg.addColorStop(0, 'rgba(255, 226, 214, 0.95)');
+      rg.addColorStop(1, 'rgba(255, 226, 214, 0)');
+      g.fillStyle = rg; g.fillRect(0, 0, W, H);
+      var rg2 = g.createRadialGradient(30, 1560, 40, 30, 1560, 820);
+      rg2.addColorStop(0, 'rgba(220, 242, 232, 0.9)');
+      rg2.addColorStop(1, 'rgba(220, 242, 232, 0)');
+      g.fillStyle = rg2; g.fillRect(0, 0, W, H);
+
+      // ── top brand row: world-flags MalPop-i logo + MalPop wordmark + malpop.com
+      var lx = 64, ly = 60, ls = 128;
+      g.save();
+      g.shadowColor = 'rgba(21,36,63,.26)'; g.shadowBlur = 26; g.shadowOffsetY = 10;
+      cmpRR(g, lx, ly, ls, ls, 34); g.fillStyle = WHITE; g.fill();
+      g.restore();
+      if (logo) { g.save(); cmpRR(g, lx, ly, ls, ls, 34); g.clip(); g.drawImage(logo, lx, ly, ls, ls); g.restore(); }
+      g.textBaseline = 'alphabetic';
+      g.textAlign = 'left';
+      g.font = '800 68px ' + CMP_FONT;
+      var wMal = g.measureText('Mal').width;
+      g.fillStyle = INK; g.fillText('Mal', lx + ls + 26, ly + 66);
+      g.fillStyle = CORAL; g.fillText('Pop', lx + ls + 26 + wMal, ly + 66);
+      g.font = '700 30px ' + CMP_FONT;
+      g.fillStyle = INK2;
+      g.fillText('malpop.com · 말팝', lx + ls + 28, ly + 112);
+      // top-right pill
+      var pill = t('cmpShareHead');
+      g.font = '800 27px ' + CMP_FONT;
+      var pw = Math.min(560, g.measureText(pill).width + 44);
+      var px = W - 64 - pw, py = ly + 38;
+      cmpRR(g, px, py, pw, 54, 27); g.fillStyle = INK; g.fill();
+      g.fillStyle = '#FFF4E8'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(pill, px + pw / 2, py + 28, pw - 20);
+
+      // ── headline: situation emoji + localized label
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      var headSize = cmpFitFont(g, sitLabel, '800', 92, 940);
+      g.fillStyle = INK;
+      g.fillText(sitLabel, W / 2, 302);
+
+      // colour-code chips: KR · US · JP · CN · ES
+      var chipW = 76, chipH = 46, chipGap = 12;
+      var rowW = CMP_COUNTRIES.length * chipW + (CMP_COUNTRIES.length - 1) * chipGap;
+      var cx0 = (W - rowW) / 2;
+      CMP_COUNTRIES.forEach(function (c, ci) {
+        var cxp = cx0 + ci * (chipW + chipGap);
+        cmpRR(g, cxp, 386, chipW, chipH, 23); g.fillStyle = c.accent; g.fill();
+        g.font = '800 24px ' + CMP_FONT; g.fillStyle = WHITE; g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.fillText(c.code, cxp + chipW / 2, 386 + chipH / 2 + 1);
+      });
+
+      // ── 5 country cards
+      var cardX = 56, cardW = 968, cardH = 226, gap = 16, y0 = 456;
+      var padL = 40, mascotS = 150, nameX = cardX + padL + mascotS + 28, rightX = cardX + cardW - 36;
+      CMP_COUNTRIES.forEach(function (c, ci) {
+        var y = y0 + ci * (cardH + gap);
+        var cyName = y + 54, cyStd = y + 124, cyDial = y + 190;
+        // card body
+        g.save();
+        g.shadowColor = 'rgba(21,36,63,.12)'; g.shadowBlur = 26; g.shadowOffsetY = 10;
+        cmpRR(g, cardX, y, cardW, cardH, 36); g.fillStyle = WHITE; g.fill();
+        g.restore();
+        g.save(); cmpRR(g, cardX, y, cardW, cardH, 36); g.clip();
+        g.fillStyle = c.accentSoft; g.fillRect(cardX, y, 12, cardH);
+        g.restore();
+        // mascot
+        var mx = cardX + padL, my = y + (cardH - mascotS) / 2;
+        var mi = mascots[ci];
+        if (mi) { g.save(); cmpRR(g, mx, my, mascotS, mascotS, 38); g.clip(); g.drawImage(mi, mx, my, mascotS, mascotS); g.restore(); }
+        // code pill + country name
+        cmpRR(g, nameX, cyName - 21, 66, 42, 21); g.fillStyle = c.accent; g.fill();
+        g.font = '800 22px ' + CMP_FONT; g.fillStyle = WHITE; g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.fillText(c.code, nameX + 33, cyName + 1);
+        g.textAlign = 'left';
+        var nm = t(c.nameKey);
+        cmpFitFont(g, nm, '800', 38, rightX - (nameX + 66 + 16));
+        g.fillStyle = INK;
+        g.fillText(nm, nameX + 66 + 16, cyName + 1, rightX - (nameX + 66 + 16));
+        // variant rows
+        function drawRow(label, phrase, cy, size, phraseColor, weight) {
+          g.font = '800 24px ' + CMP_FONT;
+          var lw = Math.min(420, g.measureText(label).width + 40);
+          cmpRR(g, nameX, cy - 22, lw, 44, 22); g.fillStyle = c.accentSoft; g.fill();
+          g.fillStyle = c.accent; g.textAlign = 'center'; g.textBaseline = 'middle';
+          g.fillText(label, nameX + lw / 2, cy + 1, lw - 16);
+          var tx = nameX + lw + 16;
+          var maxW = rightX - tx;
+          cmpFitFont(g, phrase, weight, size, maxW);
+          g.fillStyle = phraseColor; g.textAlign = 'left';
+          g.fillText(phrase, tx, cy + 1, maxW);
+        }
+        drawRow(t(c.stdKey), row[c.id][0], cyStd, 48, INK, '800');
+        drawRow(t(c.dialKey), row[c.id][1], cyDial, 38, c.accent, '800');
+      });
+
+      // ── bottom watermark
+      g.fillStyle = LINE; g.fillRect(64, 1704, 952, 3);
+      g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = INK;
+      g.font = '800 40px ' + CMP_FONT;
+      g.fillText('malpop.com · 59,000+ real phrases', W / 2, 1784, 952);
+      var sub = CMP_COUNTRIES.map(function (c) { return t(c.nameKey); }).join(' · ');
+      g.font = '700 27px ' + CMP_FONT;
+      g.fillStyle = INK3;
+      g.fillText(sub, W / 2, 1842, 952);
+      return cv;
+    });
+  }
+
+  function cmpDataUrlToBlob(url) {
+    var parts = url.split(',');
+    var mime = /data:([^;]+)/.exec(parts[0]);
+    var bin = atob(parts[1]);
+    var len = bin.length;
+    var arr = new Uint8Array(len);
+    for (var i = 0; i < len; i++) arr[i] = bin.charCodeAt(i);
+    return new Blob([arr], { type: mime ? mime[1] : 'image/png' });
+  }
+
+  function cmpHideShare() {
+    var box = $('#cmpShareBox');
+    if (box) box.hidden = true;
+    cmpShareFile = null;
+  }
+
+  function cmpDownloadShare() {
+    var a = $('#cmpShareDl');
+    if (a && a.href && a.href.indexOf('data:image/png') === 0) {
+      try { a.click(); } catch (e) { /* ignore */ }
+    }
+  }
+
+  function cmpNativeShare() {
+    if (!cmpShareFile) return;
+    var title = 'MalPop · ' + t('cmpS' + (cmpSitIdx + 1));
+    try {
+      var p = navigator.share({ files: [cmpShareFile], title: title, text: 'malpop.com · 59,000+ real phrases' });
+      if (p && typeof p.catch === 'function') {
+        p.catch(function (err) {
+          if (err && err.name === 'AbortError') return;
+          cmpDownloadShare();
+        });
+      }
+    } catch (e) { cmpDownloadShare(); }
+  }
+
+  function cmpShareCard() {
+    var btn = $('#cmpShare');
+    if (!btn || btn.disabled) return;
+    btn.disabled = true;
+    cmpBuildShareCard().then(function (cv) {
+      var url = cv.toDataURL('image/png');
+      cmpShareUrl = url;
+      cmpShareName = 'malpop-5countries-' + (cmpSitIdx + 1) + '-' + lang + '.png';
+      var img = $('#cmpShareImg');
+      if (img) img.src = url;
+      var dl = $('#cmpShareDl');
+      if (dl) { dl.href = url; dl.setAttribute('download', cmpShareName); }
+      var box = $('#cmpShareBox');
+      if (box) box.hidden = false;
+      var nativeBtn = $('#cmpShareNative');
+      var canNative = false;
+      cmpShareFile = null;
+      try {
+        if (nativeBtn && typeof navigator !== 'undefined' && navigator.share && navigator.canShare && typeof File !== 'undefined') {
+          var file = new File([cmpDataUrlToBlob(url)], cmpShareName, { type: 'image/png' });
+          if (navigator.canShare({ files: [file] })) { cmpShareFile = file; canNative = true; }
+        }
+      } catch (e) { canNative = false; }
+      if (nativeBtn) nativeBtn.hidden = !canNative;
+      var coarse = false;
+      try { coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches; } catch (e) { coarse = false; }
+      if (canNative && coarse) {
+        cmpNativeShare();
+      } else {
+        cmpDownloadShare();
+      }
+      btn.disabled = false;
+    }).catch(function () {
+      btn.disabled = false;
+      toast(t('cmpShareFail'));
+    });
+  }
+
+  /* ── Compare card: init ── */
+  function initCompare() {
+    var chips = $('#cmpChips');
+    var grid = $('#cmpGrid');
+    if (!chips || !grid) return;
+    renderCmpChips();
+    renderCmpCards();
+
+    chips.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('.cmp-chip') : null;
+      if (!b) return;
+      var i = Number(b.getAttribute('data-sit')) || 0;
+      if (i === cmpSitIdx) { renderCmpChips(); return; }
+      cmpStopAll();
+      cmpSitIdx = i;
+      cmpHideShare();
+      renderCmpChips();
+      renderCmpCards();
+    });
+
+    grid.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('.cmp-variant') : null;
+      if (!b) return;
+      cmpPlayOne(b.getAttribute('data-country'), Number(b.getAttribute('data-variant')) || 0);
+    });
+
+    var playBtn = $('#cmpPlayAll');
+    if (playBtn) playBtn.addEventListener('click', cmpPlayAll);
+    var stopBtn = $('#cmpStop');
+    if (stopBtn) stopBtn.addEventListener('click', function () { cmpStopAll(); });
+    var shareBtn = $('#cmpShare');
+    if (shareBtn) shareBtn.addEventListener('click', cmpShareCard);
+    var closeBtn = $('#cmpShareClose');
+    if (closeBtn) closeBtn.addEventListener('click', cmpHideShare);
+    var nativeBtn = $('#cmpShareNative');
+    if (nativeBtn) nativeBtn.addEventListener('click', cmpNativeShare);
+
+    // Warm up the voice list (some browsers populate it asynchronously).
+    try {
+      if (window.speechSynthesis && typeof window.speechSynthesis.getVoices === 'function') window.speechSynthesis.getVoices();
+    } catch (e) { /* ignore */ }
   }
 
   /* ───────── Init ───────── */
@@ -3936,6 +4974,7 @@
       b.addEventListener('click', function () { selectSongTrack(Number(b.getAttribute('data-song-track')) || 0); });
     });
     initSongPlayer();
+    initCompare();
 
     var rand = $('#randomBtn');
     if (rand) rand.addEventListener('click', randomPick);
