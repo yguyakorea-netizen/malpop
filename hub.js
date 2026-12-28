@@ -4110,8 +4110,7 @@
 
     if (cmpPlaying) cmpStopAll();
     renderTeaser();
-    renderCmpChips();
-    renderCmpCards();
+    renderCmpAll();
     cmpHideShare();
     renderCatalogTexts();
     applyFilters();
@@ -4123,13 +4122,13 @@
   }
 
 
-  /* ───────── ⚡ 10-Country Compare Card — Play All 10 (15 situations × 10 countries × 2 variants) · 11 languages ─────────
+  /* ───────── ⚡ 10-Country Compare Card — Play All 10 (100 situations × 10 countries × 2 variants = 2,000 phrases, lazy 85) · 11 languages ─────────
      Client-side only: Web Speech API TTS + <canvas> 1080×1920 share card. No external requests, zero upkeep. */
   var CMP_I18N = {
     en: {
-      cmpKicker: "⚡ NEW · One tap plays all 10",
+      cmpKicker: "⚡ NEW · 100 situations × 10 countries = 2,000 phrases",
       cmpTitle: "⚡ 10-Country Compare Card — Play All 10!",
-      cmpSub: "One phrase, ten languages at once. Pick a situation, hit Play All 10, and hear Korean → English → Japanese → Chinese → Spanish → French → German → Italian → Tagalog → Vietnamese back-to-back — each with local flavor: Seoul & Busan, Casual slang, Tokyo & Osaka, Mandarin & Cantonese, Español & Latin, Français & argot, Hochdeutsch & Umgangssprache, Italiano & Romano, Tagalog & Taglish, Hà Nội & Sài Gòn.",
+      cmpSub: "One phrase, ten languages at once — now 100 real-life situations in 10 categories. Pick a situation, hit Play All 10, and hear Korean → English → Japanese → Chinese → Spanish → French → German → Italian → Tagalog → Vietnamese back-to-back, each with a pronunciation tip and a one-line culture tip. The first 15 load instantly; tap a category, search, or Show all to load all 100 (2,000 original phrases).",
       cmpPlayAll: "Play All 10",
       cmpStop: "Stop",
       cmpShare: "Share Card (9:16)",
@@ -4185,12 +4184,35 @@
       cmpS12: "Awesome!",
       cmpS13: "I'm sleepy",
       cmpS14: "Text me",
-      cmpS15: "Cheers!"
+      cmpS15: "Cheers!",
+      cmpStats: "100 situations · 10 categories · 10 countries × 2 versions · 2,000 original phrases",
+      cmpCatAll: "All categories",
+      cmpCat0: "Greetings",
+      cmpCat1: "Cafe & Food",
+      cmpCat2: "Shopping & Price",
+      cmpCat3: "Transport & Directions",
+      cmpCat4: "Hotel & Check-in",
+      cmpCat5: "Feelings & Reactions",
+      cmpCat6: "Work & Plans",
+      cmpCat7: "Love & Flirting",
+      cmpCat8: "Emergency & Hospital",
+      cmpCat9: "Trends & Celebration",
+      cmpSearchPh: "Search 100 situations — coffee, thanks, ありがとう…",
+      cmpShowAll: "Show all 100 situations ↓",
+      cmpShowLess: "Show fewer ↑",
+      cmpLoading: "Loading the other 85 situations…",
+      cmpLoadFail: "Couldn't load the full list. Please try again.",
+      cmpShowHint: "Showing 15 of 100 — tap a category, search, or Show all to load the rest.",
+      cmpNoResult: "No situation matches your search.",
+      cmpTipLabel: "💡 Culture tip",
+      cmpRom: "Pronunciation",
+      cmpSearchAria: "Search situations",
+      cmpCatAria: "Situation category"
     },
     ja: {
-      cmpKicker: "⚡ NEW · ワンタップで10カ国を連続再生",
+      cmpKicker: "⚡ NEW · 100場面 × 10カ国 ＝ 2,000フレーズ",
       cmpTitle: "⚡ 10カ国同時比較カード — Play All 10!",
-      cmpSub: "同じ一言を、10の言語で。場面を選んで Play All 10 を押すと、韓国語 → 英語 → 日本語 → 中国語 → スペイン語 → フランス語 → ドイツ語 → イタリア語 → タガログ語 → ベトナム語の10枚のカードが順に再生されます。ソウル・釜山、カジュアル、東京・大阪、普通話・広東語、スペイン語・ラテン、フランス語・アルゴ、ドイツ語・口語、イタリア語・ローマ、タガログ・タグリッシュ、ハノイ・ホーチミン。",
+      cmpSub: "同じ一言を、10の言語で同時に — 10カテゴリー・100場面に大拡張。場面を選んで Play All 10 を押すと、韓国語 → 英語 → 日本語 → 中国語 → スペイン語 → フランス語 → ドイツ語 → イタリア語 → タガログ語 → ベトナム語の10カードが、発音ヒントと一行カルチャーメモ付きで順に再生されます。最初の15場面はすぐ表示、カテゴリー・検索・全表示で残り85場面（計2,000フレーズ）を読み込みます。",
       cmpPlayAll: "10カ国を連続再生",
       cmpStop: "停止",
       cmpShare: "共有カード (9:16)",
@@ -4246,12 +4268,35 @@
       cmpS12: "すごい！",
       cmpS13: "眠い",
       cmpS14: "連絡して",
-      cmpS15: "乾杯！"
+      cmpS15: "乾杯！",
+      cmpStats: "100場面 · 10カテゴリー · 10カ国 × 2バージョン · オリジナル2,000フレーズ",
+      cmpCatAll: "すべてのカテゴリー",
+      cmpCat0: "あいさつ",
+      cmpCat1: "カフェ・食事",
+      cmpCat2: "ショッピング・値段",
+      cmpCat3: "交通・道案内",
+      cmpCat4: "ホテル・チェックイン",
+      cmpCat5: "感情・リアクション",
+      cmpCat6: "仕事・約束",
+      cmpCat7: "恋愛・ときめき",
+      cmpCat8: "緊急・病院",
+      cmpCat9: "流行・お祝い",
+      cmpSearchPh: "100場面を検索 — coffee、ありがとう…",
+      cmpShowAll: "100場面をすべて表示 ↓",
+      cmpShowLess: "折りたたむ ↑",
+      cmpLoading: "残り85場面を読み込み中…",
+      cmpLoadFail: "全リストを読み込めませんでした。もう一度お試しください。",
+      cmpShowHint: "100場面のうち15を表示 — カテゴリー・検索・全表示で残りを読み込みます。",
+      cmpNoResult: "検索に一致する場面がありません。",
+      cmpTipLabel: "💡 文化メモ",
+      cmpRom: "発音",
+      cmpSearchAria: "場面を検索",
+      cmpCatAria: "場面カテゴリー"
     },
     zh: {
-      cmpKicker: "⚡ NEW · 一鍵連播 10 國",
+      cmpKicker: "⚡ NEW · 100 情境 × 10 國 ＝ 2,000 句",
       cmpTitle: "⚡ 10 國同步比較卡 — Play All 10!",
-      cmpSub: "同一句話，十種語言一次聽。選好情境、按下 Play All 10，韓語 → 英語 → 日語 → 中文 → 西班牙語 → 法語 → 德語 → 義大利語 → 他加祿語 → 越南語 10 張卡片接力播放 — 首爾與釜山、口語俚語、東京與大阪、普通話與廣東話、西班牙與拉丁腔、法語與俚語、德語與口語、義大利與羅馬腔、他加祿與 Taglish、河內與西貢。",
+      cmpSub: "同一句話，十種語言一次聽 — 擴展到 10 大類、100 個生活情境。選好情境按下 Play All 10，韓語 → 英語 → 日語 → 中文 → 西班牙語 → 法語 → 德語 → 義大利語 → 他加祿語 → 越南語，每張卡片都附發音提示與一行文化小知識。前 15 個情境立即顯示，點分類、搜尋或「顯示全部」即可載入其餘 85 個（共 2,000 句原創）。",
       cmpPlayAll: "10 國連播",
       cmpStop: "停止",
       cmpShare: "分享卡 (9:16)",
@@ -4307,12 +4352,35 @@
       cmpS12: "太棒了！",
       cmpS13: "好睏",
       cmpS14: "聯絡我",
-      cmpS15: "乾杯！"
+      cmpS15: "乾杯！",
+      cmpStats: "100 情境 · 10 大類 · 10 國 × 2 版本 · 2,000 句原創",
+      cmpCatAll: "全部分類",
+      cmpCat0: "問候・寒暄",
+      cmpCat1: "咖啡・餐廳",
+      cmpCat2: "購物・價格",
+      cmpCat3: "交通・問路",
+      cmpCat4: "飯店・入住",
+      cmpCat5: "情緒・反應",
+      cmpCat6: "職場・約定",
+      cmpCat7: "戀愛・曖昧",
+      cmpCat8: "緊急・醫院",
+      cmpCat9: "流行・慶祝",
+      cmpSearchPh: "搜尋 100 個情境 — coffee、謝謝…",
+      cmpShowAll: "顯示全部 100 個情境 ↓",
+      cmpShowLess: "收合 ↑",
+      cmpLoading: "正在載入其餘 85 個情境…",
+      cmpLoadFail: "無法載入完整清單，請再試一次。",
+      cmpShowHint: "顯示 100 個情境中的 15 個 — 點分類、搜尋或「顯示全部」載入其餘情境。",
+      cmpNoResult: "沒有符合搜尋的情境。",
+      cmpTipLabel: "💡 文化小知識",
+      cmpRom: "發音",
+      cmpSearchAria: "搜尋情境",
+      cmpCatAria: "情境分類"
     },
     es: {
-      cmpKicker: "⚡ NUEVO · Un toque reproduce los 10",
+      cmpKicker: "⚡ NUEVO · 100 situaciones × 10 países = 2,000 frases",
       cmpTitle: "⚡ Tarjeta comparativa de 10 países — ¡Play All 10!",
-      cmpSub: "Una frase, diez idiomas a la vez. Elige una situación, pulsa Play All 10 y escucha coreano → inglés → japonés → chino → español → francés → alemán → italiano → tagalo → vietnamita seguidos, con su toque local: Seúl y Busan, slang casual, Tokio y Osaka, mandarín y cantonés, español y latino, francés y argot, alto alemán y coloquial, italiano y romano, tagalo y taglish, Hanói y Saigón.",
+      cmpSub: "Una frase, diez idiomas a la vez — ahora 100 situaciones reales en 10 categorías. Elige una situación, pulsa Play All 10 y escucha coreano → inglés → japonés → chino → español → francés → alemán → italiano → tagalo → vietnamita seguidos, con pista de pronunciación y un consejo cultural. Las primeras 15 cargan al instante; toca una categoría, busca o pulsa Ver todo para cargar las 100 (2,000 frases originales).",
       cmpPlayAll: "Reproducir los 10",
       cmpStop: "Parar",
       cmpShare: "Tarjeta para compartir (9:16)",
@@ -4368,12 +4436,35 @@
       cmpS12: "¡Increíble!",
       cmpS13: "Tengo sueño",
       cmpS14: "Escríbeme",
-      cmpS15: "¡Salud!"
+      cmpS15: "¡Salud!",
+      cmpStats: "100 situaciones · 10 categorías · 10 países × 2 versiones · 2,000 frases originales",
+      cmpCatAll: "Todas las categorías",
+      cmpCat0: "Saludos",
+      cmpCat1: "Café y comida",
+      cmpCat2: "Compras y precio",
+      cmpCat3: "Transporte y direcciones",
+      cmpCat4: "Hotel y check-in",
+      cmpCat5: "Emociones y reacciones",
+      cmpCat6: "Trabajo y planes",
+      cmpCat7: "Amor y coqueteo",
+      cmpCat8: "Emergencias y hospital",
+      cmpCat9: "Tendencias y celebración",
+      cmpSearchPh: "Busca entre 100 situaciones — café, gracias…",
+      cmpShowAll: "Ver las 100 situaciones ↓",
+      cmpShowLess: "Ver menos ↑",
+      cmpLoading: "Cargando las otras 85 situaciones…",
+      cmpLoadFail: "No se pudo cargar la lista completa. Inténtalo de nuevo.",
+      cmpShowHint: "Mostrando 15 de 100 — toca una categoría, busca o pulsa Ver todo para cargar el resto.",
+      cmpNoResult: "Ninguna situación coincide con tu búsqueda.",
+      cmpTipLabel: "💡 Consejo cultural",
+      cmpRom: "Pronunciación",
+      cmpSearchAria: "Buscar situaciones",
+      cmpCatAria: "Categoría de situación"
     },
     id: {
-      cmpKicker: "⚡ BARU · Sekali ketuk, 10 negara diputar",
+      cmpKicker: "⚡ BARU · 100 situasi × 10 negara = 2.000 frasa",
       cmpTitle: "⚡ Kartu Banding 10 Negara — Play All 10!",
-      cmpSub: "Satu kalimat, sepuluh bahasa sekaligus. Pilih situasi, tekan Play All 10, lalu dengar Korea → Inggris → Jepang → Mandarin → Spanyol → Prancis → Jerman → Italia → Tagalog → Vietnam berurutan — masing-masing dengan cita rasa lokalnya: Seoul & Busan, gaul kasual, Tokyo & Osaka, Mandarin & Kanton, Spanyol & Latin, Prancis & slang, Hochdeutsch & gaul, Italia & Romano, Tagalog & Taglish, Hanoi & Saigon.",
+      cmpSub: "Satu kalimat, sepuluh bahasa sekaligus — kini 100 situasi sehari-hari dalam 10 kategori. Pilih situasi, tekan Play All 10, lalu dengar Korea → Inggris → Jepang → Mandarin → Spanyol → Prancis → Jerman → Italia → Tagalog → Vietnam berurutan, lengkap dengan petunjuk pelafalan dan satu tips budaya. 15 situasi pertama langsung tampil; ketuk kategori, cari, atau Tampilkan semua untuk memuat semuanya (2.000 frasa orisinal).",
       cmpPlayAll: "Putar Semua 10",
       cmpStop: "Berhenti",
       cmpShare: "Kartu Bagikan (9:16)",
@@ -4429,12 +4520,35 @@
       cmpS12: "Keren!",
       cmpS13: "Ngantuk",
       cmpS14: "Hubungi aku",
-      cmpS15: "Bersulang!"
+      cmpS15: "Bersulang!",
+      cmpStats: "100 situasi · 10 kategori · 10 negara × 2 versi · 2.000 frasa orisinal",
+      cmpCatAll: "Semua kategori",
+      cmpCat0: "Sapaan",
+      cmpCat1: "Kafe & Makanan",
+      cmpCat2: "Belanja & Harga",
+      cmpCat3: "Transportasi & Arah",
+      cmpCat4: "Hotel & Check-in",
+      cmpCat5: "Perasaan & Reaksi",
+      cmpCat6: "Kerja & Janji",
+      cmpCat7: "Cinta & PDKT",
+      cmpCat8: "Darurat & Rumah Sakit",
+      cmpCat9: "Tren & Perayaan",
+      cmpSearchPh: "Cari 100 situasi — kopi, terima kasih…",
+      cmpShowAll: "Tampilkan semua 100 situasi ↓",
+      cmpShowLess: "Tampilkan lebih sedikit ↑",
+      cmpLoading: "Memuat 85 situasi lainnya…",
+      cmpLoadFail: "Daftar lengkap gagal dimuat. Coba lagi.",
+      cmpShowHint: "Menampilkan 15 dari 100 — ketuk kategori, cari, atau Tampilkan semua untuk memuat sisanya.",
+      cmpNoResult: "Tidak ada situasi yang cocok dengan pencarian.",
+      cmpTipLabel: "💡 Tips budaya",
+      cmpRom: "Pelafalan",
+      cmpSearchAria: "Cari situasi",
+      cmpCatAria: "Kategori situasi"
     },
     vi: {
-      cmpKicker: "⚡ MỚI · Chạm một lần, phát cả 10 nước",
+      cmpKicker: "⚡ MỚI · 100 tình huống × 10 quốc gia = 2.000 câu",
       cmpTitle: "⚡ Thẻ so sánh 10 quốc gia — Play All 10!",
-      cmpSub: "Một câu, mười thứ tiếng cùng lúc. Chọn tình huống, nhấn Play All 10 để nghe Hàn → Anh → Nhật → Trung → Tây Ban Nha → Pháp → Đức → Ý → Tagalog → Việt nối tiếp — mỗi ngôn ngữ kèm chất địa phương: Seoul & Busan, tiếng lóng đời thường, Tokyo & Osaka, phổ thông & Quảng Đông, Tây Ban Nha & Mỹ Latinh, Pháp & argot, Đức & khẩu ngữ, Ý & Roma, Tagalog & Taglish, Hà Nội & Sài Gòn.",
+      cmpSub: "Một câu, mười thứ tiếng cùng lúc — nay mở rộng thành 100 tình huống thực tế trong 10 nhóm. Chọn tình huống, nhấn Play All 10 để nghe Hàn → Anh → Nhật → Trung → Tây Ban Nha → Pháp → Đức → Ý → Tagalog → Việt nối tiếp, kèm gợi ý phát âm và một mẹo văn hóa. 15 tình huống đầu hiện ngay; chạm nhóm, tìm kiếm hoặc Xem tất cả để tải đủ 100 (2.000 câu nguyên bản).",
       cmpPlayAll: "Phát cả 10",
       cmpStop: "Dừng",
       cmpShare: "Thẻ chia sẻ (9:16)",
@@ -4490,12 +4604,35 @@
       cmpS12: "Tuyệt quá!",
       cmpS13: "Buồn ngủ quá",
       cmpS14: "Nhắn tin cho tôi",
-      cmpS15: "Cạn ly!"
+      cmpS15: "Cạn ly!",
+      cmpStats: "100 tình huống · 10 nhóm · 10 quốc gia × 2 phiên bản · 2.000 câu nguyên bản",
+      cmpCatAll: "Tất cả nhóm",
+      cmpCat0: "Chào hỏi",
+      cmpCat1: "Quán cà phê & Ăn uống",
+      cmpCat2: "Mua sắm & Giá cả",
+      cmpCat3: "Giao thông & Chỉ đường",
+      cmpCat4: "Khách sạn & Nhận phòng",
+      cmpCat5: "Cảm xúc & Phản ứng",
+      cmpCat6: "Công việc & Hẹn gặp",
+      cmpCat7: "Tình yêu & Thả thính",
+      cmpCat8: "Khẩn cấp & Bệnh viện",
+      cmpCat9: "Xu hướng & Chúc mừng",
+      cmpSearchPh: "Tìm trong 100 tình huống — cà phê, cảm ơn…",
+      cmpShowAll: "Xem tất cả 100 tình huống ↓",
+      cmpShowLess: "Thu gọn ↑",
+      cmpLoading: "Đang tải 85 tình huống còn lại…",
+      cmpLoadFail: "Không tải được danh sách đầy đủ. Vui lòng thử lại.",
+      cmpShowHint: "Đang hiển thị 15/100 — chạm nhóm, tìm kiếm hoặc Xem tất cả để tải phần còn lại.",
+      cmpNoResult: "Không có tình huống nào khớp với tìm kiếm.",
+      cmpTipLabel: "💡 Mẹo văn hóa",
+      cmpRom: "Phát âm",
+      cmpSearchAria: "Tìm tình huống",
+      cmpCatAria: "Nhóm tình huống"
     },
     ko: {
-      cmpKicker: "⚡ NEW · 한 번 누르면 10개국 동시 재생",
+      cmpKicker: "⚡ NEW · 100상황 × 10개국 = 2,000문장",
       cmpTitle: "⚡ 10개국 동시 비교 카드 — Play All 10!",
-      cmpSub: "같은 상황을 10개국 말로 동시에. 상황을 고르고 Play All 10을 누르면 한국어 → 영어 → 일본어 → 중국어 → 스페인어 → 프랑스어 → 독일어 → 이탈리아어 → 타갈로그어 → 베트남어 10장 카드가 차례로 재생됩니다 — 서울·부산, 캐주얼 슬랭, 도쿄·오사카, 표준어·광둥어, 스페인어·라틴, 프랑스어·아르고, 독일어·구어, 이탈리아어·로마, 타갈로그·타글리시, 하노이·사이공까지.",
+      cmpSub: "같은 상황을 10개국 말로 한 번에 — 10개 카테고리 100상황으로 대확장! 상황을 고르고 Play All 10을 누르면 한국어 → 영어 → 일본어 → 중국어 → 스페인어 → 프랑스어 → 독일어 → 이탈리아어 → 타갈로그어 → 베트남어 10장 카드가 발음 팁과 한 줄 문화 팁과 함께 차례로 재생됩니다. 처음 15상황은 바로 뜨고, 카테고리·검색·전체 보기를 누르면 나머지 85상황(총 2,000문장)이 즉시 로드돼요.",
       cmpPlayAll: "10개국 동시 재생",
       cmpStop: "멈추기",
       cmpShare: "공유 카드 (9:16)",
@@ -4551,12 +4688,35 @@
       cmpS12: "대박!",
       cmpS13: "졸려",
       cmpS14: "연락해",
-      cmpS15: "건배!"
+      cmpS15: "건배!",
+      cmpStats: "100상황 · 10개 카테고리 · 10개국 × 2변형 · 2,000 오리지널 문장",
+      cmpCatAll: "전체 카테고리",
+      cmpCat0: "인사·안부",
+      cmpCat1: "카페·식당",
+      cmpCat2: "쇼핑·가격",
+      cmpCat3: "교통·길찾기",
+      cmpCat4: "호텔·체크인",
+      cmpCat5: "감정·리액션",
+      cmpCat6: "직장·약속",
+      cmpCat7: "연애·썸",
+      cmpCat8: "긴급·병원",
+      cmpCat9: "유행·축하",
+      cmpSearchPh: "100상황 검색 — 커피, 감사, ありがとう…",
+      cmpShowAll: "전체 100상황 보기 ↓",
+      cmpShowLess: "접기 ↑",
+      cmpLoading: "나머지 85상황 불러오는 중…",
+      cmpLoadFail: "전체 목록을 불러오지 못했어요. 다시 시도해 주세요.",
+      cmpShowHint: "100상황 중 15상황 표시 중 — 카테고리·검색·전체 보기를 누르면 나머지가 로드돼요.",
+      cmpNoResult: "검색과 일치하는 상황이 없어요.",
+      cmpTipLabel: "💡 문화 팁",
+      cmpRom: "발음",
+      cmpSearchAria: "상황 검색",
+      cmpCatAria: "상황 카테고리"
     },
     th: {
-      cmpKicker: "⚡ ใหม่ · แตะครั้งเดียว เล่นครบ 10 ประเทศ",
+      cmpKicker: "⚡ ใหม่ · 100 สถานการณ์ × 10 ประเทศ = 2,000 ประโยค",
       cmpTitle: "⚡ การ์ดเทียบ 10 ประเทศ — Play All 10!",
-      cmpSub: "ประโยคเดียว สิบภาษาพร้อมกัน เลือกสถานการณ์ กด Play All 10 แล้วฟังเกาหลี → อังกฤษ → ญี่ปุ่น → จีน → สเปน → ฝรั่งเศส → เยอรมัน → อิตาลี → ฟิลิปปินส์ → เวียดนาม ต่อเนื่องกัน — แต่ละภาษามีกลิ่นท้องถิ่น: โซล & ปูซาน, ภาษาพูดสแลง, โตเกียว & โอซาก้า, จีนกลาง & กวางตุ้ง, สเปน & ลาติน, ฝรั่งเศส & สแลง, เยอรมัน & ภาษาพูด, อิตาลี & โรม, ตากาล็อก & ทักลิช, ฮานอย & ไซ่ง่อน",
+      cmpSub: "ประโยคเดียว สิบภาษาพร้อมกัน — ขยายเป็น 100 สถานการณ์จริงใน 10 หมวด เลือกสถานการณ์แล้วกด Play All 10 เพื่อฟังเกาหลี → อังกฤษ → ญี่ปุ่น → จีน → สเปน → ฝรั่งเศส → เยอรมัน → อิตาลี → ตากาล็อก → เวียดนาม ต่อเนื่อง พร้อมคำใบ้การออกเสียงและเกร็ดวัฒนธรรมหนึ่งบรรทัด 15 สถานการณ์แรกโหลดทันที แตะหมวด ค้นหา หรือดูทั้งหมดเพื่อโหลดครบ 100 (2,000 ประโยคต้นฉบับ)",
       cmpPlayAll: "เล่นทั้ง 10",
       cmpStop: "หยุด",
       cmpShare: "การ์ดแชร์ (9:16)",
@@ -4612,12 +4772,35 @@
       cmpS12: "สุดยอด!",
       cmpS13: "ง่วงนอน",
       cmpS14: "ทักมาหน่อย",
-      cmpS15: "ชนแก้ว!"
+      cmpS15: "ชนแก้ว!",
+      cmpStats: "100 สถานการณ์ · 10 หมวด · 10 ประเทศ × 2 แบบ · 2,000 ประโยคต้นฉบับ",
+      cmpCatAll: "ทุกหมวด",
+      cmpCat0: "ทักทาย",
+      cmpCat1: "คาเฟ่・ร้านอาหาร",
+      cmpCat2: "ช้อปปิ้ง・ราคา",
+      cmpCat3: "การเดินทาง・ถามทาง",
+      cmpCat4: "โรงแรม・เช็คอิน",
+      cmpCat5: "อารมณ์・ปฏิกิริยา",
+      cmpCat6: "ที่ทำงาน・นัดหมาย",
+      cmpCat7: "ความรัก・จีบ",
+      cmpCat8: "ฉุกเฉิน・โรงพยาบาล",
+      cmpCat9: "เทรนด์・ฉลอง",
+      cmpSearchPh: "ค้นหา 100 สถานการณ์ — กาแฟ ขอบคุณ…",
+      cmpShowAll: "ดูทั้ง 100 สถานการณ์ ↓",
+      cmpShowLess: "ย่อ ↑",
+      cmpLoading: "กำลังโหลดอีก 85 สถานการณ์…",
+      cmpLoadFail: "โหลดรายการทั้งหมดไม่สำเร็จ ลองใหม่อีกครั้ง",
+      cmpShowHint: "แสดง 15 จาก 100 — แตะหมวด ค้นหา หรือดูทั้งหมดเพื่อโหลดส่วนที่เหลือ",
+      cmpNoResult: "ไม่พบสถานการณ์ที่ตรงกับคำค้นหา",
+      cmpTipLabel: "💡 เกร็ดวัฒนธรรม",
+      cmpRom: "การออกเสียง",
+      cmpSearchAria: "ค้นหาสถานการณ์",
+      cmpCatAria: "หมวดสถานการณ์"
     },
     pt: {
-      cmpKicker: "⚡ NOVO · Um toque toca os 10",
+      cmpKicker: "⚡ NOVO · 100 situações × 10 países = 2.000 frases",
       cmpTitle: "⚡ Cartão comparativo de 10 países — Play All 10!",
-      cmpSub: "Uma frase, dez idiomas de uma vez. Escolha a situação, toque em Play All 10 e ouça coreano → inglês → japonês → chinês → espanhol → francês → alemão → italiano → tagalo → vietnamita em sequência — cada um com seu sotaque local: Seul e Busan, gíria casual, Tóquio e Osaka, mandarim e cantonês, espanhol e latino, francês e gíria, alemão padrão e coloquial, italiano e romano, tagalo e taglish, Hanói e Saigon.",
+      cmpSub: "Uma frase, dez idiomas de uma vez — agora 100 situações reais em 10 categorias. Escolha a situação, toque em Play All 10 e ouça coreano → inglês → japonês → chinês → espanhol → francês → alemão → italiano → tagalo → vietnamita em sequência, com dica de pronúncia e um conselho cultural. As primeiras 15 carregam na hora; toque numa categoria, busque ou Ver tudo para carregar as 100 (2.000 frases originais).",
       cmpPlayAll: "Tocar os 10",
       cmpStop: "Parar",
       cmpShare: "Cartão para compartilhar (9:16)",
@@ -4673,12 +4856,35 @@
       cmpS12: "Incrível!",
       cmpS13: "Tô com sono",
       cmpS14: "Me chama",
-      cmpS15: "Saúde!"
+      cmpS15: "Saúde!",
+      cmpStats: "100 situações · 10 categorias · 10 países × 2 versões · 2.000 frases originais",
+      cmpCatAll: "Todas as categorias",
+      cmpCat0: "Saudações",
+      cmpCat1: "Café & Comida",
+      cmpCat2: "Compras & Preço",
+      cmpCat3: "Transporte & Direções",
+      cmpCat4: "Hotel & Check-in",
+      cmpCat5: "Emoções & Reações",
+      cmpCat6: "Trabalho & Planos",
+      cmpCat7: "Amor & Paquera",
+      cmpCat8: "Emergência & Hospital",
+      cmpCat9: "Tendências & Celebração",
+      cmpSearchPh: "Busque 100 situações — café, obrigado…",
+      cmpShowAll: "Ver todas as 100 situações ↓",
+      cmpShowLess: "Ver menos ↑",
+      cmpLoading: "Carregando as outras 85 situações…",
+      cmpLoadFail: "Não foi possível carregar a lista completa. Tente de novo.",
+      cmpShowHint: "Mostrando 15 de 100 — toque numa categoria, busque ou Ver tudo para carregar o resto.",
+      cmpNoResult: "Nenhuma situação corresponde à busca.",
+      cmpTipLabel: "💡 Dica cultural",
+      cmpRom: "Pronúncia",
+      cmpSearchAria: "Buscar situações",
+      cmpCatAria: "Categoria de situação"
     },
     fr: {
-      cmpKicker: "⚡ NOUVEAU · Un appui, les 10 pays",
+      cmpKicker: "⚡ NOUVEAU · 100 situations × 10 pays = 2 000 phrases",
       cmpTitle: "⚡ Carte comparée 10 pays — Play All 10 !",
-      cmpSub: "Une phrase, dix langues d'un coup. Choisissez une situation, appuyez sur Play All 10 et écoutez coréen → anglais → japonais → chinois → espagnol → français → allemand → italien → tagalog → vietnamien à la suite — chacun avec sa saveur locale : Séoul & Busan, argot décontracté, Tokyo & Osaka, mandarin & cantonais, espagnol & latino, français & argot, allemand standard & familier, italien & romain, tagalog & taglish, Hanoï & Saïgon.",
+      cmpSub: "Une phrase, dix langues d'un coup — désormais 100 situations du quotidien en 10 catégories. Choisissez une situation, appuyez sur Play All 10 et écoutez coréen → anglais → japonais → chinois → espagnol → français → allemand → italien → tagalog → vietnamien à la suite, avec astuce de prononciation et une ligne de culture. Les 15 premières s'affichent tout de suite ; touchez une catégorie, cherchez ou Tout afficher pour charger les 100 (2 000 phrases originales).",
       cmpPlayAll: "Lire les 10",
       cmpStop: "Arrêter",
       cmpShare: "Carte à partager (9:16)",
@@ -4734,12 +4940,35 @@
       cmpS12: "Génial !",
       cmpS13: "J'ai sommeil",
       cmpS14: "Écris-moi",
-      cmpS15: "Santé !"
+      cmpS15: "Santé !",
+      cmpStats: "100 situations · 10 catégories · 10 pays × 2 versions · 2 000 phrases originales",
+      cmpCatAll: "Toutes les catégories",
+      cmpCat0: "Salutations",
+      cmpCat1: "Café & Restaurant",
+      cmpCat2: "Achats & Prix",
+      cmpCat3: "Transport & Itinéraire",
+      cmpCat4: "Hôtel & Arrivée",
+      cmpCat5: "Émotions & Réactions",
+      cmpCat6: "Travail & Rendez-vous",
+      cmpCat7: "Amour & Séduction",
+      cmpCat8: "Urgence & Hôpital",
+      cmpCat9: "Tendances & Célébration",
+      cmpSearchPh: "Chercher parmi 100 situations — café, merci…",
+      cmpShowAll: "Voir les 100 situations ↓",
+      cmpShowLess: "Réduire ↑",
+      cmpLoading: "Chargement des 85 autres situations…",
+      cmpLoadFail: "Impossible de charger la liste complète. Réessayez.",
+      cmpShowHint: "15 sur 100 affichées — touchez une catégorie, cherchez ou Tout afficher pour charger la suite.",
+      cmpNoResult: "Aucune situation ne correspond à votre recherche.",
+      cmpTipLabel: "💡 Astuce culture",
+      cmpRom: "Prononciation",
+      cmpSearchAria: "Rechercher une situation",
+      cmpCatAria: "Catégorie de situation"
     },
     de: {
-      cmpKicker: "⚡ NEU · Ein Tipp spielt alle 10",
+      cmpKicker: "⚡ NEU · 100 Situationen × 10 Länder = 2.000 Sätze",
       cmpTitle: "⚡ 10-Länder-Vergleichskarte — Play All 10!",
-      cmpSub: "Ein Satz, zehn Sprachen auf einmal. Wähl eine Situation, tippe auf Play All 10 und hör Koreanisch → Englisch → Japanisch → Chinesisch → Spanisch → Französisch → Deutsch → Italienisch → Tagalog → Vietnamesisch nacheinander — jede mit lokalem Einschlag: Seoul & Busan, lockerer Slang, Tokio & Osaka, Mandarin & Kantonesisch, Spanisch & Lateinamerika, Französisch & Argot, Hochdeutsch & Umgangssprache, Italienisch & Römisch, Tagalog & Taglish, Hanoi & Saigon.",
+      cmpSub: "Ein Satz, zehn Sprachen auf einmal — jetzt 100 Alltagssituationen in 10 Kategorien. Wähl eine Situation, tippe auf Play All 10 und hör Koreanisch → Englisch → Japanisch → Chinesisch → Spanisch → Französisch → Deutsch → Italienisch → Tagalog → Vietnamesisch nacheinander, mit Aussprache-Tipp und einer Zeile Kultur. Die ersten 15 laden sofort; tippe auf eine Kategorie, suche oder Alle anzeigen, um alle 100 zu laden (2.000 eigene Sätze).",
       cmpPlayAll: "Alle 10 abspielen",
       cmpStop: "Stopp",
       cmpShare: "Teilkarte (9:16)",
@@ -4795,7 +5024,30 @@
       cmpS12: "Super!",
       cmpS13: "Ich bin müde",
       cmpS14: "Schreib mir",
-      cmpS15: "Prost!"
+      cmpS15: "Prost!",
+      cmpStats: "100 Situationen · 10 Kategorien · 10 Länder × 2 Versionen · 2.000 eigene Sätze",
+      cmpCatAll: "Alle Kategorien",
+      cmpCat0: "Begrüßung",
+      cmpCat1: "Café & Essen",
+      cmpCat2: "Einkaufen & Preis",
+      cmpCat3: "Verkehr & Wegweiser",
+      cmpCat4: "Hotel & Check-in",
+      cmpCat5: "Gefühle & Reaktionen",
+      cmpCat6: "Arbeit & Verabredung",
+      cmpCat7: "Liebe & Flirten",
+      cmpCat8: "Notfall & Krankenhaus",
+      cmpCat9: "Trends & Feiern",
+      cmpSearchPh: "100 Situationen suchen — Kaffee, danke…",
+      cmpShowAll: "Alle 100 Situationen anzeigen ↓",
+      cmpShowLess: "Weniger anzeigen ↑",
+      cmpLoading: "Die anderen 85 Situationen werden geladen…",
+      cmpLoadFail: "Die vollständige Liste konnte nicht geladen werden. Bitte erneut versuchen.",
+      cmpShowHint: "15 von 100 sichtbar — tippe auf eine Kategorie, suche oder Alle anzeigen, um den Rest zu laden.",
+      cmpNoResult: "Keine Situation passt zu deiner Suche.",
+      cmpTipLabel: "💡 Kultur-Tipp",
+      cmpRom: "Aussprache",
+      cmpSearchAria: "Situationen suchen",
+      cmpCatAria: "Situationskategorie"
     }
   };
   Object.keys(CMP_I18N).forEach(function (code) {
@@ -4803,7 +5055,9 @@
     Object.keys(CMP_I18N[code]).forEach(function (key) { I18N[code][key] = CMP_I18N[code][key]; });
   });
 
-  var CMP_EMOJI = ["🍚", "😲", "💸", "❤️", "🙋", "🙇", "🙏", "👋", "🚻", "😋", "😅", "🔥", "🥱", "📱", "🍻"];
+  /* ───────── ⚡ 10-Country Compare Card — Play All 10 · 100 situations × 10 countries × 2 variants = 2,000 phrases ─────────
+     The 15 legacy situations stay inline for an instant first paint; the other 85 load lazily from data-compare-100.js
+     the moment a visitor searches, taps a category or taps Show all 100. Client-side only: Web Speech API TTS + <canvas> share card. */
 
   var CMP_COUNTRIES = [
     {"id": "kr", "cls": "c-kr", "flag": "🇰🇷", "code": "KR", "img": "assets/malpop-3d-handflag-korean-256.webp", "accent": "#B83620", "accentBright": "#FF6B57", "accentSoft": "#FFE8E2", "lang": "ko-KR", "dialLang": "ko-KR", "nameKey": "cmpKr", "stdKey": "cmpKrS", "dialKey": "cmpKrD"},
@@ -4818,28 +5072,56 @@
     {"id": "vi", "cls": "c-vi", "flag": "🇻🇳", "code": "VI", "img": "assets/malpop-3d-world-flags-256.webp", "accent": "#A8173D", "accentBright": "#E34A6F", "accentSoft": "#FBE3EA", "lang": "vi-VN", "dialLang": "vi-VN", "nameKey": "cmpVi", "stdKey": "cmpViS", "dialKey": "cmpViD"}
   ];
 
-  var CMP_DATA = [
-    {"kr": ["밥 먹었어요?", "밥 뭇나?"], "en": ["Have you eaten?", "Did you eat yet?"], "ja": ["ご飯食べた？", "ご飯食べたん？"], "zh": ["你吃饭了吗？", "你食咗飯未呀？"], "es": ["¿Has comido?", "¿Ya comiste?"], "fr": ["Tu as mangé ?", "T'as mangé ?"], "de": ["Hast du gegessen?", "Haste schon gegessen?"], "it": ["Hai mangiato?", "Hai magnato?"], "tl": ["Kumain ka na ba?", "Have you eaten na?"], "vi": ["Bạn ăn cơm chưa?", "Ăn cơm chưa mậy?"]},  // 1 🍚
-    {"kr": ["진짜야?", "진짜가?"], "en": ["Really?", "For real?"], "ja": ["本当？", "ほんま？"], "zh": ["真的吗？", "真係㗎？"], "es": ["¿De verdad?", "¿En serio?"], "fr": ["C'est vrai ?", "Sérieux ?"], "de": ["Wirklich?", "Echt?"], "it": ["Davvero?", "Ma te pare?"], "tl": ["Talaga?", "Really? Talaga?"], "vi": ["Thật à?", "Thiệt hả?"]},  // 2 😲
-    {"kr": ["이거 얼마예요?", "이거 얼매요?"], "en": ["How much is this?", "How much for this?"], "ja": ["これいくらですか？", "これなんぼ？"], "zh": ["这个多少钱？", "呢個幾錢呀？"], "es": ["¿Cuánto cuesta esto?", "¿Cuánto sale esto?"], "fr": ["Combien ça coûte ?", "Ça fait combien ?"], "de": ["Wie viel kostet das?", "Was kostet das denn?"], "it": ["Quanto costa questo?", "Quanto costa 'sta roba?"], "tl": ["Magkano ito?", "How much ito?"], "vi": ["Cái này bao nhiêu tiền?", "Cái này nhiêu tiền?"]},  // 3 💸
-    {"kr": ["사랑해", "사랑해예"], "en": ["I love you", "Love ya"], "ja": ["愛してる", "好きやで"], "zh": ["我爱你", "我鍾意你"], "es": ["Te amo", "Te quiero"], "fr": ["Je t'aime", "Je t'aime trop"], "de": ["Ich liebe dich", "Ich hab dich lieb"], "it": ["Ti amo", "Te voglio bene"], "tl": ["Mahal kita", "I love you, ha"], "vi": ["Anh yêu em", "Yêu em lắm đó nha"]},  // 4 ❤️
-    {"kr": ["여기요!", "이기요!"], "en": ["Excuse me!", "Hey, over here!"], "ja": ["すみません！", "すんません！"], "zh": ["服务员！", "唔該！"], "es": ["¡Disculpe!", "¡Oiga!"], "fr": ["Excusez-moi !", "Hé, ho !"], "de": ["Entschuldigung!", "Ey, hallo!"], "it": ["Scusi!", "Ahò!"], "tl": ["Paumanhin!", "Excuse me!"], "vi": ["Xin phép hỏi!", "Ơi em ơi!"]},  // 5 🙋
-    {"kr": ["미안해요", "미안합니더"], "en": ["I'm sorry", "My bad"], "ja": ["ごめんなさい", "かんにんして"], "zh": ["对不起", "对唔住"], "es": ["Lo siento", "Perdón"], "fr": ["Je suis désolé", "Désolé, hein"], "de": ["Es tut mir leid", "Sorry, mein Fehler"], "it": ["Mi dispiace", "Spiace, eh!"], "tl": ["Pasensya na", "Sorry na"], "vi": ["Xin lỗi", "Xin lỗi nha"]},  // 6 🙇
-    {"kr": ["고마워요", "고맙데이"], "en": ["Thank you", "Thanks a lot!"], "ja": ["ありがとう", "おおきに"], "zh": ["谢谢", "多謝"], "es": ["Gracias", "¡Mil gracias!"], "fr": ["Merci beaucoup", "Merci, gros !"], "de": ["Vielen Dank", "Danke, echt mal!"], "it": ["Grazie mille", "Grazie, regà!"], "tl": ["Salamat", "Thanks ha!"], "vi": ["Cảm ơn", "Cảm ơn nhiều nha"]},  // 7 🙏
-    {"kr": ["잘 가요", "잘 가이소"], "en": ["Goodbye", "See ya!"], "ja": ["さようなら", "ほなね"], "zh": ["再见", "拜拜"], "es": ["Adiós", "¡Nos vemos!"], "fr": ["Au revoir", "Salut, à plus !"], "de": ["Auf Wiedersehen", "Tschö!"], "it": ["Arrivederci", "Ciao, annamo!"], "tl": ["Paalam", "Bye na!"], "vi": ["Tạm biệt", "Đi nha!"]},  // 8 👋
-    {"kr": ["화장실 어디예요?", "화장실 어디 있노?"], "en": ["Where's the bathroom?", "Where's the restroom?"], "ja": ["トイレはどこですか？", "トイレどこ？"], "zh": ["洗手间在哪里？", "洗手間喺邊度？"], "es": ["¿Dónde está el baño?", "¿Dónde hay un baño?"], "fr": ["Où sont les toilettes ?", "C'est où, les chiottes ?"], "de": ["Wo ist die Toilette?", "Wo ist hier das Klo?"], "it": ["Dov'è il bagno?", "Dov'è il cesso?"], "tl": ["Nasaan ang banyo?", "Where's the CR?"], "vi": ["Nhà vệ sinh ở đâu?", "WC ở đâu vậy?"]},  // 9 🚻
-    {"kr": ["맛있어요!", "맛나데이!"], "en": ["It's delicious!", "So good!"], "ja": ["おいしい！", "めっちゃうまい！"], "zh": ["好吃！", "好好食！"], "es": ["¡Está delicioso!", "¡Qué rico!"], "fr": ["C'est délicieux !", "C'est trop bon !"], "de": ["Das ist lecker!", "Sau lecker!"], "it": ["È delizioso!", "Che bono!"], "tl": ["Masarap!", "Ang sarap!"], "vi": ["Ngon quá!", "Ngon dữ vậy!"]},  // 10 😋
-    {"kr": ["괜찮아요", "괜찮아예"], "en": ["It's okay", "No worries!"], "ja": ["大丈夫だよ", "かまへんで"], "zh": ["没关系", "冇問題"], "es": ["Está bien", "¡No pasa nada!"], "fr": ["Ce n'est pas grave", "T'inquiète !"], "de": ["Kein Problem", "Alles gut!"], "it": ["Va bene", "Tranquillo!"], "tl": ["Okay lang", "Okay lang, no worries"], "vi": ["Không sao đâu", "Không có gì đâu!"]},  // 11 😅
-    {"kr": ["대박!", "대박 아이가!"], "en": ["Awesome!", "That's sick!"], "ja": ["すごい！", "めっちゃすごい！"], "zh": ["太棒了！", "好犀利！"], "es": ["¡Increíble!", "¡Qué pasada!"], "fr": ["C'est génial !", "La vache !"], "de": ["Das ist toll!", "Der Hammer!"], "it": ["Fantastico!", "Che spettacolo!"], "tl": ["Ang galing!", "Grabe, ang galing!"], "vi": ["Tuyệt vời!", "Đỉnh thiệt!"]},  // 12 🔥
-    {"kr": ["졸려요", "졸리데이"], "en": ["I'm sleepy", "I'm beat"], "ja": ["眠い", "ねむいねん"], "zh": ["好困", "好眼瞓"], "es": ["Tengo sueño", "Estoy cansadísimo"], "fr": ["J'ai sommeil", "Je dors debout"], "de": ["Ich bin müde", "Ich bin platt"], "it": ["Ho sonno", "Che sonno, regà..."], "tl": ["Inaantok ako", "Sleepy na ako"], "vi": ["Tôi buồn ngủ", "Buồn ngủ quá trời!"]},  // 13 🥱
-    {"kr": ["연락해요", "연락하이소"], "en": ["Text me", "Hit me up!"], "ja": ["連絡してね", "連絡してや"], "zh": ["联系我", "搵我呀"], "es": ["Escríbeme", "Mándame un mensaje"], "fr": ["Écris-moi", "Textote-moi"], "de": ["Schreib mir", "Melde dich mal!"], "it": ["Scrivimi", "Scriveme!"], "tl": ["Text mo ako", "Text me ha"], "vi": ["Nhắn tin cho tôi", "Nhắn tin cho mình nha!"]},  // 14 📱
-    {"kr": ["건배!", "한잔 묵고 가이소!"], "en": ["Cheers!", "Bottoms up!"], "ja": ["乾杯！", "乾杯や！"], "zh": ["干杯！", "飲勝！"], "es": ["¡Salud!", "¡Arriba!"], "fr": ["Santé !", "Tchin-tchin !"], "de": ["Prost!", "Auf uns!"], "it": ["Salute!", "Cin cin!"], "tl": ["Tagay!", "Cheers!"], "vi": ["Cạn ly!", "Dzô!"]}  // 15 🍻
-  ];
-
   var CMP_BY_ID = {};
   CMP_COUNTRIES.forEach(function (c) { CMP_BY_ID[c.id] = c; });
 
-  var cmpSitIdx = 0;
+  var CMP_LEGACY_ROWS = [
+    {"kr": ["밥 먹었어요?", "밥 뭇나?"], "en": ["Have you eaten?", "Did you eat yet?"], "ja": ["ご飯食べた？", "ご飯食べたん？"], "zh": ["你吃饭了吗？", "你食咗飯未呀？"], "es": ["¿Has comido?", "¿Ya comiste?"], "fr": ["Tu as mangé ?", "T'as mangé ?"], "de": ["Hast du gegessen?", "Haste schon gegessen?"], "it": ["Hai mangiato?", "Hai magnato?"], "tl": ["Kumain ka na ba?", "Have you eaten na?"], "vi": ["Bạn ăn cơm chưa?", "Ăn cơm chưa mậy?"]},
+    {"kr": ["진짜야?", "진짜가?"], "en": ["Really?", "For real?"], "ja": ["本当？", "ほんま？"], "zh": ["真的吗？", "真係㗎？"], "es": ["¿De verdad?", "¿En serio?"], "fr": ["C'est vrai ?", "Sérieux ?"], "de": ["Wirklich?", "Echt?"], "it": ["Davvero?", "Ma te pare?"], "tl": ["Talaga?", "Really? Talaga?"], "vi": ["Thật à?", "Thiệt hả?"]},
+    {"kr": ["이거 얼마예요?", "이거 얼매요?"], "en": ["How much is this?", "How much for this?"], "ja": ["これいくらですか？", "これなんぼ？"], "zh": ["这个多少钱？", "呢個幾錢呀？"], "es": ["¿Cuánto cuesta esto?", "¿Cuánto sale esto?"], "fr": ["Combien ça coûte ?", "Ça fait combien ?"], "de": ["Wie viel kostet das?", "Was kostet das denn?"], "it": ["Quanto costa questo?", "Quanto costa 'sta roba?"], "tl": ["Magkano ito?", "How much ito?"], "vi": ["Cái này bao nhiêu tiền?", "Cái này nhiêu tiền?"]},
+    {"kr": ["사랑해", "사랑해예"], "en": ["I love you", "Love ya"], "ja": ["愛してる", "好きやで"], "zh": ["我爱你", "我鍾意你"], "es": ["Te amo", "Te quiero"], "fr": ["Je t'aime", "Je t'aime trop"], "de": ["Ich liebe dich", "Ich hab dich lieb"], "it": ["Ti amo", "Te voglio bene"], "tl": ["Mahal kita", "I love you, ha"], "vi": ["Anh yêu em", "Yêu em lắm đó nha"]},
+    {"kr": ["여기요!", "이기요!"], "en": ["Excuse me!", "Hey, over here!"], "ja": ["すみません！", "すんません！"], "zh": ["服务员！", "唔該！"], "es": ["¡Disculpe!", "¡Oiga!"], "fr": ["Excusez-moi !", "Hé, ho !"], "de": ["Entschuldigung!", "Ey, hallo!"], "it": ["Scusi!", "Ahò!"], "tl": ["Paumanhin!", "Excuse me po!"], "vi": ["Xin phép hỏi!", "Ơi em ơi!"]},
+    {"kr": ["미안해요", "미안합니더"], "en": ["I'm sorry", "My bad"], "ja": ["ごめんなさい", "かんにんして"], "zh": ["对不起", "对唔住"], "es": ["Lo siento", "Perdón"], "fr": ["Je suis désolé", "Désolé, hein"], "de": ["Es tut mir leid", "Sorry, mein Fehler"], "it": ["Mi dispiace", "Spiace, eh!"], "tl": ["Pasensya na", "Sorry na"], "vi": ["Xin lỗi", "Xin lỗi nha"]},
+    {"kr": ["고마워요", "고맙데이"], "en": ["Thank you", "Thanks a lot!"], "ja": ["ありがとう", "おおきに"], "zh": ["谢谢", "多謝"], "es": ["Gracias", "¡Mil gracias!"], "fr": ["Merci beaucoup", "Merci, gros !"], "de": ["Vielen Dank", "Danke, echt mal!"], "it": ["Grazie mille", "Grazie, regà!"], "tl": ["Salamat", "Thanks ha!"], "vi": ["Cảm ơn", "Cảm ơn nhiều nha"]},
+    {"kr": ["잘 가요", "잘 가이소"], "en": ["Goodbye", "See ya!"], "ja": ["さようなら", "ほなね"], "zh": ["再见", "拜拜"], "es": ["Adiós", "¡Nos vemos!"], "fr": ["Au revoir", "Salut, à plus !"], "de": ["Auf Wiedersehen", "Tschö!"], "it": ["Arrivederci", "Ciao, annamo!"], "tl": ["Paalam", "Bye na!"], "vi": ["Tạm biệt", "Đi nha!"]},
+    {"kr": ["화장실 어디예요?", "화장실 어디 있노?"], "en": ["Where's the bathroom?", "Where's the restroom?"], "ja": ["トイレはどこですか？", "トイレどこ？"], "zh": ["洗手间在哪里？", "洗手間喺邊度？"], "es": ["¿Dónde está el baño?", "¿Dónde hay un baño?"], "fr": ["Où sont les toilettes ?", "C'est où, les chiottes ?"], "de": ["Wo ist die Toilette?", "Wo ist hier das Klo?"], "it": ["Dov'è il bagno?", "Dov'è il cesso?"], "tl": ["Nasaan ang banyo?", "Where's the CR?"], "vi": ["Nhà vệ sinh ở đâu?", "WC ở đâu vậy?"]},
+    {"kr": ["맛있어요!", "맛나데이!"], "en": ["It's delicious!", "So good!"], "ja": ["おいしい！", "めっちゃうまい！"], "zh": ["好吃！", "好好食！"], "es": ["¡Está delicioso!", "¡Qué rico!"], "fr": ["C'est délicieux !", "C'est trop bon !"], "de": ["Das ist lecker!", "Sau lecker!"], "it": ["È delizioso!", "Che bono!"], "tl": ["Masarap!", "Ang sarap!"], "vi": ["Ngon quá!", "Ngon dữ vậy!"]},
+    {"kr": ["괜찮아요", "괜찮아예"], "en": ["It's okay", "No worries!"], "ja": ["大丈夫だよ", "かまへんで"], "zh": ["没关系", "冇問題"], "es": ["Está bien", "¡No pasa nada!"], "fr": ["Ce n'est pas grave", "T'inquiète !"], "de": ["Kein Problem", "Alles gut!"], "it": ["Va bene", "Tranquillo!"], "tl": ["Okay lang", "Okay lang, no worries"], "vi": ["Không sao đâu", "Không có gì đâu!"]},
+    {"kr": ["대박!", "대박 아이가!"], "en": ["Awesome!", "That's sick!"], "ja": ["すごい！", "めっちゃすごい！"], "zh": ["太棒了！", "好犀利！"], "es": ["¡Increíble!", "¡Qué pasada!"], "fr": ["C'est génial !", "La vache !"], "de": ["Das ist toll!", "Der Hammer!"], "it": ["Fantastico!", "Che spettacolo!"], "tl": ["Ang galing!", "Grabe, ang galing!"], "vi": ["Tuyệt vời!", "Đỉnh thiệt!"]},
+    {"kr": ["졸려요", "졸리데이"], "en": ["I'm sleepy", "I'm beat"], "ja": ["眠い", "ねむいねん"], "zh": ["好困", "好眼瞓"], "es": ["Tengo sueño", "Estoy cansadísimo"], "fr": ["J'ai sommeil", "Je dors debout"], "de": ["Ich bin müde", "Ich bin platt"], "it": ["Ho sonno", "Che sonno, regà..."], "tl": ["Inaantok ako", "Sleepy na ako"], "vi": ["Tôi buồn ngủ", "Buồn ngủ quá trời!"]},
+    {"kr": ["연락해요", "연락하이소"], "en": ["Text me", "Hit me up!"], "ja": ["連絡してね", "連絡してや"], "zh": ["联系我", "搵我呀"], "es": ["Escríbeme", "Mándame un mensaje"], "fr": ["Écris-moi", "Textote-moi"], "de": ["Schreib mir", "Melde dich mal!"], "it": ["Scrivimi", "Scriveme!"], "tl": ["Text mo ako", "Text me ha"], "vi": ["Nhắn tin cho tôi", "Nhắn tin cho mình nha!"]},
+    {"kr": ["건배!", "한잔 묵고 가이소!"], "en": ["Cheers!", "Bottoms up!"], "ja": ["乾杯！", "乾杯や！"], "zh": ["干杯！", "飲勝！"], "es": ["¡Salud!", "¡Arriba!"], "fr": ["Santé !", "Tchin-tchin !"], "de": ["Prost!", "Auf uns!"], "it": ["Salute!", "Cin cin!"], "tl": ["Tagay!", "Tagay na!"], "vi": ["Cạn ly!", "Dzô!"]}
+  ];
+
+  var CMP_LEGACY_META = [
+    {"cat": 0, "ord": 1, "rom": {"kr": "bap meo-geo-sseo-yo?", "en": "HAV yoo EE-tuhn?", "ja": "go-han ta-be-ta?", "zh": "nǐ chī fàn le ma?", "es": "as-KO-mi-do", "fr": "tu a man-ZHAY", "de": "hast doo guh-GES-sn", "it": "ai man-JA-to", "tl": "koo-ma-EEN ka na ba?", "vi": "ban un kum chuh-a?"}, "tip": {"en": "In Korea, \"Have you eaten?\" is a warm way of saying \"How are you?\" — it's care, not an invitation to lunch.", "ko": "한국에서 \"밥 먹었어요?\"는 안부 인사예요. 밥을 사겠다는 뜻이 아니라 \"잘 지내요?\"라는 따뜻한 관심이에요."}},
+    {"cat": 5, "ord": 1, "rom": {"kr": "jin-jja-ya?", "en": "REEL-ee?", "ja": "hon-TO?", "zh": "zhēn de ma?", "es": "de ber-DAD", "fr": "sair-YUH?", "de": "VEER-klish?", "it": "dav-VAY-ro?", "tl": "ta-LEH-ga?", "vi": "tat a?"}, "tip": {"en": "\"Jinjja?\" is the all-purpose disbelief reaction — stretch the first syllable for extra drama.", "ko": "\"진짜?\"는 놀람·의심을 다 담는 만능 리액션이에요. 첫 음절을 길게 늘여 \"진~짜?\"라고 하면 더 생생해요."}},
+    {"cat": 2, "ord": 1, "rom": {"kr": "i-geo eol-ma-ye-yo?", "en": "how MUCH iz this?", "ja": "ko-re EE-ku-ra des-ka?", "zh": "zhè ge duō shǎo qián?", "es": "KWAN-to KWES-ta ES-to", "fr": "kom-BYAN sa KOOT?", "de": "vee FEEL KOS-tet das?", "it": "KWAN-to KOS-ta KWES-to?", "tl": "mag-KA-no EE-to?", "vi": "kai nay bao nyew tyen?"}, "tip": {"en": "In Korea prices are fixed, so haggling rarely works — but asking politely is always fine.", "ko": "한국 매장은 정찰제라 흥정은 거의 통하지 않아요. 대신 정중히 묻는 건 언제나 괜찮아요."}},
+    {"cat": 7, "ord": 1, "rom": {"kr": "sa-rang-hae", "en": "I LUV yoo", "ja": "ai-shi-te-ru", "zh": "wǒ ài nǐ", "es": "te A-mo", "fr": "zhuh TEM", "de": "ish LEE-buh dish", "it": "tee A-mo", "tl": "ma-HAL kee-TA", "vi": "anh yew em"}, "tip": {"en": "Korean \"I love you\" is reserved for couples and family — friends say \"좋아해\" (I like you) instead.", "ko": "한국어 \"사랑해\"는 연인·가족에게 아끼는 말이에요. 친구 사이엔 \"좋아해\"가 더 자연스러워요."}},
+    {"cat": 1, "ord": 1, "rom": {"kr": "yeo-gi-yo!", "en": "eks-KYOOZ mee!", "ja": "soo-mi-ma-SEN!", "zh": "fú wù yuán!", "es": "dees-KOOL-pe!", "fr": "eks-kyoo-ZAY mwa!", "de": "ent-SHOOL-dee-goong!", "it": "SKOO-zee!", "tl": "pa-oo-MAN-hin!", "vi": "sin pep hoi!"}, "tip": {"en": "In Korean restaurants you call staff with \"Yeogiyo!\" — waving big or shouting \"Hey!\" sounds rude.", "ko": "한국 식당에선 \"여기요!\"로 직원을 불러요. 손을 크게 흔들거나 \"야!\"라고 하면 무례하게 들려요."}},
+    {"cat": 0, "ord": 5, "rom": {"kr": "mi-an-hae-yo", "en": "I'm SOR-ee", "ja": "go-men-na-SAI", "zh": "duì bu qǐ", "es": "lo SYEN-to", "fr": "zhuh swee day-zo-LAY", "de": "es toot mir LAIT", "it": "mee dee-ya-CHE", "tl": "pa-SEN-sya na", "vi": "sin loy"}, "tip": {"en": "\"Mianhaeyo\" works for small and big apologies; a slight bow makes it land warmer.", "ko": "\"미안해요\"는 가벼운 사과부터 큰 사과까지 다 통하는 말이에요. 고개를 살짝 숙이면 마음이 더 잘 전해져요."}},
+    {"cat": 0, "ord": 6, "rom": {"kr": "go-ma-wo-yo", "en": "THANGK yoo", "ja": "a-ree-ga-TO", "zh": "xiè xie", "es": "GRA-syas", "fr": "mair-SEE boh-KOO", "de": "FEE-len DANK", "it": "GRAT-syeh MEE-leh", "tl": "sa-LA-mat", "vi": "kam un"}, "tip": {"en": "Koreans say thanks with a slight nod; \"gomawoyo\" to elders, \"gomawo\" to close friends.", "ko": "감사할 땐 고개를 살짝 숙여요. 웃어른께는 \"고마워요\", 친한 친구에게는 \"고마워\"가 자연스러워요."}},
+    {"cat": 0, "ord": 8, "rom": {"kr": "jal ga-yo", "en": "good-BYE", "ja": "sa-yo-NA-ra", "zh": "zài jiàn", "es": "a-DYOS", "fr": "oh ruh-VWAR", "de": "owf VEE-der-zay-en", "it": "ar-ree-veh-DER-chee", "tl": "pa-A-lam", "vi": "tam byet"}, "tip": {"en": "\"Jal gayo\" is to the one staying; to the one leaving Koreans say \"jal isseoyo\" (go well).", "ko": "남는 사람에게는 \"잘 가요\", 떠나는 사람에게는 \"잘 있어요\"라고 인사해요."}},
+    {"cat": 3, "ord": 1, "rom": {"kr": "hwa-jang-sil eo-di-ye-yo?", "en": "wairz thuh BAS-room?", "ja": "to-i-reh wa DO-ko des-ka?", "zh": "xǐ shǒu jiān zài nǎ lǐ?", "es": "DON-deh es-TA el BA-nyo?", "fr": "oo son lay twa-LET?", "de": "vo ist dee toi-LET-teh?", "it": "do-VEH eel BA-nyo?", "tl": "na-SA-an ang BAN-yo?", "vi": "nyah ve sinh uh dow?"}, "tip": {"en": "Korean toilets often hide inside cafés or subway stations — look for 🚻 or ask for \"hwajangsil\".", "ko": "한국 화장실은 카페·지하철 안에 숨어 있는 경우가 많아요. 🚻 표시를 찾거나 \"화장실\"이라고 말해 보세요."}},
+    {"cat": 1, "ord": 8, "rom": {"kr": "ma-si-sseo-yo!", "en": "its dih-LEE-shus!", "ja": "o-ee-SHEE!", "zh": "hǎo chī!", "es": "es-TA de-lee-SYO-so!", "fr": "say dey-lee-SYUH!", "de": "das ist LEK-ker!", "it": "eh deh-lee-TSYO-zo!", "tl": "ma-sa-RAP!", "vi": "ngon kwa!"}, "tip": {"en": "Koreans react to food out loud — \"masisseoyo!\" is the best compliment you can give the cook.", "ko": "한국에선 맛있으면 소리 내어 감탄해요. \"맛있어요!\"는 만든 사람에게 최고의 칭찬이에요."}},
+    {"cat": 5, "ord": 2, "rom": {"kr": "gwaen-chan-a-yo", "en": "its oh-KAY", "ja": "dai-JO-boo", "zh": "méi guān xi", "es": "es-TA BYEN", "fr": "suh neh pa GRAV", "de": "kine pro-BLAYM", "it": "va BA-neh", "tl": "o-KAY lang", "vi": "kum sao dow"}, "tip": {"en": "\"Gwaenchanayo\" means \"I'm fine\", \"No thanks\" or \"It's okay\" — the tone tells you which.", "ko": "\"괜찮아요\"는 \"저는 괜찮아요\", \"사양할게요\", \"일이 없어요\"까지 다 되는 말이에요. 억양으로 구분해요."}},
+    {"cat": 9, "ord": 1, "rom": {"kr": "dae-bak!", "en": "AW-sum!", "ja": "soo-GO-ee!", "zh": "tài bàng le!", "es": "een-kreh-EE-bleh!", "fr": "say zheh-NYAL!", "de": "das ist TOL!", "it": "fan-TAS-tee-ko!", "tl": "ang GA-ling!", "vi": "twee-et vuh-ee!"}, "tip": {"en": "\"Daebak!\" is young, informal excitement — with elders say \"대단하세요!\" instead.", "ko": "\"대박!\"은 또래 사이에서 쓰는 신나는 감탄사예요. 어른께는 \"대단하세요!\"가 더 예의 바르게 들려요."}},
+    {"cat": 5, "ord": 3, "rom": {"kr": "jol-lyeo-yo", "en": "eyem SLEE-pee", "ja": "ne-MOO-ee", "zh": "hǎo kùn", "es": "TEN-go SWEH-nyo", "fr": "zhay so-MAY", "de": "ish bin MEW-deh", "it": "oh SON-no", "tl": "ee-na-A-tok a-KO", "vi": "toy bwon ngoo"}, "tip": {"en": "\"Jollyeoyo\" is a light, cute complaint — friends often say it right before heading home to bed.", "ko": "\"졸려요\"는 가볍게 투정하는 말이에요. 친한 친구끼리 \"나 졸려\" 하고 먼저 잘 자러 가기도 해요."}},
+    {"cat": 6, "ord": 1, "rom": {"kr": "yeol-la-kae-yo", "en": "TEKST mee", "ja": "ren-ra-ku shi-te NEH", "zh": "lián xì wǒ", "es": "es-KREE-beh-meh", "fr": "ay-kree mwa", "de": "shripe meer", "it": "SKREE-vee-mee", "tl": "tekst mo a-KO", "vi": "nyan tin cho toy"}, "tip": {"en": "In Korea people say \"KakaoTalk me\" more than \"text me\" — \"카톡 해\" (katok hae) is the casual version.", "ko": "한국은 문자보다 카카오톡이 기본이에요. 친구끼리는 \"카톡 해\"가 가장 자연스러운 표현이에요."}},
+    {"cat": 9, "ord": 2, "rom": {"kr": "geon-bae!", "en": "CHEERS!", "ja": "kam-PAI!", "zh": "gān bēi!", "es": "sa-LOOD!", "fr": "son-TAY!", "de": "PROST!", "it": "sa-LOO-teh!", "tl": "ta-GAY!", "vi": "kan ly!"}, "tip": {"en": "When toasting with elders, turn your glass slightly away and clink lightly — \"geonbae!\" is said together.", "ko": "윗사람 앞에선 잔을 살짝 돌려 대고 가볍게 부딪혀요. \"건배!\"는 다 같이 외쳐요."}}
+  ];
+
+  var CMP_DATA_TAG = '20261228-12i';
+
+  var CMP_EMOJI_LEGACY = ["🍚", "😲", "💸", "❤️", "🙋", "🙇", "🙏", "👋", "🚻", "😋", "😅", "🔥", "🥱", "📱", "🍻"];
+  var CMP_CAT_EMOJI = ["👋", "☕", "🛍️", "🚇", "🏨", "🎭", "💼", "💕", "🚑", "🎉"];
+
+  var cmpItems = [];      // L1..L15 (inline) → then s01..s85 (lazy chunk)
+  var cmpById = {};
+  var cmpLoaded = false;  // true once data-compare-100.js is merged
+  var cmpLoading = false;
+  var cmpWaiters = [];
+  var cmpState = { cat: -1, expanded: false, query: '', selId: 'L1' };
   var cmpSeq = 0;
   var cmpTimer = null;
   var cmpPlaying = false;
@@ -4849,24 +5131,155 @@
   var cmpImgCache = {};
   var CMP_FONT = '"Pretendard", "Noto Sans KR", "Noto Sans CJK KR", "Noto Sans JP", "Noto Sans TC", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", system-ui, sans-serif, "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji"';
 
+  function cmpRegister(item) {
+    if (cmpById[item.id]) return;
+    cmpItems.push(item);
+    cmpById[item.id] = item;
+  }
+  CMP_LEGACY_ROWS.forEach(function (row, i) {
+    var m = CMP_LEGACY_META[i];
+    cmpRegister({ id: 'L' + (i + 1), legacy: i + 1, cat: m.cat, ord: m.ord, emoji: CMP_EMOJI_LEGACY[i], row: row, rom: m.rom, tip: m.tip });
+  });
+
+  function cmpLabel(item) {
+    if (!item) return '';
+    if (item.legacy) return t('cmpS' + item.legacy);
+    var lab = item.lab || {};
+    return lab[lang] || lab.en || '';
+  }
+  function cmpTipText(item) {
+    if (!item || !item.tip) return '';
+    return item.tip[lang] || item.tip.en || item.tip.ko || '';
+  }
+  function cmpNorm(s) {
+    s = String(s == null ? '' : s).toLowerCase();
+    try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { /* ignore */ }
+    return s;
+  }
+  function cmpSearchText(item) {
+    if (item._st) return item._st;
+    var parts = [];
+    if (item.legacy) {
+      LANGS.forEach(function (lg) { var v = (I18N[lg] || {})['cmpS' + item.legacy]; if (v) parts.push(v); });
+    } else {
+      var lab = item.lab || {};
+      Object.keys(lab).forEach(function (k) { parts.push(lab[k]); });
+    }
+    CMP_COUNTRIES.forEach(function (c) {
+      var pair = item.row && item.row[c.id];
+      if (pair) { parts.push(pair[0]); parts.push(pair[1]); }
+      if (item.rom && item.rom[c.id]) parts.push(item.rom[c.id]);
+    });
+    item._st = cmpNorm(parts.join(' | '));
+    return item._st;
+  }
+  function cmpSortByCat(list) {
+    return list.slice().sort(function (a, b) { return (a.cat - b.cat) || (a.ord - b.ord); });
+  }
+  function cmpVisible() {
+    var q = cmpState.query.trim();
+    if (q) {
+      if (!cmpLoaded) return [];
+      var nq = cmpNorm(q);
+      return cmpSortByCat(cmpItems.filter(function (it) { return cmpSearchText(it).indexOf(nq) !== -1; }));
+    }
+    if (!cmpLoaded) return cmpState.cat >= 0 ? [] : cmpItems.slice();   // 15 legacy chips, instantly
+    if (cmpState.cat >= 0) return cmpSortByCat(cmpItems.filter(function (it) { return it.cat === cmpState.cat; }));
+    if (cmpState.expanded) return cmpSortByCat(cmpItems);              // all 100
+    return cmpItems.filter(function (it) { return it.legacy; });      // 15 legacy chips
+  }
+  function cmpCurrent() { return cmpById[cmpState.selId] || cmpVisible()[0] || cmpItems[0]; }
+  function cmpEnsureSel() {
+    var vis = cmpVisible();
+    if (!vis.length) return;
+    for (var i = 0; i < vis.length; i++) if (vis[i].id === cmpState.selId) return;
+    cmpState.selId = vis[0].id;
+  }
+  function cmpMerge100() {
+    var d = window.MALPOP_CMP_100;
+    if (!d || !d.items || !d.items.length) return false;
+    d.items.forEach(function (it) {
+      cmpRegister({ id: it.id, legacy: 0, cat: it.cat, ord: it.ord, emoji: it.emoji, lab: it.lab, row: it.row, rom: it.rom, tip: it.tip });
+    });
+    return cmpItems.length === 100;
+  }
+  function cmpRequestLoad(done) {
+    if (cmpLoaded) { if (done) done(true); return; }
+    if (done) cmpWaiters.push(done);
+    if (cmpLoading) { renderCmpAll(); return; }
+    cmpLoading = true;
+    renderCmpAll();
+    var s = document.createElement('script');
+    s.src = 'data-compare-100.js?v=' + CMP_DATA_TAG;
+    s.async = true;
+    s.onload = function () {
+      cmpLoading = false;
+      cmpLoaded = cmpMerge100();
+      var w = cmpWaiters.slice(); cmpWaiters = [];
+      cmpEnsureSel();
+      w.forEach(function (fn) { try { fn(cmpLoaded); } catch (e) { /* ignore */ } });
+      renderCmpAll();
+    };
+    s.onerror = function () {
+      cmpLoading = false;
+      var w = cmpWaiters.slice(); cmpWaiters = [];
+      w.forEach(function (fn) { try { fn(false); } catch (e) { /* ignore */ } });
+      renderCmpAll();
+      var hint = $('#cmpHint');
+      if (hint) { hint.hidden = false; hint.textContent = t('cmpLoadFail'); }
+      toast(t('cmpLoadFail'));
+    };
+    document.head.appendChild(s);
+  }
+
   /* ── Compare card: render ── */
+  function renderCmpCats() {
+    var box = $('#cmpCats');
+    if (!box) return;
+    var allOn = cmpState.cat < 0 && !cmpState.query;
+    var html = '<button class="cmp-cat' + (allOn ? ' is-active' : '') + '" type="button" role="tab" data-cat="-1" aria-selected="' + (allOn ? 'true' : 'false') + '"><span class="cmp-cat-emoji" aria-hidden="true">🌟</span><span>' + escHtml(t('cmpCatAll')) + '</span></button>';
+    for (var i = 0; i < CMP_CAT_EMOJI.length; i++) {
+      var act = cmpState.cat === i && !cmpState.query;
+      html += '<button class="cmp-cat' + (act ? ' is-active' : '') + '" type="button" role="tab" data-cat="' + i + '" aria-selected="' + (act ? 'true' : 'false') + '"><span class="cmp-cat-emoji" aria-hidden="true">' + CMP_CAT_EMOJI[i] + '</span><span>' + escHtml(t('cmpCat' + i)) + '</span></button>';
+    }
+    box.innerHTML = html;
+    box.setAttribute('aria-label', t('cmpCatAria'));
+  }
+
   function renderCmpChips() {
     var box = $('#cmpChips');
     if (!box) return;
-    if (!box.children.length) {
-      box.innerHTML = CMP_DATA.map(function (_, i) {
-        return '<button class="cmp-chip" type="button" role="tab" data-sit="' + i + '" aria-selected="false">' +
-          '<span class="cmp-chip-emoji" aria-hidden="true">' + CMP_EMOJI[i] + '</span><span class="cmp-chip-txt"></span></button>';
+    var vis = cmpVisible();
+    var q = cmpState.query.trim();
+    var many = cmpLoaded && !q && cmpState.cat < 0 && cmpState.expanded;
+    box.classList.toggle('is-many', many);
+    if (!vis.length) {
+      box.innerHTML = '<p class="cmp-empty">' + escHtml(q && cmpLoaded ? t('cmpNoResult') : t('cmpLoading')) + '</p>';
+    } else {
+      box.innerHTML = vis.map(function (it) {
+        var active = it.id === cmpState.selId;
+        return '<button class="cmp-chip' + (active ? ' is-active' : '') + '" type="button" role="tab" data-id="' + escHtml(it.id) + '" aria-selected="' + (active ? 'true' : 'false') + '">' +
+          '<span class="cmp-chip-emoji" aria-hidden="true">' + it.emoji + '</span><span class="cmp-chip-txt">' + escHtml(cmpLabel(it)) + '</span></button>';
       }).join('');
     }
-    Array.prototype.forEach.call(box.children, function (b) {
-      var i = Number(b.getAttribute('data-sit')) || 0;
-      var active = i === cmpSitIdx;
-      b.classList.toggle('is-active', active);
-      b.setAttribute('aria-selected', active ? 'true' : 'false');
-      var txt = b.querySelector('.cmp-chip-txt');
-      if (txt) txt.textContent = t('cmpS' + (i + 1));
-    });
+    var count = $('#cmpCount');
+    if (count) count.textContent = vis.length + ' / 100';
+    var showBtn = $('#cmpShowAll');
+    if (showBtn) {
+      var show = !q && cmpState.cat < 0;
+      showBtn.hidden = !show;
+      if (show) showBtn.textContent = (cmpLoaded && cmpState.expanded) ? t('cmpShowLess') : t('cmpShowAll');
+    }
+    var hint = $('#cmpHint');
+    if (hint) {
+      var htxt = '';
+      if (cmpLoading) htxt = t('cmpLoading');
+      else if (!cmpLoaded && !q && cmpState.cat < 0) htxt = t('cmpShowHint');
+      hint.textContent = htxt;
+      hint.hidden = !htxt;
+    }
+    var inp = $('#cmpSearch');
+    if (inp) { inp.setAttribute('placeholder', t('cmpSearchPh')); inp.setAttribute('aria-label', t('cmpSearchAria')); }
   }
 
   function renderCmpCards() {
@@ -4883,6 +5296,7 @@
           '<button class="cmp-variant cmp-std" type="button" data-country="' + c.id + '" data-variant="0">' +
             '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-wave" aria-hidden="true"><i></i><i></i><i></i></span></span>' +
             '<span class="cmp-phrase"></span>' +
+            '<span class="cmp-rom" aria-hidden="true"></span>' +
           '</button>' +
           '<button class="cmp-variant cmp-dial" type="button" data-country="' + c.id + '" data-variant="1">' +
             '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-wave" aria-hidden="true"><i></i><i></i><i></i></span></span>' +
@@ -4891,7 +5305,9 @@
         '</article>';
       }).join('');
     }
-    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    var item = cmpCurrent();
+    if (!item) return;
+    var row = item.row || {};
     Array.prototype.forEach.call(grid.querySelectorAll('.cmp-card'), function (card) {
       var c = CMP_BY_ID[card.getAttribute('data-country')];
       if (!c) return;
@@ -4899,16 +5315,33 @@
       if (nm) nm.textContent = t(c.nameKey);
       var std = card.querySelector('.cmp-std');
       var dial = card.querySelector('.cmp-dial');
+      var pair = row[c.id] || ['', ''];
+      var rv = (item.rom && item.rom[c.id]) || '';
       if (std) {
         std.querySelector('.cmp-badge-txt').textContent = t(c.stdKey);
-        std.querySelector('.cmp-phrase').textContent = row[c.id][0];
+        std.querySelector('.cmp-phrase').textContent = pair[0];
+        var romEl = std.querySelector('.cmp-rom');
+        if (romEl) { romEl.textContent = rv; romEl.hidden = !rv; }
+        std.setAttribute('aria-label', t(c.nameKey) + ' — ' + t(c.stdKey) + ': ' + pair[0] + (rv ? ' [' + rv + ']' : ''));
       }
       if (dial) {
         dial.querySelector('.cmp-badge-txt').textContent = t(c.dialKey);
-        dial.querySelector('.cmp-phrase').textContent = row[c.id][1];
+        dial.querySelector('.cmp-phrase').textContent = pair[1];
+        dial.setAttribute('aria-label', t(c.nameKey) + ' — ' + t(c.dialKey) + ': ' + pair[1]);
       }
     });
+    var tipEl = $('#cmpTipTxt');
+    if (tipEl) tipEl.textContent = cmpTipText(item);
+    var sitEl = $('#cmpSit');
+    if (sitEl) sitEl.textContent = item.emoji + ' ' + cmpLabel(item);
   }
+
+  function renderCmpAll() {
+    renderCmpCats();
+    renderCmpChips();
+    renderCmpCards();
+  }
+
 
   /* ── Compare card: Web Speech TTS (10 languages, one card at a time) ── */
   function cmpPickVoice(langCode) {
@@ -4998,9 +5431,11 @@
   function cmpPlayOne(countryId, variantIdx) {
     var c = CMP_BY_ID[countryId];
     if (!c) return;
-    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    var item = cmpCurrent();
+    if (!item) return;
     var variant = variantIdx === 1 ? 1 : 0;
-    var text = row[c.id][variant];
+    var text = (item.row[c.id] || ['', ''])[variant];
+    if (!text) return;
     var langCode = variant === 0 ? c.lang : c.dialLang;
     stopPlayback();
     stopSong();
@@ -5019,7 +5454,8 @@
   }
 
   function cmpPlayAll() {
-    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    var item = cmpCurrent();
+    if (!item) return;
     stopPlayback();
     stopSong();
     var token = cmpStopAll();
@@ -5041,7 +5477,7 @@
       i++;
       cmpHighlight(c.id, 0);
       if (status) status.textContent = num + '/' + CMP_COUNTRIES.length + ' · ' + c.flag + ' ' + t(c.nameKey) + ' — ' + t(c.stdKey);
-      cmpSpeak(row[c.id][0], c.lang, function () {
+      cmpSpeak((item.row[c.id] || ['', ''])[0], c.lang, function () {
         if (token !== cmpSeq) return;
         cmpTimer = window.setTimeout(step, 240);
       });
@@ -5089,8 +5525,9 @@
     var cv = document.createElement('canvas');
     cv.width = W; cv.height = H;
     var g = cv.getContext('2d');
-    var sitLabel = CMP_EMOJI[cmpSitIdx] + ' ' + t('cmpS' + (cmpSitIdx + 1));
-    var row = CMP_DATA[cmpSitIdx] || CMP_DATA[0];
+    var sit = cmpCurrent() || cmpItems[0];
+    var sitLabel = sit.emoji + ' ' + cmpLabel(sit);
+    var row = sit.row;
     var srcs = ['assets/malpop-3d-world-flags-512.webp'].concat(CMP_COUNTRIES.map(function (c) { return c.img; }));
     return Promise.all(srcs.map(cmpLoadImg)).then(function (imgs) {
       var logo = imgs[0];
@@ -5233,7 +5670,7 @@
 
   function cmpNativeShare() {
     if (!cmpShareFile) return;
-    var title = 'MalPop · ' + t('cmpS' + (cmpSitIdx + 1));
+    var title = 'MalPop · ' + cmpLabel(cmpCurrent());
     try {
       var p = navigator.share({ files: [cmpShareFile], title: title, text: 'malpop.com · 59,000+ real phrases' });
       if (p && typeof p.catch === 'function') {
@@ -5252,7 +5689,8 @@
     cmpBuildShareCard().then(function (cv) {
       var url = cv.toDataURL('image/png');
       cmpShareUrl = url;
-      cmpShareName = 'malpop-10countries-' + (cmpSitIdx + 1) + '-' + lang + '.png';
+      var shareSit = cmpCurrent() || cmpItems[0];
+      cmpShareName = 'malpop-10countries-' + shareSit.id + '-' + lang + '.png';
       var img = $('#cmpShareImg');
       if (img) img.src = url;
       var dl = $('#cmpShareDl');
@@ -5283,21 +5721,44 @@
     });
   }
 
+
   /* ── Compare card: init ── */
   function initCompare() {
     var chips = $('#cmpChips');
     var grid = $('#cmpGrid');
     if (!chips || !grid) return;
-    renderCmpChips();
-    renderCmpCards();
+
+    renderCmpAll();
+
+    var cats = $('#cmpCats');
+    if (cats) cats.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('.cmp-cat') : null;
+      if (!b) return;
+      var ci = Number(b.getAttribute('data-cat'));
+      if (isNaN(ci)) ci = -1;
+      cmpStopAll();
+      cmpHideShare();
+      cmpState.query = '';
+      var inp = $('#cmpSearch');
+      if (inp && inp.value) inp.value = '';
+      cmpState.cat = ci;
+      if (ci >= 0) {
+        if (!cmpLoaded) { cmpState.expanded = false; cmpRequestLoad(); }
+        else { cmpState.expanded = true; }
+      } else {
+        cmpState.expanded = cmpLoaded;   // All → the full 100 once loaded
+      }
+      cmpEnsureSel();
+      renderCmpAll();
+    });
 
     chips.addEventListener('click', function (e) {
       var b = e.target && e.target.closest ? e.target.closest('.cmp-chip') : null;
       if (!b) return;
-      var i = Number(b.getAttribute('data-sit')) || 0;
-      if (i === cmpSitIdx) { renderCmpChips(); return; }
+      var id = b.getAttribute('data-id');
+      if (!id || id === cmpState.selId) return;
       cmpStopAll();
-      cmpSitIdx = i;
+      cmpState.selId = id;
       cmpHideShare();
       renderCmpChips();
       renderCmpCards();
@@ -5307,6 +5768,46 @@
       var b = e.target && e.target.closest ? e.target.closest('.cmp-variant') : null;
       if (!b) return;
       cmpPlayOne(b.getAttribute('data-country'), Number(b.getAttribute('data-variant')) || 0);
+    });
+
+    var search = $('#cmpSearch');
+    if (search) {
+      var onSearch = function () {
+        var q = (search.value || '').trim();
+        if (q === cmpState.query) return;
+        cmpState.query = q;
+        cmpStopAll();
+        cmpHideShare();
+        if (q) {
+          if (cmpState.cat >= 0) cmpState.cat = -1;
+          if (!cmpLoaded) cmpRequestLoad();
+        }
+        cmpEnsureSel();
+        renderCmpAll();
+      };
+      search.addEventListener('input', onSearch);
+      search.addEventListener('search', onSearch);
+      search.addEventListener('focus', function () { if (!cmpLoaded) cmpRequestLoad(); });
+    }
+
+    var showAll = $('#cmpShowAll');
+    if (showAll) showAll.addEventListener('click', function () {
+      cmpStopAll();
+      cmpHideShare();
+      cmpState.query = '';
+      var inp = $('#cmpSearch');
+      if (inp && inp.value) inp.value = '';
+      if (!cmpLoaded) {
+        cmpState.cat = -1;
+        cmpState.expanded = true;
+        cmpRequestLoad();
+        renderCmpAll();
+        return;
+      }
+      cmpState.cat = -1;
+      cmpState.expanded = !cmpState.expanded;
+      cmpEnsureSel();
+      renderCmpAll();
     });
 
     var playBtn = $('#cmpPlayAll');
