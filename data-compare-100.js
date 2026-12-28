@@ -1,9 +1,9 @@
 /* MalPop — ⚡ 10-Country Compare Card · 100 situations × 10 countries × 2 variants = 2,000 original phrases.
    Lazy chunk: the 15 legacy situations stay inline in hub.js for an instant first paint;
    hub.js loads this file the moment a visitor searches, taps a category or taps Show all 100.
-   Generated 2026-12-28 · 20261228-12i · every phrase & tip 100% original. */
+   Generated 2026-12-28 · 20261228-12all · every phrase & tip 100% original. */
 window.MALPOP_CMP_100 = {
-  "v": "20261228-12i",
+  "v": "20261228-12all",
   "countries": ["kr", "en", "ja", "zh", "es", "fr", "de", "it", "tl", "vi"],
   "langs": ["en", "ja", "zh", "es", "id", "vi", "ko", "th", "pt", "fr", "de"],
   "count": 85,
