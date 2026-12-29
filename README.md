@@ -52,6 +52,7 @@ Under the 5 flagship cards: a **GLOBAL 7** section (`#global`) with 7 live cards
 - **말팝 (MalPop KR)** — `23,000 → 23,600` (+600): 🎬 **US drama & sitcom 600** (6 genres × 100, 30 free / 570 Pro) added on kr.malpop.com (`269ec13`) — `Search 23,600` chip, `c2Desc`, `c2F15` in 11 UI languages.
 - **MalPop English** — `v2.3 → v2.4`: 🔤 **Sounds 45 → 150** (+105 · 11 groups: TH · R/L · V/B · F/P · F/V · vowels 30 · consonants 22 · linking/reductions 28 · linking 14 · stress 12 · US vs UK 8; lazy `data-pron-ext.js`), `11,660 → 11,765` — `c5Tag` v2.4, `c5Stat1` 150 sounds, `c5F1` 150-sound line, `c5Desc` · `c5F10` · `c5Stat15` in 11 UI languages.
 - **Total** — `146,090 → 146,795` = 말팝 23,600 + MalPop Korean 12,430 + MalPop English 11,765 + 9 global sites × 11,000 (jp · cn + es · fr · de · it · tl · vi · pt). Meta/OG/Twitter/JSON-LD + all 11 i18n languages + `globalKicker` / `appsSub` / `s2Text`.
+- **/go/ link hubs** — all 12 `/go/<code>/` pages (`All 12 MalPop Sites (146,795 …)`), `/go/` index (합계 146,795 · kr 23,600 · en 11,765) and `go/og/kr.png` · `go/og/en.png` regenerated with the same numbers (en: 150 sounds), via `handoffs/🔗-malpop-com-go-12개국-링크허브-제작-배포/build_go.py`.
 
 ## ⚡ 10-Country Compare Card — Play All 10 · 100 situations × 10 countries = 2,000 phrases (2026-12-28)
 
@@ -77,9 +78,9 @@ Littly replacement (0원, brand-owned): one mobile-first link page per country a
 
 | Code | Page | CTA → | YouTube Shorts | Instagram | Badge |
 | --- | --- | --- | --- | --- | --- |
-| `kr` | https://malpop.com/go/kr/ | https://kr.malpop.com/ | @malpopkr | @malpop_kr | 23,000 |
+| `kr` | https://malpop.com/go/kr/ | https://kr.malpop.com/ | @malpopkr | @malpop_kr | 23,600 |
 | `korean` | https://malpop.com/go/korean/ | https://korean.malpop.com/ | @malpopkorean | @korean_malpop_com | 12,430 |
-| `en` | https://malpop.com/go/en/ | https://en.malpop.com/ | @malpop_en | @malpop_en | 11,660 |
+| `en` | https://malpop.com/go/en/ | https://en.malpop.com/ | @malpop_en | @malpop_en | 11,765 |
 | `jp` | https://malpop.com/go/jp/ | https://jp.malpop.com/ | @malpop_jp | @malpop_jp | 11,000 |
 | `cn` | https://malpop.com/go/cn/ | https://cn.malpop.com/ | @malpop_cn | @malpop_cn | 11,000 |
 | `es` | https://malpop.com/go/es/ | https://es.malpop.com/ | @malpop_es | @malpop_es | 11,000 |
