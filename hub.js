@@ -5384,7 +5384,9 @@
     if (!cmpLoaded) return cmpState.cat >= 0 ? [] : cmpItems.slice();   // 15 legacy chips, instantly
     if (cmpState.cat >= 0) return cmpSortByCat(cmpItems.filter(function (it) { return it.cat === cmpState.cat; }));
     if (cmpState.expanded) return cmpSortByCat(cmpItems);              // all 100
-    return cmpItems.filter(function (it) { return it.legacy; });      // 15 legacy chips
+    var free5 = cmpItems.filter(function (it) { return it.legacy; }).slice(0, 5);
+    var lock10 = cmpSortByCat(cmpItems.filter(function (it) { return !it.legacy; })).slice(0, 10);
+    return free5.concat(lock10);                                       // 5 free + 10 🔒 Pro preview chips on first view
   }
   function cmpCurrent() { return cmpById[cmpState.selId] || cmpVisible()[0] || cmpItems[0]; }
   /* 🔒 Pro lock: the 15 legacy situations (L1–L15, the default “15 / 100”) are free; the other 85 (s01–s85) are Pro. */
@@ -6063,6 +6065,9 @@
     if (closeBtn) closeBtn.addEventListener('click', cmpHideShare);
     var nativeBtn = $('#cmpShareNative');
     if (nativeBtn) nativeBtn.addEventListener('click', cmpNativeShare);
+
+    // Load locked chips asynchronously so first view shows 5 free + 10 🔒 Pro chips immediately.
+    try { cmpRequestLoad(); } catch (e) { /* ignore */ }
 
     // Warm up the voice list (some browsers populate it asynchronously).
     try {
