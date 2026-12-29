@@ -100,4 +100,4 @@ Littly replacement (0원, brand-owned): one mobile-first link page per country a
 
 GitHub Pages, branch `main`, root folder (`/`). Everything is static — no build step, no external requests.
 
-Contact: onviatrading365@gmail.com · © 2026 Onvia / MalPop
+Contact: support@malpop.com · © 2026 ONVIA TRADING Co., Ltd. · MalPop
