@@ -59,6 +59,30 @@ The original 15-situation chip row holds
 - **📸 Share Card (9:16)** draws a 1080×1920 PNG on `<canvas>` — world-flags MalPop-i logo + `malpop.com`, situation headline, the 10 country cards in 10 compact rows, and the `malpop.com · 59,000+ real phrases` watermark — then hands it to `navigator.share` on phones (with the Share… button as a second path) or falls back to a PNG download (`malpop-10countries-<n>-<lang>.png`); the preview box stays on screen with Download PNG and Close.
 - Zero upkeep: no server, no external requests, no API keys — browser TTS + canvas only.
 
+## 🔗 /go/ — 12-country link hubs (2026-12-29)
+
+Littly replacement (0원, brand-owned): one mobile-first link page per country at `https://malpop.com/go/<code>/` + an owner list at `https://malpop.com/go/`.
+
+| Code | Page | CTA → | YouTube Shorts | Instagram | Badge |
+| --- | --- | --- | --- | --- | --- |
+| `kr` | https://malpop.com/go/kr/ | https://kr.malpop.com/ | @malpopkr | @malpop_kr | 23,000 |
+| `korean` | https://malpop.com/go/korean/ | https://korean.malpop.com/ | @malpopkorean | @korean_malpop_com | 12,430 |
+| `en` | https://malpop.com/go/en/ | https://en.malpop.com/ | @malpop_en | @malpop_en | 11,660 |
+| `jp` | https://malpop.com/go/jp/ | https://jp.malpop.com/ | @malpop_jp | @malpop_jp | 11,000 |
+| `cn` | https://malpop.com/go/cn/ | https://cn.malpop.com/ | @malpop_cn | @malpop_cn | 11,000 |
+| `es` | https://malpop.com/go/es/ | https://es.malpop.com/ | @malpop_es | @malpop_es | 11,000 |
+| `fr` | https://malpop.com/go/fr/ | https://fr.malpop.com/ | @malpop_fr | @malpop_fr | 11,000 |
+| `de` | https://malpop.com/go/de/ | https://de.malpop.com/ | @malpop_de | @malpop_de | 11,000 |
+| `it` | https://malpop.com/go/it/ | https://it.malpop.com/ | @malpop_it | @malpop_it | 11,000 |
+| `tl` | https://malpop.com/go/tl/ | https://tl.malpop.com/ | @malpop_tl | @malpop_tl | 11,000 |
+| `vi` | https://malpop.com/go/vi/ | https://vi.malpop.com/ | @malpop_vi | @malpop_vi | 11,000 |
+| `pt` | https://malpop.com/go/pt/ | https://pt.malpop.com/ | @malpop_pt | @malpop_pt | 11,000 |
+
+- Each page: 3D hand-flag MalPop-i avatar (`/assets/malpop-3d-handflag-*-256.webp`; `kr` uses the globe avatar), country name, one-line intro (local language + English), count badge, 5 buttons ≥ 56px — CTA (orange), YouTube Shorts, Instagram, PDF Workbooks → `https://malpopkorean.gumroad.com/` (`kr` = Korean workbook ₩5,900 info row, no link yet), All 12 MalPop Sites (navy) → `https://malpop.com/`.
+- Per-page OG/Twitter meta with own 1200×630 card → `/go/og/<code>.png` (12 cards). Shared `go/go.css` (standalone — hub.css untouched) + `go/go.js` (copy buttons on `/go/` index only; country pages are zero-JS).
+- `/go/` index (Korean, owner/promo): 12 rows — 열기 + 주소 복사 (clipboard) + 📋 전체 12개 주소 복사.
+- Source generator (outside repo): `handoffs/🔗-malpop-com-go-12개국-링크허브-제작-배포/build_go.py`.
+
 ## Deploy
 
 GitHub Pages, branch `main`, root folder (`/`). Everything is static — no build step, no external requests.
