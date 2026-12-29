@@ -4339,7 +4339,13 @@
       cmpTipLabel: "💡 Culture tip",
       cmpRom: "Pronunciation",
       cmpSearchAria: "Search situations",
-      cmpCatAria: "Situation category"
+      cmpCatAria: "Situation category",
+      cmpLockStat: "🎁 15 Free · 🔒 85 Pro",
+      cmpLockTitle: "🔒 Unlock All 100 Situations (2,000 Phrases) — Pro",
+      cmpLockSub: "This situation is part of MalPop Pro. The first 15 situations are free — unlock all 100 (2,000 phrases) with the workbook or MalPop Pro.",
+      cmpLockGum: "📚 Get $9.99 Workbook (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — Coming on Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     ja: {
       cmpKicker: "⚡ NEW · 100場面 × 10カ国 ＝ 2,000フレーズ",
@@ -4423,7 +4429,13 @@
       cmpTipLabel: "💡 文化メモ",
       cmpRom: "発音",
       cmpSearchAria: "場面を検索",
-      cmpCatAria: "場面カテゴリー"
+      cmpCatAria: "場面カテゴリー",
+      cmpLockStat: "🎁 15無料 · 🔒 85 Pro",
+      cmpLockTitle: "🔒 100場面をすべて解除（2,000フレーズ）— Pro",
+      cmpLockSub: "この場面は MalPop Pro 限定です。最初の15場面は無料 — ワークブックまたは MalPop Pro で100場面（2,000フレーズ）をすべて解除できます。",
+      cmpLockGum: "📚 $9.99 ワークブックを入手（Gumroad）",
+      cmpLockPlay: "🌍 MalPop Pro — Google Play 配信予定",
+      cmpLockTag: "Pro 🔒"
     },
     zh: {
       cmpKicker: "⚡ NEW · 100 情境 × 10 國 ＝ 2,000 句",
@@ -4507,7 +4519,13 @@
       cmpTipLabel: "💡 文化小知識",
       cmpRom: "發音",
       cmpSearchAria: "搜尋情境",
-      cmpCatAria: "情境分類"
+      cmpCatAria: "情境分類",
+      cmpLockStat: "🎁 15 免費 · 🔒 85 Pro",
+      cmpLockTitle: "🔒 解鎖全部 100 個情境（2,000 句）— Pro",
+      cmpLockSub: "此情境屬於 MalPop Pro。前 15 個情境免費 — 用工作簿或 MalPop Pro 解鎖全部 100 個情境（2,000 句）。",
+      cmpLockGum: "📚 取得 $9.99 工作簿（Gumroad）",
+      cmpLockPlay: "🌍 MalPop Pro — 即將登陸 Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     es: {
       cmpKicker: "⚡ NUEVO · 100 situaciones × 10 países = 2,000 frases",
@@ -4591,7 +4609,13 @@
       cmpTipLabel: "💡 Consejo cultural",
       cmpRom: "Pronunciación",
       cmpSearchAria: "Buscar situaciones",
-      cmpCatAria: "Categoría de situación"
+      cmpCatAria: "Categoría de situación",
+      cmpLockStat: "🎁 15 gratis · 🔒 85 Pro",
+      cmpLockTitle: "🔒 Desbloquea las 100 situaciones (2.000 frases) — Pro",
+      cmpLockSub: "Esta situación es de MalPop Pro. Las primeras 15 situaciones son gratis — desbloquea las 100 (2.000 frases) con el libro de trabajo o MalPop Pro.",
+      cmpLockGum: "📚 Consigue el libro de $9.99 (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — Muy pronto en Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     id: {
       cmpKicker: "⚡ BARU · 100 situasi × 10 negara = 2.000 frasa",
@@ -4675,7 +4699,13 @@
       cmpTipLabel: "💡 Tips budaya",
       cmpRom: "Pelafalan",
       cmpSearchAria: "Cari situasi",
-      cmpCatAria: "Kategori situasi"
+      cmpCatAria: "Kategori situasi",
+      cmpLockStat: "🎁 15 Gratis · 🔒 85 Pro",
+      cmpLockTitle: "🔒 Buka Semua 100 Situasi (2.000 Frasa) — Pro",
+      cmpLockSub: "Situasi ini bagian dari MalPop Pro. 15 situasi pertama gratis — buka semua 100 (2.000 frasa) dengan workbook atau MalPop Pro.",
+      cmpLockGum: "📚 Dapatkan Workbook $9.99 (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — Segera di Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     vi: {
       cmpKicker: "⚡ MỚI · 100 tình huống × 10 quốc gia = 2.000 câu",
@@ -4759,7 +4789,13 @@
       cmpTipLabel: "💡 Mẹo văn hóa",
       cmpRom: "Phát âm",
       cmpSearchAria: "Tìm tình huống",
-      cmpCatAria: "Nhóm tình huống"
+      cmpCatAria: "Nhóm tình huống",
+      cmpLockStat: "🎁 15 Miễn phí · 🔒 85 Pro",
+      cmpLockTitle: "🔒 Mở khóa tất cả 100 tình huống (2.000 câu) — Pro",
+      cmpLockSub: "Tình huống này thuộc MalPop Pro. 15 tình huống đầu tiên miễn phí — mở khóa cả 100 (2.000 câu) bằng workbook hoặc MalPop Pro.",
+      cmpLockGum: "📚 Nhận Workbook $9.99 (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — Sắp có trên Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     ko: {
       cmpKicker: "⚡ NEW · 100상황 × 10개국 = 2,000문장",
@@ -4843,7 +4879,13 @@
       cmpTipLabel: "💡 문화 팁",
       cmpRom: "발음",
       cmpSearchAria: "상황 검색",
-      cmpCatAria: "상황 카테고리"
+      cmpCatAria: "상황 카테고리",
+      cmpLockStat: "🎁 15개 무료 · 🔒 85개 Pro",
+      cmpLockTitle: "🔒 100개 상황 전체 잠금 해제 (2,000문장) — Pro",
+      cmpLockSub: "이 상황은 MalPop Pro 전용이에요. 처음 15개 상황은 무료 — 워크북이나 MalPop Pro로 100개 전체(2,000문장)를 열어 보세요.",
+      cmpLockGum: "📚 $9.99 워크북 받기 (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — Google Play 출시 예정",
+      cmpLockTag: "Pro 🔒"
     },
     th: {
       cmpKicker: "⚡ ใหม่ · 100 สถานการณ์ × 10 ประเทศ = 2,000 ประโยค",
@@ -4927,7 +4969,13 @@
       cmpTipLabel: "💡 เกร็ดวัฒนธรรม",
       cmpRom: "การออกเสียง",
       cmpSearchAria: "ค้นหาสถานการณ์",
-      cmpCatAria: "หมวดสถานการณ์"
+      cmpCatAria: "หมวดสถานการณ์",
+      cmpLockStat: "🎁 ฟรี 15 · 🔒 Pro 85",
+      cmpLockTitle: "🔒 ปลดล็อกทั้ง 100 สถานการณ์ (2,000 ประโยค) — Pro",
+      cmpLockSub: "สถานการณ์นี้อยู่ใน MalPop Pro 15 สถานการณ์แรกฟรี — ปลดล็อกทั้ง 100 (2,000 ประโยค) ด้วยเวิร์กบุ๊กหรือ MalPop Pro",
+      cmpLockGum: "📚 รับเวิร์กบุ๊ก $9.99 (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — เร็ว ๆ นี้บน Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     pt: {
       cmpKicker: "⚡ NOVO · 100 situações × 10 países = 2.000 frases",
@@ -5011,7 +5059,13 @@
       cmpTipLabel: "💡 Dica cultural",
       cmpRom: "Pronúncia",
       cmpSearchAria: "Buscar situações",
-      cmpCatAria: "Categoria de situação"
+      cmpCatAria: "Categoria de situação",
+      cmpLockStat: "🎁 15 Grátis · 🔒 85 Pro",
+      cmpLockTitle: "🔒 Desbloqueie todas as 100 situações (2.000 frases) — Pro",
+      cmpLockSub: "Esta situação faz parte do MalPop Pro. As primeiras 15 situações são grátis — desbloqueie todas as 100 (2.000 frases) com o workbook ou o MalPop Pro.",
+      cmpLockGum: "📚 Obter Workbook de $9.99 (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — Em breve no Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     fr: {
       cmpKicker: "⚡ NOUVEAU · 100 situations × 10 pays = 2 000 phrases",
@@ -5095,7 +5149,13 @@
       cmpTipLabel: "💡 Astuce culture",
       cmpRom: "Prononciation",
       cmpSearchAria: "Rechercher une situation",
-      cmpCatAria: "Catégorie de situation"
+      cmpCatAria: "Catégorie de situation",
+      cmpLockStat: "🎁 15 gratuites · 🔒 85 Pro",
+      cmpLockTitle: "🔒 Débloquez les 100 situations (2 000 phrases) — Pro",
+      cmpLockSub: "Cette situation fait partie de MalPop Pro. Les 15 premières situations sont gratuites — débloquez les 100 (2 000 phrases) avec le workbook ou MalPop Pro.",
+      cmpLockGum: "📚 Obtenir le workbook à 9,99 $ (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — bientôt sur Google Play",
+      cmpLockTag: "Pro 🔒"
     },
     de: {
       cmpKicker: "⚡ NEU · 100 Situationen × 10 Länder = 2.000 Sätze",
@@ -5179,7 +5239,13 @@
       cmpTipLabel: "💡 Kultur-Tipp",
       cmpRom: "Aussprache",
       cmpSearchAria: "Situationen suchen",
-      cmpCatAria: "Situationskategorie"
+      cmpCatAria: "Situationskategorie",
+      cmpLockStat: "🎁 15 gratis · 🔒 85 Pro",
+      cmpLockTitle: "🔒 Alle 100 Situationen freischalten (2.000 Sätze) — Pro",
+      cmpLockSub: "Diese Situation gehört zu MalPop Pro. Die ersten 15 Situationen sind gratis — schalte alle 100 (2.000 Sätze) mit dem Workbook oder MalPop Pro frei.",
+      cmpLockGum: "📚 Workbook für 9,99 $ holen (Gumroad)",
+      cmpLockPlay: "🌍 MalPop Pro — bald auf Google Play",
+      cmpLockTag: "Pro 🔒"
     }
   };
   Object.keys(CMP_I18N).forEach(function (code) {
@@ -5321,6 +5387,9 @@
     return cmpItems.filter(function (it) { return it.legacy; });      // 15 legacy chips
   }
   function cmpCurrent() { return cmpById[cmpState.selId] || cmpVisible()[0] || cmpItems[0]; }
+  /* 🔒 Pro lock: the 15 legacy situations (L1–L15, the default “15 / 100”) are free; the other 85 (s01–s85) are Pro. */
+  function cmpIsLocked(item) { return !!(item && !item.legacy); }
+  function cmpLockedNow() { return cmpIsLocked(cmpCurrent()); }
   function cmpEnsureSel() {
     var vis = cmpVisible();
     if (!vis.length) return;
@@ -5390,8 +5459,11 @@
     } else {
       box.innerHTML = vis.map(function (it) {
         var active = it.id === cmpState.selId;
-        return '<button class="cmp-chip' + (active ? ' is-active' : '') + '" type="button" role="tab" data-id="' + escHtml(it.id) + '" aria-selected="' + (active ? 'true' : 'false') + '">' +
-          '<span class="cmp-chip-emoji" aria-hidden="true">' + it.emoji + '</span><span class="cmp-chip-txt">' + escHtml(cmpLabel(it)) + '</span></button>';
+        var locked = cmpIsLocked(it);
+        var lab = cmpLabel(it);
+        return '<button class="cmp-chip' + (active ? ' is-active' : '') + (locked ? ' is-locked' : '') + '" type="button" role="tab" data-id="' + escHtml(it.id) + '" aria-selected="' + (active ? 'true' : 'false') + '"' + (locked ? ' aria-label="' + escHtml(lab + ' — ' + t('cmpLockTag')) + '" title="' + escHtml(t('cmpLockTag')) + '"' : '') + '>' +
+          '<span class="cmp-chip-emoji" aria-hidden="true">' + it.emoji + '</span><span class="cmp-chip-txt">' + escHtml(lab) + '</span>' +
+          (locked ? '<span class="cmp-chip-lock" aria-hidden="true">🔒</span>' : '') + '</button>';
       }).join('');
     }
     var count = $('#cmpCount');
@@ -5466,6 +5538,38 @@
     if (tipEl) tipEl.textContent = cmpTipText(item);
     var sitEl = $('#cmpSit');
     if (sitEl) sitEl.textContent = item.emoji + ' ' + cmpLabel(item);
+    cmpSyncLock();
+  }
+
+  /* ── Compare 100: Pro lock state (blur the 10-country cards · lock Play All 10 & 9:16 share · show overlay) ── */
+  function cmpSyncLock() {
+    var locked = cmpLockedNow();
+    var root = document.querySelector('.compare');
+    if (root) root.classList.toggle('is-locked', locked);
+    var grid = $('#cmpGrid');
+    if (grid) {
+      grid.classList.toggle('is-locked', locked);
+      try { grid.inert = !!locked; } catch (e) { /* ignore */ }
+      if (locked) grid.setAttribute('aria-hidden', 'true'); else grid.removeAttribute('aria-hidden');
+    }
+    var box = $('#cmpLock');
+    if (box) box.hidden = !locked;
+    var playBtn = $('#cmpPlayAll');
+    if (playBtn) {
+      playBtn.disabled = locked;
+      playBtn.setAttribute('aria-disabled', locked ? 'true' : 'false');
+      playBtn.title = locked ? t('cmpLockTag') : '';
+    }
+    var shareBtn = $('#cmpShare');
+    if (shareBtn) {
+      shareBtn.disabled = locked;
+      shareBtn.setAttribute('aria-disabled', locked ? 'true' : 'false');
+      shareBtn.title = locked ? t('cmpLockTag') : '';
+    }
+    if (locked) {
+      if (cmpPlaying) cmpStopAll();
+      cmpHideShare();
+    }
   }
 
   function renderCmpAll() {
@@ -5565,6 +5669,7 @@
     if (!c) return;
     var item = cmpCurrent();
     if (!item) return;
+    if (cmpIsLocked(item)) return;   // 🔒 Pro: locked situations cannot be played
     var variant = variantIdx === 1 ? 1 : 0;
     var text = (item.row[c.id] || ['', ''])[variant];
     if (!text) return;
@@ -5588,6 +5693,7 @@
   function cmpPlayAll() {
     var item = cmpCurrent();
     if (!item) return;
+    if (cmpIsLocked(item)) return;   // 🔒 Pro: locked situations cannot play
     stopPlayback();
     stopSong();
     var token = cmpStopAll();
@@ -5817,6 +5923,7 @@
   function cmpShareCard() {
     var btn = $('#cmpShare');
     if (!btn || btn.disabled) return;
+    if (cmpLockedNow()) return;       // 🔒 Pro: locked situations cannot build a 9:16 share card
     btn.disabled = true;
     cmpBuildShareCard().then(function (cv) {
       var url = cv.toDataURL('image/png');
@@ -5894,6 +6001,10 @@
       cmpHideShare();
       renderCmpChips();
       renderCmpCards();
+      if (cmpLockedNow()) {
+        var lockBox = $('#cmpLock');
+        if (lockBox && lockBox.scrollIntoView) { try { lockBox.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { /* ignore */ } }
+      }
     });
 
     grid.addEventListener('click', function (e) {
