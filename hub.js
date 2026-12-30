@@ -3559,26 +3559,6 @@
     Object.keys(KPOP_I18N[code]).forEach(function (key) { I18N[code][key] = KPOP_I18N[code][key]; });
   });
 
-  /* ───────── 📘 2027 Real Korean Workbook — optional $9.99 Gumroad bundle (MalPop Korean card only) · 11 languages ─────────
-     The product name stays English (it is the title printed on the PDF cover); the detail line and the CTA are localized. */
-  var WB_I18N = {
-    en: { wbTitle: '2027 Real Korean Workbook', wbSub: '(98p PDF + 50 Flashcards) — $9.99', wbCta: 'Get the Workbook →' },
-    ja: { wbTitle: '2027 Real Korean Workbook', wbSub: '（98ページ PDF + フラッシュカード50枚）— $9.99', wbCta: 'ワークブックを入手 →' },
-    zh: { wbTitle: '2027 Real Korean Workbook', wbSub: '（98 頁 PDF + 50 張字卡）— $9.99', wbCta: '取得工作簿 →' },
-    es: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF de 98 págs. + 50 tarjetas de memoria) — $9.99', wbCta: 'Consigue el Workbook →' },
-    id: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF 98 hlm + 50 kartu flash) — $9.99', wbCta: 'Dapatkan Workbook →' },
-    vi: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF 98 trang + 50 thẻ ghi nhớ) — $9.99', wbCta: 'Nhận Workbook →' },
-    ko: { wbTitle: '2027 Real Korean Workbook', wbSub: '(98쪽 PDF + 50장 플래시카드) — $9.99', wbCta: '워크북 받기 →' },
-    th: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF 98 หน้า + แฟลชการ์ด 50 ใบ) — $9.99', wbCta: 'รับสมุดแบบฝึกหัด →' },
-    pt: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF de 98 pág. + 50 cartões de memória) — $9.99', wbCta: 'Obter o Workbook →' },
-    fr: { wbTitle: '2027 Real Korean Workbook', wbSub: '(PDF de 98 p. + 50 cartes mémo) — $9.99', wbCta: 'Obtenir le Workbook →' },
-    de: { wbTitle: '2027 Real Korean Workbook', wbSub: '(98-Seiten-PDF + 50 Lernkarten) — $9.99', wbCta: 'Workbook holen →' }
-  };
-  Object.keys(WB_I18N).forEach(function (code) {
-    if (!I18N[code]) return;
-    Object.keys(WB_I18N[code]).forEach(function (key) { I18N[code][key] = WB_I18N[code][key]; });
-  });
-
   var HTML_LANG = { en: 'en', ja: 'ja', zh: 'zh-Hant', es: 'es', id: 'id', vi: 'vi', ko: 'ko', th: 'th', pt: 'pt-BR', fr: 'fr', de: 'de' };
 
   /* ───────── Teaser data — verbatim from play-apps/malpop-korean/www/data-dialects.js ───────── */
@@ -4364,8 +4344,7 @@
       cmpCatAria: "Situation category",
       cmpLockStat: "🎁 15 Free · 🔒 85 Pro",
       cmpLockTitle: "🔒 Unlock All 100 Situations (2,000 Phrases) — Pro",
-      cmpLockSub: "This situation is part of MalPop Pro. The first 15 situations are free — unlock all 100 (2,000 phrases) with the workbook or MalPop Pro.",
-      cmpLockGum: "📚 Get $9.99 Workbook (Gumroad)",
+      cmpLockSub: "This situation is part of MalPop Pro. The first 15 situations are free — unlock all 100 (2,000 phrases) with MalPop Pro.",
       cmpLockPlay: "🌍 MalPop Pro — Coming on Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -4454,8 +4433,7 @@
       cmpCatAria: "場面カテゴリー",
       cmpLockStat: "🎁 15無料 · 🔒 85 Pro",
       cmpLockTitle: "🔒 100場面をすべて解除（2,000フレーズ）— Pro",
-      cmpLockSub: "この場面は MalPop Pro 限定です。最初の15場面は無料 — ワークブックまたは MalPop Pro で100場面（2,000フレーズ）をすべて解除できます。",
-      cmpLockGum: "📚 $9.99 ワークブックを入手（Gumroad）",
+      cmpLockSub: "この場面は MalPop Pro 限定です。最初の15場面は無料 — MalPop Pro で100場面（2,000フレーズ）をすべて解除できます。",
       cmpLockPlay: "🌍 MalPop Pro — Google Play 配信予定",
       cmpLockTag: "Pro 🔒"
     },
@@ -4544,8 +4522,7 @@
       cmpCatAria: "情境分類",
       cmpLockStat: "🎁 15 免費 · 🔒 85 Pro",
       cmpLockTitle: "🔒 解鎖全部 100 個情境（2,000 句）— Pro",
-      cmpLockSub: "此情境屬於 MalPop Pro。前 15 個情境免費 — 用工作簿或 MalPop Pro 解鎖全部 100 個情境（2,000 句）。",
-      cmpLockGum: "📚 取得 $9.99 工作簿（Gumroad）",
+      cmpLockSub: "此情境屬於 MalPop Pro。前 15 個情境免費 — 用 MalPop Pro 解鎖全部 100 個情境（2,000 句）。",
       cmpLockPlay: "🌍 MalPop Pro — 即將登陸 Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -4634,8 +4611,7 @@
       cmpCatAria: "Categoría de situación",
       cmpLockStat: "🎁 15 gratis · 🔒 85 Pro",
       cmpLockTitle: "🔒 Desbloquea las 100 situaciones (2.000 frases) — Pro",
-      cmpLockSub: "Esta situación es de MalPop Pro. Las primeras 15 situaciones son gratis — desbloquea las 100 (2.000 frases) con el libro de trabajo o MalPop Pro.",
-      cmpLockGum: "📚 Consigue el libro de $9.99 (Gumroad)",
+      cmpLockSub: "Esta situación es de MalPop Pro. Las primeras 15 situaciones son gratis — desbloquea las 100 (2.000 frases) con MalPop Pro.",
       cmpLockPlay: "🌍 MalPop Pro — Muy pronto en Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -4724,8 +4700,7 @@
       cmpCatAria: "Kategori situasi",
       cmpLockStat: "🎁 15 Gratis · 🔒 85 Pro",
       cmpLockTitle: "🔒 Buka Semua 100 Situasi (2.000 Frasa) — Pro",
-      cmpLockSub: "Situasi ini bagian dari MalPop Pro. 15 situasi pertama gratis — buka semua 100 (2.000 frasa) dengan workbook atau MalPop Pro.",
-      cmpLockGum: "📚 Dapatkan Workbook $9.99 (Gumroad)",
+      cmpLockSub: "Situasi ini bagian dari MalPop Pro. 15 situasi pertama gratis — buka semua 100 (2.000 frasa) dengan MalPop Pro.",
       cmpLockPlay: "🌍 MalPop Pro — Segera di Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -4814,8 +4789,7 @@
       cmpCatAria: "Nhóm tình huống",
       cmpLockStat: "🎁 15 Miễn phí · 🔒 85 Pro",
       cmpLockTitle: "🔒 Mở khóa tất cả 100 tình huống (2.000 câu) — Pro",
-      cmpLockSub: "Tình huống này thuộc MalPop Pro. 15 tình huống đầu tiên miễn phí — mở khóa cả 100 (2.000 câu) bằng workbook hoặc MalPop Pro.",
-      cmpLockGum: "📚 Nhận Workbook $9.99 (Gumroad)",
+      cmpLockSub: "Tình huống này thuộc MalPop Pro. 15 tình huống đầu tiên miễn phí — mở khóa cả 100 (2.000 câu) với MalPop Pro.",
       cmpLockPlay: "🌍 MalPop Pro — Sắp có trên Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -4904,8 +4878,7 @@
       cmpCatAria: "상황 카테고리",
       cmpLockStat: "🎁 15개 무료 · 🔒 85개 Pro",
       cmpLockTitle: "🔒 100개 상황 전체 잠금 해제 (2,000문장) — Pro",
-      cmpLockSub: "이 상황은 MalPop Pro 전용이에요. 처음 15개 상황은 무료 — 워크북이나 MalPop Pro로 100개 전체(2,000문장)를 열어 보세요.",
-      cmpLockGum: "📚 $9.99 워크북 받기 (Gumroad)",
+      cmpLockSub: "이 상황은 MalPop Pro 전용이에요. 처음 15개 상황은 무료 — MalPop Pro로 100개 전체(2,000문장)를 열어 보세요.",
       cmpLockPlay: "🌍 MalPop Pro — Google Play 출시 예정",
       cmpLockTag: "Pro 🔒"
     },
@@ -4994,8 +4967,7 @@
       cmpCatAria: "หมวดสถานการณ์",
       cmpLockStat: "🎁 ฟรี 15 · 🔒 Pro 85",
       cmpLockTitle: "🔒 ปลดล็อกทั้ง 100 สถานการณ์ (2,000 ประโยค) — Pro",
-      cmpLockSub: "สถานการณ์นี้อยู่ใน MalPop Pro 15 สถานการณ์แรกฟรี — ปลดล็อกทั้ง 100 (2,000 ประโยค) ด้วยเวิร์กบุ๊กหรือ MalPop Pro",
-      cmpLockGum: "📚 รับเวิร์กบุ๊ก $9.99 (Gumroad)",
+      cmpLockSub: "สถานการณ์นี้อยู่ใน MalPop Pro 15 สถานการณ์แรกฟรี — ปลดล็อกทั้ง 100 (2,000 ประโยค) ด้วย MalPop Pro",
       cmpLockPlay: "🌍 MalPop Pro — เร็ว ๆ นี้บน Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -5084,8 +5056,7 @@
       cmpCatAria: "Categoria de situação",
       cmpLockStat: "🎁 15 Grátis · 🔒 85 Pro",
       cmpLockTitle: "🔒 Desbloqueie todas as 100 situações (2.000 frases) — Pro",
-      cmpLockSub: "Esta situação faz parte do MalPop Pro. As primeiras 15 situações são grátis — desbloqueie todas as 100 (2.000 frases) com o workbook ou o MalPop Pro.",
-      cmpLockGum: "📚 Obter Workbook de $9.99 (Gumroad)",
+      cmpLockSub: "Esta situação faz parte do MalPop Pro. As primeiras 15 situações são grátis — desbloqueie todas as 100 (2.000 frases) com o MalPop Pro.",
       cmpLockPlay: "🌍 MalPop Pro — Em breve no Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -5174,8 +5145,7 @@
       cmpCatAria: "Catégorie de situation",
       cmpLockStat: "🎁 15 gratuites · 🔒 85 Pro",
       cmpLockTitle: "🔒 Débloquez les 100 situations (2 000 phrases) — Pro",
-      cmpLockSub: "Cette situation fait partie de MalPop Pro. Les 15 premières situations sont gratuites — débloquez les 100 (2 000 phrases) avec le workbook ou MalPop Pro.",
-      cmpLockGum: "📚 Obtenir le workbook à 9,99 $ (Gumroad)",
+      cmpLockSub: "Cette situation fait partie de MalPop Pro. Les 15 premières situations sont gratuites — débloquez les 100 (2 000 phrases) avec MalPop Pro.",
       cmpLockPlay: "🌍 MalPop Pro — bientôt sur Google Play",
       cmpLockTag: "Pro 🔒"
     },
@@ -5264,8 +5234,7 @@
       cmpCatAria: "Situationskategorie",
       cmpLockStat: "🎁 15 gratis · 🔒 85 Pro",
       cmpLockTitle: "🔒 Alle 100 Situationen freischalten (2.000 Sätze) — Pro",
-      cmpLockSub: "Diese Situation gehört zu MalPop Pro. Die ersten 15 Situationen sind gratis — schalte alle 100 (2.000 Sätze) mit dem Workbook oder MalPop Pro frei.",
-      cmpLockGum: "📚 Workbook für 9,99 $ holen (Gumroad)",
+      cmpLockSub: "Diese Situation gehört zu MalPop Pro. Die ersten 15 Situationen sind gratis — schalte alle 100 (2.000 Sätze) mit MalPop Pro frei.",
       cmpLockPlay: "🌍 MalPop Pro — bald auf Google Play",
       cmpLockTag: "Pro 🔒"
     }

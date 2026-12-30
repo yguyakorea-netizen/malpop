@@ -78,12 +78,6 @@ button { font-family: inherit; color: inherit; cursor: pointer; border: 0; backg
 .btn-all .btn-txt small { color: rgba(255,244,232,.8); }
 .btn-all .btn-arr { color: #FFF4E8; }
 
-/* Info row (Korean workbook — no sales link yet) */
-.btn-info { background: var(--sand); border: 1.5px dashed var(--sand-line); box-shadow: none; cursor: default; }
-.btn-info:hover { transform: none; border-color: var(--sand-line); box-shadow: none; }
-.btn-info .btn-ico { background: #fff; }
-.btn-info .btn-arr { display: none; }
-
 .foot { margin-top: 22px; text-align: center; font-size: 12px; font-weight: 600; color: var(--ink-3); line-height: 1.7; }
 .foot a { color: var(--ink-2); font-weight: 800; text-decoration: none; }
 .foot a:hover { text-decoration: underline; }
