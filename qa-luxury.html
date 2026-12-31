@@ -11,7 +11,7 @@
   var f = document.createElement('iframe');
   f.id = 'frame'; f.width = W; f.height = H;
   f.style.width = W + 'px'; f.style.height = H + 'px';
-  f.src = './index.html?qa=' + W + '-' + LANG;
+  f.src = './index.html?qa=' + W + '-' + LANG + '&cb=' + Date.now();
   document.body.appendChild(f);
   var pre = document.createElement('pre'); pre.id = 'result'; pre.textContent = 'WAITING'; document.body.appendChild(pre);
   var errs = [];
