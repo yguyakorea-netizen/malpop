@@ -3922,6 +3922,7 @@
 
   function stopPlayback() {
     pendingFallback = null;
+    if (typeof cmpAudioStop === 'function') cmpAudioStop();
     if (audioEl) {
       try { audioEl.pause(); audioEl.currentTime = 0; } catch (e) { /* ignore */ }
     }
@@ -4288,7 +4289,7 @@
       cmpPlayAll: "Play All 10",
       cmpStop: "Stop",
       cmpShare: "Share Card (9:16)",
-      cmpNote: "Uses your browser's built-in voices (Web Speech API) — sound varies by device. No install, no sign-up.",
+      cmpNote: "Native AI voices (MP3) — the same sound on every phone. No install, no sign-up.",
       cmpShareHead: "10 countries · 1 phrase",
       cmpShareReady: "Your 9:16 share card is ready · 1080×1920 PNG",
       cmpShareHint: "Save it, or share it straight to Instagram Stories or TikTok.",
@@ -4377,7 +4378,7 @@
       cmpPlayAll: "10カ国を連続再生",
       cmpStop: "停止",
       cmpShare: "共有カード (9:16)",
-      cmpNote: "ブラウザ内蔵の音声（Web Speech API）を使用。音声は端末によって異なります。インストール・登録不要。",
+      cmpNote: "ネイティブAI音声（MP3）— どの端末でも同じ音。インストール・登録不要。",
       cmpShareHead: "10カ国 · ひとつの一言",
       cmpShareReady: "9:16 共有カードが完成 · 1080×1920 PNG",
       cmpShareHint: "保存したり、InstagramストーリーズやTikTokにそのまま投稿できます。",
@@ -4466,7 +4467,7 @@
       cmpPlayAll: "10 國連播",
       cmpStop: "停止",
       cmpShare: "分享卡 (9:16)",
-      cmpNote: "使用瀏覽器內建語音（Web Speech API）— 聲音會因裝置而異。免安裝、免註冊。",
+      cmpNote: "母語 AI 音檔（MP3）— 每台裝置聽到的都一樣。免安裝、免註冊。",
       cmpShareHead: "10 國 · 一句話",
       cmpShareReady: "9:16 分享卡已完成 · 1080×1920 PNG",
       cmpShareHint: "存下來，或直接分享到 Instagram 限時動態、TikTok。",
@@ -4555,7 +4556,7 @@
       cmpPlayAll: "Reproducir los 10",
       cmpStop: "Parar",
       cmpShare: "Tarjeta para compartir (9:16)",
-      cmpNote: "Usa las voces integradas del navegador (Web Speech API): el sonido varía según el dispositivo. Sin instalar ni registrarte.",
+      cmpNote: "Voces nativas con IA (MP3): el mismo sonido en cualquier teléfono. Sin instalar ni registrarte.",
       cmpShareHead: "10 países · 1 frase",
       cmpShareReady: "Tu tarjeta 9:16 está lista · PNG de 1080×1920",
       cmpShareHint: "Guárdala o compártela directo en Instagram Stories o TikTok.",
@@ -4644,7 +4645,7 @@
       cmpPlayAll: "Putar Semua 10",
       cmpStop: "Berhenti",
       cmpShare: "Kartu Bagikan (9:16)",
-      cmpNote: "Memakai suara bawaan browser (Web Speech API) — suaranya berbeda tiap perangkat. Tanpa instal, tanpa daftar.",
+      cmpNote: "Suara asli AI (MP3) — bunyi yang sama di semua ponsel. Tanpa instal, tanpa daftar.",
       cmpShareHead: "10 negara · 1 kalimat",
       cmpShareReady: "Kartu bagikan 9:16 siap · PNG 1080×1920",
       cmpShareHint: "Simpan, atau bagikan langsung ke Instagram Stories atau TikTok.",
@@ -4733,7 +4734,7 @@
       cmpPlayAll: "Phát cả 10",
       cmpStop: "Dừng",
       cmpShare: "Thẻ chia sẻ (9:16)",
-      cmpNote: "Dùng giọng đọc có sẵn của trình duyệt (Web Speech API) — âm thanh khác nhau tùy thiết bị. Không cần cài hay đăng ký.",
+      cmpNote: "Giọng AI bản xứ (MP3) — âm thanh giống nhau trên mọi điện thoại. Không cần cài hay đăng ký.",
       cmpShareHead: "10 quốc gia · 1 câu",
       cmpShareReady: "Thẻ chia sẻ 9:16 đã xong · PNG 1080×1920",
       cmpShareHint: "Lưu lại, hoặc chia sẻ thẳng lên Instagram Stories hay TikTok.",
@@ -4822,7 +4823,7 @@
       cmpPlayAll: "10개국 동시 재생",
       cmpStop: "멈추기",
       cmpShare: "공유 카드 (9:16)",
-      cmpNote: "브라우저에 내장된 음성(Web Speech API)을 사용해 기기마다 목소리가 다를 수 있습니다. 설치·가입 없음.",
+      cmpNote: "원어민 AI 음성(MP3) — 어떤 휴대폰에서도 같은 소리. 설치·가입 없음.",
       cmpShareHead: "10개국 · 한 문장",
       cmpShareReady: "9:16 공유 카드 완성 · 1080×1920 PNG",
       cmpShareHint: "저장하거나 인스타그램 스토리·틱톡에 바로 올려 보세요.",
@@ -4911,7 +4912,7 @@
       cmpPlayAll: "เล่นทั้ง 10",
       cmpStop: "หยุด",
       cmpShare: "การ์ดแชร์ (9:16)",
-      cmpNote: "ใช้เสียงในเบราว์เซอร์ (Web Speech API) — เสียงต่างกันตามอุปกรณ์ ไม่ต้องติดตั้ง ไม่ต้องสมัคร",
+      cmpNote: "เสียง AI เจ้าของภาษา (MP3) — เสียงเหมือนกันทุกมือถือ ไม่ต้องติดตั้ง ไม่ต้องสมัคร",
       cmpShareHead: "10 ประเทศ · 1 ประโยค",
       cmpShareReady: "การ์ดแชร์ 9:16 พร้อมแล้ว · PNG 1080×1920",
       cmpShareHint: "บันทึกไว้ หรือแชร์ตรงไปที่ Instagram Stories หรือ TikTok",
@@ -5000,7 +5001,7 @@
       cmpPlayAll: "Tocar os 10",
       cmpStop: "Parar",
       cmpShare: "Cartão para compartilhar (9:16)",
-      cmpNote: "Usa as vozes integradas do navegador (Web Speech API) — o som varia conforme o aparelho. Sem instalar, sem cadastro.",
+      cmpNote: "Vozes nativas de IA (MP3) — o mesmo som em qualquer celular. Sem instalar, sem cadastro.",
       cmpShareHead: "10 países · 1 frase",
       cmpShareReady: "Seu cartão 9:16 está pronto · PNG 1080×1920",
       cmpShareHint: "Salve ou compartilhe direto no Instagram Stories ou TikTok.",
@@ -5089,7 +5090,7 @@
       cmpPlayAll: "Lire les 10",
       cmpStop: "Arrêter",
       cmpShare: "Carte à partager (9:16)",
-      cmpNote: "Utilise les voix intégrées du navigateur (Web Speech API) — le son varie selon l'appareil. Sans installation ni inscription.",
+      cmpNote: "Voix natives IA (MP3) — le même son sur tous les téléphones. Sans installation ni inscription.",
       cmpShareHead: "10 pays · 1 phrase",
       cmpShareReady: "Votre carte 9:16 est prête · PNG 1080×1920",
       cmpShareHint: "Enregistrez-la ou partagez-la direct sur Instagram Stories ou TikTok.",
@@ -5178,7 +5179,7 @@
       cmpPlayAll: "Alle 10 abspielen",
       cmpStop: "Stopp",
       cmpShare: "Teilkarte (9:16)",
-      cmpNote: "Nutzt die integrierten Browser-Stimmen (Web Speech API) — der Klang hängt vom Gerät ab. Keine Installation, keine Anmeldung.",
+      cmpNote: "KI-Muttersprachler-Stimmen (MP3) — überall derselbe Klang. Keine Installation, keine Anmeldung.",
       cmpShareHead: "10 Länder · 1 Satz",
       cmpShareReady: "Deine 9:16-Teilkarte ist fertig · PNG 1080×1920",
       cmpShareHint: "Speichern oder direkt in Instagram Stories oder TikTok teilen.",
@@ -5268,7 +5269,10 @@
 
   /* ───────── ⚡ 10-Country Compare Card — Play All 10 · 100 situations × 10 countries × 2 variants = 2,000 phrases ─────────
      The 15 legacy situations stay inline for an instant first paint; the other 85 load lazily from data-compare-100.js
-     the moment a visitor searches, taps a category or taps Show all 100. Client-side only: Web Speech API TTS + <canvas> share card. */
+     the moment a visitor searches, taps a category or taps Show all 100. Client-side only: <canvas> share card.
+     🔈 Audio (2026-12-31): the 15 free situations × 10 countries × 2 variants = 300 native neural MP3 clips stream from
+     Backblaze B2 (hub/audio/b2/cmp-l<row>-<country>-<variant>.mp3 · edge-tts per-language native voices). <audio> is
+     always first; the device Web Speech voice is only the last-resort fallback if a clip cannot be fetched. */
 
   var CMP_COUNTRIES = [
     {"id": "kr", "cls": "c-kr", "flag": "🇰🇷", "code": "KR", "img": "assets/malpop-3d-handflag-korean-256.webp", "accent": "#B83620", "accentBright": "#FF6B57", "accentSoft": "#FFE8E2", "lang": "ko-KR", "dialLang": "ko-KR", "nameKey": "cmpKr", "stdKey": "cmpKrS", "dialKey": "cmpKrD"},
@@ -5554,6 +5558,7 @@
     var sitEl = $('#cmpSit');
     if (sitEl) sitEl.textContent = item.emoji + ' ' + cmpLabel(item);
     cmpSyncLock();
+    cmpWarmRow(item);
   }
 
   /* ── Compare 100: Pro lock state (blur the 10-country cards · lock Play All 10 & 9:16 share · show overlay) ── */
@@ -5641,12 +5646,122 @@
     cmpSeq++;
     cmpPlaying = false;
     if (cmpTimer) { window.clearTimeout(cmpTimer); cmpTimer = null; }
+    cmpAudioStop();
     try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* ignore */ }
     cmpClearActive();
     cmpUiPlaying(false);
     var status = $('#cmpStatus');
     if (status) status.textContent = '';
     return cmpSeq;
+  }
+
+  /* ── Compare audio: Backblaze B2 native AI MP3 first · Web Speech is only the last-resort fallback ──
+     300 clips: 15 free situations (L1–L15) × 10 countries × 2 variants, keyed hub/audio/b2/cmp-l<row>-<cc>-<v>.mp3.
+     One reusable <audio> element (unlocked by the tap on iOS) + a tiny prefetch pair so taps and Play All are instant. */
+  var CMP_B2_AUDIO_BASE = 'https://f004.backblazeb2.com/file/malpop-audio/hub/audio/b2/';
+  var cmpAudioEl = null;
+  var cmpAudioTimer = null;
+  var cmpAudioDone = null;
+  var cmpPreEl = null;
+  var cmpWarmEls = [];
+  var cmpWarmId = '';
+
+  function cmpClipUrl(item, countryId, variantIdx) {
+    if (!item || !item.legacy) return '';   // 🔒 Pro situations (s01–s85) have no clips yet
+    var row = item.legacy;
+    var v = variantIdx === 1 ? 1 : 0;
+    return CMP_B2_AUDIO_BASE + 'cmp-l' + (row < 10 ? '0' : '') + row + '-' + countryId + '-' + v + '.mp3';
+  }
+
+  function cmpGetAudio() {
+    if (cmpAudioEl) return cmpAudioEl;
+    if (typeof window.Audio === 'undefined') return null;
+    cmpAudioEl = new window.Audio();
+    cmpAudioEl.preload = 'auto';
+    return cmpAudioEl;
+  }
+
+  function cmpAudioStop() {
+    if (cmpAudioTimer) { window.clearTimeout(cmpAudioTimer); cmpAudioTimer = null; }
+    cmpAudioDone = null;
+    if (cmpAudioEl) {
+      try { cmpAudioEl.onended = null; cmpAudioEl.onerror = null; cmpAudioEl.pause(); cmpAudioEl.currentTime = 0; } catch (e) { /* ignore */ }
+    }
+  }
+
+  function cmpPrefetch(item, countryId, variantIdx) {
+    var url = cmpClipUrl(item, countryId, variantIdx);
+    if (!url || typeof window.Audio === 'undefined') return;
+    try {
+      if (!cmpPreEl) cmpPreEl = new window.Audio();
+      cmpPreEl.preload = 'auto';
+      if (cmpPreEl.src !== url) cmpPreEl.src = url;
+    } catch (e) { /* ignore */ }
+  }
+
+  /* Warm the current situation's 20 clips (≈110 KB) so the very first tap plays instantly; released on row change. */
+  function cmpWarmRow(item) {
+    if (!item || !item.legacy) { cmpWarmId = ''; return; }
+    if (cmpWarmId === item.id) return;
+    cmpWarmId = item.id;
+    cmpWarmEls.forEach(function (el) { try { el.src = ''; } catch (e) { /* ignore */ } });
+    cmpWarmEls = [];
+    if (typeof window.Audio === 'undefined') return;
+    try { if (window.navigator && window.navigator.connection && window.navigator.connection.saveData) return; } catch (e) { /* ignore */ }
+    CMP_COUNTRIES.forEach(function (c) {
+      for (var v = 0; v < 2; v++) {
+        var url = cmpClipUrl(item, c.id, v);
+        if (!url) continue;
+        try {
+          var au = new window.Audio();
+          au.preload = 'auto';
+          au.src = url;
+          cmpWarmEls.push(au);
+        } catch (e) { /* ignore */ }
+      }
+    });
+  }
+
+  /* Play one compare phrase: B2 native MP3 → only if it cannot be fetched, cmpSpeak (device voice). */
+  function cmpSpeakClip(item, countryId, variantIdx, text, langCode, done) {
+    var url = cmpClipUrl(item, countryId, variantIdx);
+    var a = url ? cmpGetAudio() : null;
+    if (!a || !text) { cmpSpeak(text, langCode, done); return; }
+    var finished = false;
+    function clear() {
+      if (cmpAudioTimer) { window.clearTimeout(cmpAudioTimer); cmpAudioTimer = null; }
+      if (cmpAudioDone === finish) cmpAudioDone = null;
+    }
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clear();
+      if (done) done();
+    }
+    function fallback() {
+      if (finished) return;
+      finished = true;
+      clear();
+      try { a.onended = null; a.onerror = null; a.pause(); } catch (e) { /* ignore */ }
+      cmpSpeak(text, langCode, done);
+    }
+    cmpAudioDone = finish;
+    try { a.onended = finish; a.onerror = fallback; } catch (e) { /* ignore */ }
+    try { a.pause(); } catch (e) { /* ignore */ }
+    a.src = url;
+    try { a.currentTime = 0; } catch (e) { /* ignore */ }
+    var p = null, threw = false;
+    try { p = a.play(); } catch (e) { threw = true; }
+    if (threw) { fallback(); return; }
+    if (p && typeof p.then === 'function') {
+      p.catch(function (err) {
+        var name = (err && err.name) || '';
+        if (name === 'AbortError') return;   // a newer tap already replaced this clip
+        fallback();
+      });
+    }
+    // Failsafe: never stall Play All if a clip never fires 'ended' on some device.
+    cmpAudioTimer = window.setTimeout(function () { if (!finished) finish(); }, 12000);
   }
 
   function cmpSpeak(text, langCode, done) {
@@ -5697,7 +5812,7 @@
     cmpHighlight(c.id, variant);
     var status = $('#cmpStatus');
     if (status) status.textContent = c.flag + ' ' + t(c.nameKey) + ' · ' + t(variant === 0 ? c.stdKey : c.dialKey);
-    cmpSpeak(text, langCode, function () {
+    cmpSpeakClip(item, c.id, variant, text, langCode, function () {
       if (token !== cmpSeq) return;
       cmpPlaying = false;
       cmpClearActive();
@@ -5730,7 +5845,8 @@
       i++;
       cmpHighlight(c.id, 0);
       if (status) status.textContent = num + '/' + CMP_COUNTRIES.length + ' · ' + c.flag + ' ' + t(c.nameKey) + ' — ' + t(c.stdKey);
-      cmpSpeak((item.row[c.id] || ['', ''])[0], c.lang, function () {
+      if (i < CMP_COUNTRIES.length) cmpPrefetch(item, CMP_COUNTRIES[i].id, 0);
+      cmpSpeakClip(item, c.id, 0, (item.row[c.id] || ['', ''])[0], c.lang, function () {
         if (token !== cmpSeq) return;
         cmpTimer = window.setTimeout(step, 240);
       });
