@@ -31,9 +31,9 @@ Legacy paths on this domain: `/korean/` (MalPop Korean v1.4) and `/app/` (말팝
 | `app/` | Legacy path — 말팝 v1.3.0 web app (now standalone at https://kr.malpop.com/) |
 | `assets/` | **Official hub logo — 3D MalPop-i inside a ring of world flags (`malpop-3d-inside-world-flags` 2026-12-28)**: `malpop-3d-world-flags-256.webp` (header brand + footer brand) · `malpop-3d-world-flags-512.webp` (hero 3D badge) · `favicon-worldflags-32x32.png` + `favicon-worldflags-64x64.png` + `apple-touch-icon-worldflags-180.png` · 1200×630 OpenGraph image `og-world-flags.png`. Hand-held miniature mascot set (added 2026-12-28): `malpop-3d-handflag-korean-512.webp` (hero badge · orange + hand-held Taegeukgi) · `malpop-3d-handflag-korean-256.webp` (MalPop Korean card icon · header/footer brand icon) · `malpop-3d-handglobe-kr-256.webp` (말팝 KR card icon · navy + hand-held globe) · `malpop-3d-handflag-jp-256.webp` (MalPop Japanese card icon · sakura beret + hand-held Japan flag) · `malpop-3d-handflag-china-256.webp` (MalPop Chinese card icon · BaoPop + hand-held China flag) · `malpop-3d-handflag-english-256.webp` (MalPop English card icon · MalPop-i + hand-held US flag) · `malpop-3d-handflag-vi-256.webp` (Vietnamese tile · GLOBAL 7 card · 10-Country Compare Card Vietnamese card · MalPop-i + hand-held Vietnam flag, 256×256 WebP, added 2026-12-29) · `malpop-3d-handflag-es-256.webp` (⚡ 5-Country Compare Card Spanish card · MalPop-i + hand-held Spain flag, 256px WebP from the 2026-12-28 render) · `malpop-friend-baopop-256.webp` (earlier BaoPop icon, kept for caches) · earlier `favicon-3d-32x32.png` + `favicon-3d-64x64.png` + `apple-touch-icon-3d-180.png` + `og-malpop-3d.jpg` (previous avatar OG, kept for caches); previous 3D set (`malpop-3d-global-512.webp`, `malpop-3d-global-256.webp`, `malpop-3d-kr-256.webp`, `malpop-3d-avatar-256.webp`) plus Hanok café photo, wordmark, legacy 2D `malpop-logo-v2.png` / `malpop-mascot.png` / `og-hanok.png` (kept for external caches), `assets/audio/` 624 bundled MP3s |
 
-Demo sites show a slim "Web preview — Google Play Closed Beta coming soon" banner with a back link to the hub.
+Demo sites show a slim "Official Google Play launch coming soon" banner with a back link to the hub (the legacy `/korean/` and `/app/` paths on this domain keep the same wording behind a "Web preview — " prefix).
 
-The **MalPop Korean** app card (global learners) ends with its two action buttons (Live Web Demo · Google Play Closed Beta) followed by the footer line — the paid PDF bundle CTA strip was removed on 2026-12-30 (말팝 사이트는 앱·웹 본문에만 집중).
+Each app card ends with its single **Live Web Demo** action button followed by the footer line — the closed-beta Play buttons were removed on 2026-12-31 (zero closed-beta wording left on the hub; Google Play status now lives in the release-status section) and the paid PDF bundle CTA strip was removed on 2026-12-30 (말팝 사이트는 앱·웹 본문에만 집중).
 
 ## 🏠 Hero — 12-site clean launcher grid (2026-12-28)
 
@@ -86,6 +86,18 @@ The original 15-situation chip row holds
 - **⚡ Play All 10** plays cards 1 → 10 back-to-back: the active card highlights, its mascot bounces, and Web Speech API TTS speaks the phrase in that language (`ko-KR`, `en-US`, `ja-JP`, `zh-CN`/`zh-HK`, `es-ES`/`es-MX`, `fr-FR`, `de-DE`, `it-IT`, `fil-PH`, `vi-VN`). Tap any card's variant to hear just that one, or **⏹ Stop** to cancel.
 - **📸 Share Card (9:16)** draws a 1080×1920 PNG on `<canvas>` — world-flags MalPop-i logo + `malpop.com`, situation headline, the 10 country cards in 10 compact rows, and the `malpop.com · 59,000+ real phrases` watermark — then hands it to `navigator.share` on phones (with the Share… button as a second path) or falls back to a PNG download (`malpop-10countries-<n>-<lang>.png`); the preview box stays on screen with Download PNG and Close.
 - Zero upkeep: no server, no external requests, no API keys — browser TTS + canvas only.
+
+### 🏛️ Release status — quiet-luxury copy + corporate launch state (2026-12-31, `?v=20261231-status`)
+
+건우님 피드백으로 `솔직한 현황 — 과장 없음` 섹션을 **출시 현황**으로 다시 썼습니다 (11개 UI 언어 전부).
+
+- **Section heading** — `출시 현황` · EN *Release Status* · JA リリース状況 · ZH 上線狀況 · ES Estado del lanzamiento · ID Status Peluncuran · VI Tình trạng phát hành · TH สถานะการเปิดตัว · PT Status do lançamento · FR État du lancement · DE Veröffentlichungsstatus.
+- **Card 1 — web** — `12개 언어 · 웹 즉시 이용` / `설치·가입 없이 브라우저에서 바로 시작할 수 있습니다.` (EN *12 languages · Use on the web now* / *Start right in your browser — no install, no sign-up.*).
+- **Card 2 — Google Play** — `Google Play · 법인 정식 출시 준비 중` — the 12 apps are in official release preparation under the ONVIA TRADING Co., Ltd. corporate account; store links open here once approved. The old in-review / closed-beta copy and the 12-language list (the source of the mid-word `Germa` / `n` break at 390px) are gone.
+- **Card 3 — App Store** — `App Store · 법인 등록 심사 중` — Apple Developer corporate enrollment applied for, progressive release after approval, Safari → Add to Home Screen until then. Internal enrollment IDs are not shown on the page.
+- **Closed-beta cleanup (0 occurrences, all languages)** — the two app-card `Google Play · Closed Beta` ghost links (and their `btnPlay` i18n keys) are removed (each card keeps its single Live Web Demo button); the Pro-lock CTA `cmpLockPlay` now points to `#status`; legacy `/app/` banner → `웹 미리보기 — Google Play 공식 출시 준비 중`; legacy `/korean/` 10-language banner → official-launch wording.
+- **Word-wrap guard** — `.status-card h3, .status-card p { word-break: keep-all; overflow-wrap: normal; }` (the global `overflow-wrap: anywhere` allowed the break inside `German`).
+- `hub.css` + `hub.js` cache-bust `?v=20261231-status` · `hub/audio/b2/` 300 clips, Vietnamese cream icon, `app-ads.txt`, footer `ONVIA TRADING Co., Ltd.` untouched.
 
 ### ☁️ Compare audio — 300 native AI MP3 clips on Backblaze B2 (2026-12-31, `?v=20261231-b2audio`)
 
