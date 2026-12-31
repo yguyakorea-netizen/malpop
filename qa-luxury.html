@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>MalPop hub QA harness (temporary)</title>
+<style>body{margin:0;background:#ddd;font:13px/1.4 monospace}#frame{border:0;display:block;background:#fff}pre{margin:8px;white-space:pre-wrap;background:#fff;padding:8px}</style>
+</head><body>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var W = parseInt(q.get('w') || '1280', 10), H = parseInt(q.get('h') || '900', 10);
+  var LANG = q.get('lang') || 'ko';
+  try { localStorage.setItem('malpop_hub_lang_v1', LANG); } catch (e) {}
+  var f = document.createElement('iframe');
+  f.id = 'frame'; f.width = W; f.height = H;
+  f.style.width = W + 'px'; f.style.height = H + 'px';
+  f.src = './index.html?qa=' + W + '-' + LANG;
+  document.body.appendChild(f);
+  var pre = document.createElement('pre'); pre.id = 'result'; pre.textContent = 'WAITING'; document.body.appendChild(pre);
+  var errs = [];
+  f.addEventListener('load', function () {
+    var w = f.contentWindow, d = f.contentDocument;
+    w.addEventListener('error', function (e) { errs.push(String(e.message)); });
+    setTimeout(function () {
+      function R(el) { var r = el.getBoundingClientRect(); return { x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height) }; }
+      var out = { width: W, height: H, lang: d.documentElement.lang, langParam: LANG, innerW: w.innerWidth, errors: errs };
+      out.title = d.title;
+      var badge = d.querySelector('.hero-live'), h1 = d.querySelector('.hero h1'), trust = d.querySelector('.trust'), grid = d.querySelector('.hub-grid');
+      out.badge = { text: badge.textContent, rect: R(badge), before: getComputedStyle(badge, '::before').content };
+      out.h1 = { text: h1.innerText, rect: R(h1), lines: Math.round(h1.getBoundingClientRect().height / parseFloat(getComputedStyle(h1).lineHeight)) };
+      out.trust = { text: trust.textContent, rect: R(trust), w: trust.scrollWidth, cw: trust.clientWidth, before: getComputedStyle(trust, '::before').content };
+      out.grid = { cols: getComputedStyle(grid).gridTemplateColumns, rect: R(grid) };
+      out.tiles = [].map.call(d.querySelectorAll('.hub-tile'), function (a) {
+        var n = a.querySelector('.tile-name'), dn = a.querySelector('.tile-dom'), ar = a.getBoundingClientRect(), nr = n.getBoundingClientRect();
+        return { name: n.textContent, href: a.getAttribute('href'), ico: (a.querySelector('.tile-ico') || {}).getAttribute ? a.querySelector('.tile-ico').getAttribute('src') : '', icoOk: a.querySelector('.tile-ico') ? a.querySelector('.tile-ico').complete && a.querySelector('.tile-ico').naturalWidth > 0 : false,
+          nameClipped: n.scrollWidth > n.clientWidth + 1, nameOverTile: nr.right > ar.right + 0.5 || nr.left < ar.left - 0.5, nameLines: Math.round(nr.height / parseFloat(getComputedStyle(n).lineHeight)),
+          dom: dn ? dn.textContent : '', domVisible: dn ? getComputedStyle(dn).display !== 'none' : false, domClipped: dn ? dn.scrollWidth > dn.clientWidth + 1 : false,
+          tileRect: { w: Math.round(ar.width), h: Math.round(ar.height) } };
+      });
+      out.docOverflowX = d.documentElement.scrollWidth > w.innerWidth;
+      out.errors = errs;
+      pre.textContent = JSON.stringify(out, null, 1);
+      document.title = 'QA ' + W + ' ' + d.documentElement.lang + ' ' + out.tiles[0].name + ' | ' + out.tiles[1].name;
+    }, 1500);
+  });
+  setTimeout(function () { if (pre.textContent === 'WAITING') pre.textContent = 'TIMEOUT'; }, 20000);
+})();
+</script>
+</body></html>
