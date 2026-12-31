@@ -87,6 +87,14 @@ The original 15-situation chip row holds
 - **📸 Share Card (9:16)** draws a 1080×1920 PNG on `<canvas>` — world-flags MalPop-i logo + `malpop.com`, situation headline, the 10 country cards in 10 compact rows, and the `malpop.com · 59,000+ real phrases` watermark — then hands it to `navigator.share` on phones (with the Share… button as a second path) or falls back to a PNG download (`malpop-10countries-<n>-<lang>.png`); the preview box stays on screen with Download PNG and Close.
 - Zero upkeep: no server, no external requests, no API keys — browser TTS + canvas only.
 
+### 🎨 Hub 8 language icons — deep quiet-luxury background colour (2027-01-01, `?v=20270101bg`)
+
+건우님 모바일 캡처 피드백: the first 4 tiles (Korean · 10-language globe · Japanese · Chinese) had rich colour backdrops while the 8 below (`영어 · 스페인어 · 프랑스어 · 독일어 · 이탈리아어 · 타갈로그어 · 베트남어 · 포르투갈어`) all shared the same flat beige studio backdrop. Each of the 8 now has its own deep luxury studio gradient, with the 3D MalPop-i mascot, orange scarf, face, wooden pole and national flag preserved from the 2026-12-28 render (1024px source → 256×256 WebP q86, `images --edit` background-only remix, flag details checked one by one).
+
+- **Backdrops** — 🇺🇸 English deep navy `#12223B→#294462` · 🇪🇸 Spanish warm terracotta `#974022→#D37446` · 🇫🇷 French royal blue `#172E60→#325595` · 🇩🇪 German deep charcoal slate `#1F2227→#494A4F` · 🇮🇹 Italian deep forest green `#193A2F→#42715D` · 🇵🇭 Tagalog deep teal `#113F4C→#307584` · 🇻🇳 Vietnamese deep crimson burgundy `#5F1923→#AB3E44` · 🇵🇹 Portuguese emerald green `#0F4434→#327D66` (edge → lit corner; soft ground shadow kept).
+- **Files replaced** — `assets/malpop-3d-handflag-{english,es,fr,de,it,ph,vi,br}-256.webp` (256×256, 5.5–6.6 KB). Korean / globe / Japanese / Chinese icons, text, links and layout untouched.
+- **Cache-bust `?v=20270101bg`** — `index.html` (8 tiles + English app-card icon + GLOBAL 7 grid) · `hub.js` (compare-card images, 7 of the 8; Portuguese is not in the compare card) · `go/index.html` + `go/{en,es,fr,de,it,tl,vi,pt}/index.html` avatars · `hub.js` script tag.
+
 ### 🏛️ Release status — quiet-luxury copy + corporate launch state (2026-12-31, `?v=20261231-status`)
 
 건우님 피드백으로 `솔직한 현황 — 과장 없음` 섹션을 **출시 현황**으로 다시 썼습니다 (11개 UI 언어 전부).
