@@ -4296,6 +4296,7 @@
     syncSpot();
     songPaintTrack();
     songPaintButton();
+    jinglePaint();
     if (speaking && activeBtn) setSpeaking(true, activeBtn);
     try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
   }
@@ -6226,11 +6227,110 @@
     } catch (e) { /* ignore */ }
   }
 
+  /* ───────── 🎵 Official brand jingles — KR (0:06) · Global (0:07) · tap to play, never autoplay ─────────
+     Two real <audio> elements in the hero (preload="none": zero bytes until tapped). One plays at a time;
+     tapping again pauses; while playing the pill turns ink with an animated EQ (visible state, aria-pressed). */
+  var JINGLE_I18N = {
+    en: { jingleCap: "Brand sound", jingleKrAria: "KR brand jingle", jingleGlobalAria: "Global brand jingle", jinglePlaying: "Playing", jingleError: "Couldn't load the sound — check your connection." },
+    ja: { jingleCap: "ブランドサウンド", jingleKrAria: "KR ブランドサウンド", jingleGlobalAria: "Global ブランドサウンド", jinglePlaying: "再生中", jingleError: "音声を読み込めませんでした — 接続を確認してください。" },
+    zh: { jingleCap: "品牌音效", jingleKrAria: "KR 品牌音效", jingleGlobalAria: "Global 品牌音效", jinglePlaying: "播放中", jingleError: "無法載入音效 — 請檢查網路連線。" },
+    es: { jingleCap: "Sonido de marca", jingleKrAria: "Jingle de marca KR", jingleGlobalAria: "Jingle de marca Global", jinglePlaying: "Reproduciendo", jingleError: "No se pudo cargar el sonido — revisa tu conexión." },
+    id: { jingleCap: "Suara merek", jingleKrAria: "Jingle merek KR", jingleGlobalAria: "Jingle merek Global", jinglePlaying: "Memutar", jingleError: "Tidak dapat memuat suara — periksa koneksi Anda." },
+    vi: { jingleCap: "Nhạc hiệu", jingleKrAria: "Nhạc hiệu KR", jingleGlobalAria: "Nhạc hiệu Global", jinglePlaying: "Đang phát", jingleError: "Không tải được âm thanh — hãy kiểm tra kết nối." },
+    ko: { jingleCap: "브랜드 사운드", jingleKrAria: "KR 로고송", jingleGlobalAria: "Global 로고송", jinglePlaying: "재생 중", jingleError: "음원을 불러오지 못했습니다 — 연결을 확인해 주세요." },
+    th: { jingleCap: "เสียงแบรนด์", jingleKrAria: "เสียงแบรนด์ KR", jingleGlobalAria: "เสียงแบรนด์ Global", jinglePlaying: "กำลังเล่น", jingleError: "โหลดเสียงไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อ" },
+    pt: { jingleCap: "Som da marca", jingleKrAria: "Jingle da marca KR", jingleGlobalAria: "Jingle da marca Global", jinglePlaying: "Reproduzindo", jingleError: "Não foi possível carregar o som — verifique sua conexão." },
+    fr: { jingleCap: "Son de marque", jingleKrAria: "Jingle de marque KR", jingleGlobalAria: "Jingle de marque Global", jinglePlaying: "Lecture en cours", jingleError: "Impossible de charger le son — vérifiez votre connexion." },
+    de: { jingleCap: "Marken-Sound", jingleKrAria: "Marken-Jingle KR", jingleGlobalAria: "Marken-Jingle Global", jinglePlaying: "Spielt", jingleError: "Sound konnte nicht geladen werden — prüfe deine Verbindung." }
+  };
+  LANGS.forEach(function (code) {
+    if (!I18N[code] || !JINGLE_I18N[code]) return;
+    Object.keys(JINGLE_I18N[code]).forEach(function (k) { I18N[code][k] = JINGLE_I18N[code][k]; });
+  });
+
+  var JINGLE_KEYS = ['kr', 'global'];
+  var jingleEls = {};
+  var jingleBound = false;
+
+  function jingleEl(key) {
+    if (!jingleEls[key]) {
+      var el = document.getElementById(key === 'kr' ? 'jingleAudioKr' : 'jingleAudioGlobal');
+      if (!el) return null;
+      jingleEls[key] = el;
+      el.addEventListener('playing', jinglePaint);
+      el.addEventListener('pause', jinglePaint);
+      el.addEventListener('ended', function () {
+        try { el.currentTime = 0; } catch (e) { /* ignore */ }
+        jinglePaint();
+      });
+      el.addEventListener('error', function () {
+        toast(t('jingleError'));
+        jinglePaint();
+      });
+    }
+    return jingleEls[key];
+  }
+
+  function jingleOn(key) {
+    var el = jingleEls[key];
+    return !!el && !el.paused && !el.ended;
+  }
+
+  function jinglePaint() {
+    var nowOn = null;
+    JINGLE_KEYS.forEach(function (key) {
+      var btn = document.querySelector('.jingle-btn[data-jingle="' + key + '"]');
+      var on = jingleOn(key);
+      if (on) nowOn = key;
+      if (!btn) return;
+      btn.classList.toggle('is-playing', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.setAttribute('aria-label', t(key === 'kr' ? 'jingleKrAria' : 'jingleGlobalAria'));
+    });
+    var st = document.getElementById('jingleStatus');
+    if (st) st.textContent = nowOn ? (t('jinglePlaying') + ' · ' + (nowOn === 'kr' ? 'KR' : 'Global')) : '';
+  }
+
+  function jingleToggle(key) {
+    var el = jingleEl(key);
+    if (!el) return;
+    if (jingleOn(key)) {
+      try { el.pause(); } catch (e) { /* ignore */ }
+      jinglePaint();
+      return;
+    }
+    // One sound at a time: pause the other jingle and any other page audio that may be playing.
+    JINGLE_KEYS.forEach(function (k) {
+      if (k === key) return;
+      var o = jingleEl(k);
+      if (o && !o.paused) { try { o.pause(); } catch (e) { /* ignore */ } }
+    });
+    try { stopPlayback(); } catch (e) { /* ignore */ }
+    try { stopSong(); } catch (e) { /* ignore */ }
+    try { if (cmpPlaying) cmpStopAll(); } catch (e) { /* ignore */ }
+    var p = null;
+    try { p = el.play(); } catch (e) { /* ignore */ }
+    if (p && typeof p.then === 'function') p.then(jinglePaint, function () { jinglePaint(); });
+    jinglePaint();
+  }
+
+  function initJingle() {
+    if (jingleBound) return;
+    jingleBound = true;
+    JINGLE_KEYS.forEach(function (key) {
+      var btn = document.querySelector('.jingle-btn[data-jingle="' + key + '"]');
+      if (btn) btn.addEventListener('click', function () { jingleToggle(key); });
+      jingleEl(key);
+    });
+    jinglePaint();
+  }
+
   /* ───────── Init ───────── */
   function init() {
     var stored = null;
     try { stored = window.localStorage.getItem(LANG_KEY); } catch (e) { /* ignore */ }
     renderCatalog();
+    initJingle();
     applyLang(LANGS.indexOf(stored) !== -1 ? stored : 'en');
 
     $$('.lang-btn').forEach(function (b) {

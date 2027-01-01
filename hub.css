@@ -93,6 +93,28 @@ html[lang="zh-Hant"] .hero h1 { font-size: clamp(30px, 3.28vw, 42px); }
 .tile-soon { flex: none; display: inline-flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 900; letter-spacing: .09em; line-height: 1; color: var(--ink-2); background: #EFE6D5; border-radius: 999px; padding: 5px 7px; text-transform: uppercase; }
 .trust { margin-top: 16px; text-align: center; font-size: 12.5px; font-weight: 700; color: var(--ink-3); }
 
+/* ───────── 🎵 Brand jingles (KR · Global) — slim one-line bar under the hero · tap to play, never autoplay ───────── */
+.jingle { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 10px; margin: 14px auto 0; width: fit-content; max-width: 100%; padding: 5px 6px 5px 16px; border-radius: 999px; background: rgba(255,255,255,.72); border: 1px solid var(--line); box-shadow: 0 10px 24px -22px rgba(21,36,63,.5); }
+.jingle-cap { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); line-height: 1; white-space: nowrap; }
+.jingle-note { font-size: 13px; letter-spacing: 0; color: var(--coral-d); line-height: 1; }
+.jingle-tracks { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; }
+.jingle-btn { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 7px 13px; border-radius: 999px; background: #fff; border: 1px solid var(--line); color: var(--ink); font-size: 12px; font-weight: 800; letter-spacing: .02em; line-height: 1; white-space: nowrap; transition: background .18s, border-color .18s, color .18s, box-shadow .18s; }
+.jingle-btn:hover { border-color: var(--coral-line); background: var(--coral-soft); color: var(--coral-d); }
+.jingle-tri { font-size: 9px; line-height: 1; }
+.jingle-eq { display: none; align-items: flex-end; justify-content: center; gap: 2px; width: 11px; height: 11px; }
+.jingle-eq i { display: block; width: 2px; height: 100%; border-radius: 1px; background: currentColor; transform-origin: bottom; animation: jingleEq .72s ease-in-out infinite; }
+.jingle-eq i:nth-child(2) { animation-delay: .18s; }
+.jingle-eq i:nth-child(3) { animation-delay: .36s; }
+@keyframes jingleEq { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+.jingle-name { letter-spacing: .04em; }
+.jingle-dur { font-size: 10.5px; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: 0; transition: color .18s; }
+.jingle-btn.is-playing { background: var(--ink); border-color: var(--ink); color: #FFF4E8; box-shadow: 0 8px 18px -12px rgba(21,36,63,.8); }
+.jingle-btn.is-playing .jingle-tri { display: none; }
+.jingle-btn.is-playing .jingle-eq { display: inline-flex; }
+.jingle-btn.is-playing .jingle-dur { color: rgba(255,244,232,.72); }
+.jingle-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (prefers-reduced-motion: reduce) { .jingle-eq i { animation: none; transform: scaleY(.8); } }
+
 /* ───────── Shared section headers ───────── */
 .kicker { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .11em; color: var(--coral-d); }
 .sec-head { text-align: center; max-width: 720px; margin: 0 auto; }
@@ -411,6 +433,11 @@ body.spot-open { overflow: hidden; }
   .tile-arrow { display: none; }
   .tile-soon { position: absolute; top: 5px; right: 5px; padding: 3px 5px; font-size: 8px; letter-spacing: .07em; }
   .trust { margin-top: 12px; font-size: 11.5px; }
+  .jingle { margin-top: 10px; padding: 4px 5px 4px 13px; gap: 6px 8px; }
+  .jingle-cap { font-size: 10px; letter-spacing: .11em; gap: 5px; }
+  .jingle-note { font-size: 12px; }
+  .jingle-btn { min-height: 36px; padding: 6px 12px; font-size: 11.5px; gap: 6px; }
+  .jingle-dur { display: none; }
   .hero-live { padding: 6px 12px; font-size: 10.5px; letter-spacing: .14em; }
   .global-sec { padding: 30px 0 4px; }
   .global-grid { margin-top: 16px; gap: 8px; }
