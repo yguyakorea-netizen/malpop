@@ -3945,7 +3945,10 @@
   function stopPlayback() {
     pendingFallback = null;
     if (typeof whyStop === 'function') whyStop();
-    if (typeof cmpAudioStop === 'function') cmpAudioStop();
+    if (typeof cmpAudioStop === 'function') {
+      if (typeof cmpStopAll === 'function' && cmpPlaying) { try { cmpStopAll(); } catch (e) { /* ignore */ } }
+      else cmpAudioStop();
+    }
     if (audioEl) {
       try { audioEl.pause(); audioEl.currentTime = 0; } catch (e) { /* ignore */ }
     }
@@ -5339,21 +5342,21 @@
   ];
 
   var CMP_LEGACY_META = [
-    {"cat": 0, "ord": 1, "rom": {"kr": "bap meo-geo-sseo-yo?", "en": "HAV yoo EE-tuhn?", "ja": "go-han ta-be-ta?", "zh": "nǐ chī fàn le ma?", "es": "as-KO-mi-do", "fr": "tu a man-ZHAY", "de": "hast doo guh-GES-sn", "it": "ai man-JA-to", "tl": "koo-ma-EEN ka na ba?", "vi": "ban un kum chuh-a?"}, "tip": {"en": "In Korea, \"Have you eaten?\" is a warm way of saying \"How are you?\" — it's care, not an invitation to lunch.", "ko": "한국에서 \"밥 먹었어요?\"는 안부 인사예요. 밥을 사겠다는 뜻이 아니라 \"잘 지내요?\"라는 따뜻한 관심이에요."}},
-    {"cat": 5, "ord": 1, "rom": {"kr": "jin-jja-ya?", "en": "REEL-ee?", "ja": "hon-TO?", "zh": "zhēn de ma?", "es": "de ber-DAD", "fr": "sair-YUH?", "de": "VEER-klish?", "it": "dav-VAY-ro?", "tl": "ta-LEH-ga?", "vi": "tat a?"}, "tip": {"en": "\"Jinjja?\" is the all-purpose disbelief reaction — stretch the first syllable for extra drama.", "ko": "\"진짜?\"는 놀람·의심을 다 담는 만능 리액션이에요. 첫 음절을 길게 늘여 \"진~짜?\"라고 하면 더 생생해요."}},
-    {"cat": 2, "ord": 1, "rom": {"kr": "i-geo eol-ma-ye-yo?", "en": "how MUCH iz this?", "ja": "ko-re EE-ku-ra des-ka?", "zh": "zhè ge duō shǎo qián?", "es": "KWAN-to KWES-ta ES-to", "fr": "kom-BYAN sa KOOT?", "de": "vee FEEL KOS-tet das?", "it": "KWAN-to KOS-ta KWES-to?", "tl": "mag-KA-no EE-to?", "vi": "kai nay bao nyew tyen?"}, "tip": {"en": "In Korea prices are fixed, so haggling rarely works — but asking politely is always fine.", "ko": "한국 매장은 정찰제라 흥정은 거의 통하지 않아요. 대신 정중히 묻는 건 언제나 괜찮아요."}},
-    {"cat": 7, "ord": 1, "rom": {"kr": "sa-rang-hae", "en": "I LUV yoo", "ja": "ai-shi-te-ru", "zh": "wǒ ài nǐ", "es": "te A-mo", "fr": "zhuh TEM", "de": "ish LEE-buh dish", "it": "tee A-mo", "tl": "ma-HAL kee-TA", "vi": "anh yew em"}, "tip": {"en": "Korean \"I love you\" is reserved for couples and family — friends say \"좋아해\" (I like you) instead.", "ko": "한국어 \"사랑해\"는 연인·가족에게 아끼는 말이에요. 친구 사이엔 \"좋아해\"가 더 자연스러워요."}},
-    {"cat": 1, "ord": 1, "rom": {"kr": "yeo-gi-yo!", "en": "eks-KYOOZ mee!", "ja": "soo-mi-ma-SEN!", "zh": "fú wù yuán!", "es": "dees-KOOL-pe!", "fr": "eks-kyoo-ZAY mwa!", "de": "ent-SHOOL-dee-goong!", "it": "SKOO-zee!", "tl": "pa-oo-MAN-hin!", "vi": "sin pep hoi!"}, "tip": {"en": "In Korean restaurants you call staff with \"Yeogiyo!\" — waving big or shouting \"Hey!\" sounds rude.", "ko": "한국 식당에선 \"여기요!\"로 직원을 불러요. 손을 크게 흔들거나 \"야!\"라고 하면 무례하게 들려요."}},
-    {"cat": 0, "ord": 5, "rom": {"kr": "mi-an-hae-yo", "en": "I'm SOR-ee", "ja": "go-men-na-SAI", "zh": "duì bu qǐ", "es": "lo SYEN-to", "fr": "zhuh swee day-zo-LAY", "de": "es toot mir LAIT", "it": "mee dee-ya-CHE", "tl": "pa-SEN-sya na", "vi": "sin loy"}, "tip": {"en": "\"Mianhaeyo\" works for small and big apologies; a slight bow makes it land warmer.", "ko": "\"미안해요\"는 가벼운 사과부터 큰 사과까지 다 통하는 말이에요. 고개를 살짝 숙이면 마음이 더 잘 전해져요."}},
-    {"cat": 0, "ord": 6, "rom": {"kr": "go-ma-wo-yo", "en": "THANGK yoo", "ja": "a-ree-ga-TO", "zh": "xiè xie", "es": "GRA-syas", "fr": "mair-SEE boh-KOO", "de": "FEE-len DANK", "it": "GRAT-syeh MEE-leh", "tl": "sa-LA-mat", "vi": "kam un"}, "tip": {"en": "Koreans say thanks with a slight nod; \"gomawoyo\" to elders, \"gomawo\" to close friends.", "ko": "감사할 땐 고개를 살짝 숙여요. 웃어른께는 \"고마워요\", 친한 친구에게는 \"고마워\"가 자연스러워요."}},
-    {"cat": 0, "ord": 8, "rom": {"kr": "jal ga-yo", "en": "good-BYE", "ja": "sa-yo-NA-ra", "zh": "zài jiàn", "es": "a-DYOS", "fr": "oh ruh-VWAR", "de": "owf VEE-der-zay-en", "it": "ar-ree-veh-DER-chee", "tl": "pa-A-lam", "vi": "tam byet"}, "tip": {"en": "\"Jal gayo\" is to the one staying; to the one leaving Koreans say \"jal isseoyo\" (go well).", "ko": "남는 사람에게는 \"잘 가요\", 떠나는 사람에게는 \"잘 있어요\"라고 인사해요."}},
-    {"cat": 3, "ord": 1, "rom": {"kr": "hwa-jang-sil eo-di-ye-yo?", "en": "wairz thuh BAS-room?", "ja": "to-i-reh wa DO-ko des-ka?", "zh": "xǐ shǒu jiān zài nǎ lǐ?", "es": "DON-deh es-TA el BA-nyo?", "fr": "oo son lay twa-LET?", "de": "vo ist dee toi-LET-teh?", "it": "do-VEH eel BA-nyo?", "tl": "na-SA-an ang BAN-yo?", "vi": "nyah ve sinh uh dow?"}, "tip": {"en": "Korean toilets often hide inside cafés or subway stations — look for 🚻 or ask for \"hwajangsil\".", "ko": "한국 화장실은 카페·지하철 안에 숨어 있는 경우가 많아요. 🚻 표시를 찾거나 \"화장실\"이라고 말해 보세요."}},
-    {"cat": 1, "ord": 8, "rom": {"kr": "ma-si-sseo-yo!", "en": "its dih-LEE-shus!", "ja": "o-ee-SHEE!", "zh": "hǎo chī!", "es": "es-TA de-lee-SYO-so!", "fr": "say dey-lee-SYUH!", "de": "das ist LEK-ker!", "it": "eh deh-lee-TSYO-zo!", "tl": "ma-sa-RAP!", "vi": "ngon kwa!"}, "tip": {"en": "Koreans react to food out loud — \"masisseoyo!\" is the best compliment you can give the cook.", "ko": "한국에선 맛있으면 소리 내어 감탄해요. \"맛있어요!\"는 만든 사람에게 최고의 칭찬이에요."}},
-    {"cat": 5, "ord": 2, "rom": {"kr": "gwaen-chan-a-yo", "en": "its oh-KAY", "ja": "dai-JO-boo", "zh": "méi guān xi", "es": "es-TA BYEN", "fr": "suh neh pa GRAV", "de": "kine pro-BLAYM", "it": "va BA-neh", "tl": "o-KAY lang", "vi": "kum sao dow"}, "tip": {"en": "\"Gwaenchanayo\" means \"I'm fine\", \"No thanks\" or \"It's okay\" — the tone tells you which.", "ko": "\"괜찮아요\"는 \"저는 괜찮아요\", \"사양할게요\", \"일이 없어요\"까지 다 되는 말이에요. 억양으로 구분해요."}},
-    {"cat": 9, "ord": 1, "rom": {"kr": "dae-bak!", "en": "AW-sum!", "ja": "soo-GO-ee!", "zh": "tài bàng le!", "es": "een-kreh-EE-bleh!", "fr": "say zheh-NYAL!", "de": "das ist TOL!", "it": "fan-TAS-tee-ko!", "tl": "ang GA-ling!", "vi": "twee-et vuh-ee!"}, "tip": {"en": "\"Daebak!\" is young, informal excitement — with elders say \"대단하세요!\" instead.", "ko": "\"대박!\"은 또래 사이에서 쓰는 신나는 감탄사예요. 어른께는 \"대단하세요!\"가 더 예의 바르게 들려요."}},
-    {"cat": 5, "ord": 3, "rom": {"kr": "jol-lyeo-yo", "en": "eyem SLEE-pee", "ja": "ne-MOO-ee", "zh": "hǎo kùn", "es": "TEN-go SWEH-nyo", "fr": "zhay so-MAY", "de": "ish bin MEW-deh", "it": "oh SON-no", "tl": "ee-na-A-tok a-KO", "vi": "toy bwon ngoo"}, "tip": {"en": "\"Jollyeoyo\" is a light, cute complaint — friends often say it right before heading home to bed.", "ko": "\"졸려요\"는 가볍게 투정하는 말이에요. 친한 친구끼리 \"나 졸려\" 하고 먼저 잘 자러 가기도 해요."}},
-    {"cat": 6, "ord": 1, "rom": {"kr": "yeol-la-kae-yo", "en": "TEKST mee", "ja": "ren-ra-ku shi-te NEH", "zh": "lián xì wǒ", "es": "es-KREE-beh-meh", "fr": "ay-kree mwa", "de": "shripe meer", "it": "SKREE-vee-mee", "tl": "tekst mo a-KO", "vi": "nyan tin cho toy"}, "tip": {"en": "In Korea people say \"KakaoTalk me\" more than \"text me\" — \"카톡 해\" (katok hae) is the casual version.", "ko": "한국은 문자보다 카카오톡이 기본이에요. 친구끼리는 \"카톡 해\"가 가장 자연스러운 표현이에요."}},
-    {"cat": 9, "ord": 2, "rom": {"kr": "geon-bae!", "en": "CHEERS!", "ja": "kam-PAI!", "zh": "gān bēi!", "es": "sa-LOOD!", "fr": "son-TAY!", "de": "PROST!", "it": "sa-LOO-teh!", "tl": "ta-GAY!", "vi": "kan ly!"}, "tip": {"en": "When toasting with elders, turn your glass slightly away and clink lightly — \"geonbae!\" is said together.", "ko": "윗사람 앞에선 잔을 살짝 돌려 대고 가볍게 부딪혀요. \"건배!\"는 다 같이 외쳐요."}}
+    {"cat": 0, "ord": 1, "rom": {"kr": "bap meo-geo-sseo-yo?", "en": "HAV yoo EE-tuhn?", "ja": "go-han ta-be-ta?", "zh": "nǐ chī fàn le ma?", "es": "as-ko-MI-do", "fr": "tu a man-ZHAY", "de": "hast doo guh-GES-sn", "it": "ai man-JA-to", "tl": "koo-ma-EEN ka na ba?", "vi": "ban un kum chuh-a?"}, "romDial": {"kr": "bap mut-na?", "en": "did yoo EET yet?", "ja": "go-han ta-be-tan?", "zh": "nei5 sik6 zo2 faan6 mei6 aa3", "es": "ya ko-MEES-te", "fr": "ta man-ZHAY", "de": "HAS-teh shohn guh-GES-sn", "it": "ai man-NYA-to", "tl": "hav yoo EE-tuhn na?", "vi": "un kum chuh-a may?"}, "romKo": {"kr": "밥 머거써요?", "en": "해브 유 이튼?", "ja": "고한 타베타?", "zh": "니 츠 판 러 마?", "es": "아스 꼬미도", "fr": "튀 아 망제", "de": "하스트 두 게게센?", "it": "아이 만자토?", "tl": "쿠마인 카 나 바?", "vi": "반 안 껌 쯔아?"}, "romKoDial": {"kr": "밥 문나?", "en": "디드 유 이트 옛?", "ja": "고한 타베탄?", "zh": "네이 섹 조 판 메이 아?", "es": "야 꼬미스떼", "fr": "타 망제", "de": "하스테 숀 게게센?", "it": "아이 만냐토?", "tl": "해브 유 이튼 나?", "vi": "안 껌 쯔아 머이?"}, "romJa": {"kr": "パプ モゴッソヨ？", "en": "ハブ ユー イートゥン？", "ja": "ごはん たべた？", "zh": "ニー チー ファン ラ マ？", "es": "アス コミド", "fr": "テュ ア マンジェ", "de": "ハスト ドゥ ゲゲッセン？", "it": "アイ マンジャート？", "tl": "クマイン カ ナ バ？", "vi": "バン アン コム チュア？"}, "romJaDial": {"kr": "パプ ムンナ？", "en": "ディド ユー イート イェット？", "ja": "ごはん たべたん？", "zh": "ネイ シッ ゾ ファン メイ アー？", "es": "ヤ コミステ", "fr": "タ マンジェ", "de": "ハステ ション ゲゲッセン？", "it": "アイ マンニャート？", "tl": "ハブ ユー イートゥン ナ？", "vi": "アン コム チュア マイ？"}, "tip": {"en": "In Korea, \"Have you eaten?\" is a warm way of saying \"How are you?\" — it's care, not an invitation to lunch.", "ko": "한국에서 \"밥 먹었어요?\"는 안부 인사예요. 밥을 사겠다는 뜻이 아니라 \"잘 지내요?\"라는 따뜻한 관심이에요."}},
+    {"cat": 5, "ord": 1, "rom": {"kr": "jin-jja-ya?", "en": "REEL-ee?", "ja": "hon-TO?", "zh": "zhēn de ma?", "es": "de ber-DAD", "fr": "say VREH?", "de": "VEER-klish?", "it": "dav-VAY-ro?", "tl": "ta-LEH-ga?", "vi": "tat a?"}, "romDial": {"kr": "jin-jja-ga?", "en": "fer REEL?", "ja": "hon-ma?", "zh": "zan1 hai6 gaa4?", "es": "en SEH-ryo", "fr": "say-RYUH?", "de": "esht?", "it": "ma teh PA-reh?", "tl": "REE-lee? ta-LEH-ga?", "vi": "tyet ha?"}, "romKo": {"kr": "진짜야?", "en": "리얼리?", "ja": "혼토?", "zh": "쩐 더 마?", "es": "데 베르닫", "fr": "세 브레?", "de": "비어클리히?", "it": "다베로?", "tl": "딸레가?", "vi": "텃 아?"}, "romKoDial": {"kr": "진짜가?", "en": "퍼 리얼?", "ja": "혼마?", "zh": "짠 하이 까?", "es": "엔 세리오", "fr": "세리유?", "de": "에히트?", "it": "마 떼 빠레?", "tl": "리얼리? 딸레가?", "vi": "티엣 하?"}, "romJa": {"kr": "チンチャヤ？", "en": "リアリー？", "ja": "ほんとう？", "zh": "ジェン ダ マ？", "es": "デ ベルダッ", "fr": "セ ヴレ？", "de": "ヴィアクリヒ？", "it": "ダッヴェーロ？", "tl": "タレガ？", "vi": "タッ アー？"}, "romJaDial": {"kr": "チンチャガ？", "en": "フォー リアル？", "ja": "ほんま？", "zh": "ザン ハイ ガー？", "es": "エン セリオ", "fr": "セリュー？", "de": "エヒト？", "it": "マ テ パーレ？", "tl": "リアリー？ タレガ？", "vi": "ティエッ ハー？"}, "tip": {"en": "\"Jinjja?\" is the all-purpose disbelief reaction — stretch the first syllable for extra drama.", "ko": "\"진짜?\"는 놀람·의심을 다 담는 만능 리액션이에요. 첫 음절을 길게 늘여 \"진~짜?\"라고 하면 더 생생해요."}},
+    {"cat": 2, "ord": 1, "rom": {"kr": "i-geo eol-ma-ye-yo?", "en": "how MUCH iz this?", "ja": "ko-re EE-ku-ra des-ka?", "zh": "zhè ge duō shǎo qián?", "es": "KWAN-to KWES-ta ES-to", "fr": "kom-BYAN sa KOOT?", "de": "vee FEEL KOS-tet das?", "it": "KWAN-to KOS-ta KWES-to?", "tl": "mag-KA-no EE-to?", "vi": "kai nay bao nyew tyen?"}, "romDial": {"kr": "i-geo eol-mae-yo?", "en": "how MUCH fer this?", "ja": "ko-re nan-bo?", "zh": "ni1 go3 gei2 cin4 aa3?", "es": "KWAN-to SA-leh ES-to", "fr": "sa fay kom-BYAN?", "de": "vas KOS-tet das den?", "it": "KWAN-to KOS-ta sta RO-ba?", "tl": "how MUCH EE-to?", "vi": "kai nay nyew tyen?"}, "romKo": {"kr": "이거 얼마예요?", "en": "하우 머치 이즈 디스?", "ja": "고레 이쿠라 데스카?", "zh": "쩌 거 뚜어 샤오 치엔?", "es": "꽌또 꿰스따 에스또?", "fr": "콩비앙 사 쿠트?", "de": "비 필 코스테트 다스?", "it": "꽌또 꼬스따 꿰스또?", "tl": "막까노 이토?", "vi": "까이 나이 바오 냬우 띠엔?"}, "romKoDial": {"kr": "이거 얼매요?", "en": "하우 머치 포 디스?", "ja": "고레 난보?", "zh": "니 고 게이 친 아?", "es": "꽌또 살레 에스또?", "fr": "사 페 콩비앙?", "de": "바스 코스테트 다스 덴?", "it": "꽌또 꼬스따 스따 로바?", "tl": "하우 머치 이토?", "vi": "까이 나이 냬우 띠엔?"}, "romJa": {"kr": "イゴ オルマエヨ？", "en": "ハウ マッチ イズ ディス？", "ja": "これ いくら ですか？", "zh": "ジェ ガ ドゥオ シャオ チェン？", "es": "クアント クエスタ エスト？", "fr": "コンビアン サ クート？", "de": "ヴィー フィール コステット ダス？", "it": "クアント コスタ クエスト？", "tl": "マグカノ イト？", "vi": "カイ ナイ バオ ニュウ ティエン？"}, "romJaDial": {"kr": "イゴ オルメヨ？", "en": "ハウ マッチ フォー ディス？", "ja": "これ なんぼ？", "zh": "ニー ゴー ゲイ チン アー？", "es": "クアント サレ エスト？", "fr": "サ フェ コンビアン？", "de": "ヴァス コステット ダス デン？", "it": "クアント コスタ スタ ローバ？", "tl": "ハウ マッチ イト？", "vi": "カイ ナイ ニュウ ティエン？"}, "tip": {"en": "In Korea prices are fixed, so haggling rarely works — but asking politely is always fine.", "ko": "한국 매장은 정찰제라 흥정은 거의 통하지 않아요. 대신 정중히 묻는 건 언제나 괜찮아요."}},
+    {"cat": 7, "ord": 1, "rom": {"kr": "sa-rang-hae", "en": "I LUV yoo", "ja": "ai-shi-te-ru", "zh": "wǒ ài nǐ", "es": "te A-mo", "fr": "zhuh TEM", "de": "ish LEE-buh dish", "it": "tee A-mo", "tl": "ma-HAL kee-TA", "vi": "anh yew em"}, "romDial": {"kr": "sa-rang-hae-ye", "en": "LUV yuh", "ja": "su-ki ya-de", "zh": "ngo5 zung1 ji3 nei5", "es": "te KYEH-ro", "fr": "zhuh TEM tro", "de": "ish hap dish LEEP", "it": "te VO-lyo BE-neh", "tl": "I LUV yoo ha", "vi": "yew em lum daw nha"}, "romKo": {"kr": "사랑해", "en": "아이 러브 유", "ja": "아이시테루", "zh": "워 아이 니", "es": "떼 아모", "fr": "쥬 뗌", "de": "이히 리버 디히", "it": "띠 아모", "tl": "마할 끼따", "vi": "안 이우 엠"}, "romKoDial": {"kr": "사랑해예", "en": "러브 야", "ja": "스키 야데", "zh": "응오 중이 네이", "es": "떼 끼에로", "fr": "쥬 뗌 트로", "de": "이히 합 디히 리프", "it": "떼 봐료 베네", "tl": "아이 러브 유 하", "vi": "이우 엠 럼 도 냐"}, "romJa": {"kr": "サランヘ", "en": "アイ ラブ ユー", "ja": "あいしてる", "zh": "ウォ アイ ニー", "es": "テ アモ", "fr": "ジュ テム", "de": "イッヒ リーベ ディッヒ", "it": "ティ アモ", "tl": "マハル キタ", "vi": "アイン イエウ エム"}, "romJaDial": {"kr": "サランヘイェ", "en": "ラブ ヤ", "ja": "すき やで", "zh": "ンゴー ジョンイー ネイ", "es": "テ キエロ", "fr": "ジュ テム トロ", "de": "イッヒ ハップ ディッヒ リープ", "it": "テ ヴォリオ ベーネ", "tl": "アイ ラブ ユー ハ", "vi": "イエウ エム ラム ドー ニャ"}, "tip": {"en": "Korean \"I love you\" is reserved for couples and family — friends say \"좋아해\" (I like you) instead.", "ko": "한국어 \"사랑해\"는 연인·가족에게 아끼는 말이에요. 친구 사이엔 \"좋아해\"가 더 자연스러워요."}},
+    {"cat": 1, "ord": 1, "rom": {"kr": "yeo-gi-yo!", "en": "eks-KYOOZ mee!", "ja": "soo-mi-ma-SEN!", "zh": "fú wù yuán!", "es": "dees-KOOL-pe!", "fr": "eks-kyoo-ZAY mwa!", "de": "ent-SHOOL-dee-goong!", "it": "SKOO-zee!", "tl": "pa-oo-man-HIN!", "vi": "sin fep hoi!"}, "romDial": {"kr": "i-gi-yo!", "en": "hay OH-ver heer!", "ja": "sun-ma-sen!", "zh": "m4 goi1!", "es": "OY-ga!", "fr": "ay OH!", "de": "eye ha-LO!", "it": "a-OH!", "tl": "eks-KYOOZ mee po!", "vi": "uh-ee em uh-ee!"}, "romKo": {"kr": "여기요!", "en": "익스큐즈 미!", "ja": "스미마센!", "zh": "푸 우 위엔!", "es": "디스꿀뻬!", "fr": "엑스큐제 무아!", "de": "엔트슐디궁!", "it": "스꾸지!", "tl": "파우만힌!", "vi": "신 펩 호이!"}, "romKoDial": {"kr": "이기요!", "en": "헤이 오버 히어!", "ja": "슨마센!", "zh": "음 고이!", "es": "오이가!", "fr": "에 오!", "de": "아이 할로!", "it": "아오!", "tl": "익스큐즈 미 포!", "vi": "어이 엠 어이!"}, "romJa": {"kr": "ヨギヨ！", "en": "エクスキューズ ミー！", "ja": "すみません！", "zh": "フー ウー ユエン！", "es": "ディスクルペ！", "fr": "エクスキュゼ モワ！", "de": "エントシュルディグン！", "it": "スクージ！", "tl": "パウマンヒン！", "vi": "シン フェップ ホイ！"}, "romJaDial": {"kr": "イギヨ！", "en": "ヘイ オーバー ヒア！", "ja": "すんません！", "zh": "ム ゴイ！", "es": "オイガ！", "fr": "エ オー！", "de": "アイ ハロー！", "it": "アオー！", "tl": "エクスキューズ ミー ポ！", "vi": "オーイ エム オーイ！"}, "tip": {"en": "In Korean restaurants you call staff with \"Yeogiyo!\" — waving big or shouting \"Hey!\" sounds rude.", "ko": "한국 식당에선 \"여기요!\"로 직원을 불러요. 손을 크게 흔들거나 \"야!\"라고 하면 무례하게 들려요."}},
+    {"cat": 0, "ord": 5, "rom": {"kr": "mi-an-hae-yo", "en": "I'm SOR-ee", "ja": "go-men-na-SAI", "zh": "duì bu qǐ", "es": "lo SYEN-to", "fr": "zhuh swee day-zo-LAY", "de": "es toot mir LAIT", "it": "mee dees-PYA-cheh", "tl": "pa-SEN-sya na", "vi": "sin loy"}, "romDial": {"kr": "mi-an-ham-ni-deo", "en": "my BAD", "ja": "kan-nin shi-te", "zh": "deoi3 m4 zyu6", "es": "per-DON", "fr": "day-zo-LAY an", "de": "SOR-ee mine FAY-ler", "it": "SPYA-cheh eh!", "tl": "SOR-ee na", "vi": "sin loy nha"}, "romKo": {"kr": "미안해요", "en": "아임 쏘리", "ja": "고멘나사이", "zh": "뚜이 부 치", "es": "로 시엔또", "fr": "쥬 스위 데졸레", "de": "에스 투트 미어 라이트", "it": "미 디스뺘체", "tl": "파센샤 나", "vi": "신 로이"}, "romKoDial": {"kr": "미안함니더", "en": "마이 배드", "ja": "칸닌 시테", "zh": "떠이 음 쥬", "es": "뻬르돈", "fr": "데졸레 앙", "de": "쏘리 마인 펠러", "it": "스뺘체 에!", "tl": "쏘리 나", "vi": "신 로이 냐"}, "romJa": {"kr": "ミアネヨ", "en": "アイム ソーリー", "ja": "ごめんなさい", "zh": "ドゥイ ブ チー", "es": "ロ シエント", "fr": "ジュ スイ デゾレ", "de": "エス トゥート ミア ライト", "it": "ミ ディスピャーチェ", "tl": "パセンシャ ナ", "vi": "シン ロイ"}, "romJaDial": {"kr": "ミアンハムニド", "en": "マイ バッド", "ja": "かんにんして", "zh": "ドイ ム ジュ", "es": "ペルドン", "fr": "デゾレ アン", "de": "ソーリー マイン フェーラー", "it": "スピャーチェ エ！", "tl": "ソーリー ナ", "vi": "シン ロイ ニャ"}, "tip": {"en": "\"Mianhaeyo\" works for small and big apologies; a slight bow makes it land warmer.", "ko": "\"미안해요\"는 가벼운 사과부터 큰 사과까지 다 통하는 말이에요. 고개를 살짝 숙이면 마음이 더 잘 전해져요."}},
+    {"cat": 0, "ord": 6, "rom": {"kr": "go-ma-wo-yo", "en": "THANGK yoo", "ja": "a-ree-ga-TO", "zh": "xiè xie", "es": "GRA-syas", "fr": "mair-SEE boh-KOO", "de": "FEE-len DANK", "it": "GRAT-syeh MEE-leh", "tl": "sa-LA-mat", "vi": "kam un"}, "romDial": {"kr": "go-map-de-i", "en": "THANGKS uh LOT!", "ja": "o-o-ki-ni", "zh": "do1 ze6", "es": "meel GRA-syas", "fr": "mair-SEE GRO", "de": "DAN-keh esht mal!", "it": "GRAT-syeh reh-GA!", "tl": "THANGKS ha!", "vi": "kam un nyew nha"}, "romKo": {"kr": "고마워요", "en": "땡크 유", "ja": "아리가토", "zh": "시에 시에", "es": "그라시아스", "fr": "메르시 보꾸", "de": "필렌 당크", "it": "그라찌에 밀레", "tl": "살라맛", "vi": "깜 언"}, "romKoDial": {"kr": "고맙데이", "en": "땡스 어 랏!", "ja": "오오키니", "zh": "도 제", "es": "밀 그라시아스", "fr": "메르시 그로", "de": "당케 에히트 말!", "it": "그라찌에 레가!", "tl": "땡스 하!", "vi": "깜 언 냬우 냐"}, "romJa": {"kr": "コマウォヨ", "en": "サンク ユー", "ja": "ありがとう", "zh": "シェ シェ", "es": "グラシアス", "fr": "メルシー ボクー", "de": "フィーレン ダンク", "it": "グラツィエ ミッレ", "tl": "サラマッ", "vi": "カム ウン"}, "romJaDial": {"kr": "コマプテイ", "en": "サンクス ア ロット！", "ja": "おおきに", "zh": "ド ジェ", "es": "ミル グラシアス", "fr": "メルシー グロ", "de": "ダンケ エヒト マル！", "it": "グラツィエ レガ！", "tl": "サンクス ハ！", "vi": "カム ウン ニュウ ニャ"}, "tip": {"en": "Koreans say thanks with a slight nod; \"gomawoyo\" to elders, \"gomawo\" to close friends.", "ko": "감사할 땐 고개를 살짝 숙여요. 웃어른께는 \"고마워요\", 친한 친구에게는 \"고마워\"가 자연스러워요."}},
+    {"cat": 0, "ord": 8, "rom": {"kr": "jal ga-yo", "en": "good-BYE", "ja": "sa-yo-NA-ra", "zh": "zài jiàn", "es": "a-DYOS", "fr": "oh ruh-VWAR", "de": "owf VEE-der-zay-en", "it": "ar-ree-veh-DER-chee", "tl": "pa-A-lam", "vi": "tam byet"}, "romDial": {"kr": "jal ga-i-so", "en": "SEE yuh!", "ja": "ho-na ne", "zh": "baai1 baai3", "es": "nos VEH-mos", "fr": "sa-LU a PLU", "de": "chuh!", "it": "chow an-NA-mo!", "tl": "BY na!", "vi": "dee nha!"}, "romKo": {"kr": "잘 가요", "en": "굿바이", "ja": "사요나라", "zh": "자이 지엔", "es": "아디오스", "fr": "오 르부아르", "de": "아우프 비더제엔", "it": "아리베데르치", "tl": "빠알람", "vi": "땀 비엣"}, "romKoDial": {"kr": "잘 가이소", "en": "씨 야!", "ja": "호나 네", "zh": "바이 바이", "es": "노스 베모스", "fr": "살뤼 아 쀠", "de": "츄!", "it": "차오 안나모!", "tl": "바이 나!", "vi": "디 냐!"}, "romJa": {"kr": "チャル ガヨ", "en": "グッバイ", "ja": "さようなら", "zh": "ザイ ジェン", "es": "アディオス", "fr": "オ ルヴォワール", "de": "アウフ ヴィーダーゼーエン", "it": "アリヴェデルチ", "tl": "パアラム", "vi": "タム ビエッ"}, "romJaDial": {"kr": "チャル ガイソ", "en": "シー ヤ！", "ja": "ほなね", "zh": "バーイ バーイ", "es": "ノス ベモス！", "fr": "サリュー ア プリュ", "de": "チュー！", "it": "チャオ アンナモ！", "tl": "バイ ナ！", "vi": "ディー ニャ！"}, "tip": {"en": "\"Jal gayo\" is to the one staying; to the one leaving Koreans say \"jal isseoyo\" (go well).", "ko": "남는 사람에게는 \"잘 가요\", 떠나는 사람에게는 \"잘 있어요\"라고 인사해요."}},
+    {"cat": 3, "ord": 1, "rom": {"kr": "hwa-jang-sil eo-di-ye-yo?", "en": "wairz thuh BAS-room?", "ja": "to-i-re wa DO-ko des-ka?", "zh": "xǐ shǒu jiān zài nǎ lǐ?", "es": "DON-deh es-TA el BA-nyo?", "fr": "oo son lay twa-LET?", "de": "vo ist dee toi-LET-teh?", "it": "do-VEH eel BA-nyo?", "tl": "na-SA-an ang BAN-yo?", "vi": "nyah ve sinh uh dow?"}, "romDial": {"kr": "hwa-jang-sil eo-di in-no?", "en": "wairz thuh RES-troom?", "ja": "to-i-re do-ko?", "zh": "sai2 sau2 gaan1 hai2 bin1 dou6?", "es": "DON-deh eye oon BA-nyo?", "fr": "say OO lay SHYOT?", "de": "vo ist heer das KLO?", "it": "do-VEH eel CHES-so?", "tl": "wairz thuh SEE-ar?", "vi": "way-see uh dow vay?"}, "romKo": {"kr": "화장실 어디예요?", "en": "웨어즈 더 배스룸?", "ja": "토이레 와 도코 데스카?", "zh": "시 서우 지엔 자이 나 리?", "es": "돈데 에스따 엘 바뇨?", "fr": "우 송 레 투알렛?", "de": "보 이스트 디 토일레테?", "it": "도베 일 바뇨?", "tl": "나사안 앙 반요?", "vi": "냐 베 신 어 더우?"}, "romKoDial": {"kr": "화장실 어디 인노?", "en": "웨어즈 더 레스트룸?", "ja": "토이레 도코?", "zh": "사이 서우 간 하이 빈 도우?", "es": "돈데 아이 운 바뇨?", "fr": "세 우 레 쇼트?", "de": "보 이스트 히어 다스 클로?", "it": "도베 일 체소?", "tl": "웨어즈 더 씨아르?", "vi": "웨이씨 어 더우 버이?"}, "romJa": {"kr": "ファジャンシル オディエヨ？", "en": "ウェアーズ ザ バスルーム？", "ja": "といれ は どこ ですか？", "zh": "シー ショウ ジェン ザイ ナー リー？", "es": "ドンデ エスタ エル バニョ？", "fr": "ウー ソン レ トワレット？", "de": "ヴォ イスト ディー トイレッテ？", "it": "ドヴェ イル バニョ？", "tl": "ナサアン アン バニョ？", "vi": "ニャ ヴェ シン ウー ダウ？"}, "romJaDial": {"kr": "ファジャンシル オディ インノ？", "en": "ウェアーズ ザ レストルーム？", "ja": "といれ どこ？", "zh": "サイ サウ ガーン ハイ ビン ドウ？", "es": "ドンデ アイ ウン バニョ？", "fr": "セ ウー レ ショット？", "de": "ヴォ イスト ヒア ダス クロー？", "it": "ドヴェ イル チェッソ？", "tl": "ウェアーズ ザ シーアー？", "vi": "ウェイシー ウー ダウ ヴァイ？"}, "tip": {"en": "Korean toilets often hide inside cafés or subway stations — look for 🚻 or ask for \"hwajangsil\".", "ko": "한국 화장실은 카페·지하철 안에 숨어 있는 경우가 많아요. 🚻 표시를 찾거나 \"화장실\"이라고 말해 보세요."}},
+    {"cat": 1, "ord": 8, "rom": {"kr": "ma-si-sseo-yo!", "en": "its dih-LEE-shus!", "ja": "o-ee-SHEE!", "zh": "hǎo chī!", "es": "es-TA de-lee-SYO-so!", "fr": "say dey-lee-SYUH!", "de": "das ist LEK-ker!", "it": "eh deh-lee-TSYO-zo!", "tl": "ma-sa-RAP!", "vi": "ngon kwa!"}, "romDial": {"kr": "man-na-de-i!", "en": "so GOOD!", "ja": "met-cha u-ma-i!", "zh": "hou2 hou2 sik6!", "es": "keh REE-ko!", "fr": "say tro BON", "de": "zow LEK-ker!", "it": "keh BO-no!", "tl": "ang sa-RAHP!", "vi": "ngon yoo vay!"}, "romKo": {"kr": "마시써요!", "en": "잇츠 딜리셔스!", "ja": "오이시!", "zh": "하오 츠!", "es": "에스따 델리시오소!", "fr": "세 델리시유!", "de": "다스 이스트 레커!", "it": "에 델리지오조!", "tl": "마사랍!", "vi": "응온 꽈!"}, "romKoDial": {"kr": "만나데이!", "en": "쏘 굿!", "ja": "멧차 우마이!", "zh": "호우 호우 섹!", "es": "께 리꼬!", "fr": "세 트로 봉", "de": "자우 레커!", "it": "께 보노!", "tl": "앙 사랍!", "vi": "응온 유 버이!"}, "romJa": {"kr": "マシッソヨ！", "en": "イッツ デリシャス！", "ja": "おいしい！", "zh": "ハオ チー！", "es": "エスタ デリシオソ！", "fr": "セ デリシュー！", "de": "ダス イスト レッカー！", "it": "エ デリツィオーゾ！", "tl": "マサラップ！", "vi": "ンゴン クア！"}, "romJaDial": {"kr": "マンナデイ！", "en": "ソー グッド！", "ja": "めっちゃ うまい！", "zh": "ホウ ホウ シッ！", "es": "ケ リコ！", "fr": "セ トロ ボン", "de": "ザウ レッカー！", "it": "ケ ボーノ！", "tl": "アン サラップ！", "vi": "ンゴン ユ ヴァイ！"}, "tip": {"en": "Koreans react to food out loud — \"masisseoyo!\" is the best compliment you can give the cook.", "ko": "한국에선 맛있으면 소리 내어 감탄해요. \"맛있어요!\"는 만든 사람에게 최고의 칭찬이에요."}},
+    {"cat": 5, "ord": 2, "rom": {"kr": "gwaen-chan-a-yo", "en": "its oh-KAY", "ja": "dai-JO-boo", "zh": "méi guān xi", "es": "es-TA BYEN", "fr": "suh neh pa GRAV", "de": "kine pro-BLAYM", "it": "va BA-neh", "tl": "o-KAY lang", "vi": "kum sao dow"}, "romDial": {"kr": "gwaen-chan-a-ye", "en": "no WUR-eez!", "ja": "ka-ma-hen-de", "zh": "mou5 man6 tai4", "es": "no PA-sa NA-da", "fr": "tan-KYET", "de": "A-les goot!", "it": "tran-KWIL-lo!", "tl": "o-KAY lang no WUR-eez", "vi": "kum ko yee dow!"}, "romKo": {"kr": "괜차나요", "en": "잇츠 오케이", "ja": "다이조부", "zh": "메이 꽌 시", "es": "에스따 비엔", "fr": "스 네 파 그라브", "de": "카인 프로블렘", "it": "바 베네", "tl": "오케이 랑", "vi": "쿰 사오 더우"}, "romKoDial": {"kr": "괜차나예", "en": "노 워리즈!", "ja": "카마헨데", "zh": "모우 만 타이", "es": "노 빠사 나다", "fr": "탱키엣!", "de": "알레스 굿!", "it": "트란퀼로!", "tl": "오케이 랑 노 워리즈", "vi": "쿰 꼬 이 더우!"}, "romJa": {"kr": "クェンチャナヨ", "en": "イッツ オーケー", "ja": "だいじょうぶ だよ", "zh": "メイ グアン シー", "es": "エスタ ビエン", "fr": "ス ネ パ グラヴ", "de": "カイン プロブレーム", "it": "ヴァ ベーネ", "tl": "オーケー ラン", "vi": "コン サオ ダウ"}, "romJaDial": {"kr": "クェンチャナイェ", "en": "ノー ワリーズ！", "ja": "かまへんで", "zh": "モウ マン タイ", "es": "ノ パサ ナダ！", "fr": "タンキエット！", "de": "アレス グート！", "it": "トランクィッロ！", "tl": "オーケー ラン ノー ワリーズ", "vi": "コン コ イー ダウ！"}, "tip": {"en": "\"Gwaenchanayo\" means \"I'm fine\", \"No thanks\" or \"It's okay\" — the tone tells you which.", "ko": "\"괜찮아요\"는 \"저는 괜찮아요\", \"사양할게요\", \"일이 없어요\"까지 다 되는 말이에요. 억양으로 구분해요."}},
+    {"cat": 9, "ord": 1, "rom": {"kr": "dae-bak!", "en": "AW-sum!", "ja": "soo-GO-ee!", "zh": "tài bàng le!", "es": "een-kreh-EE-bleh!", "fr": "say zheh-NYAL!", "de": "das ist TOL!", "it": "fan-TAS-tee-ko!", "tl": "ang GA-ling!", "vi": "twee-et vuh-ee!"}, "romDial": {"kr": "dae-bak a-i-ga!", "en": "thats SIK!", "ja": "met-cha su-go-i!", "zh": "hou2 sai1 lei6!", "es": "keh pa-SA-da!", "fr": "la VASH", "de": "dair HAM-mer!", "it": "keh spet-TA-ko-lo!", "tl": "GRA-beh ang GA-ling!", "vi": "din tyet!"}, "romKo": {"kr": "대박!", "en": "어썸!", "ja": "스고이!", "zh": "타이 빵 러!", "es": "인끄레에블레!", "fr": "세 제니알!", "de": "다스 이스트 톨!", "it": "판타스티코!", "tl": "앙 갈링!", "vi": "뛰엣 버이!"}, "romKoDial": {"kr": "대박 아이가!", "en": "댓츠 식!", "ja": "멧차 스고이!", "zh": "호우 사이 레이!", "es": "께 빠사다!", "fr": "라 바슈!", "de": "데어 하머!", "it": "께 스뻬따꼴로!", "tl": "그라베 앙 갈링!", "vi": "딘 티엣!"}, "romJa": {"kr": "テバク！", "en": "オーサム！", "ja": "すごい！", "zh": "タイ バン ラ！", "es": "インクレエブレ！", "fr": "セ ジェニアル！", "de": "ダス イスト トール！", "it": "ファンタスティコ！", "tl": "アン ガーリング！", "vi": "トゥイエッ ヴァーイ！"}, "romJaDial": {"kr": "テバク アイガ！", "en": "ザッツ シック！", "ja": "めっちゃ すごい！", "zh": "ホウ サイ レイ！", "es": "ケ パサダ！", "fr": "ラ ヴァッシュ！", "de": "デア ハマー！", "it": "ケ スペッタコロ！", "tl": "グラベ アン ガーリング！", "vi": "ディン ティエッ！"}, "tip": {"en": "\"Daebak!\" is young, informal excitement — with elders say \"대단하세요!\" instead.", "ko": "\"대박!\"은 또래 사이에서 쓰는 신나는 감탄사예요. 어른께는 \"대단하세요!\"가 더 예의 바르게 들려요."}},
+    {"cat": 5, "ord": 3, "rom": {"kr": "jol-lyeo-yo", "en": "eyem SLEE-pee", "ja": "ne-MOO-ee", "zh": "hǎo kùn", "es": "TEN-go SWEH-nyo", "fr": "zhay so-MAY", "de": "ish bin MEW-deh", "it": "oh SON-no", "tl": "ee-na-A-tok a-KO", "vi": "toy bwon ngoo"}, "romDial": {"kr": "jol-li-de-i", "en": "eyem BEET", "ja": "ne-mu-i nen", "zh": "hou2 ngaan5 fan3", "es": "es-TOY kan-sa-DEE-see-mo", "fr": "zhuh dor duh-BOO", "de": "ish bin PLAT", "it": "keh SON-no reh-GA...", "tl": "SLEE-pee na a-KO", "vi": "bwon ngoo kwa tray!"}, "romKo": {"kr": "졸려요", "en": "아임 슬리피", "ja": "네무이", "zh": "하오 쿤", "es": "뗀고 스웨뇨", "fr": "제 소메이", "de": "이히 빈 뮈데", "it": "오 손노", "tl": "이나안똑 아꼬", "vi": "또이 부온 응우"}, "romKoDial": {"kr": "졸리데이", "en": "아임 비트", "ja": "네무이 넨", "zh": "호우 응안 판", "es": "에스또이 깐사디시모", "fr": "쥬 도르 드부", "de": "이히 빈 플랏", "it": "께 손노 레가...", "tl": "슬리피 나 아꼬", "vi": "부온 응우 꽈 쩌이!"}, "romJa": {"kr": "チョルリョヨ", "en": "アイム スリーピー", "ja": "ねむい", "zh": "ハオ クン", "es": "テンゴ スエニョ", "fr": "ジェ ソメイ", "de": "イッヒ ビン ミューデ", "it": "オ ソンノ", "tl": "イナアントク アコ", "vi": "トイ ブオン ングー"}, "romJaDial": {"kr": "チョルリデイ", "en": "アイム ビート", "ja": "ねむい ねん", "zh": "ホウ ンガン ファン", "es": "エストイ カンサディシモ", "fr": "ジュ ドール ドゥブー", "de": "イッヒ ビン プラット", "it": "ケ ソンノ レガ…", "tl": "スリーピー ナ アコ", "vi": "ブオン ングー クア チャイ！"}, "tip": {"en": "\"Jollyeoyo\" is a light, cute complaint — friends often say it right before heading home to bed.", "ko": "\"졸려요\"는 가볍게 투정하는 말이에요. 친한 친구끼리 \"나 졸려\" 하고 먼저 잘 자러 가기도 해요."}},
+    {"cat": 6, "ord": 1, "rom": {"kr": "yeol-la-kae-yo", "en": "TEKST mee", "ja": "ren-ra-ku shi-te NEH", "zh": "lián xì wǒ", "es": "es-KREE-beh-meh", "fr": "ay-kree mwa", "de": "shripe meer", "it": "SKREE-vee-mee", "tl": "tekst mo a-KO", "vi": "nyan tin cho toy"}, "romDial": {"kr": "yeol-la-ka-i-so", "en": "hit mee UP!", "ja": "ren-ra-ku shi-te ya", "zh": "wan2 ngo5 aa3", "es": "MAN-da-meh oon men-SA-heh", "fr": "teks-TOT mwa", "de": "MEL-deh dish mal!", "it": "SKREE-veh-meh!", "tl": "TEKST mee ha", "vi": "nyan tin cho min nha!"}, "romKo": {"kr": "열라캐요", "en": "텍스트 미", "ja": "렌라쿠 시테네", "zh": "롄 시 워", "es": "에스끄리베메", "fr": "에크리 무아", "de": "슈라이프 미어", "it": "스크리비미", "tl": "텍스트 모 아꼬", "vi": "냔 띤 쩌 또이"}, "romKoDial": {"kr": "열라카이소", "en": "힛 미 업!", "ja": "렌라쿠 시테 야", "zh": "완 응오 아", "es": "만다메 운 멘사헤", "fr": "텍스토트 무아", "de": "멜데 디히 말!", "it": "스크리베메!", "tl": "텍스트 미 하", "vi": "냔 띤 쩌 민 냐!"}, "romJa": {"kr": "ヨルラケヨ", "en": "テキスト ミー", "ja": "れんらく して ね", "zh": "リエン シー ウォ", "es": "エスクリベメ", "fr": "エクリ モワ", "de": "シュライプ ミア", "it": "スクリーヴィミ", "tl": "テキスト モ アコ", "vi": "ニャン ティン チョ トイ"}, "romJaDial": {"kr": "ヨルラカイソ", "en": "ヒット ミー アップ！", "ja": "れんらく して や", "zh": "ワン ンゴー アー", "es": "マンダメ ウン メンサヘ", "fr": "テクストット モワ", "de": "メルデ ディッヒ マル！", "it": "スクリーヴェメ！", "tl": "テキスト ミー ハ", "vi": "ニャン ティン チョ ミン ニャ！"}, "tip": {"en": "In Korea people say \"KakaoTalk me\" more than \"text me\" — \"카톡 해\" (katok hae) is the casual version.", "ko": "한국은 문자보다 카카오톡이 기본이에요. 친구끼리는 \"카톡 해\"가 가장 자연스러운 표현이에요."}},
+    {"cat": 9, "ord": 2, "rom": {"kr": "geon-bae!", "en": "CHEERS!", "ja": "kam-PAI!", "zh": "gān bēi!", "es": "sa-LOOD!", "fr": "son-TAY!", "de": "PROST!", "it": "sa-LOO-teh!", "tl": "ta-GAY!", "vi": "kan ly!"}, "romDial": {"kr": "han-jan muk-go ga-i-so!", "en": "BOT-umz UP!", "ja": "kam-pai ya!", "zh": "jam2 sing3!", "es": "a-REE-ba!", "fr": "chin-CHIN!", "de": "owf OONS!", "it": "chin CHIN!", "tl": "ta-GAY na!", "vi": "zoh!"}, "romKo": {"kr": "건배!", "en": "치어스!", "ja": "깜빠이!", "zh": "깐 베이!", "es": "살루드!", "fr": "쏭떼!", "de": "프로스트!", "it": "살루테!", "tl": "따가이!", "vi": "깐 리!"}, "romKoDial": {"kr": "한잔 묵꼬 가이소!", "en": "바텀즈 업!", "ja": "깜빠이 야!", "zh": "얌 싱!", "es": "아리바!", "fr": "친친!", "de": "아우프 운스!", "it": "친 친!", "tl": "따가이 나!", "vi": "조!"}, "romJa": {"kr": "コンベ！", "en": "チアーズ！", "ja": "かんぱい！", "zh": "ガン ベイ！", "es": "サルード！", "fr": "ソンテ！", "de": "プロースト！", "it": "サルーテ！", "tl": "タガイ！", "vi": "カン リー！"}, "romJaDial": {"kr": "ハンジャン ムッコ ガイソ！", "en": "ボタムズ アップ！", "ja": "かんぱい や！", "zh": "ヤム シン！", "es": "アリバ！", "fr": "チン チン！", "de": "アウフ ウンス！", "it": "チン チン！", "tl": "タガイ ナ！", "vi": "ゾー！"}, "tip": {"en": "When toasting with elders, turn your glass slightly away and clink lightly — \"geonbae!\" is said together.", "ko": "윗사람 앞에선 잔을 살짝 돌려 대고 가볍게 부딪혀요. \"건배!\"는 다 같이 외쳐요."}}
   ];
 
   var CMP_DATA_TAG = '20261228-12all';
@@ -5383,7 +5386,7 @@
   }
   CMP_LEGACY_ROWS.forEach(function (row, i) {
     var m = CMP_LEGACY_META[i];
-    cmpRegister({ id: 'L' + (i + 1), legacy: i + 1, cat: m.cat, ord: m.ord, emoji: CMP_EMOJI_LEGACY[i], row: row, rom: m.rom, tip: m.tip });
+    cmpRegister({ id: 'L' + (i + 1), legacy: i + 1, cat: m.cat, ord: m.ord, emoji: CMP_EMOJI_LEGACY[i], row: row, rom: m.rom, romDial: m.romDial, romKo: m.romKo, romKoDial: m.romKoDial, romJa: m.romJa, romJaDial: m.romJaDial, tip: m.tip });
   });
 
   function cmpLabel(item) {
@@ -5413,7 +5416,9 @@
     CMP_COUNTRIES.forEach(function (c) {
       var pair = item.row && item.row[c.id];
       if (pair) { parts.push(pair[0]); parts.push(pair[1]); }
-      if (item.rom && item.rom[c.id]) parts.push(item.rom[c.id]);
+      ['rom', 'romDial', 'romKo', 'romKoDial', 'romJa', 'romJaDial'].forEach(function (k) {
+        if (item[k] && item[k][c.id]) parts.push(item[k][c.id]);
+      });
     });
     item._st = cmpNorm(parts.join(' | '));
     return item._st;
@@ -5535,6 +5540,19 @@
     if (inp) { inp.setAttribute('placeholder', t('cmpSearchPh')); inp.setAttribute('aria-label', t('cmpSearchAria')); }
   }
 
+  /* Pick the pronunciation line for the current UI language:
+     ko UI → Hangul, ja UI → Katakana, every other UI → Latin / pinyin / Jyutping (rom).
+     Legacy L1–L15 ship all three scripts for standard + dialect; lazy Pro items fall back to rom. */
+  function cmpRomFor(item, countryId, variantIdx) {
+    var v = variantIdx === 1 ? 1 : 0;
+    var m = null;
+    if (lang === 'ko') m = v === 1 ? item.romKoDial : item.romKo;
+    else if (lang === 'ja') m = v === 1 ? item.romJaDial : item.romJa;
+    if (m && m[countryId]) return m[countryId];
+    var d = v === 1 ? item.romDial : item.rom;
+    return (d && d[countryId]) || '';
+  }
+
   function renderCmpCards() {
     var grid = $('#cmpGrid');
     if (!grid) return;
@@ -5547,13 +5565,14 @@
             '<span class="cmp-step" aria-hidden="true">' + (ci + 1) + '</span>' +
           '</div>' +
           '<button class="cmp-variant cmp-std" type="button" data-country="' + c.id + '" data-variant="0">' +
-            '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-wave" aria-hidden="true"><i></i><i></i><i></i></span></span>' +
+            '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-vctl" aria-hidden="true"><span class="cmp-wave"><i></i><i></i><i></i></span><span class="cmp-spk">🔊</span></span></span>' +
             '<span class="cmp-phrase"></span>' +
-            '<span class="cmp-rom" aria-hidden="true"></span>' +
+            '<span class="cmp-rom"></span>' +
           '</button>' +
           '<button class="cmp-variant cmp-dial" type="button" data-country="' + c.id + '" data-variant="1">' +
-            '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-wave" aria-hidden="true"><i></i><i></i><i></i></span></span>' +
+            '<span class="cmp-vbadge"><span class="cmp-badge-txt"></span><span class="cmp-vctl" aria-hidden="true"><span class="cmp-wave"><i></i><i></i><i></i></span><span class="cmp-spk">🔊</span></span></span>' +
             '<span class="cmp-phrase"></span>' +
+            '<span class="cmp-rom cmp-rom-dial"></span>' +
           '</button>' +
         '</article>';
       }).join('');
@@ -5569,7 +5588,8 @@
       var std = card.querySelector('.cmp-std');
       var dial = card.querySelector('.cmp-dial');
       var pair = row[c.id] || ['', ''];
-      var rv = (item.rom && item.rom[c.id]) || '';
+      var rv = cmpRomFor(item, c.id, 0);
+      var rv2 = cmpRomFor(item, c.id, 1);
       if (std) {
         std.querySelector('.cmp-badge-txt').textContent = t(c.stdKey);
         std.querySelector('.cmp-phrase').textContent = pair[0];
@@ -5580,7 +5600,9 @@
       if (dial) {
         dial.querySelector('.cmp-badge-txt').textContent = t(c.dialKey);
         dial.querySelector('.cmp-phrase').textContent = pair[1];
-        dial.setAttribute('aria-label', t(c.nameKey) + ' — ' + t(c.dialKey) + ': ' + pair[1]);
+        var romEl2 = dial.querySelector('.cmp-rom');
+        if (romEl2) { romEl2.textContent = rv2; romEl2.hidden = !rv2; }
+        dial.setAttribute('aria-label', t(c.nameKey) + ' — ' + t(c.dialKey) + ': ' + pair[1] + (rv2 ? ' [' + rv2 + ']' : ''));
       }
     });
     var tipEl = $('#cmpTipTxt');
@@ -5824,6 +5846,17 @@
     } catch (e) { finish(); }
   }
 
+  /* One sound at a time: pause the hero brand-sound bar (KR / Global / Film) before compare audio starts. */
+  function cmpSilenceJingles() {
+    try {
+      JINGLE_KEYS.forEach(function (k) {
+        var o = jingleEl(k);
+        if (o && !o.paused) { try { o.pause(); } catch (e) { /* ignore */ } }
+      });
+      jinglePaint();
+    } catch (e) { /* ignore */ }
+  }
+
   function cmpPlayOne(countryId, variantIdx) {
     var c = CMP_BY_ID[countryId];
     if (!c) return;
@@ -5836,6 +5869,7 @@
     var langCode = variant === 0 ? c.lang : c.dialLang;
     stopPlayback();
     stopSong();
+    cmpSilenceJingles();
     var token = cmpStopAll();
     cmpPlaying = true;
     cmpUiPlaying(true);
@@ -5856,6 +5890,7 @@
     if (cmpIsLocked(item)) return;   // 🔒 Pro: locked situations cannot play
     stopPlayback();
     stopSong();
+    cmpSilenceJingles();
     var token = cmpStopAll();
     cmpPlaying = true;
     cmpUiPlaying(true);
@@ -6234,34 +6269,37 @@
     } catch (e) { /* ignore */ }
   }
 
-  /* ───────── 🎵 Official brand jingles — KR (0:06) · Global (0:07) · tap to play, never autoplay ─────────
+  /* ───────── 🎵 Official brand sound bar — KR (0:06) · Global (0:07) · Film (0:45) · tap to play, never autoplay ─────────
      Two real <audio> elements in the hero (preload="none": zero bytes until tapped). One plays at a time;
      tapping again pauses; while playing the pill turns ink with an animated EQ (visible state, aria-pressed). */
   var JINGLE_I18N = {
-    en: { jingleCap: "Brand sound", jingleKrAria: "KR brand jingle", jingleGlobalAria: "Global brand jingle", jinglePlaying: "Playing", jingleError: "Couldn't load the sound — check your connection." },
-    ja: { jingleCap: "ブランドサウンド", jingleKrAria: "KR ブランドサウンド", jingleGlobalAria: "Global ブランドサウンド", jinglePlaying: "再生中", jingleError: "音声を読み込めませんでした — 接続を確認してください。" },
-    zh: { jingleCap: "品牌音效", jingleKrAria: "KR 品牌音效", jingleGlobalAria: "Global 品牌音效", jinglePlaying: "播放中", jingleError: "無法載入音效 — 請檢查網路連線。" },
-    es: { jingleCap: "Sonido de marca", jingleKrAria: "Jingle de marca KR", jingleGlobalAria: "Jingle de marca Global", jinglePlaying: "Reproduciendo", jingleError: "No se pudo cargar el sonido — revisa tu conexión." },
-    id: { jingleCap: "Suara merek", jingleKrAria: "Jingle merek KR", jingleGlobalAria: "Jingle merek Global", jinglePlaying: "Memutar", jingleError: "Tidak dapat memuat suara — periksa koneksi Anda." },
-    vi: { jingleCap: "Nhạc hiệu", jingleKrAria: "Nhạc hiệu KR", jingleGlobalAria: "Nhạc hiệu Global", jinglePlaying: "Đang phát", jingleError: "Không tải được âm thanh — hãy kiểm tra kết nối." },
-    ko: { jingleCap: "브랜드 사운드", jingleKrAria: "KR 로고송", jingleGlobalAria: "Global 로고송", jinglePlaying: "재생 중", jingleError: "음원을 불러오지 못했습니다 — 연결을 확인해 주세요." },
-    th: { jingleCap: "เสียงแบรนด์", jingleKrAria: "เสียงแบรนด์ KR", jingleGlobalAria: "เสียงแบรนด์ Global", jinglePlaying: "กำลังเล่น", jingleError: "โหลดเสียงไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อ" },
-    pt: { jingleCap: "Som da marca", jingleKrAria: "Jingle da marca KR", jingleGlobalAria: "Jingle da marca Global", jinglePlaying: "Reproduzindo", jingleError: "Não foi possível carregar o som — verifique sua conexão." },
-    fr: { jingleCap: "Son de marque", jingleKrAria: "Jingle de marque KR", jingleGlobalAria: "Jingle de marque Global", jinglePlaying: "Lecture en cours", jingleError: "Impossible de charger le son — vérifiez votre connexion." },
-    de: { jingleCap: "Marken-Sound", jingleKrAria: "Marken-Jingle KR", jingleGlobalAria: "Marken-Jingle Global", jinglePlaying: "Spielt", jingleError: "Sound konnte nicht geladen werden — prüfe deine Verbindung." }
+    en: { jingleCap: "Brand sound", jingleKrAria: "KR brand jingle", jingleGlobalAria: "Global brand jingle", jinglePlaying: "Playing", jingleError: "Couldn't load the sound — check your connection.", jingleFilmAria: "Film brand sound · 45 seconds" },
+    ja: { jingleCap: "ブランドサウンド", jingleKrAria: "KR ブランドサウンド", jingleGlobalAria: "Global ブランドサウンド", jinglePlaying: "再生中", jingleError: "音声を読み込めませんでした — 接続を確認してください。", jingleFilmAria: "フィルム ブランドサウンド・45秒" },
+    zh: { jingleCap: "品牌音效", jingleKrAria: "KR 品牌音效", jingleGlobalAria: "Global 品牌音效", jinglePlaying: "播放中", jingleError: "無法載入音效 — 請檢查網路連線。", jingleFilmAria: "影片品牌音效 · 45 秒" },
+    es: { jingleCap: "Sonido de marca", jingleKrAria: "Jingle de marca KR", jingleGlobalAria: "Jingle de marca Global", jinglePlaying: "Reproduciendo", jingleError: "No se pudo cargar el sonido — revisa tu conexión.", jingleFilmAria: "Sonido de marca Film · 45 segundos" },
+    id: { jingleCap: "Suara merek", jingleKrAria: "Jingle merek KR", jingleGlobalAria: "Jingle merek Global", jinglePlaying: "Memutar", jingleError: "Tidak dapat memuat suara — periksa koneksi Anda.", jingleFilmAria: "Suara merek Film · 45 detik" },
+    vi: { jingleCap: "Nhạc hiệu", jingleKrAria: "Nhạc hiệu KR", jingleGlobalAria: "Nhạc hiệu Global", jinglePlaying: "Đang phát", jingleError: "Không tải được âm thanh — hãy kiểm tra kết nối.", jingleFilmAria: "Nhạc hiệu Film · 45 giây" },
+    ko: { jingleCap: "브랜드 사운드", jingleKrAria: "KR 로고송", jingleGlobalAria: "Global 로고송", jinglePlaying: "재생 중", jingleError: "음원을 불러오지 못했습니다 — 연결을 확인해 주세요.", jingleFilmAria: "필름 브랜드 사운드 · 45초" },
+    th: { jingleCap: "เสียงแบรนด์", jingleKrAria: "เสียงแบรนด์ KR", jingleGlobalAria: "เสียงแบรนด์ Global", jinglePlaying: "กำลังเล่น", jingleError: "โหลดเสียงไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อ", jingleFilmAria: "เสียงแบรนด์ฟิล์ม · 45 วินาที" },
+    pt: { jingleCap: "Som da marca", jingleKrAria: "Jingle da marca KR", jingleGlobalAria: "Jingle da marca Global", jinglePlaying: "Reproduzindo", jingleError: "Não foi possível carregar o som — verifique sua conexão.", jingleFilmAria: "Som da marca Film · 45 segundos" },
+    fr: { jingleCap: "Son de marque", jingleKrAria: "Jingle de marque KR", jingleGlobalAria: "Jingle de marque Global", jinglePlaying: "Lecture en cours", jingleError: "Impossible de charger le son — vérifiez votre connexion.", jingleFilmAria: "Son de marque Film · 45 secondes" },
+    de: { jingleCap: "Marken-Sound", jingleKrAria: "Marken-Jingle KR", jingleGlobalAria: "Marken-Jingle Global", jinglePlaying: "Spielt", jingleError: "Sound konnte nicht geladen werden — prüfe deine Verbindung.", jingleFilmAria: "Marken-Sound Film · 45 Sekunden" }
   };
   LANGS.forEach(function (code) {
     if (!I18N[code] || !JINGLE_I18N[code]) return;
     Object.keys(JINGLE_I18N[code]).forEach(function (k) { I18N[code][k] = JINGLE_I18N[code][k]; });
   });
 
-  var JINGLE_KEYS = ['kr', 'global'];
+  var JINGLE_KEYS = ['kr', 'global', 'film'];
+  var JINGLE_AUDIO_ID = { kr: 'jingleAudioKr', global: 'jingleAudioGlobal', film: 'jingleAudioFilm' };
+  var JINGLE_ARIA_KEY = { kr: 'jingleKrAria', global: 'jingleGlobalAria', film: 'jingleFilmAria' };
+  var JINGLE_LABEL = { kr: 'KR', global: 'Global', film: 'Film 45s' };
   var jingleEls = {};
   var jingleBound = false;
 
   function jingleEl(key) {
     if (!jingleEls[key]) {
-      var el = document.getElementById(key === 'kr' ? 'jingleAudioKr' : 'jingleAudioGlobal');
+      var el = document.getElementById(JINGLE_AUDIO_ID[key] || '');
       if (!el) return null;
       jingleEls[key] = el;
       el.addEventListener('playing', jinglePaint);
@@ -6292,10 +6330,10 @@
       if (!btn) return;
       btn.classList.toggle('is-playing', on);
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      btn.setAttribute('aria-label', t(key === 'kr' ? 'jingleKrAria' : 'jingleGlobalAria'));
+      btn.setAttribute('aria-label', t(JINGLE_ARIA_KEY[key] || 'jingleGlobalAria'));
     });
     var st = document.getElementById('jingleStatus');
-    if (st) st.textContent = nowOn ? (t('jinglePlaying') + ' · ' + (nowOn === 'kr' ? 'KR' : 'Global')) : '';
+    if (st) st.textContent = nowOn ? (t('jinglePlaying') + ' · ' + (JINGLE_LABEL[nowOn] || nowOn)) : '';
   }
 
   function jingleToggle(key) {
@@ -6450,6 +6488,7 @@
     /* one sound at a time on the hub */
     try { stopPlayback(); } catch (e) { /* ignore */ }
     try { stopSong(); } catch (e) { /* ignore */ }
+    try { if (cmpPlaying) cmpStopAll(); } catch (e) { /* ignore */ }
     JINGLE_KEYS.forEach(function (k) {
       var o = jingleEl(k);
       if (o && !o.paused) { try { o.pause(); } catch (e) { /* ignore */ } }

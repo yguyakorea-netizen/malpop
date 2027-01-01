@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /go/index.html
+Disallow: /go/$
 
 Sitemap: https://malpop.com/sitemap.xml
