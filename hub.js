@@ -398,7 +398,7 @@
       oneTitle: "ONE store · MalPop (KR) 正式販売中",
       oneText: "MalPop (KR) は ONVIA Co., Ltd. の法人アカウントで ONE store に正式リリースしました。下のリンクからすぐに入手できます。",
       oneCta: "ONE store で見る →",
-      s2Title: "Google Play · 12本のアプリが178か国で本番審査中",
+      s2Title: "Google Play · 12本のアプリ · 178か国で本番審査中",
       s2Text: "ONVIA Co., Ltd. の法人アカウントで、12本のアプリを178か国に向けて本番審査に提出しています。承認されると、ここにストアのリンクが表示されます。",
       s3Title: "App Store · 法人登録を審査中",
       s3Text: "Apple Developerの法人登録を申請しました。承認後、順次リリースいたします。現在はSafariでホーム画面に追加して、そのままご利用いただけます。",
