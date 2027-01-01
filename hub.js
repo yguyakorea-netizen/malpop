@@ -22,8 +22,8 @@
       tile10: "Tagalog",
       tile11: "Vietnamese",
       tile12: "Portuguese",
-      heroH1: "12 Languages, One MalPop —<br><span class=\"hl\">1 Minute a Day</span>",
-      heroTrust: "Start now — no sign-up · Mobile & PC",
+      heroH1: "Not a phrasebook —<br><span class=\"hl\">the language for your next scene.</span>",
+      heroTrust: "207,360+ items · native AI MP3 · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207,360",
       globalTitle: "7 global sites — LIVE · 16,000+ each",
@@ -316,8 +316,8 @@
       tile10: "タガログ語",
       tile11: "ベトナム語",
       tile12: "ポルトガル語",
-      heroH1: "12の言語、ひとつのMalPop —<br><span class=\"hl\">1日1分</span>で話せる",
-      heroTrust: "登録なしですぐにスタート · スマホ・PC対応",
+      heroH1: "単語帳ではなく、<br><span class=\"hl\">あなたの次の場面のための言葉。</span>",
+      heroTrust: "207,360+ フレーズ · ネイティブ AI MP3 · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207,360",
       globalTitle: "グローバル7サイト — すべて LIVE · 各16,000+",
@@ -610,8 +610,8 @@
       tile10: "他加祿語",
       tile11: "越南語",
       tile12: "葡萄牙語",
-      heroH1: "12 種語言，一個 MalPop —<br><span class=\"hl\">每天 1 分鐘</span>開口說",
-      heroTrust: "免註冊，立即開始 · 手機・電腦皆可用",
+      heroH1: "不是單字本，<br><span class=\"hl\">而是為你下一幕準備的語言。</span>",
+      heroTrust: "207,360+ 句 · 母語級 AI MP3 · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207,360",
       globalTitle: "7 個全球網站 — 全部 LIVE · 各 16,000+",
@@ -904,8 +904,8 @@
       tile10: "Tagalo",
       tile11: "Vietnamita",
       tile12: "Portugués",
-      heroH1: "12 idiomas, un MalPop —<br><span class=\"hl\">1 minuto al día</span>",
-      heroTrust: "Empieza ahora, sin registro · Móvil y PC",
+      heroH1: "No es un libro de vocabulario —<br><span class=\"hl\">es el idioma para tu próxima escena.</span>",
+      heroTrust: "207.360+ elementos · MP3 de IA nativa · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207.360",
       globalTitle: "7 sitios globales — EN VIVO · 16.000+ cada uno",
@@ -1198,8 +1198,8 @@
       tile10: "Tagalog",
       tile11: "Vietnam",
       tile12: "Portugal",
-      heroH1: "12 bahasa, satu MalPop —<br><span class=\"hl\">1 menit sehari</span>",
-      heroTrust: "Langsung mulai, tanpa daftar · Ponsel & PC",
+      heroH1: "Bukan buku kosakata —<br><span class=\"hl\">bahasa untuk adegan berikutnya.</span>",
+      heroTrust: "207.360+ frasa · MP3 AI penutur asli · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207.360",
       globalTitle: "7 situs global — LIVE · 16.000+ masing-masing",
@@ -1492,8 +1492,8 @@
       tile10: "Tagalog",
       tile11: "Tiếng Việt",
       tile12: "Bồ Đào Nha",
-      heroH1: "12 ngôn ngữ, một MalPop —<br><span class=\"hl\">mỗi ngày 1 phút</span>",
-      heroTrust: "Bắt đầu ngay, không cần đăng ký · Điện thoại & PC",
+      heroH1: "Không phải sổ từ vựng —<br><span class=\"hl\">ngôn ngữ cho cảnh tiếp theo của bạn.</span>",
+      heroTrust: "207.360+ mục · MP3 AI giọng bản xứ · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207.360",
       globalTitle: "7 trang toàn cầu — ĐANG MỞ · 16.000+ mỗi trang",
@@ -1786,8 +1786,8 @@
       tile10: "타갈로그어",
       tile11: "베트남어",
       tile12: "포르투갈어",
-      heroH1: "12개 언어, 하나의 말팝 —<br><span class=\"hl\">하루 1분</span> 회화",
-      heroTrust: "가입 없이 바로 시작 · 모바일·PC 지원",
+      heroH1: "단어장이 아니라,<br><span class=\"hl\">당신의 다음 장면을 위한 언어.</span>",
+      heroTrust: "207,360+개 · 원어민 AI MP3 · by ONVIA",
       heroLive: "말팝 에디션",
       globalKicker: "12 / 12 LIVE · 207,360",
       globalTitle: "글로벌 7개 사이트 — 전부 LIVE · 각 16,000+",
@@ -2080,8 +2080,8 @@
       tile10: "ฟิลิปปินส์",
       tile11: "เวียดนาม",
       tile12: "โปรตุเกส",
-      heroH1: "12 ภาษา หนึ่ง MalPop —<br><span class=\"hl\">วันละ 1 นาที</span>",
-      heroTrust: "เริ่มได้ทันทีโดยไม่ต้องสมัคร · รองรับมือถือและ PC",
+      heroH1: "ไม่ใช่สมุดคำศัพท์ —<br><span class=\"hl\">แต่คือภาษาสำหรับฉากถัดไปของคุณ</span>",
+      heroTrust: "207,360+ รายการ · MP3 AI เสียงเจ้าของภาษา · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207,360",
       globalTitle: "7 เว็บทั่วโลก — LIVE · 16,000+ ต่อเว็บ",
@@ -2374,8 +2374,8 @@
       tile10: "Tagalo",
       tile11: "Vietnamita",
       tile12: "Português",
-      heroH1: "12 idiomas, um MalPop —<br><span class=\"hl\">1 minuto por dia</span>",
-      heroTrust: "Comece agora, sem cadastro · Celular e PC",
+      heroH1: "Não é um livro de vocabulário —<br><span class=\"hl\">é o idioma para a sua próxima cena.</span>",
+      heroTrust: "207.360+ itens · MP3 de IA nativa · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207.360",
       globalTitle: "7 sites globais — AO VIVO · 16.000+ cada",
@@ -2668,8 +2668,8 @@
       tile10: "Tagalog",
       tile11: "Vietnamien",
       tile12: "Portugais",
-      heroH1: "12 langues, un seul MalPop —<br><span class=\"hl\">1 minute par jour</span>",
-      heroTrust: "Commencez sans inscription · Mobile & PC",
+      heroH1: "Pas un carnet de mots —<br><span class=\"hl\">la langue de votre prochaine scène.</span>",
+      heroTrust: "207 360+ éléments · MP3 IA voix natives · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207 360",
       globalTitle: "7 sites mondiaux — EN LIGNE · 16 000+ chacun",
@@ -2962,8 +2962,8 @@
       tile10: "Tagalog",
       tile11: "Vietnamesisch",
       tile12: "Portugiesisch",
-      heroH1: "12 Sprachen, ein MalPop —<br><span class=\"hl\">1 Minute am Tag</span>",
-      heroTrust: "Sofort starten, ohne Anmeldung · Smartphone & PC",
+      heroH1: "Kein Vokabelheft —<br><span class=\"hl\">die Sprache für Ihre nächste Szene.</span>",
+      heroTrust: "207.360+ Einträge · KI-MP3 in Muttersprachler-Qualität · by ONVIA",
       heroLive: "MalPop Edition",
       globalKicker: "12 / 12 LIVE · 207.360",
       globalTitle: "7 globale Seiten — LIVE · je 16.000+",
@@ -3944,6 +3944,7 @@
 
   function stopPlayback() {
     pendingFallback = null;
+    if (typeof whyStop === 'function') whyStop();
     if (typeof cmpAudioStop === 'function') cmpAudioStop();
     if (audioEl) {
       try { audioEl.pause(); audioEl.currentTime = 0; } catch (e) { /* ignore */ }
@@ -4273,6 +4274,11 @@
       var v = I18N[lang][k];
       if (typeof v === 'string') el.innerHTML = v;
     });
+    $$('[data-i18n-aria]').forEach(function (el) {
+      var k = el.getAttribute('data-i18n-aria');
+      var v = I18N[lang][k];
+      if (typeof v === 'string') el.setAttribute('aria-label', v);
+    });
     $$('.lang-btn').forEach(function (b) {
       var active = b.getAttribute('data-lang') === lang;
       b.classList.toggle('is-active', active);
@@ -4297,6 +4303,7 @@
     songPaintTrack();
     songPaintButton();
     jinglePaint();
+    if (typeof whySyncLang === 'function') whySyncLang();
     if (speaking && activeBtn) setSpeaking(true, activeBtn);
     try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
   }
@@ -6325,12 +6332,185 @@
     jinglePaint();
   }
 
+  /* ───────── ✨ WHY hero — 3-second scene chips + slim sample card ─────────
+     WHY headline → tap ✈️ / 💕 / 💼 → one real line plays from the existing Backblaze B2 native MP3
+     (korean/audio/b2/sv-*.mp3 · already used by korean.malpop.com). No new audio is generated.
+     The same three scenes are used on malpop.com and korean.malpop.com. */
+  var WHY_I18N = {
+    en: { whyChipTravel: "Travel", whyChipLove: "Love & Daily", whyChipWork: "Work & Opportunity", whySceneAria: "Pick a scene", whyPlayAria: "Play at 1.0x", whySlowAria: "Play slowly at 0.8x", whyError: "Couldn't load the sound — check your connection." },
+    ja: { whyChipTravel: "旅行", whyChipLove: "恋愛・日常", whyChipWork: "仕事・チャンス", whySceneAria: "場面を選ぶ", whyPlayAria: "1.0倍で再生", whySlowAria: "0.8倍でゆっくり再生", whyError: "音声を読み込めませんでした — 接続を確認してください。" },
+    zh: { whyChipTravel: "旅行", whyChipLove: "戀愛・日常", whyChipWork: "職場・機會", whySceneAria: "選一個場景", whyPlayAria: "以 1.0 倍播放", whySlowAria: "以 0.8 倍慢速播放", whyError: "無法載入音效 — 請檢查網路連線。" },
+    es: { whyChipTravel: "Viaje", whyChipLove: "Amor y día a día", whyChipWork: "Trabajo y oportunidad", whySceneAria: "Elige una escena", whyPlayAria: "Reproducir a 1.0x", whySlowAria: "Reproducir despacio a 0.8x", whyError: "No se pudo cargar el sonido — revisa tu conexión." },
+    id: { whyChipTravel: "Jalan-jalan", whyChipLove: "Cinta & sehari-hari", whyChipWork: "Kerja & peluang", whySceneAria: "Pilih adegan", whyPlayAria: "Putar 1.0x", whySlowAria: "Putar pelan 0.8x", whyError: "Tidak dapat memuat suara — periksa koneksi Anda." },
+    vi: { whyChipTravel: "Du lịch", whyChipLove: "Tình yêu & đời thường", whyChipWork: "Công việc & cơ hội", whySceneAria: "Chọn một cảnh", whyPlayAria: "Phát 1.0x", whySlowAria: "Phát chậm 0.8x", whyError: "Không tải được âm thanh — hãy kiểm tra kết nối." },
+    ko: { whyChipTravel: "여행", whyChipLove: "연애·일상", whyChipWork: "직장·기회", whySceneAria: "장면 선택", whyPlayAria: "1.0배 재생", whySlowAria: "0.8배로 천천히 재생", whyError: "음원을 불러오지 못했습니다 — 연결을 확인해 주세요." },
+    th: { whyChipTravel: "ท่องเที่ยว", whyChipLove: "ความรัก & ชีวิตประจำวัน", whyChipWork: "งาน & โอกาส", whySceneAria: "เลือกฉาก", whyPlayAria: "เล่นที่ 1.0x", whySlowAria: "เล่นช้า ๆ ที่ 0.8x", whyError: "โหลดเสียงไม่สำเร็จ — โปรดตรวจสอบการเชื่อมต่อ" },
+    pt: { whyChipTravel: "Viagem", whyChipLove: "Amor e dia a dia", whyChipWork: "Trabalho e oportunidade", whySceneAria: "Escolha uma cena", whyPlayAria: "Reproduzir em 1.0x", whySlowAria: "Reproduzir devagar em 0.8x", whyError: "Não foi possível carregar o som — verifique sua conexão." },
+    fr: { whyChipTravel: "Voyage", whyChipLove: "Amour & quotidien", whyChipWork: "Travail & opportunité", whySceneAria: "Choisissez une scène", whyPlayAria: "Lire à 1.0x", whySlowAria: "Lire lentement à 0.8x", whyError: "Impossible de charger le son — vérifiez votre connexion." },
+    de: { whyChipTravel: "Reise", whyChipLove: "Liebe & Alltag", whyChipWork: "Beruf & Chance", whySceneAria: "Szene wählen", whyPlayAria: "Mit 1.0x abspielen", whySlowAria: "Langsam mit 0.8x abspielen", whyError: "Sound konnte nicht geladen werden — prüfe deine Verbindung." }
+  };
+  LANGS.forEach(function (code) {
+    if (!I18N[code] || !WHY_I18N[code]) return;
+    Object.keys(WHY_I18N[code]).forEach(function (k) { I18N[code][k] = WHY_I18N[code][k]; });
+  });
+
+  var WHY_B2 = 'https://f004.backblazeb2.com/file/malpop-audio/korean/audio/b2/';
+  var WHY_SCENES = {
+    travel: {
+      ko: "티켓은 어디서 사요?",
+      audio: WHY_B2 + "sv-travel-09.mp3",
+      meaning: {
+        en: "Where can I buy a ticket?", ja: "チケットはどこで買えますか？", zh: "在哪裡買票？",
+        es: "¿Dónde se compran los billetes?", id: "Beli tiket di mana?", vi: "Mua vé ở đâu?",
+        ko: "여행지에서 표를 살 때", th: "ซื้อตั๋วที่ไหน?", pt: "Onde compro o bilhete?",
+        fr: "Où acheter un billet ?", de: "Wo kaufe ich ein Ticket?"
+      }
+    },
+    love: {
+      ko: "오늘 너무 즐거웠어요.",
+      audio: WHY_B2 + "sv-flirting-09.mp3",
+      meaning: {
+        en: "I had so much fun today.", ja: "今日すごく楽しかったです。", zh: "今天真的很開心。",
+        es: "Me lo pasé muy bien hoy.", id: "Hari ini seru banget.", vi: "Hôm nay vui quá.",
+        ko: "즐거운 하루를 마무리하며", th: "วันนี้สนุกมากเลย", pt: "Me diverti muito hoje.",
+        fr: "Je me suis trop amusé(e) aujourd’hui.", de: "Es war so schön heute."
+      }
+    },
+    work: {
+      ko: "이메일 보내 드릴게요.",
+      audio: WHY_B2 + "sv-work-09.mp3",
+      meaning: {
+        en: "I'll send you an email.", ja: "メールを送ります。", zh: "我會給你一封電子郵件。",
+        es: "Te enviaré un correo electrónico.", id: "Saya akan mengirimi Anda email.", vi: "Tôi sẽ gửi cho bạn một email.",
+        ko: "다음 연락을 약속할 때", th: "ฉันจะส่งอีเมลถึงคุณ", pt: "Vou te enviar um e-mail.",
+        fr: "Je t'enverrai un e-mail.", de: "Ich schicke Ihnen eine E-Mail."
+      }
+    }
+  };
+  var whySceneId = null;
+  var whyPlayingBtn = null;
+  var whyBound = false;
+  var whyErred = false;
+
+  function whyAudioEl() { return document.getElementById('whyAudio'); }
+  function whyT(key) { return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || ''; }
+
+  function whySyncLang() {
+    var p1 = document.getElementById('whyPlay1x');
+    var p08 = document.getElementById('whyPlaySlow');
+    if (p1) p1.setAttribute('aria-label', whyT('whyPlayAria'));
+    if (p08) p08.setAttribute('aria-label', whyT('whySlowAria'));
+    if (!whySceneId) return;
+    var sc = WHY_SCENES[whySceneId];
+    var mean = document.getElementById('whyMeaning');
+    if (sc && mean) mean.textContent = sc.meaning[lang] || sc.meaning.en;
+  }
+
+  function whyPaint() {
+    var a = whyAudioEl();
+    var playing = !!(a && !a.paused && !a.ended && whyPlayingBtn);
+    $$('.why-play').forEach(function (b) {
+      var on = playing && b === whyPlayingBtn;
+      b.classList.toggle('is-playing', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function whyStop() {
+    var a = whyAudioEl();
+    if (a && !a.paused) { try { a.pause(); } catch (e) { /* ignore */ } }
+    whyPlayingBtn = null;
+    whyPaint();
+  }
+
+  function whySelect(sceneId, autoplay) {
+    var sc = WHY_SCENES[sceneId];
+    if (!sc) return;
+    whySceneId = sceneId;
+    whyErred = false;
+    var card = document.getElementById('whyCard');
+    var ko = document.getElementById('whyKo');
+    var mean = document.getElementById('whyMeaning');
+    if (ko) ko.textContent = sc.ko;
+    if (mean) mean.textContent = sc.meaning[lang] || sc.meaning.en;
+    if (card) card.hidden = false;
+    $$('.why-chip').forEach(function (b) {
+      var on = b.getAttribute('data-scene') === sceneId;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (autoplay) whyPlay(1.0);
+  }
+
+  function whyPlay(rate) {
+    var sc = whySceneId ? WHY_SCENES[whySceneId] : null;
+    var a = whyAudioEl();
+    if (!sc || !a) return;
+    whyErred = false;
+    /* one sound at a time on the hub */
+    try { stopPlayback(); } catch (e) { /* ignore */ }
+    try { stopSong(); } catch (e) { /* ignore */ }
+    JINGLE_KEYS.forEach(function (k) {
+      var o = jingleEl(k);
+      if (o && !o.paused) { try { o.pause(); } catch (e) { /* ignore */ } }
+    });
+    try { jinglePaint(); } catch (e) { /* ignore */ }
+    try { a.pause(); } catch (e) { /* ignore */ }
+    if (a.getAttribute('data-src') !== sc.audio) {
+      a.setAttribute('data-src', sc.audio);
+      a.src = sc.audio;
+    }
+    try { a.currentTime = 0; } catch (e) { /* ignore */ }
+    a.defaultPlaybackRate = rate;
+    a.playbackRate = rate;
+    try { a.preservesPitch = true; a.mozPreservesPitch = true; a.webkitPreservesPitch = true; } catch (e) { /* ignore */ }
+    whyPlayingBtn = rate < 1 ? document.getElementById('whyPlaySlow') : document.getElementById('whyPlay1x');
+    whyPaint();
+    var p = null;
+    try { p = a.play(); } catch (e) { whyPlayFailed(); return; }
+    if (p && typeof p.then === 'function') {
+      p.then(function () { whyErred = false; whyPaint(); }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        if (err && err.name === 'NotAllowedError') { whyPlayingBtn = null; whyPaint(); return; }
+        whyPlayFailed();
+      });
+    }
+  }
+
+  function whyPlayFailed() {
+    whyPlayingBtn = null;
+    whyPaint();
+    if (!whyErred) { whyErred = true; toast(whyT('whyError')); }
+  }
+
+  function initWhy() {
+    if (whyBound) return;
+    var wrap = document.getElementById('whyTry');
+    if (!wrap) return;
+    whyBound = true;
+    $$('.why-chip').forEach(function (b) {
+      b.addEventListener('click', function () { whySelect(b.getAttribute('data-scene'), true); });
+    });
+    var p1 = document.getElementById('whyPlay1x');
+    var p08 = document.getElementById('whyPlaySlow');
+    if (p1) p1.addEventListener('click', function () { whyPlay(1.0); });
+    if (p08) p08.addEventListener('click', function () { whyPlay(0.8); });
+    var a = whyAudioEl();
+    if (a) {
+      a.addEventListener('playing', whyPaint);
+      a.addEventListener('pause', function () { if (a.paused) { whyPlayingBtn = null; whyPaint(); } });
+      a.addEventListener('ended', function () { whyPlayingBtn = null; whyPaint(); });
+      a.addEventListener('error', function () { if (a.getAttribute('data-src')) whyPlayFailed(); });
+    }
+  }
+
   /* ───────── Init ───────── */
   function init() {
     var stored = null;
     try { stored = window.localStorage.getItem(LANG_KEY); } catch (e) { /* ignore */ }
     renderCatalog();
     initJingle();
+    initWhy();
     applyLang(LANGS.indexOf(stored) !== -1 ? stored : 'en');
 
     $$('.lang-btn').forEach(function (b) {
