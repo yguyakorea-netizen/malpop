@@ -99,8 +99,17 @@
       h390.stop(); h1280.stop();
       res.errors390 = h390.errs;
       res.errors1280 = h1280.errs;
+      window.__QA = res;
       out.textContent = JSON.stringify(res, null, 1);
       document.title = 'QA DONE · jingle bar';
+      // Screenshot mode: hide the numbers panel and bring the mobile jingle bar into view.
+      document.body.setAttribute('data-qa-done', '1');
+      out.style.display = 'none';
+      var barM = d390.getElementById('jingleBar');
+      var v390 = d390.defaultView;
+      var topM = barM.getBoundingClientRect().top + (v390.scrollY || d390.documentElement.scrollTop || 0);
+      v390.scrollTo(0, Math.max(0, topM - 330));
+      f390.contentDocument.body.classList.add('qa-shot');
     });
   }).catch(function (e) {
     out.textContent = 'QA ERROR: ' + (e && e.stack || e);
