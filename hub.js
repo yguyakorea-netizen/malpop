@@ -5786,6 +5786,9 @@
      300 clips: 15 sample situations (L1–L15) × 10 countries × 2 variants, keyed hub/audio/b2/cmp-l<row>-<cc>-<v>.mp3.
      One reusable <audio> element (unlocked by the tap on iOS) + a tiny prefetch pair so taps and Play All are instant. */
   var CMP_B2_AUDIO_BASE = 'https://f004.backblazeb2.com/file/malpop-audio/hub/audio/b2/';
+  /* 🔁 Cache-bust (2027-01-02): B2 serves these MP3s with max-age=1 year, so a corrected clip must carry a new ?v= or
+     phones/PCs keep playing the old cached audio. Bump this string whenever any hub compare clip is replaced. */
+  var CMP_B2_AUDIO_VER = '?v=20270102fix1';
   var cmpAudioEl = null;
   var cmpAudioTimer = null;
   var cmpAudioDone = null;
@@ -5797,7 +5800,7 @@
     if (!item || !item.legacy) return '';   // 🔒 Pro situations (s01–s85) have no clips yet
     var row = item.legacy;
     var v = variantIdx === 1 ? 1 : 0;
-    return CMP_B2_AUDIO_BASE + 'cmp-l' + (row < 10 ? '0' : '') + row + '-' + countryId + '-' + v + '.mp3';
+    return CMP_B2_AUDIO_BASE + 'cmp-l' + (row < 10 ? '0' : '') + row + '-' + countryId + '-' + v + '.mp3' + CMP_B2_AUDIO_VER;
   }
 
   function cmpGetAudio() {
