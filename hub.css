@@ -273,20 +273,18 @@ html[lang="zh-Hant"] .hero h1 { font-size: clamp(30px, 3.28vw, 42px); }
 
 /* ───────── Apps ───────── */
 .apps-sec { padding: 44px 0 6px; }
-/* 5 flagship cards: 2 on top (span 3/6) + 3 below (span 2/6) — balanced 2 + 3 grid */
-.app-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
-.app-card { grid-column: span 2; }
-.app-card:nth-child(1), .app-card:nth-child(2) { grid-column: span 3; }
-.app-card:nth-child(n+3) { padding: 24px 22px 20px; }
-.app-card { position: relative; height: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 26px 26px 22px; box-shadow: var(--shadow); display: flex; flex-direction: column; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
+/* 12 site cards (ko · kr · jp · cn · en · es · fr · de · it · tl · vi · pt) — 4 × 3 grid */
+.app-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.app-card { grid-column: auto; }
+.app-card { position: relative; height: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: 22px 20px 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
 .app-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
 .ac-head { display: flex; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
-.ac-icon { width: 68px; height: 68px; border-radius: 20px; flex: none; box-shadow: 0 10px 20px -12px rgba(255,107,87,.8); }
+.ac-icon { width: 56px; height: 56px; border-radius: 16px; flex: none; box-shadow: 0 10px 20px -12px rgba(255,107,87,.8); }
 .card-malpop .ac-icon { box-shadow: 0 10px 20px -12px rgba(21,36,63,.8); }
 .ac-title { flex: 1 1 150px; min-width: 0; }
 .ac-tag { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .09em; color: var(--coral-d); }
 .ac-tag.tag-dark { color: var(--ink); }
-.ac-title h3 { margin-top: 2px; font-size: 25px; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; }
+.ac-title h3 { margin-top: 2px; font-size: 21px; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; }
 .ac-title h3 .pop { color: var(--coral-d); }
 .ac-title h3 .en { font-size: 15px; font-weight: 700; color: var(--ink-3); letter-spacing: -.01em; }
 .ac-langs { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 800; color: var(--ink-2); background: var(--bg-2); padding: 3px 8px; border-radius: 6px; letter-spacing: .02em; }
@@ -296,8 +294,15 @@ html[lang="zh-Hant"] .hero h1 { font-size: clamp(30px, 3.28vw, 42px); }
 .ac-stats { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 0; }
 .ac-stat { display: inline-flex; align-items: center; padding: 0; border-radius: 0; background: none; color: var(--ink-2); font-size: 12.5px; font-weight: 700; line-height: 1.45; letter-spacing: 0; white-space: nowrap; }
 .ac-stat:not(:last-child)::after { content: "·"; margin: 0 6px; color: var(--ink-3); font-weight: 800; }
-.ac-desc { margin-top: 14px; font-size: 14.5px; color: var(--ink-2); line-height: 1.62; }
+.ac-desc { margin-top: 12px; font-size: 13.5px; color: var(--ink-2); line-height: 1.58; }
 .ac-feats { margin-top: 14px; display: grid; gap: 7px; }
+/* long feature list inside a card stays folded by default (uniform card height) */
+.ac-more { margin-top: 12px; }
+.ac-more-sum { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; list-style: none; font-size: 12px; font-weight: 800; letter-spacing: -.005em; color: var(--coral-d); background: var(--coral-soft); border: 1px solid var(--coral-line); padding: 6px 11px; border-radius: 999px; }
+.ac-more-sum::-webkit-details-marker { display: none; }
+.ac-more[open] .ac-more-sum .fold-chev { transform: rotate(180deg); }
+.ac-more .ac-feats { margin-top: 12px; }
+.ac-more .ac-feats li { font-size: 13px; }
 .ac-feats li { position: relative; padding-left: 22px; font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
 .ac-feats li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--coral-d); font-weight: 900; }
 .card-malpop .ac-feats li::before { color: var(--ink); }
@@ -420,9 +425,8 @@ body.spot-open { overflow: hidden; }
   .tts-note { margin-top: 14px; padding-top: 0; }
   .slang-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cinema-grid { grid-template-columns: 1fr; }
-  .app-grid { grid-template-columns: 1fr; }
-  .app-grid .app-card, .app-grid .app-card:nth-child(1), .app-grid .app-card:nth-child(2) { grid-column: 1 / -1; }
-  .app-grid .app-card:nth-child(n+3) { padding: 22px 18px 18px; }
+  .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .app-grid .app-card { grid-column: auto; padding: 20px 16px 16px; }
   .status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .global-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 }
@@ -435,11 +439,10 @@ body.spot-open { overflow: hidden; }
 @media (min-width: 601px) and (max-width: 820px) {
   .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 }
-/* Mid-width desktops (961–1099px): 3 card columns get too narrow — fall back to 2 columns with the 5th card full-width */
-@media (min-width: 961px) and (max-width: 1099px) {
-  .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .app-grid .app-card { grid-column: span 1; }
-  .app-grid .app-card:nth-child(5) { grid-column: span 2; }
+/* Mid-width desktops (961–1279px): 4 columns get tight → 3 columns */
+@media (min-width: 961px) and (max-width: 1279px) {
+  .app-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .app-grid .app-card { grid-column: auto; }
 }
 
 @media (max-width: 600px) {
@@ -512,7 +515,8 @@ body.spot-open { overflow: hidden; }
   .spot-card { padding: 22px 18px 20px; border-radius: 24px; }
   .spot-controls .play-btn { flex: 1 1 calc(50% - 5px); justify-content: center; }
   .spot-controls .spot-again { flex: 1 1 100%; }
-  .app-card { padding: 22px 18px 18px; border-radius: 24px; }
+  .app-grid { grid-template-columns: 1fr; gap: 12px; }
+  .app-card { padding: 20px 16px 16px; border-radius: 22px; }
   .ac-title h3 { font-size: 22px; }
   .status-grid { grid-template-columns: 1fr; gap: 12px; }
   .status-card { padding: 18px; border-radius: 20px; }
