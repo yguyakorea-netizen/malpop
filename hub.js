@@ -4272,6 +4272,7 @@
         st.expanded = true;
         applyFilter(spotItem.kind);
         card.classList.add('is-picked');
+        try { foldReveal(card); } catch (e) { /* ignore */ }
         try { card.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { /* ignore */ }
       }
     }
@@ -6092,7 +6093,7 @@
       g.fillStyle = LINE; g.fillRect(64, 1704, 952, 3);
       g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = INK;
       g.font = '800 40px ' + CMP_FONT;
-      g.fillText('malpop.com · 59,000+ real phrases', W / 2, 1784, 952);
+      g.fillText('malpop.com · 202,712+ real phrases', W / 2, 1784, 952);
       var sub = CMP_COUNTRIES.map(function (c) { return c.code; }).join(' · ');
       g.font = '800 24px ' + CMP_FONT;
       g.fillStyle = INK3;
@@ -6128,7 +6129,7 @@
     if (!cmpShareFile) return;
     var title = 'MalPop · ' + cmpLabel(cmpCurrent());
     try {
-      var p = navigator.share({ files: [cmpShareFile], title: title, text: 'malpop.com · 59,000+ real phrases' });
+      var p = navigator.share({ files: [cmpShareFile], title: title, text: 'malpop.com · 202,712+ real phrases' });
       if (p && typeof p.catch === 'function') {
         p.catch(function (err) {
           if (err && err.name === 'AbortError') return;
@@ -6565,6 +6566,251 @@
     }
   }
 
+  /* ───────── 📱 Mobile fold accordion (≤900px, 7 long sections) + ↑ Back to top · 11 UI languages ─────────
+     Desktop (>900px): CSS keeps every section open and hides the fold chrome — nothing changes there. */
+  var FOLD_I18N = {
+    en: {
+      foldOpen: "See more",
+      foldClose: "Close",
+      foldCmpSum: "100 situations · 10 countries · 2,000 native phrases",
+      foldTeaserSum: "Seoul · Busan · Jeolla · Chungcheong · Jeju — hear all five",
+      foldSlangSum: "500 K-drama & slang reactions — tap to hear",
+      foldCinemaSum: "600 original K-cinema lines",
+      foldKpopSum: "100 K-Pop fan lines + 4 sing-along songs",
+      foldAppsSum: "5 flagship sites + 7 global sites — 12/12 LIVE · 202,712 items",
+      foldGlobalSum: "Spanish · French · German · Italian · Tagalog · Vietnamese · Portuguese — 16,000+ each",
+      toTopAria: "Back to top"
+    },
+    ja: {
+      foldOpen: "開いて見る",
+      foldClose: "閉じる",
+      foldCmpSum: "100シーン · 10カ国 · ネイティブAI 2,000フレーズ",
+      foldTeaserSum: "ソウル・釜山・全羅・忠清・済州の方言を聴き比べ",
+      foldSlangSum: "Kドラマ・ミームのリアクション500選 · 押して聴く",
+      foldCinemaSum: "Kシネマのオリジナルセリフ600選",
+      foldKpopSum: "K-POPファン・コンサート表現100選＋歌える4曲",
+      foldAppsSum: "主力5サイト＋グローバル7サイト — 12/12 LIVE · 202,712項目",
+      foldGlobalSum: "スペイン語・フランス語・ドイツ語・イタリア語・タガログ語・ベトナム語・ポルトガル語 — 各16,000+",
+      toTopAria: "ページの先頭へ戻る"
+    },
+    zh: {
+      foldOpen: "展開查看",
+      foldClose: "收合",
+      foldCmpSum: "100 個情境 · 10 個國家 · 母語級 AI 2,000 句",
+      foldTeaserSum: "首爾・釜山・全羅・忠清・濟州 五種方言一次聽",
+      foldSlangSum: "韓劇・迷因反應詞 500 句 · 點一下聽",
+      foldCinemaSum: "K-Cinema 原創台詞 600 句",
+      foldKpopSum: "K-POP 粉絲・演唱會 100 句＋4 首跟唱曲",
+      foldAppsSum: "5 個主力網站＋7 個全球網站 — 12/12 LIVE · 202,712 筆",
+      foldGlobalSum: "西班牙語・法語・德語・義大利語・他加祿語・越南語・葡萄牙語 — 各 16,000+",
+      toTopAria: "回到最上方"
+    },
+    es: {
+      foldOpen: "Ver más",
+      foldClose: "Cerrar",
+      foldCmpSum: "100 situaciones · 10 países · 2.000 frases de IA nativa",
+      foldTeaserSum: "Seúl · Busan · Jeolla · Chungcheong · Jeju — escucha los cinco",
+      foldSlangSum: "500 reacciones de K-drama y slang — toca para oír",
+      foldCinemaSum: "600 frases originales de K-cine",
+      foldKpopSum: "100 frases de fan K-Pop + 4 canciones para cantar",
+      foldAppsSum: "5 sitios estrella + 7 sitios globales — 12/12 LIVE · 202.712 elementos",
+      foldGlobalSum: "Español · Francés · Alemán · Italiano · Tagalo · Vietnamita · Portugués — 16.000+ cada uno",
+      toTopAria: "Volver arriba"
+    },
+    id: {
+      foldOpen: "Buka",
+      foldClose: "Tutup",
+      foldCmpSum: "100 situasi · 10 negara · 2.000 frasa AI penutur asli",
+      foldTeaserSum: "Seoul · Busan · Jeolla · Chungcheong · Jeju — dengar kelima dialek",
+      foldSlangSum: "500 reaksi K-drama & slang — ketuk untuk dengar",
+      foldCinemaSum: "600 kalimat orisinal K-Cinema",
+      foldKpopSum: "100 ungkapan fan K-Pop + 4 lagu untuk dinyanyikan",
+      foldAppsSum: "5 situs unggulan + 7 situs global — 12/12 LIVE · 202.712 item",
+      foldGlobalSum: "Spanyol · Prancis · Jerman · Italia · Tagalog · Vietnam · Portugis — 16.000+ masing-masing",
+      toTopAria: "Kembali ke atas"
+    },
+    vi: {
+      foldOpen: "Xem thêm",
+      foldClose: "Thu gọn",
+      foldCmpSum: "100 tình huống · 10 quốc gia · 2.000 câu AI giọng bản xứ",
+      foldTeaserSum: "Seoul · Busan · Jeolla · Chungcheong · Jeju — nghe cả năm giọng",
+      foldSlangSum: "500 phản ứng K-drama & tiếng lóng — chạm để nghe",
+      foldCinemaSum: "600 câu thoại K-Cinema nguyên bản",
+      foldKpopSum: "100 câu fan K-Pop + 4 bài hát để hát cùng",
+      foldAppsSum: "5 trang chủ lực + 7 trang toàn cầu — 12/12 LIVE · 202.712 mục",
+      foldGlobalSum: "Tây Ban Nha · Pháp · Đức · Ý · Tagalog · Việt · Bồ Đào Nha — 16.000+ mỗi trang",
+      toTopAria: "Lên đầu trang"
+    },
+    ko: {
+      foldOpen: "펼쳐 보기",
+      foldClose: "접기",
+      foldCmpSum: "100상황 · 10개국 · 원어민 AI 2,000문장",
+      foldTeaserSum: "서울·부산·전라·충청·제주 사투리 맛보기",
+      foldSlangSum: "K드라마·밈 리액션 500종 · 눌러서 듣기",
+      foldCinemaSum: "K시네마 오리지널 대사 600선",
+      foldKpopSum: "K-Pop 덕질·콘서트 100문장 + 따라 부르는 4곡",
+      foldAppsSum: "대표 5개 사이트 + 글로벌 7개국 — 12/12 LIVE · 202,712개",
+      foldGlobalSum: "스페인어·프랑스어·독일어·이탈리아어·타갈로그어·베트남어·포르투갈어",
+      toTopAria: "맨 위로"
+    },
+    th: {
+      foldOpen: "ดูเพิ่มเติม",
+      foldClose: "ย่อ",
+      foldCmpSum: "100 สถานการณ์ · 10 ประเทศ · 2,000 ประโยค AI เจ้าของภาษา",
+      foldTeaserSum: "โซล · ปูซาน · ชอลลา · ชุงชอง · เชจู — ฟังครบทั้งห้า",
+      foldSlangSum: "500 รีแอ็กชัน K-Drama & สแลง — แตะเพื่อฟัง",
+      foldCinemaSum: "600 บทออริจินัล K-Cinema",
+      foldKpopSum: "100 ประโยคแฟน K-Pop + 4 เพลงร้องตาม",
+      foldAppsSum: "5 เว็บหลัก + 7 เว็บทั่วโลก — 12/12 LIVE · 202,712 รายการ",
+      foldGlobalSum: "สเปน · ฝรั่งเศส · เยอรมัน · อิตาลี · ตากาล็อก · เวียดนาม · โปรตุเกส — 16,000+ ต่อเว็บ",
+      toTopAria: "กลับขึ้นด้านบน"
+    },
+    pt: {
+      foldOpen: "Ver mais",
+      foldClose: "Fechar",
+      foldCmpSum: "100 situações · 10 países · 2.000 frases de IA nativa",
+      foldTeaserSum: "Seul · Busan · Jeolla · Chungcheong · Jeju — ouça os cinco",
+      foldSlangSum: "500 reações de K-drama e gírias — toque para ouvir",
+      foldCinemaSum: "600 falas originais de K-cinema",
+      foldKpopSum: "100 frases de fã K-Pop + 4 músicas para cantar",
+      foldAppsSum: "5 sites principais + 7 sites globais — 12/12 LIVE · 202.712 itens",
+      foldGlobalSum: "Espanhol · Francês · Alemão · Italiano · Tagalog · Vietnamita · Português — 16.000+ cada",
+      toTopAria: "Voltar ao topo"
+    },
+    fr: {
+      foldOpen: "Voir plus",
+      foldClose: "Fermer",
+      foldCmpSum: "100 situations · 10 pays · 2 000 phrases IA natives",
+      foldTeaserSum: "Séoul · Busan · Jeolla · Chungcheong · Jeju — écoutez les cinq",
+      foldSlangSum: "500 réactions K-drama et slang — touchez pour écouter",
+      foldCinemaSum: "600 répliques originales K-cinéma",
+      foldKpopSum: "100 phrases fan K-Pop + 4 chansons à chanter",
+      foldAppsSum: "5 sites phares + 7 sites mondiaux — 12/12 LIVE · 202 712 éléments",
+      foldGlobalSum: "Espagnol · Français · Allemand · Italien · Tagalog · Vietnamien · Portugais — 16 000+ chacun",
+      toTopAria: "Retour en haut"
+    },
+    de: {
+      foldOpen: "Mehr anzeigen",
+      foldClose: "Schließen",
+      foldCmpSum: "100 Situationen · 10 Länder · 2.000 Sätze mit KI-Muttersprachler-Stimme",
+      foldTeaserSum: "Seoul · Busan · Jeolla · Chungcheong · Jeju — alle fünf Dialekte hören",
+      foldSlangSum: "500 K-Drama- & Slang-Reaktionen — tippen zum Hören",
+      foldCinemaSum: "600 originale K-Cinema-Zeilen",
+      foldKpopSum: "100 K-Pop-Fan-Sätze + 4 Lieder zum Mitsingen",
+      foldAppsSum: "5 Flaggschiff-Seiten + 7 globale Seiten — 12/12 LIVE · 202.712 Einträge",
+      foldGlobalSum: "Spanisch · Französisch · Deutsch · Italienisch · Tagalog · Vietnamesisch · Portugiesisch — je 16.000+",
+      toTopAria: "Nach oben"
+    }
+  };
+  Object.keys(FOLD_I18N).forEach(function (code) {
+    if (!I18N[code]) return;
+    Object.keys(FOLD_I18N[code]).forEach(function (k) { I18N[code][k] = FOLD_I18N[code][k]; });
+  });
+
+  var FOLD_MQ = '(max-width: 900px)';
+  function foldIsMobile() {
+    return !!(window.matchMedia && window.matchMedia(FOLD_MQ).matches);
+  }
+
+  function foldPaint(sec, open) {
+    var btn = sec.querySelector('.fold-toggle');
+    if (!btn) return;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    var lbl = btn.querySelector('.fold-lbl');
+    if (lbl) {
+      var key = open ? 'foldClose' : 'foldOpen';
+      lbl.setAttribute('data-i18n', key);
+      lbl.textContent = (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key;
+    }
+  }
+
+  function foldSetOpen(sec, open, animate) {
+    if (!sec) return;
+    var body = sec.querySelector('.fold-body');
+    if (!body) return;
+    if (sec._foldTimer) { clearTimeout(sec._foldTimer); sec._foldTimer = null; }
+    body.style.height = ''; body.style.overflow = ''; body.style.transition = '';
+    open = !!open;
+    if (!animate || !foldIsMobile()) {
+      sec.classList.toggle('is-open', open);
+      foldPaint(sec, open);
+      return;
+    }
+    var reduce = false;
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { /* ignore */ }
+    if (reduce) {
+      sec.classList.toggle('is-open', open);
+      foldPaint(sec, open);
+      return;
+    }
+    if (open) {
+      sec.classList.add('is-open');
+      foldPaint(sec, true);
+      body.style.height = '0px';
+      body.style.overflow = 'hidden';
+      var h = body.scrollHeight;
+      void body.offsetHeight;
+      body.style.transition = 'height .34s cubic-bezier(.4,0,.2,1)';
+      body.style.height = h + 'px';
+      sec._foldTimer = setTimeout(function () {
+        body.style.height = ''; body.style.overflow = ''; body.style.transition = '';
+        sec._foldTimer = null;
+      }, 380);
+    } else {
+      var hc = body.scrollHeight;
+      body.style.overflow = 'hidden';
+      body.style.height = hc + 'px';
+      void body.offsetHeight;
+      body.style.transition = 'height .30s cubic-bezier(.4,0,.2,1)';
+      body.style.height = '0px';
+      foldPaint(sec, false);
+      sec._foldTimer = setTimeout(function () {
+        sec.classList.remove('is-open');
+        body.style.height = ''; body.style.overflow = ''; body.style.transition = '';
+        sec._foldTimer = null;
+      }, 320);
+    }
+  }
+
+  /* Open a fold that holds el (used when the random picker lands on a folded card) */
+  function foldReveal(el) {
+    if (!el || !el.closest || !foldIsMobile()) return;
+    var sec = el.closest('.fold-sec');
+    if (sec && !sec.classList.contains('is-open')) foldSetOpen(sec, true, false);
+  }
+
+  function initFolds() {
+    $$('.fold-sec').forEach(function (sec) {
+      var btn = sec.querySelector('.fold-toggle');
+      if (!btn || btn._foldBound) return;
+      btn._foldBound = true;
+      btn.addEventListener('click', function () {
+        foldSetOpen(sec, !sec.classList.contains('is-open'), true);
+      });
+    });
+  }
+
+  var toTopBound = false;
+  function toTopPaint() {
+    var b = document.getElementById('toTop');
+    if (!b) return;
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    b.classList.toggle('is-visible', y >= 400);
+  }
+  function initToTop() {
+    if (toTopBound) return;
+    var b = document.getElementById('toTop');
+    if (!b) return;
+    toTopBound = true;
+    b.addEventListener('click', function () {
+      try { window.scrollTo({ top: 0, left: 0, behavior: 'smooth' }); }
+      catch (e) { window.scrollTo(0, 0); }
+    });
+    window.addEventListener('scroll', toTopPaint, { passive: true });
+    window.addEventListener('resize', toTopPaint);
+    toTopPaint();
+  }
+
   /* ───────── Init ───────── */
   function init() {
     var stored = null;
@@ -6572,6 +6818,8 @@
     renderCatalog();
     initJingle();
     initWhy();
+    initFolds();
+    initToTop();
     applyLang(LANGS.indexOf(stored) !== -1 ? stored : 'en');
 
     $$('.lang-btn').forEach(function (b) {
