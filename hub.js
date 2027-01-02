@@ -2468,7 +2468,7 @@
       slFilterOmg: "OMG",
       slFilterFood: "Comida e diversão",
       slFilterMood: "Humor",
-      slFilterTrend: "Trend",
+      slFilterTrend: "Tendência",
       cnFilterAll: "Tudo (600)",
       cnFilterRomance: "Romance",
       cnFilterDrama: "Drama",
@@ -2762,7 +2762,7 @@
       randomBtn: "Surprise-moi",
       slFilterAll: "Tout (500)",
       slFilterOmg: "OMG",
-      slFilterFood: "Food & fun",
+      slFilterFood: "Cuisine & plaisir",
       slFilterMood: "Humeur",
       slFilterTrend: "Tendance",
       cnFilterAll: "Tout (600)",
@@ -3058,7 +3058,7 @@
       randomBtn: "Überrasch mich",
       slFilterAll: "Alle (500)",
       slFilterOmg: "OMG",
-      slFilterFood: "Food & Fun",
+      slFilterFood: "Essen & Spaß",
       slFilterMood: "Stimmung",
       slFilterTrend: "Trend",
       cnFilterAll: "Alle (600)",
@@ -3640,7 +3640,7 @@
       "songPause": "Pause",
       "songLyrics": "Mitsing-Text",
       "songNote": "Eigene Lieder für MalPop – 100 % rechtefrei",
-      "songTrackLabel": "Track",
+      "songTrackLabel": "Titel",
       "songT1": "Hallo & Reaktion",
       "songT1s": "Begrüßung · Reaktion",
       "songT2": "Café & Shopping",
@@ -4340,6 +4340,11 @@
       var k = el.getAttribute('data-i18n-aria');
       var v = I18N[lang][k];
       if (typeof v === 'string') el.setAttribute('aria-label', v);
+    });
+    $$('[data-i18n-alt]').forEach(function (el) {
+      var k = el.getAttribute('data-i18n-alt');
+      var v = I18N[lang][k];
+      if (typeof v === 'string') el.setAttribute('alt', v);
     });
     // [🌐 {language} ▾] pill + 2-column listbox sheet (native names · coral check on the current one)
     var toggleName = $('#langToggleName');
@@ -5438,6 +5443,13 @@
 
   function cmpRegister(item) {
     if (cmpById[item.id]) return;
+    // Localized culture tips: en + ko live inline in the data; ja·zh·es·id·vi·th·pt·fr·de merge here (data-compare-tips.js)
+    // so a non-English UI never falls back to the English tip.
+    var extraTip = (window.MALPOP_CMP_TIPS && window.MALPOP_CMP_TIPS[item.id]) || null;
+    if (extraTip) {
+      if (!item.tip) item.tip = {};
+      Object.keys(extraTip).forEach(function (code) { if (!item.tip[code]) item.tip[code] = extraTip[code]; });
+    }
     cmpItems.push(item);
     cmpById[item.id] = item;
   }
@@ -6127,7 +6139,7 @@
       g.fillStyle = LINE; g.fillRect(64, 1704, 952, 3);
       g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = INK;
       g.font = '800 40px ' + CMP_FONT;
-      g.fillText('malpop.com · 202,712+ real phrases', W / 2, 1784, 952);
+      g.fillText(t('cmpShareMark'), W / 2, 1784, 952);
       var sub = CMP_COUNTRIES.map(function (c) { return c.code; }).join(' · ');
       g.font = '800 24px ' + CMP_FONT;
       g.fillStyle = INK3;
@@ -6163,7 +6175,7 @@
     if (!cmpShareFile) return;
     var title = 'MalPop · ' + cmpLabel(cmpCurrent());
     try {
-      var p = navigator.share({ files: [cmpShareFile], title: title, text: 'malpop.com · 202,712+ real phrases' });
+      var p = navigator.share({ files: [cmpShareFile], title: title, text: t('cmpShareMark') });
       if (p && typeof p.catch === 'function') {
         p.catch(function (err) {
           if (err && err.name === 'AbortError') return;
@@ -6599,6 +6611,25 @@
       a.addEventListener('error', function () { if (a.getAttribute('data-src')) whyPlayFailed(); });
     }
   }
+
+  /* ───────── Share-card watermark + accessible names (aria-label / alt) · 11 UI languages ───────── */
+  var A11Y_I18N = {
+    en: {"cmpShareMark": "malpop.com · 202,712+ real phrases", "a11yHome": "MalPop home", "a11ySites": "MalPop sites — 12 shortcuts", "a11yFilterSlang": "Filter slang", "a11yFilterCinema": "Filter cinema lines", "a11yFilterKpop": "Filter K-Pop lines", "a11yPhrase": "Phrase", "a11yRegion": "Region", "a11ySituation": "Situation", "a11ySongProg": "Song progress", "a11yTrack": "Track", "a11yFooter": "Footer", "a11yClose": "Close", "a11yShareImg": "9:16 share card preview (10 countries)", "a11yLangMenu": "Language", "a11yAltKorean": "MalPop Korean 3D mascot holding a miniature Taegeukgi", "a11yAltMalpop": "MalPop 3D mascot holding a miniature Earth globe", "a11yAltJapanese": "MalPop Japanese 3D mascot in a pink sakura beret holding a miniature Japanese flag", "a11yAltChinese": "MalPop Chinese BaoPop 3D panda-eared mascot holding a miniature Chinese flag", "a11yAltEnglish": "MalPop English 3D mascot holding a miniature United States flag"},
+    ja: {"cmpShareMark": "malpop.com · 202,712+ リアルフレーズ", "a11yHome": "MalPop ホーム", "a11ySites": "MalPop サイト — 12のショートカット", "a11yFilterSlang": "スラングで絞り込む", "a11yFilterCinema": "映画級セリフで絞り込む", "a11yFilterKpop": "K-Popファン表現で絞り込む", "a11yPhrase": "フレーズ", "a11yRegion": "地域", "a11ySituation": "場面", "a11ySongProg": "曲の再生位置", "a11yTrack": "トラック", "a11yFooter": "フッター", "a11yClose": "閉じる", "a11yShareImg": "9:16 共有カードのプレビュー（10カ国）", "a11yLangMenu": "言語", "a11yAltKorean": "太極旗を持つ MalPop Korean の3Dマスコット", "a11yAltMalpop": "地球儀を持つ MalPop の3Dマスコット", "a11yAltJapanese": "ピンクの桜ベレーをかぶり日本の旗を持つ MalPop Japanese の3Dマスコット", "a11yAltChinese": "パンダ耳の BaoPop 3Dマスコットが中国の旗を持つ", "a11yAltEnglish": "アメリカの旗を持つ MalPop English の3Dマスコット"},
+    zh: {"cmpShareMark": "malpop.com · 202,712+ 真實句", "a11yHome": "MalPop 首頁", "a11ySites": "MalPop 網站 — 12 個捷徑", "a11yFilterSlang": "篩選流行語", "a11yFilterCinema": "篩選電影級台詞", "a11yFilterKpop": "篩選 K-Pop 追星句", "a11yPhrase": "句子", "a11yRegion": "地區", "a11ySituation": "情境", "a11ySongProg": "歌曲進度", "a11yTrack": "曲目", "a11yFooter": "頁尾", "a11yClose": "關閉", "a11yShareImg": "9:16 分享卡預覽（10 個國家）", "a11yLangMenu": "語言", "a11yAltKorean": "手持縮小太極旗的 MalPop Korean 3D 吉祥物", "a11yAltMalpop": "手持縮小地球儀的 MalPop 3D 吉祥物", "a11yAltJapanese": "戴著粉色櫻花貝雷帽、手持縮小日本國旗的 MalPop Japanese 3D 吉祥物", "a11yAltChinese": "戴熊貓耳朵的 BaoPop 3D 吉祥物手持縮小中國國旗", "a11yAltEnglish": "手持縮小美國國旗的 MalPop English 3D 吉祥物"},
+    es: {"cmpShareMark": "malpop.com · 202,712+ frases reales", "a11yHome": "Inicio de MalPop", "a11ySites": "Sitios de MalPop — 12 accesos directos", "a11yFilterSlang": "Filtrar jerga", "a11yFilterCinema": "Filtrar frases de cine", "a11yFilterKpop": "Filtrar frases de K-Pop", "a11yPhrase": "Frase", "a11yRegion": "Región", "a11ySituation": "Situación", "a11ySongProg": "Progreso de la canción", "a11yTrack": "Pista", "a11yFooter": "Pie de página", "a11yClose": "Cerrar", "a11yShareImg": "Vista previa de la tarjeta para compartir 9:16 (10 países)", "a11yLangMenu": "Idioma", "a11yAltKorean": "Mascota 3D de MalPop Korean con una bandera de Corea en miniatura", "a11yAltMalpop": "Mascota 3D de MalPop con un globo terráqueo en miniatura", "a11yAltJapanese": "Mascota 3D de MalPop Japanese con boina rosa de sakura y una bandera de Japón en miniatura", "a11yAltChinese": "Mascota 3D BaoPop con orejas de panda y una bandera de China en miniatura", "a11yAltEnglish": "Mascota 3D de MalPop English con una bandera de EE. UU. en miniatura"},
+    id: {"cmpShareMark": "malpop.com · 202,712+ frasa nyata", "a11yHome": "Beranda MalPop", "a11ySites": "Situs MalPop — 12 pintasan", "a11yFilterSlang": "Saring slang", "a11yFilterCinema": "Saring kalimat film", "a11yFilterKpop": "Saring kalimat K-Pop", "a11yPhrase": "Kalimat", "a11yRegion": "Daerah", "a11ySituation": "Situasi", "a11ySongProg": "Kemajuan lagu", "a11yTrack": "Trek", "a11yFooter": "Footer", "a11yClose": "Tutup", "a11yShareImg": "Pratinjau kartu berbagi 9:16 (10 negara)", "a11yLangMenu": "Bahasa", "a11yAltKorean": "Maskot 3D MalPop Korean memegang Taegeukgi mini", "a11yAltMalpop": "Maskot 3D MalPop memegang bola bumi mini", "a11yAltJapanese": "Maskot 3D MalPop Japanese dengan baret sakura merah muda memegang bendera Jepang mini", "a11yAltChinese": "Maskot 3D BaoPop bertelinga panda memegang bendera Tiongkok mini", "a11yAltEnglish": "Maskot 3D MalPop English memegang bendera Amerika Serikat mini"},
+    vi: {"cmpShareMark": "malpop.com · 202,712+ câu thật", "a11yHome": "Trang chủ MalPop", "a11ySites": "Các trang MalPop — 12 lối tắt", "a11yFilterSlang": "Lọc tiếng lóng", "a11yFilterCinema": "Lọc thoại phim", "a11yFilterKpop": "Lọc câu K-Pop", "a11yPhrase": "Câu", "a11yRegion": "Vùng", "a11ySituation": "Tình huống", "a11ySongProg": "Tiến độ bài hát", "a11yTrack": "Bài hát", "a11yFooter": "Chân trang", "a11yClose": "Đóng", "a11yShareImg": "Xem trước thẻ chia sẻ 9:16 (10 quốc gia)", "a11yLangMenu": "Ngôn ngữ", "a11yAltKorean": "Linh vật 3D MalPop Korean cầm cờ Hàn Quốc thu nhỏ", "a11yAltMalpop": "Linh vật 3D MalPop cầm quả địa cầu thu nhỏ", "a11yAltJapanese": "Linh vật 3D MalPop Japanese đội mũ nồi hoa anh đào hồng cầm cờ Nhật Bản thu nhỏ", "a11yAltChinese": "Linh vật 3D BaoPop tai gấu trúc cầm cờ Trung Quốc thu nhỏ", "a11yAltEnglish": "Linh vật 3D MalPop English cầm cờ Hoa Kỳ thu nhỏ"},
+    ko: {"cmpShareMark": "malpop.com · 202,712+ 실제 문장", "a11yHome": "MalPop 홈", "a11ySites": "MalPop 사이트 — 12개 바로가기", "a11yFilterSlang": "신조어 필터", "a11yFilterCinema": "영화급 대사 필터", "a11yFilterKpop": "K-Pop 덕질 문장 필터", "a11yPhrase": "문장", "a11yRegion": "지역", "a11ySituation": "상황", "a11ySongProg": "노래 진행률", "a11yTrack": "트랙", "a11yFooter": "푸터", "a11yClose": "닫기", "a11yShareImg": "9:16 공유 카드 미리보기 (10개국)", "a11yLangMenu": "언어", "a11yAltKorean": "태극기를 든 MalPop Korean 3D 마스코트", "a11yAltMalpop": "지구본을 든 말팝 3D 마스코트", "a11yAltJapanese": "벚꽃 베레모를 쓰고 일본 국기를 든 MalPop Japanese 3D 마스코트", "a11yAltChinese": "판다 귀를 단 바오팝 3D 마스코트가 중국 국기를 들고 있음", "a11yAltEnglish": "미국 국기를 든 MalPop English 3D 마스코트"},
+    th: {"cmpShareMark": "malpop.com · 202,712+ ประโยคจริง", "a11yHome": "หน้าแรก MalPop", "a11ySites": "เว็บไซต์ MalPop — 12 ทางลัด", "a11yFilterSlang": "กรองคำสแลง", "a11yFilterCinema": "กรองบทภาพยนตร์", "a11yFilterKpop": "กรองประโยค K-Pop", "a11yPhrase": "ประโยค", "a11yRegion": "ภูมิภาค", "a11ySituation": "สถานการณ์", "a11ySongProg": "ความคืบหน้าของเพลง", "a11yTrack": "แทร็ก", "a11yFooter": "ส่วนท้าย", "a11yClose": "ปิด", "a11yShareImg": "ตัวอย่างการ์ดแชร์ 9:16 (10 ประเทศ)", "a11yLangMenu": "ภาษา", "a11yAltKorean": "มาสคอต 3D ของ MalPop Korean ถือธงเกาหลีจำลอง", "a11yAltMalpop": "มาสคอต 3D ของ MalPop ถือลูกโลกจำลอง", "a11yAltJapanese": "มาสคอต 3D ของ MalPop Japanese ใส่หมวกเบเรต์ซากุระสีชมพูถือธงญี่ปุ่นจำลอง", "a11yAltChinese": "มาสคอต 3D BaoPop หูแพนด้าถือธงจีนจำลอง", "a11yAltEnglish": "มาสคอต 3D ของ MalPop English ถือธงสหรัฐอเมริกาจำลอง"},
+    pt: {"cmpShareMark": "malpop.com · 202,712+ frases reais", "a11yHome": "Início do MalPop", "a11ySites": "Sites MalPop — 12 atalhos", "a11yFilterSlang": "Filtrar gírias", "a11yFilterCinema": "Filtrar falas de cinema", "a11yFilterKpop": "Filtrar falas de K-Pop", "a11yPhrase": "Frase", "a11yRegion": "Região", "a11ySituation": "Situação", "a11ySongProg": "Progresso da música", "a11yTrack": "Faixa", "a11yFooter": "Rodapé", "a11yClose": "Fechar", "a11yShareImg": "Prévia do cartão de compartilhamento 9:16 (10 países)", "a11yLangMenu": "Idioma", "a11yAltKorean": "Mascote 3D do MalPop Korean segurando uma bandeira da Coreia em miniatura", "a11yAltMalpop": "Mascote 3D do MalPop segurando um globo terrestre em miniatura", "a11yAltJapanese": "Mascote 3D do MalPop Japanese com boina rosa de sakura segurando uma bandeira do Japão em miniatura", "a11yAltChinese": "Mascote 3D BaoPop com orelhas de panda segurando uma bandeira da China em miniatura", "a11yAltEnglish": "Mascote 3D do MalPop English segurando uma bandeira dos EUA em miniatura"},
+    fr: {"cmpShareMark": "malpop.com · 202,712+ vraies phrases", "a11yHome": "Accueil MalPop", "a11ySites": "Sites MalPop — 12 raccourcis", "a11yFilterSlang": "Filtrer l'argot", "a11yFilterCinema": "Filtrer les répliques ciné", "a11yFilterKpop": "Filtrer les phrases K-Pop", "a11yPhrase": "Phrase", "a11yRegion": "Région", "a11ySituation": "Situation", "a11ySongProg": "Progression de la chanson", "a11yTrack": "Piste", "a11yFooter": "Pied de page", "a11yClose": "Fermer", "a11yShareImg": "Aperçu de la carte à partager 9:16 (10 pays)", "a11yLangMenu": "Langue", "a11yAltKorean": "Mascotte 3D de MalPop Korean tenant un mini drapeau sud-coréen", "a11yAltMalpop": "Mascotte 3D de MalPop tenant un mini globe terrestre", "a11yAltJapanese": "Mascotte 3D de MalPop Japanese avec un béret sakura rose tenant un mini drapeau japonais", "a11yAltChinese": "Mascotte 3D BaoPop aux oreilles de panda tenant un mini drapeau chinois", "a11yAltEnglish": "Mascotte 3D de MalPop English tenant un mini drapeau américain"},
+    de: {"cmpShareMark": "malpop.com · 202,712+ echte Sätze", "a11yHome": "MalPop-Startseite", "a11ySites": "MalPop-Seiten — 12 Schnellzugriffe", "a11yFilterSlang": "Slang filtern", "a11yFilterCinema": "Kino-Zeilen filtern", "a11yFilterKpop": "K-Pop-Zeilen filtern", "a11yPhrase": "Satz", "a11yRegion": "Region", "a11ySituation": "Situation", "a11ySongProg": "Liedfortschritt", "a11yTrack": "Titel", "a11yFooter": "Fußzeile", "a11yClose": "Schließen", "a11yShareImg": "Vorschau der 9:16-Teilkarte (10 Länder)", "a11yLangMenu": "Sprache", "a11yAltKorean": "3D-Maskottchen von MalPop Korean mit einer Mini-Südkorea-Flagge", "a11yAltMalpop": "3D-Maskottchen von MalPop mit einem Mini-Globus", "a11yAltJapanese": "3D-Maskottchen von MalPop Japanese mit rosa Sakura-Béret und einer Mini-Japan-Flagge", "a11yAltChinese": "3D-Maskottchen BaoPop mit Pandaohren und einer Mini-China-Flagge", "a11yAltEnglish": "3D-Maskottchen von MalPop English mit einer Mini-US-Flagge"}
+  };
+  Object.keys(A11Y_I18N).forEach(function (code) {
+    if (!I18N[code]) return;
+    Object.keys(A11Y_I18N[code]).forEach(function (k) { I18N[code][k] = A11Y_I18N[code][k]; });
+  });
 
   /* ───────── 📱 Mobile fold accordion (≤900px, 7 long sections) + ↑ Back to top · 11 UI languages ─────────
      Desktop (>900px): CSS keeps every section open and hides the fold chrome — nothing changes there. */
