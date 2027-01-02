@@ -5,6 +5,42 @@
   var LANG_KEY = 'malpop_hub_lang_v1';
   var LANGS = ['en', 'ja', 'zh', 'es', 'id', 'vi', 'ko', 'th', 'pt', 'fr', 'de'];
 
+  /* Native language names (listbox options + [🌐 {language} ▾] pill) & localized picker label */
+  var NATIVE_LANG_NAME = { en: 'English', ja: '日本語', zh: '中文', es: 'Español', id: 'Bahasa Indonesia', vi: 'Tiếng Việt', ko: '한국어', th: 'ไทย', pt: 'Português', fr: 'Français', de: 'Deutsch' };
+  var LANG_PICKER_ARIA = { en: 'Choose language', ja: '言語を選ぶ', zh: '選擇語言', es: 'Elegir idioma', id: 'Pilih bahasa', vi: 'Chọn ngôn ngữ', ko: '언어 선택', th: 'เลือกภาษา', pt: 'Escolher idioma', fr: 'Choisir la langue', de: 'Sprache wählen' };
+
+  /* Browser tag → hub code: ko*, ja*, zh* (zh-CN / zh-TW / zh-Hant / zh-Hans) → zh, es*, id* (incl. legacy in*), vi*, th*, pt*, fr*, de*; anything else → null */
+  function matchLang(tag) {
+    if (!tag) return null;
+    var p = String(tag).toLowerCase().replace('_', '-').split('-')[0];
+    if (p === 'in') p = 'id';
+    return LANGS.indexOf(p) !== -1 ? p : null;
+  }
+
+  /* First-visit language: 1) URL ?lang=xx (test / share link) → 2) picker choice saved in localStorage → 3) phone / browser language → 4) English */
+  function detectInitialLang() {
+    var q = null;
+    try { q = new URLSearchParams(window.location.search).get('lang'); } catch (e) {
+      var m = /[?&]lang=([^&#]+)/.exec(window.location.search || '');
+      q = m ? decodeURIComponent(m[1]) : null;
+    }
+    var fromUrl = matchLang(q);
+    if (fromUrl) return { lang: fromUrl, source: 'url' };
+    var stored = null;
+    try { stored = window.localStorage.getItem(LANG_KEY); } catch (e2) { /* private mode */ }
+    if (stored && LANGS.indexOf(stored) !== -1) return { lang: stored, source: 'stored' };
+    var prefs = [];
+    try {
+      if (navigator.languages && navigator.languages.length) prefs = Array.prototype.slice.call(navigator.languages);
+      else if (navigator.language) prefs = [navigator.language];
+    } catch (e3) { /* ignore */ }
+    for (var i = 0; i < prefs.length; i++) {
+      var hit = matchLang(prefs[i]);
+      if (hit) return { lang: hit, source: 'auto' };
+    }
+    return { lang: 'en', source: 'default' };
+  }
+
   /* ───────── Static UI strings ───────── */
   var I18N = {
     en: {
@@ -4282,7 +4318,7 @@
   }
 
   /* ───────── Language switching ───────── */
-  function applyLang(next) {
+  function applyLang(next, persist) {
     if (LANGS.indexOf(next) === -1) next = 'en';
     lang = next;
     document.documentElement.lang = HTML_LANG[lang];
@@ -4305,19 +4341,17 @@
       var v = I18N[lang][k];
       if (typeof v === 'string') el.setAttribute('aria-label', v);
     });
-    $$('.lang-btn').forEach(function (b) {
+    // [🌐 {language} ▾] pill + 2-column listbox sheet (native names · coral check on the current one)
+    var toggleName = $('#langToggleName');
+    if (toggleName) toggleName.textContent = NATIVE_LANG_NAME[lang] || lang;
+    var toggleBtn = $('#langToggle');
+    if (toggleBtn) toggleBtn.setAttribute('aria-label', (LANG_PICKER_ARIA[lang] || LANG_PICKER_ARIA.en) + ' — ' + (NATIVE_LANG_NAME[lang] || lang));
+    $$('.lang-opt').forEach(function (b) {
       var active = b.getAttribute('data-lang') === lang;
       b.classList.toggle('is-active', active);
-      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      b.setAttribute('aria-selected', active ? 'true' : 'false');
+      b.setAttribute('tabindex', active ? '0' : '-1');
     });
-    // Mobile: the language strip is a single scrollable row — keep the active language visible.
-    var langStrip = $('.lang-switch');
-    var activeLangBtn = langStrip ? langStrip.querySelector('.lang-btn.is-active') : null;
-    if (langStrip && activeLangBtn && langStrip.scrollWidth > langStrip.clientWidth + 2) {
-      var sr = langStrip.getBoundingClientRect(), ar = activeLangBtn.getBoundingClientRect();
-      var delta = (ar.left - sr.left) - (langStrip.clientWidth - ar.width) / 2;
-      if (Math.abs(delta) > 1) langStrip.scrollLeft = Math.max(0, langStrip.scrollLeft + delta);
-    }
 
     if (cmpPlaying) cmpStopAll();
     renderTeaser();
@@ -4331,7 +4365,7 @@
     jinglePaint();
     if (typeof whySyncLang === 'function') whySyncLang();
     if (speaking && activeBtn) setSpeaking(true, activeBtn);
-    try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ }
+    if (persist) { try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* private mode */ } }
   }
 
 
@@ -6811,20 +6845,74 @@
     toTopPaint();
   }
 
+  /* ───────── [🌐 language ▾] picker — open/close (click · outside tap · Escape), arrow keys, select → instant switch + save ───────── */
+  function initLangPicker() {
+    var picker = $('.lang-picker');
+    var toggle = $('#langToggle');
+    var menu = $('#langMenu');
+    if (!picker || !toggle || !menu || picker._langBound) return;
+    picker._langBound = true;
+    var opts = $$('.lang-opt');
+
+    function setOpen(open, focusCurrent) {
+      menu.hidden = !open;
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open && focusCurrent) {
+        var cur = null;
+        for (var i = 0; i < opts.length; i++) { if (opts[i].classList.contains('is-active')) { cur = opts[i]; break; } }
+        cur = cur || opts[0];
+        if (cur) { try { cur.focus({ preventScroll: true }); } catch (e) { cur.focus(); } }
+      }
+    }
+
+    toggle.addEventListener('click', function () {
+      var willOpen = menu.hidden;
+      setOpen(willOpen, willOpen);
+    });
+    toggle.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'Down') { e.preventDefault(); setOpen(true, true); }
+      else if ((e.key === 'Escape' || e.key === 'Esc') && !menu.hidden) { e.preventDefault(); setOpen(false); }
+    });
+
+    opts.forEach(function (o, idx) {
+      o.addEventListener('click', function () {
+        applyLang(o.getAttribute('data-lang'), true);
+        setOpen(false);
+        try { toggle.focus({ preventScroll: true }); } catch (e) { toggle.focus(); }
+      });
+      o.addEventListener('keydown', function (e) {
+        var k = e.key;
+        if (k === 'ArrowDown' || k === 'ArrowRight' || k === 'Down') { e.preventDefault(); opts[(idx + 1) % opts.length].focus(); }
+        else if (k === 'ArrowUp' || k === 'ArrowLeft' || k === 'Up') { e.preventDefault(); opts[(idx - 1 + opts.length) % opts.length].focus(); }
+        else if (k === 'Home') { e.preventDefault(); opts[0].focus(); }
+        else if (k === 'End') { e.preventDefault(); opts[opts.length - 1].focus(); }
+        else if (k === 'Tab') { setOpen(false); }
+        else if (k === 'Escape' || k === 'Esc') { e.preventDefault(); e.stopPropagation(); setOpen(false); toggle.focus(); }
+      });
+    });
+
+    // Outside tap closes the sheet.
+    document.addEventListener('click', function (e) {
+      if (menu.hidden) return;
+      if (picker.contains(e.target)) return;
+      setOpen(false);
+    });
+    // Escape from anywhere closes the sheet.
+    document.addEventListener('keydown', function (e) {
+      if (!menu.hidden && (e.key === 'Escape' || e.key === 'Esc')) { setOpen(false); toggle.focus(); }
+    });
+  }
+
   /* ───────── Init ───────── */
   function init() {
-    var stored = null;
-    try { stored = window.localStorage.getItem(LANG_KEY); } catch (e) { /* ignore */ }
     renderCatalog();
     initJingle();
     initWhy();
     initFolds();
     initToTop();
-    applyLang(LANGS.indexOf(stored) !== -1 ? stored : 'en');
-
-    $$('.lang-btn').forEach(function (b) {
-      b.addEventListener('click', function () { applyLang(b.getAttribute('data-lang')); });
-    });
+    initLangPicker();
+    // Language: ?lang=xx → saved picker choice → phone / browser language → English (auto-detect is not saved; only an explicit pick is)
+    applyLang(detectInitialLang().lang, false);
     $$('#phraseChips .ph-chip').forEach(function (b) {
       b.addEventListener('click', function () {
         stopPlayback();

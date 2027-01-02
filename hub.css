@@ -56,10 +56,22 @@ img { display: block; max-width: 100%; }
 .brand-name { font-size: 21px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
 .brand-name .pop { color: var(--coral-d); }
 .brand-kr { font-size: 10px; font-weight: 800; letter-spacing: .06em; background: var(--ink); color: #FFF4E8; padding: 3px 7px; border-radius: 6px; line-height: 1.1; margin-top: 2px; white-space: nowrap; }
-.lang-switch { display: flex; flex-wrap: wrap; justify-content: flex-end; background: #EFE6D5; border-radius: 13px; padding: 3px; gap: 1px; flex: none; min-width: 0; max-width: 100%; }
-.lang-btn { padding: 6px 10px; border-radius: 10px; font-size: 12px; font-weight: 800; color: var(--ink-2); line-height: 1.15; white-space: nowrap; transition: background .15s, color .15s, box-shadow .15s; }
-.lang-btn:hover { color: var(--ink); }
-.lang-btn.is-active { background: #fff; color: var(--ink); box-shadow: 0 4px 10px -5px rgba(21,36,63,.4); }
+/* [🌐 {language} ▾] pill + 2-column listbox sheet (11 UI languages · native names · coral check) */
+.lang-picker { position: relative; flex: none; }
+.lang-toggle { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px 0 11px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 12px -8px rgba(21,36,63,.35); font-size: 13px; font-weight: 800; color: var(--ink); line-height: 1; white-space: nowrap; transition: border-color .15s, box-shadow .15s, background .15s; }
+.lang-toggle:hover { border-color: var(--coral-line); }
+.lang-toggle[aria-expanded="true"] { border-color: var(--coral); box-shadow: 0 0 0 3px var(--coral-soft); }
+.lang-toggle-globe { font-size: 14px; line-height: 1; }
+.lang-toggle-name { max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+.lang-toggle-caret { font-size: 10px; color: var(--ink-2); transition: transform .18s; }
+.lang-toggle[aria-expanded="true"] .lang-toggle-caret { transform: rotate(180deg); }
+.lang-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 60; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; width: min(348px, calc(100vw - 24px)); padding: 8px; border-radius: 20px; background: #fff; border: 1px solid var(--line); box-shadow: 0 2px 4px rgba(21,36,63,.06), 0 24px 50px -20px rgba(21,36,63,.45); }
+.lang-opt { display: flex; align-items: center; justify-content: space-between; gap: 4px; min-height: 44px; padding: 8px 10px 8px 13px; border-radius: 12px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 700; line-height: 1.2; text-align: left; white-space: nowrap; transition: background .12s, color .12s; }
+.lang-opt:hover { background: var(--bg-2); }
+.lang-opt.is-active { background: var(--coral-soft); color: var(--coral-d); font-weight: 800; }
+.lang-opt-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.lang-opt-check { flex: none; width: 16px; text-align: center; font-size: 13px; font-weight: 900; line-height: 1; color: transparent; }
+.lang-opt.is-active .lang-opt-check { color: var(--coral-cta); }
 
 /* ───────── Hero — clean 12-site launcher grid (title + 12 shortcuts) ───────── */
 .hero { padding: 30px 0 16px; }
@@ -711,32 +723,28 @@ body.spot-open { overflow: hidden; }
   .cmp-tip { font-size: 12.5px; flex-basis: 100%; }
 }
 
-/* ── Mobile & small-tablet header (≤700px) — brand row + 2-row language grid (6 + 5) · all 11 languages visible, zero clipping ── */
+/* ── Mobile & small-tablet header (≤700px) — one slim brand row + compact [🌐 language ▾] pill on the right ── */
 @media (max-width: 700px) {
   html { scroll-padding-top: 8px; }
-  /* The 2-row header scrolls with the page so it never eats the viewport */
-  .site-head { position: static; }
+  /* The slim 1-row header scrolls with the page (relative, not sticky) so it never eats the viewport — z-index 50 keeps its language sheet above the tiles */
+  .site-head { position: relative; z-index: 50; }
   .head-in { height: auto; min-height: 0; padding: 8px 12px 9px; gap: 7px 8px; flex-wrap: wrap; align-items: center; }
   .brand { gap: 7px; flex: 0 0 auto; }
   .brand-logo { width: 28px; height: 28px; border-radius: 9px; }
   .brand-name { font-size: 18px; }
   .brand-kr { display: none; }
-  .lang-switch {
-    flex: 1 1 100%; display: flex; flex-wrap: wrap; justify-content: flex-start;
-    gap: 3px; padding: 3px; border-radius: 13px; max-width: none;
-    overflow: visible; scroll-snap-type: none;
-  }
-  .lang-btn {
-    flex: 1 1 15%; min-width: 0; min-height: 36px; padding: 6px 4px;
-    display: inline-flex; align-items: center; justify-content: center;
-    font-size: 12.5px; line-height: 1.15; border-radius: 9px; text-align: center; white-space: nowrap;
-  }
+  .lang-picker { margin-left: auto; }
+  .lang-toggle { height: 38px; padding: 0 11px 0 10px; }
+  .lang-toggle-name { max-width: 132px; }
+  .lang-menu { width: min(340px, calc(100vw - 16px)); padding: 8px; gap: 4px; border-radius: 18px; }
+  .lang-opt { min-height: 46px; padding: 8px 8px 8px 12px; font-size: 13.5px; }
   /* Category chips on phones: touch target ≥40px (wrapping rules live in the ≤600px block above) */
   .cmp-cat { min-height: 40px; }
 }
 @media (max-width: 380px) {
-  .lang-switch { gap: 2px; }
-  .lang-btn { padding: 6px 2px; font-size: 11.5px; }
+  .lang-toggle { padding: 0 10px 0 9px; font-size: 12.5px; }
+  .lang-toggle-name { max-width: 104px; }
+  .lang-opt { padding: 8px 6px 8px 10px; font-size: 13px; }
 }
 
 /* ───────── 🔒 Compare 100 — Pro lock (15 sample · 85 Pro) ───────── */
