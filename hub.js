@@ -5788,7 +5788,7 @@
   var CMP_B2_AUDIO_BASE = 'https://f004.backblazeb2.com/file/malpop-audio/hub/audio/b2/';
   /* 🔁 Cache-bust (2027-01-02): B2 serves these MP3s with max-age=1 year, so a corrected clip must carry a new ?v= or
      phones/PCs keep playing the old cached audio. Bump this string whenever any hub compare clip is replaced. */
-  var CMP_B2_AUDIO_VER = '?v=20270102fix1';
+  var CMP_B2_AUDIO_VER = '?v=20270102fix2';
   var cmpAudioEl = null;
   var cmpAudioTimer = null;
   var cmpAudioDone = null;
