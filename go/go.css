@@ -10,8 +10,7 @@
   --coral: #FF6B57; --coral-d: #B83620;
   --coral-cta: #C93E29; --coral-cta-d: #B02F1D;
   --coral-soft: #FFE8E2; --coral-line: #FFD2C8;
-  --sand: #FFF1D4; --sand-line: #F2D79E; --sand-ink: #94570B;
-  --mint: #E4F3EC; --mint-ink: #0F7A57;
+  --navy-tint: #E9EDF7; --navy-line: #D5DEED;
   --line: #EFE5D3;
   --shadow: 0 1px 2px rgba(21,36,63,.05), 0 12px 30px -22px rgba(21,36,63,.35);
   --shadow-lift: 0 2px 4px rgba(21,36,63,.06), 0 24px 50px -28px rgba(21,36,63,.42);
@@ -21,7 +20,7 @@ body {
   margin: 0; min-height: 100vh; color: var(--ink);
   background:
     radial-gradient(720px 460px at 104% -8%, #FFE6DC 0%, rgba(255,230,220,0) 62%),
-    radial-gradient(620px 440px at -12% 32%, #EAF4EC 0%, rgba(234,244,236,0) 60%),
+    radial-gradient(620px 440px at -12% 32%, #FBEFDD 0%, rgba(251,239,221,0) 60%),
     var(--bg);
   font-family: "Pretendard", "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Noto Sans KR", "Noto Sans JP", "Noto Sans TC", "Noto Sans SC", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
   font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased;
@@ -101,7 +100,7 @@ button { font-family: inherit; color: inherit; cursor: pointer; border: 0; backg
 .tool-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 15px; border-radius: 13px; font-size: 13px; font-weight: 800; line-height: 1.2; text-decoration: none; border: 1.5px solid var(--line); background: #fff; color: var(--ink); box-shadow: var(--shadow); transition: transform .15s ease, border-color .15s ease; }
 .tool-btn:hover { transform: translateY(-1px); border-color: var(--coral); }
 .tool-btn.is-primary { background: linear-gradient(135deg, #C9412B 0%, #B83620 100%); border-color: #B83620; color: #fff; }
-.tool-btn.is-done { border-color: var(--mint-ink); background: var(--mint); color: var(--mint-ink); }
+.tool-btn.is-done { border-color: var(--navy-line); background: var(--navy-tint); color: var(--ink); }
 .tool-sum { margin-left: 2px; font-size: 12.5px; font-weight: 700; color: var(--ink-3); }
 
 .idx-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
@@ -118,7 +117,7 @@ button { font-family: inherit; color: inherit; cursor: pointer; border: 0; backg
 .act-btn:hover { border-color: var(--coral); background: #fff; }
 .act-btn.is-open { background: #15243F; border-color: #15243F; color: #FFF4E8; }
 .act-btn.is-open:hover { border-color: var(--coral); }
-.act-btn.is-done { border-color: var(--mint-ink); background: var(--mint); color: var(--mint-ink); }
+.act-btn.is-done { border-color: var(--navy-line); background: var(--navy-tint); color: var(--ink); }
 
 .idx-foot { margin-top: 22px; text-align: center; font-size: 12px; font-weight: 600; color: var(--ink-3); line-height: 1.7; }
 .idx-foot a { color: var(--ink-2); font-weight: 800; text-decoration: none; }
