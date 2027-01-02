@@ -6784,37 +6784,37 @@
       fnTitle: "Founder's Note",
       fnLine1: "“Not an app for memorizing words, but a language for opening the next scene with a smile.",
       fnLine2: "For that single line, we gathered 215,925 native voices.”",
-      fnSign: "— Gunwoo Park, Founder & CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, Founder & CEO · ONVIA Co., Ltd."
     },
     ja: {
       fnTitle: "創業者の言葉",
       fnLine1: "「単語を暗記するアプリではなく、その国の人と笑いながら次の場面を開くための言葉。",
       fnLine2: "そのひと言のために、215,925のネイティブの声を集めました。」",
-      fnSign: "— Gunwoo Park, 創業者兼CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, 創業者兼CEO · ONVIA Co., Ltd."
     },
     zh: {
       fnTitle: "創辦人的話",
       fnLine1: "「不是背單字的 App，而是能與那個國家的人笑著開啟下一個場景的語言。",
       fnLine2: "為了那一句話，我們收錄了 215,925 個母語者的聲音。」",
-      fnSign: "— Gunwoo Park，創辦人暨執行長 · ONVIA Co., Ltd."
+      fnSign: "— James Park，創辦人暨執行長 · ONVIA Co., Ltd."
     },
     es: {
       fnTitle: "Nota del fundador",
       fnLine1: "“No una app para memorizar palabras, sino un idioma para abrir la siguiente escena con una sonrisa.",
       fnLine2: "Para esa sola frase, reunimos 215.925 voces nativas.”",
-      fnSign: "— Gunwoo Park, Fundador y CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, Fundador y CEO · ONVIA Co., Ltd."
     },
     id: {
       fnTitle: "Catatan Pendiri",
       fnLine1: "“Bukan aplikasi untuk menghafal kata, melainkan bahasa untuk membuka adegan berikutnya sambil tersenyum.",
       fnLine2: "Untuk satu kalimat itu, kami menghimpun 215.925 suara penutur asli.”",
-      fnSign: "— Gunwoo Park, Pendiri & CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, Pendiri & CEO · ONVIA Co., Ltd."
     },
     vi: {
       fnTitle: "Lời người sáng lập",
       fnLine1: "“Không phải một ứng dụng để học thuộc từ, mà là ngôn ngữ để cùng người nước đó mỉm cười mở ra cảnh tiếp theo.",
       fnLine2: "Vì một câu nói ấy, chúng tôi đã lưu giữ 215.925 giọng người bản xứ.”",
-      fnSign: "— Gunwoo Park, Nhà sáng lập & CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, Nhà sáng lập & CEO · ONVIA Co., Ltd."
     },
     ko: {
       fnTitle: "창업자 노트",
@@ -6826,25 +6826,25 @@
       fnTitle: "บันทึกของผู้ก่อตั้ง",
       fnLine1: "“ไม่ใช่แอปสำหรับท่องจำคำศัพท์ แต่เป็นภาษาสำหรับเปิดฉากต่อไปพร้อมรอยยิ้มกับคนของชาตินั้น",
       fnLine2: "เพื่อประโยคเดียวนี้ เราได้รวบรวมเสียงเจ้าของภาษาไว้ 215,925 เสียง”",
-      fnSign: "— Gunwoo Park ผู้ก่อตั้งและซีอีโอ · ONVIA Co., Ltd."
+      fnSign: "— James Park ผู้ก่อตั้งและซีอีโอ · ONVIA Co., Ltd."
     },
     pt: {
       fnTitle: "Nota do fundador",
       fnLine1: "“Não um app para decorar palavras, mas um idioma para abrir a próxima cena com um sorriso.",
       fnLine2: "Por essa única frase, reunimos 215.925 vozes nativas.”",
-      fnSign: "— Gunwoo Park, Fundador e CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, Fundador e CEO · ONVIA Co., Ltd."
     },
     fr: {
       fnTitle: "Note du fondateur",
       fnLine1: "« Non pas une application pour mémoriser des mots, mais une langue pour ouvrir la scène suivante avec le sourire.",
       fnLine2: "Pour cette seule phrase, nous avons réuni 215 925 voix natives. »",
-      fnSign: "— Gunwoo Park, Fondateur et CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, Fondateur et CEO · ONVIA Co., Ltd."
     },
     de: {
       fnTitle: "Wort des Gründers",
       fnLine1: "„Keine App zum Auswendiglernen von Wörtern, sondern eine Sprache, um die nächste Szene mit einem Lächeln zu eröffnen.",
       fnLine2: "Für diesen einen Satz haben wir 215.925 Stimmen von Muttersprachlern gesammelt.“",
-      fnSign: "— Gunwoo Park, Gründer & CEO · ONVIA Co., Ltd."
+      fnSign: "— James Park, Gründer & CEO · ONVIA Co., Ltd."
     }
   };
   Object.keys(FN_I18N).forEach(function (code) {
