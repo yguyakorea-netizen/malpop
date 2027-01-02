@@ -2,6 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- ✦ Anti-FOUC (first thing in <head>): the static HTML is English, so hide <body> for a moment when the visitor's language is not English, until hub.js has applied the translated text (0.12s fade). A 450ms fail-safe guarantees the page never stays blank if hub.js fails. -->
+<script>
+(function () {
+  try {
+    var K = ['en', 'ja', 'zh', 'es', 'id', 'vi', 'ko', 'th', 'pt', 'fr', 'de'];
+    function m(t) { if (!t) return null; var p = String(t).toLowerCase().replace('_', '-').split('-')[0]; if (p === 'in') p = 'id'; return K.indexOf(p) !== -1 ? p : null; }
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('lang'); } catch (e) { var r = /[?&]lang=([^&#]+)/.exec(location.search || ''); q = r ? decodeURIComponent(r[1]) : null; }
+    var l = m(q);
+    if (!l) { try { l = m(localStorage.getItem('malpop_hub_lang_v1')); } catch (e2) {} }
+    if (!l) {
+      var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+      for (var i = 0; i < prefs.length; i++) { var h = m(prefs[i]); if (h) { l = h; break; } }
+    }
+    if (!l || l === 'en') return;
+    var d = document.documentElement;
+    d.lang = l === 'zh' ? 'zh-Hant' : (l === 'pt' ? 'pt-BR' : l);
+    d.className += (d.className ? ' ' : '') + 'mp-i18n-wait';
+    var shown = false;
+    function show() { if (shown) return; shown = true; d.classList.remove('mp-i18n-wait'); d.classList.add('mp-i18n-ready'); }
+    window.__mpI18nReveal = show;
+    setTimeout(function () {
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(show, 60); });
+      else show();
+    }, 450);
+    setTimeout(show, 6000);
+  } catch (e3) {}
+})();
+</script>
+<style>html.mp-i18n-wait body{opacity:0}html.mp-i18n-ready body{opacity:1;transition:opacity .12s ease}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FBF5EA">
@@ -37,7 +67,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-worldflags-32x32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-worldflags-64x64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-worldflags-180.png">
-<link rel="stylesheet" href="hub.css?v=20270102-i18n111">
+<link rel="stylesheet" href="hub.css?v=20270102-founder">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"MalPop","alternateName":"말팝","applicationCategory":"EducationalApplication","operatingSystem":"Web, Android","url":"https://malpop.com/","description":"Twelve live sites, one MalPop hub — 12 / 12 LIVE, 202,712 items. MalPop Korean — 10 learner languages, 17 tabs with Global Search across 16,090 items, 200 Love & Rizz lines, hands-free radio, 1,000 regional dialects, 800 travel survival phrases, 3,000 core Korean patterns with 4,000 examples, 400 regional comparison sets, 5,000 essential words, 100 glue words, 500 slang + 630 K-cinema lines (incl. K-Noir 30) + 100 K-Pop fan & concert lines, 100-song K-Pop mini-album, 100-set Nunchi Tone Slider, 140 business packs, 300 humor packs, 200 natural rewrites, Korea Top 30 Places, K-Food 30, emergency numbers & 9:16 lock-screen wallpaper. 말팝 (MalPop KR) — 10 learning languages, 13,790 situation lines, 3,000 core patterns (6,000 examples), 600 US drama lines, 5,000 essential words, 500 culture & humor packs, 200 Konglish corrections, 140 business packs, 100 tone sets, 30 rhythm songs, 13 AI tutors, search across 24,270 items. MalPop Japanese (v2.5) — 15 tabs, 92 kana, 5,000 vocab, 3,000 core patterns, 140 business, 300 humor, 200 natural, 1,000 survival, 500 dialects, 300 anime vs real, 100 vibe, 200 Love & Rizz, hands-free listening, 30 places, J-Food 30, Pro voice search, Klook travel links, emergency numbers & 9:16 wallpaper, global search 16,060 items, in 10 UI languages. MalPop Chinese (v2.3) — 15 tabs, pinyin & 4 tones, 5,000 vocab, 3,000 core patterns, 140 business, 300 humor, 200 natural, 1,000 survival, 400 regional comparisons, 300 textbook vs real, 100 vibe, 200 Love & Rizz, hands-free listening, 30 places, C-Food 30, Pro voice search, Klook travel links, emergency numbers & 9:16 wallpaper, global search 16,060 items, in 10 UI languages. MalPop English (v2.4) — 13 tabs, 150 sounds, 5,000 vocab, 3,000 core patterns, 1,000 survival, 400 US vs UK, 300 textbook vs real, 200 business, 300 humor, 200 natural, 315 glue words, 600 US Drama & Sitcom lines (6 genres × 100, 100% original), 100 vibe trios, 200 Love & Rizz lines, Pro voice search, hands-free listening, Review Notebook (SRS), 911 · 999 · 112 emergency numbers & 9:16 wallpaper, global search 16,870 items, in 10 UI languages.","featureList":["MalPop Korean: 10 learner languages","MalPop Korean: 17 tabs + Global Search across 16,090 items","MalPop Korean: 200 Love & Rizz lines + hands-free radio","MalPop Korean: 1,000 regional dialects (5 regions × 200)","MalPop Korean: 800 travel survival phrases (16 situations × 50)","MalPop Korean: 3,000 core Korean patterns with 4,000 examples","MalPop Korean: 400 regional comparison sets","MalPop Korean: 5,000 essential vocabulary words (25 topics × 200) + 10 word songs","MalPop Korean: 500 slang + 630 K-cinema lines (incl. K-Noir 30)","MalPop Korean: 100 K-Pop fan & concert lines","MalPop Korean: 100-song K-Pop mini-album (Vol. 1 · Vol. 2 · Vol. 3)","MalPop Korean: 100-set Nunchi Tone Slider + Tone Lab Quiz","MalPop Korean: 140 business packs + 300 humor packs + 200 natural rewrites","MalPop Korean: Korea Top 30 Must-See Places","MalPop Korean: K-Food 30 Must-Eat Korean Dishes","MalPop Korean: 1,500 cultural tips","MalPop Korean: Korea Survival Kit — 12 must-have apps + emergency numbers 112 · 119 · 1330 · 1339 · 114","MalPop Korean: 9:16 Travel Emergency Wallpaper (1080×1920)","말팝: 10 learning languages","말팝: 13,790 situation & conversation lines","말팝: 1,000 global flirting lines","말팝: 3,000 core patterns (6,000 examples)","말팝: 5,000 essential vocabulary words","말팝: 500 culture & humor packs","말팝: 200 Konglish & literal-translation corrections","말팝: Overseas Travel Survival Kit — 10 countries","말팝: 140 workplace & business packs","말팝: 100 Nunchi Tone Slider sets","말팝: 30 rhythm learning songs","말팝: 10 interactive 1-minute real chats","말팝: 70-question 1-minute quiz","말팝: 13 AI tutors","말팝: Daily 3-minute quest + Review Notebook (SRS) + Nunchi Tone Quiz","말팝: Integrated search — 24,270 items",
 "말팝: US Drama & Sitcom 600 — 6 genres × 100 original spoken lines with easy Korean pronunciation, Korean meaning & nuance tips (30 sample / 570 Pro)","MalPop Japanese: 92-character Kana chart (46 hiragana + 46 katakana)","MalPop Japanese: 5,000 essential words","MalPop Japanese: 3,000 core patterns","MalPop Japanese: 140 business + 300 humor + 200 natural packs","MalPop Japanese: 15 tabs + global search across 16,060 items","MalPop Japanese: 1,000 travel survival phrases","MalPop Japanese: 500 dialect comparisons","MalPop Japanese: 300 Anime vs Real cards","MalPop Japanese: 100 Vibe Slider politeness trios + Vibe Lab Quiz + 200 Love & Rizz lines","MalPop Japanese: Japan Top 30 Must-See Places + J-Food 30","MalPop Japanese: Pro voice search + Review Notebook (SRS) + 5-level Survival Quiz","MalPop Japanese: Emergency numbers bar + 9:16 Travel Emergency Wallpaper","MalPop Japanese: Hands-Free continuous listening + Klook travel booking links","MalPop Chinese: Pinyin & 4-tone guide","MalPop Chinese: 5,000 essential words","MalPop Chinese: 3,000 core patterns (1,000 base + 2,000 spoken extension)","MalPop Chinese: 1,000 travel survival phrases","MalPop Chinese: 400 Mainland vs Taiwan & regional comparisons","MalPop Chinese: 300 Textbook vs Real cards","MalPop Chinese: 100 Vibe Slider politeness trios + Vibe Lab Quiz + 200 Love & Rizz lines","MalPop Chinese: China Top 30 Must-See Places + C-Food 30","MalPop Chinese: China emergency numbers 110 · 120 · 119 · 122 + 9:16 Travel Emergency Wallpaper","MalPop Chinese: 15 tabs + Global Search across 16,060 items + Review Notebook (SRS) + 5-level Survival Quiz","MalPop Chinese: 140 business + 300 humor + 200 natural packs","MalPop Chinese: Hands-Free continuous listening + Pro voice search + Klook travel booking links","MalPop English: 13 tabs + Global Search across 16,870 items","MalPop English: 600 US Drama & Sitcom lines (6 genres × 100, 100% original)","MalPop English: 150 sounds — vowels · consonants · TH · R/L · V/B · F/P · F/V + linking, reductions, stress & US vs UK","MalPop English: 5,000 essential words (30 categories)","MalPop English: 3,000 core patterns","MalPop English: 1,000 travel survival phrases (11 situations) + 911 · 999 · 112 emergency numbers","MalPop English: 400 US vs UK & regional comparisons (incl. London)","MalPop English: 300 Textbook vs Real cards","MalPop English: 100 Vibe Slider trios + Vibe Lab Quiz + 200 Love & Rizz lines","MalPop English: 200 Business English lines","MalPop English: 300 Humor & Hidden Meaning cards","MalPop English: 200 Literal vs Natural rewrites","MalPop English: 315 Glue Words with easy meanings in 10 UI languages","MalPop English: Pro mic voice search + Hands-Free continuous listening + Klook travel booking links","MalPop English: Review Notebook (SRS) + 5-level Survival Quiz + daily 3-minute quest","MalPop English: 9:16 Travel Emergency Wallpaper (1080×1920)","12 / 12 LIVE — 12 sites, 202,712 items","MalPop Spanish: LIVE · 16,062-item search + 5,000 words + 400 Spain vs Mexico/LatAm comparisons","MalPop French: LIVE · 16,200-item search + 5,000 words + 400 Paris vs Québec · Belgium · South comparisons","MalPop German: LIVE · 16,320-item search + 5,000 words + 400 Germany vs Austria vs Switzerland comparisons","MalPop Italian: LIVE · 16,060-item search + 5,000 words + 400 Rome · Milan · Naples · Sicily comparisons","MalPop Tagalog: LIVE · 16,320-item search + 5,000 words + 400 Tagalog vs Taglish · Bisaya comparisons","MalPop Vietnamese: LIVE · 16,200-item search + 5,000 words + 400 Hanoi vs Saigon vs Da Nang comparisons","MalPop Portuguese: LIVE · 16,200-item search + 5,000 words + 400 Brazil vs Portugal comparisons"],"inLanguage":["en","ja","zh-TW","es","id","vi","ko","th","pt-BR","fr","de"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Onvia","email":"support@malpop.com"}}
@@ -937,6 +967,24 @@
     </div>
   </section>
 
+  <!-- ─────────── ✦ FOUNDER'S NOTE — folded Hermès accordion · closed by default · 11 UI languages ─────────── -->
+  <section class="fn-sec fold-sec fn-fold" id="founderNote" aria-labelledby="fnTitle">
+    <div class="wrap">
+      <div class="fn-card">
+        <div class="fn-bar">
+          <h2 class="fn-title" id="fnTitle" data-i18n="fnTitle">Founder's Note</h2>
+          <button class="fold-toggle fn-toggle" type="button" aria-expanded="false" aria-controls="fnBody"><span class="fold-lbl" data-i18n="foldOpen">See more</span><span class="fold-chev" aria-hidden="true">▾</span></button>
+        </div>
+        <div class="fold-body fn-body" id="fnBody">
+          <div class="fn-inner">
+            <p class="fn-quote"><span class="fn-line" data-i18n="fnLine1">“Not an app for memorizing words, but a language for opening the next scene with a smile.</span><span class="fn-line" data-i18n="fnLine2">For that single line, we gathered 215,925 native voices.”</span></p>
+            <p class="fn-sign" data-i18n="fnSign">— Gunwoo Park, Founder &amp; CEO · ONVIA Co., Ltd.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-foot">
@@ -989,6 +1037,6 @@
 
 <script src="catalog-data.js"></script>
 <script src="data-compare-tips.js?v=20270102-tips9"></script>
-<script src="hub.js?v=20270102-i18n111"></script>
+<script src="hub.js?v=20270102-founder"></script>
 </body>
 </html>
