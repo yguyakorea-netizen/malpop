@@ -54,6 +54,10 @@ button { font-family: inherit; color: inherit; cursor: pointer; border: 0; backg
 .badge b { font-size: 17px; font-weight: 900; letter-spacing: -.01em; }
 .badge span { font-size: 12.5px; font-weight: 800; }
 
+/* 10 UI languages highlight — learn in your language, with your own pronunciation */
+.uiline { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 6px; max-width: 100%; margin: 10px auto 0; padding: 7px 14px; border-radius: 14px; background: #FFFFFF; border: 1px solid var(--line); color: var(--ink-2); font-size: 12.5px; font-weight: 700; line-height: 1.45; box-shadow: var(--shadow); }
+.uiline b { color: var(--coral-d); font-weight: 900; letter-spacing: .01em; }
+
 .links { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
 .btn { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 11px 14px; border-radius: 18px; background: var(--card); border: 1.5px solid var(--line); box-shadow: var(--shadow); text-decoration: none; color: var(--ink); transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
 .btn:hover { transform: translateY(-2px); border-color: var(--coral); box-shadow: var(--shadow-lift); }
